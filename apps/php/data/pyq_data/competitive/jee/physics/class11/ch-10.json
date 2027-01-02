@@ -3,7 +3,7 @@
   "chapterId": 10,
   "chapterTitle": "अध्याय 10",
   "chapterTitleEn": "Chapter 10",
-  "totalMcqs": 220,
+  "totalMcqs": 225,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-0361",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -328,10 +344,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -409,6 +433,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -497,10 +525,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -578,6 +614,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -666,10 +706,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27369,6 +27417,631 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10775",
+      "chapterId": 10,
+      "chapterTitle": "द्रव्यों के ऊष्मीय गुण",
+      "chapterTitleEn": "Thermal Properties of Matter",
+      "topicId": "physicscb11-10-t1",
+      "subTopicId": "physicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि सभी तापमानों पर स्टील की छड़ की लंबाई ताँबे की छड़ से 5cm अधिक है। (ताँबे के लिए $\\alpha$ $= 1.7 \\times 10^{- 5}ºC^{- 1}$ तथा स्टील के लिए $\\alpha$ $\\left. \\ = 1.1 \\times 10^{- 5}C^{- 1} \\right)$",
+      "questionEn": "If the length of steel rod is 5cm longer than copper rod at all\ntemperatures. ($\\alpha$ for copper $= 1.7 \\times 10^{- 5}ºC^{- 1}$ and\n$\\alpha$ for steel $\\left. \\ = 1.1 \\times 10^{- 5}C^{- 1} \\right)$",
+      "options": [
+        "स्टील की छड़ की लंबाई 14.17cm है और ताँबे की छड़ की लंबाई 9.17cm है",
+        "स्टील की छड़ की लंबाई 15.17cm है और ताँबे की छड़ की लंबाई 6.17cm है",
+        "स्टील की छड़ की लंबाई 14.17cm है और ताँबे की छड़ की लंबाई 10.17cm है",
+        "स्टील की छड़ की लंबाई 15.17cm है और ताँबे की छड़ की लंबाई 9.17cm है"
+      ],
+      "optionsEn": [
+        "Length of steel rod is 14.17cm and length of copper rod is 9.17cm",
+        "Length of steel rod is 15.17cm and length of copper rod is 6.17cm",
+        "Length of steel rod is 14.17cm and length of copper rod is 10.17cm",
+        "Length of steel rod is 15.17cm and length of copper rod is 9.17cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\mathcal{l}_{1}\\left( 1 + \\alpha_{1}\\Delta T \\right) - \\mathcal{l}_{2}\\left( 1 + \\alpha_{2}\\Delta T \\right) = \\mathcal{l}_{1} - \\mathcal{l}_{2}$\n$\\mathcal{l}_{1}\\alpha_{1}\\Delta T = \\mathcal{l}_{2}\\alpha_{2}\\Delta T$\n$\\mathcal{l}_{1}\\alpha_{1} = \\mathcal{l}_{2}\\alpha_{2}$\n$\\Rightarrow \\mathcal{l}_{1} \\times 1.7 = \\mathcal{l}_{2} \\times 1.1$\n$17\\mathcal{l}_{1} = 11\\mathcal{l}_{2}$\nचूँकि $\\left( \\mathcal{l}_{2} - \\mathcal{l}_{1} = 5 \\right)$\n$\\Rightarrow 17\\mathcal{l}_{2} - 11\\mathcal{l}_{2} = 5 \\times 17$\n$6\\mathcal{l}_{2} = 85$\n$\\Rightarrow \\mathcal{l}_{2} = \\frac{85}{6} = 14.17cm$\n$\\mathcal{l}_{1} = 9.17cm$",
+      "explanationEn": "$\\mathcal{l}_{1}\\left( 1 + \\alpha_{1}\\Delta T \\right) - \\mathcal{l}_{2}\\left( 1 + \\alpha_{2}\\Delta T \\right) = \\mathcal{l}_{1} - \\mathcal{l}_{2}$\n$\\mathcal{l}_{1}\\alpha_{1}\\Delta T = \\mathcal{l}_{2}\\alpha_{2}\\Delta T$\n$\\mathcal{l}_{1}\\alpha_{1} = \\mathcal{l}_{2}\\alpha_{2}$\n$\\Rightarrow \\mathcal{l}_{1} \\times 1.7 = \\mathcal{l}_{2} \\times 1.1$\n$17\\mathcal{l}_{1} = 11\\mathcal{l}_{2}$\nAs $\\left( \\mathcal{l}_{2} - \\mathcal{l}_{1} = 5 \\right)$\n$\\Rightarrow 17\\mathcal{l}_{2} - 11\\mathcal{l}_{2} = 5 \\times 17$\n$6\\mathcal{l}_{2} = 85$\n$\\Rightarrow \\mathcal{l}_{2} = \\frac{85}{6} = 14.17cm$\n$\\mathcal{l}_{1} = 9.17cm$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10775
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "द्रव्यों के ऊष्मीय गुण",
+          "titleEn": "Thermal Properties of Matter"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "physics-10-t1",
+          "title": "हाइगेंस का सिद्धांत एवं समतल तरंगों का परावर्तन-अपवर्तन",
+          "titleEn": "Huygens' Principle & Reflection/Refraction of Plane Waves"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "physics-10-t1-s1",
+          "title": "हाइगेंस सिद्धांत द्वारा परावर्तन व अपवर्तन नियमों की उत्पत्ति",
+          "titleEn": "Huygens Principle (10.2) & Refraction and Reflection of Plane Waves using Huygens Principle (10.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10784",
+      "chapterId": 10,
+      "chapterTitle": "द्रव्यों के ऊष्मीय गुण",
+      "chapterTitleEn": "Thermal Properties of Matter",
+      "topicId": "physicscb11-10-t1",
+      "subTopicId": "physicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब ताँबे के सिक्के का तापमान 80ºC बढ़ाया जाता है, तो इसका व्यास 0.2% बढ़ जाता है।",
+      "questionEn": "When the temperature of copper coin is raised by 80ºC, its\ndiameter increases by 0.2.",
+      "options": [
+        "किसी फलक के क्षेत्रफल में प्रतिशत वृद्धि 0.4 है",
+        "आयतन में प्रतिशत वृद्धि 0.6 है",
+        "ताँबे का रेखीय प्रसार गुणांक $0.25 \\times 10^{- 4}C^{- 1}$ है",
+        "उपरोक्त सभी"
+      ],
+      "optionsEn": [
+        "Percentage rise in the area of a face is 0.4",
+        "Percentage rise in the volume is 0.6",
+        "Coefficient of linear expansion of copper is\n$0.25 \\times 10^{- 4}C^{- 1}$",
+        "All of the above"
+      ],
+      "correctIndex": 3,
+      "explanation": "$100 \\times \\frac{\\Delta D}{D} = \\alpha\\Delta T \\times 100$\n$100 \\times \\left( \\frac{\\Delta A}{A} \\right) = \\beta\\Delta T \\times 100$\n$= 2\\alpha\\Delta T \\times 100 = 2(0.2) = 0.4\\%$\n$100 \\times \\frac{\\Delta t}{t} = \\alpha\\Delta T \\times 100$\n$\\alpha = \\frac{\\frac{\\Delta d}{d}}{\\Delta T} = \\frac{0.2 \\times 10^{- 2}}{80}\\left( \\frac{\\Delta d}{d} \\times 100 = 0.2 \\right)$\n$\\alpha = 0.25 \\times 10^{- 4}{}^{\\circ}C^{- 1}$\n$100 \\times \\frac{\\Delta V}{V} = \\gamma\\Delta T \\times 100$\n$= 3(0.2) = 0.6\\%$",
+      "explanationEn": "$100 \\times \\frac{\\Delta D}{D} = \\alpha\\Delta T \\times 100$\n$100 \\times \\left( \\frac{\\Delta A}{A} \\right) = \\beta\\Delta T \\times 100$\n$= 2\\alpha\\Delta T \\times 100$ $= 2(0.2)$ $= 0.4\\%$\n$100 \\times \\frac{\\Delta t}{t} = \\alpha\\Delta T \\times 100$\n$\\alpha = \\frac{\\frac{\\Delta d}{d}}{\\Delta T} = \\frac{0.2 \\times 10^{- 2}}{80}\\left( \\frac{\\Delta d}{d} \\times 100 = 0.2 \\right)$\n$\\alpha = 0.25 \\times 10^{- 4}{}^{\\circ}C^{- 1}$\n$100 \\times \\frac{\\Delta V}{V} = \\gamma\\Delta T \\times 100$\n$= 3(0.2) = 0.6\\%$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10784
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "द्रव्यों के ऊष्मीय गुण",
+          "titleEn": "Thermal Properties of Matter"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "physics-10-t1",
+          "title": "हाइगेंस का सिद्धांत एवं समतल तरंगों का परावर्तन-अपवर्तन",
+          "titleEn": "Huygens' Principle & Reflection/Refraction of Plane Waves"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "physics-10-t1-s1",
+          "title": "हाइगेंस सिद्धांत द्वारा परावर्तन व अपवर्तन नियमों की उत्पत्ति",
+          "titleEn": "Huygens Principle (10.2) & Refraction and Reflection of Plane Waves using Huygens Principle (10.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10786",
+      "chapterId": 10,
+      "chapterTitle": "द्रव्यों के ऊष्मीय गुण",
+      "chapterTitleEn": "Thermal Properties of Matter",
+      "topicId": "physicscb11-10-t1",
+      "subTopicId": "physicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब ताँबे के सिक्के का तापमान 80oC बढ़ाया जाता है, तो इसका व्यास 0.2% बढ़ जाता है।",
+      "questionEn": "When the temperature of copper coin is raised by 80oC, its\ndiameter increases by 0.2.",
+      "options": [
+        "किसी फलक के क्षेत्रफल में प्रतिशत वृद्धि 0.4 है",
+        "आयतन में प्रतिशत वृद्धि 0.6 है",
+        "ताँबे का रेखीय प्रसार गुणांक $0.25 \\times 10^{- 4}C^{- 1}$ है",
+        "उपरोक्त सभी"
+      ],
+      "optionsEn": [
+        "percentage rise in the area of a face is 0.4",
+        "percentage rise in the volume is 0.6",
+        "coefficient of linear expansion of copper is\n$0.25 \\times 10^{- 4}C^{- 1}$",
+        "All of the above"
+      ],
+      "correctIndex": 3,
+      "explanation": "$100 \\times \\frac{\\Delta D}{D} = \\alpha\\Delta T \\times 100$\n$100 \\times \\left( \\frac{\\Delta A}{A} \\right) = \\beta\\Delta T \\times 100$\n$= 2\\alpha\\Delta T \\times 100$\n$= 2(0.2)$\n$= 0.4\\%$\n$100 \\times \\frac{\\Delta t}{t} = \\alpha\\Delta T \\times 100$\n$\\alpha = \\frac{\\frac{\\Delta d}{d}}{\\Delta T} = \\frac{0.2 \\times 10^{- 2}}{80}\\left( \\frac{\\Delta d}{d} \\times 100 = 0.2 \\right)$\n$\\alpha = 0.25 \\times 10^{- 4}\\ ^{\\circ}C^{- 1}$\n$100 \\times \\frac{\\Delta V}{V} = \\gamma\\Delta T \\times 100$\n$= 3(0.2) = 0.6\\%$",
+      "explanationEn": "$100 \\times \\frac{\\Delta D}{D} = \\alpha\\Delta T \\times 100$\n$100 \\times \\left( \\frac{\\Delta A}{A} \\right) = \\beta\\Delta T \\times 100$\n$= 2\\alpha\\Delta T \\times 100$\n$= 2(0.2)$\n$= 0.4\\%$\n$100 \\times \\frac{\\Delta t}{t} = \\alpha\\Delta T \\times 100$\n$\\alpha = \\frac{\\frac{\\Delta d}{d}}{\\Delta T} = \\frac{0.2 \\times 10^{- 2}}{80}\\left( \\frac{\\Delta d}{d} \\times 100 = 0.2 \\right)$\n$\\alpha = 0.25 \\times 10^{- 4}\\ ^{\\circ}C^{- 1}$\n$100 \\times \\frac{\\Delta V}{V} = \\gamma\\Delta T \\times 100$\n$= 3(0.2) = 0.6\\%$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10786
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "द्रव्यों के ऊष्मीय गुण",
+          "titleEn": "Thermal Properties of Matter"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "physics-10-t1",
+          "title": "हाइगेंस का सिद्धांत एवं समतल तरंगों का परावर्तन-अपवर्तन",
+          "titleEn": "Huygens' Principle & Reflection/Refraction of Plane Waves"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "physics-10-t1-s1",
+          "title": "हाइगेंस सिद्धांत द्वारा परावर्तन व अपवर्तन नियमों की उत्पत्ति",
+          "titleEn": "Huygens Principle (10.2) & Refraction and Reflection of Plane Waves using Huygens Principle (10.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-NU-L3-10801",
+      "chapterId": 10,
+      "chapterTitle": "द्रव्यों के ऊष्मीय गुण",
+      "chapterTitleEn": "Thermal Properties of Matter",
+      "topicId": "physicscb11-10-t1",
+      "subTopicId": "physicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक विषमदैशिक (non-isotropic) ठोस धातु घन के रेखीय प्रसार गुणांक x-अक्ष के अनुदिश $5 \\times \\ 10^{–5}\\ /{^\\circ}C$ तथा y और z-अक्ष के अनुदिश $5 \\times 10^{–6}\\ /{^\\circ}C$ हैं। यदि ठोस का आयतन प्रसार गुणांक $C \\times 10^{–5}\\ /{^\\circ}C$ है, तो C का मान है.........",
+      "questionEn": "A non-isotropic solid metal cube has coefficients of linear\nexpansion as:$5 \\times \\ 10^{–5}\\ /{^\\circ}C$ along the x-axis and\n$5 \\times 10^{–6}\\ /{^\\circ}C$ along the y and the z-axis. If the\ncoefficient of volume expansion of the solid is\n$C \\times 10^{–5}\\ /{^\\circ}C$ then the value of C is.........",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "$V = 2\\alpha_{2} + \\alpha_{1}$\n$= 10 \\times 10^{- 6} + 5 \\times 10^{- 5}$\n$= 60 \\times 10^{- 6}/\\ ^{\\circ}C$",
+      "explanationEn": "$V = 2\\alpha_{2} + \\alpha_{1}$\n$= 10 \\times 10^{- 6} + 5 \\times 10^{- 5}$\n$= 60 \\times 10^{- 6}/\\ ^{\\circ}C$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:10.1.1",
+        "subtype:numerical",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10801
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "द्रव्यों के ऊष्मीय गुण",
+          "titleEn": "Thermal Properties of Matter"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "physics-10-t1",
+          "title": "हाइगेंस का सिद्धांत एवं समतल तरंगों का परावर्तन-अपवर्तन",
+          "titleEn": "Huygens' Principle & Reflection/Refraction of Plane Waves"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "physics-10-t1-s1",
+          "title": "हाइगेंस सिद्धांत द्वारा परावर्तन व अपवर्तन नियमों की उत्पत्ति",
+          "titleEn": "Huygens Principle (10.2) & Refraction and Reflection of Plane Waves using Huygens Principle (10.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10855",
+      "chapterId": 10,
+      "chapterTitle": "द्रव्यों के ऊष्मीय गुण",
+      "chapterTitleEn": "Thermal Properties of Matter",
+      "topicId": "physicscb11-10-t1",
+      "subTopicId": "physicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब किसी पदार्थ के 25 gm नमूने को 300 J ऊष्मा दी जाती है, तो उसका तापमान 25ºC से बढ़कर 45ºC हो जाता है। नमूने की ऊष्मा धारिता और पदार्थ की विशिष्ट ऊष्मा क्रमशः दी गई हैं",
+      "questionEn": "When 300 J of heat is added to 25 gm of sampleof a material its\ntemperature rises from 25ºC to45ºC. The thermal capacity of the sample\nandspecific heat of the material are respectively given by",
+      "options": [
+        "$15J/ºC,600J/kg - ºC$",
+        "$600J/ºC,15J/ºC - kg$",
+        "$150J/ºC,60J/kg - ºC$",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "$15J/ºC,600J/kg - ºC$",
+        "$600J/ºC,15J/ºC - kg$",
+        "$150J/ºC,60J/kg - ºC$",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\Delta\\phi = ms\\Delta T$\n$\\therefore$ ऊष्मा धारिता $= ms = \\frac{\\Delta Q}{\\Delta T} = \\frac{300J}{45 - 25} = 15J/ºC$\nऔर विशिष्ट ऊष्मा, $s = \\frac{\\Delta Q}{m\\Delta T} = \\frac{300}{25 \\times 10^{- 3} \\times (45 - 25)} = \\frac{600J}{kg} - C$",
+      "explanationEn": "$\\Delta\\phi = ms\\Delta T$\n$\\therefore$ Thermal\ncapacity $= ms = \\frac{\\Delta Q}{\\Delta T} = \\frac{300J}{45 - 25} = 15J/ºC$\n and specific\nheat, $s = \\frac{\\Delta Q}{m\\Delta T} = \\frac{300}{25 \\times 10^{- 3} \\times (45 - 25)} = \\frac{600J}{kg} - C$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10855
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "द्रव्यों के ऊष्मीय गुण",
+          "titleEn": "Thermal Properties of Matter"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "physics-10-t1",
+          "title": "हाइगेंस का सिद्धांत एवं समतल तरंगों का परावर्तन-अपवर्तन",
+          "titleEn": "Huygens' Principle & Reflection/Refraction of Plane Waves"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "physics-10-t1-s1",
+          "title": "हाइगेंस सिद्धांत द्वारा परावर्तन व अपवर्तन नियमों की उत्पत्ति",
+          "titleEn": "Huygens Principle (10.2) & Refraction and Reflection of Plane Waves using Huygens Principle (10.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

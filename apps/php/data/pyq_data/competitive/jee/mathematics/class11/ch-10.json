@@ -3,7 +3,7 @@
   "chapterId": 10,
   "chapterTitle": "अध्याय 10",
   "chapterTitleEn": "Chapter 10",
-  "totalMcqs": 220,
+  "totalMcqs": 228,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-0361",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -27164,6 +27216,969 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11186",
+      "chapterId": 10,
+      "chapterTitle": "शंकु परिच्छेद",
+      "chapterTitleEn": "Conic Sections",
+      "topicId": "mathematicscb11-10-t1",
+      "subTopicId": "mathematicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए Y_1 और Y_2 दीर्घवृत्त के बिंदु P पर किसी स्पर्श रेखा पर नाभियों से सहायक वृत्त पर डाले गए लंबों के पाद हैं। Y_1 और Y_2 पर सहायक वृत्त की स्पर्श रेखाएँ Q पर प्रतिच्छेद करती हैं। तो निम्नलिखित में से कौन-सा कथन सत्य है:",
+      "questionEn": "Let Y_1 and Y_2 be the foot of the perpendiculars on the\nauxiliary circle from the foci upon any tangent at P on the ellipse. The\ntangent at Y_1 and Y_2 to the auxiliary circle intersect at Q. Then\nwhich of the following holds:",
+      "options": [
+        "Q का बिंदुपथ परवलय है",
+        "Q का बिंदुपथ वृत्त है",
+        "Q का बिंदुपथ समान उत्केंद्रता वाला एक दीर्घवृत्त है",
+        "Q का बिंदुपथ मूल दीर्घवृत्त की उत्केंद्रता के व्युत्क्रम उत्केंद्रता वाला एक अतिपरवलय है"
+      ],
+      "optionsEn": [
+        "Locus of Q is parabola",
+        "Locus of Q is circle",
+        "Locus of Q is an ellipse having same eccentricity",
+        "Locus of Q is a hyperbola with eccentricity reciprocal to that of\noriginal ellipse"
+      ],
+      "correctIndex": 2,
+      "explanation": "मान लीजिए दिया गया दीर्घवृत्त $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1(a > b)$ है और इस दीर्घवृत्त का सहायक वृत्त x^2 + y^2 = a^2 है\nमान लीजिए बिंदु Y_1 और Y_2 पर सहायक वृत्त की स्पर्श रेखाएँ Q(h,k) पर प्रतिच्छेद करती हैं, तो Y_1Y_2 सहायक वृत्त के सापेक्ष Q की स्पर्श जीवा होगी।\nवृत्त x^2 + y^2 = a^2 के सापेक्ष स्पर्श जीवा है\nxh + yk = a^2....(i)\nयह दीर्घवृत्त $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$ के बिंदु P(θ) पर स्पर्श रेखा के समान होनी चाहिए\nअर्थात् $\\frac{x}{a}cos\\theta + \\frac{y}{b}sin\\theta$ = 1.....(ii)\n(i) और (ii) की तुलना करने पर\nh = a cos θ, k = $\\frac{a^{2}sin\\theta}{b}$\n$\\therefore$ Q का बिंदुपथ:\n$\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{\\left( \\frac{a^{2}}{b} \\right)^{2}} = 1$",
+      "explanationEn": "Let the given ellipse\nbe$\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1(a > b)$ and auxiliary\ncircle of this ellipse is x^2 + y^2 = a^2\nLet the tangents to auxiliary circle at points Y_1& Y_2 intersect at\nQ(h,k), then Y_1Y_2 will be the chord of contact of Q w.r.t.\nauxiliary circle.\nChord of contact w.r.t. the circle x^2 + y^2 = a^2 is\nxh + yk = a^2....(i)\nThis must be same as tangent at P(θ)on\nellipse$\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\ni.e. $\\frac{x}{a}cos\\theta + \\frac{y}{b}sin\\theta$ = 1.....(ii)\nComparing (i) and (ii)\nh = a cos θ, k = $\\frac{a^{2}sin\\theta}{b}$\n$\\therefore$ locus of Q:\n$\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{\\left( \\frac{a^{2}}{b} \\right)^{2}}$\n= 1",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11186
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "शंकु परिच्छेद",
+          "titleEn": "Conic Sections"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematicscb11-10-t1"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematicscb11-10-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11213",
+      "chapterId": 10,
+      "chapterTitle": "शंकु परिच्छेद",
+      "chapterTitleEn": "Conic Sections",
+      "topicId": "mathematicscb11-10-t1",
+      "subTopicId": "mathematicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "शांकव (3x+4y-4)^2=4(4x-3 y+1) का नाभिलंब ज्ञात कीजिए।",
+      "questionEn": "Find the latus rectum of the conic (3x+4y-4)^2=4(4x-3 y+1).",
+      "options": [
+        "$\\frac{4}{5}$",
+        "$\\frac{8}{5}$",
+        "$\\frac{12}{5}$",
+        "$\\frac{16}{5}$"
+      ],
+      "optionsEn": [
+        "$\\frac{4}{5}$",
+        "$\\frac{8}{5}$",
+        "$\\frac{12}{5}$",
+        "$\\frac{16}{5}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\left( \\frac{3x + 1y - 1}{5} \\right)^{2} = \\frac{4}{5}\\left( \\frac{4x - 3y + 1}{5} \\right)$\n$L \\cdot R = \\frac{4}{5}$",
+      "explanationEn": "$\\left( \\frac{3x + 1y - 1}{5} \\right)^{2} = \\frac{4}{5}\\left( \\frac{4x - 3y + 1}{5} \\right)$\n$L \\cdot R = \\frac{4}{5}$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11213
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "शंकु परिच्छेद",
+          "titleEn": "Conic Sections"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematicscb11-10-t1"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematicscb11-10-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11234",
+      "chapterId": 10,
+      "chapterTitle": "शंकु परिच्छेद",
+      "chapterTitleEn": "Conic Sections",
+      "topicId": "mathematicscb11-10-t1",
+      "subTopicId": "mathematicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि y^2 = 4x की दो भिन्न स्पर्श रेखाएँ x^2 = 4by की अभिलंब जीवाएँ हैं, तो:",
+      "questionEn": "If two different tangents of y^2 = 4x are normal chords to x^2\n= 4by then",
+      "options": [
+        "$|b| > \\frac{1}{2\\sqrt{2}}$",
+        "$|b| < \\frac{1}{2\\sqrt{2}}$",
+        "$|b| > \\frac{1}{\\sqrt{2}}$",
+        "$|b| < \\frac{1}{\\sqrt{2}}$"
+      ],
+      "optionsEn": [
+        "$|b| > \\frac{1}{2\\sqrt{2}}$",
+        "$|b| < \\frac{1}{2\\sqrt{2}}$",
+        "$|b| > \\frac{1}{\\sqrt{2}}$",
+        "$|b| < \\frac{1}{\\sqrt{2}}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "y^2 = 4x की स्पर्श रेखा → y = mx + $\\frac{1}{m}$\nx^2 = 4by का अभिलंब → y = mx + 2b + $\\frac{b}{m^{2}}$\n$\\Rightarrow$ $\\frac{1}{m} = 2b + \\frac{b}{m^{2}}$ $\\Rightarrow$ (2b) m^2 - m + b = 0\n$\\Rightarrow$ D > 0 $\\Rightarrow$ $|b| < \\frac{1}{2\\sqrt{2}}$",
+      "explanationEn": "Tangent to y^2 = 4x → y = mx + $\\frac{1}{m}$\nNormal to x^2 = 4by → y = mx + 2b + $\\frac{b}{m^{2}}$\n$\\Rightarrow$ $\\frac{1}{m} = 2b + \\frac{b}{m^{2}}$ $\\Rightarrow$ (2b)\nm^2 - m + b = 0\n$\\Rightarrow$ D > 0 $\\Rightarrow$ $|b| < \\frac{1}{2\\sqrt{2}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11234
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "शंकु परिच्छेद",
+          "titleEn": "Conic Sections"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematicscb11-10-t1"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematicscb11-10-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11240",
+      "chapterId": 10,
+      "chapterTitle": "शंकु परिच्छेद",
+      "chapterTitleEn": "Conic Sections",
+      "topicId": "mathematicscb11-10-t1",
+      "subTopicId": "mathematicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि एक चर रेखा के निर्देशांक अक्षों पर अंतःखंड e_1 और e_2 हैं, जहाँ $\\frac{e_{1}}{2}$ और $\\frac{e_{2}}{2}$ एक अतिपरवलय तथा उसके संयुग्मी की उत्केंद्रताएँ हैं, तो यह रेखा सदैव एक स्थिर वृत्त x^2 + y^2 = r^2 को स्पर्श करती है, जहाँ है:",
+      "questionEn": "If a variable line has intercepts of e_1 and e_2 on the\nco-ordinate axes, where $\\frac{e_{1}}{2}\\&\\frac{e_{2}}{2}$ are the\neccentricities of a hyperbola and its conjugate, then the line always\ntouches a fixed circle x^2 + y^2 = r^2, where is",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "रेखा है $xe_{2} + ye_{1} - e_{1}e_{2} = 0$.........(i)\nतथा $4\\left( e_{1}^{2} + e_{2}^{2} \\right) = e_{1}^{2}e_{2}^{2}$.........(ii)\nयह वृत्त की स्पर्श रेखा है यदि",
+      "explanationEn": "Line is $xe_{2} + ye_{1} - e_{1}e_{2} = 0$.........(i)\nAlso $4\\left( e_{1}^{2} + e_{2}^{2} \\right) = e_{1}^{2}e_{2}^{2}$.........(ii)\nIt is tangent to circle if",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11240
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "शंकु परिच्छेद",
+          "titleEn": "Conic Sections"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematicscb11-10-t1"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematicscb11-10-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11271",
+      "chapterId": 10,
+      "chapterTitle": "शंकु परिच्छेद",
+      "chapterTitleEn": "Conic Sections",
+      "topicId": "mathematicscb11-10-t1",
+      "subTopicId": "mathematicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "वृत्त $x^{2} + y^{2} - 6x = 0$ और परवलय y^2=4 x की एक उभयनिष्ठ स्पर्श रेखा का समीकरण है",
+      "questionEn": "Equation of a common tangent to the circle,\n$x^{2} + y^{2} - 6x = 0\\ $and the parabola, y^2=4 x, is",
+      "options": [
+        "$\\sqrt{3}y = 3x + 1$",
+        "$\\sqrt{3}y = x + 3$",
+        "$2\\sqrt{3}y = 12x + 1$",
+        "$\\sqrt{3}y = - x - 12$"
+      ],
+      "optionsEn": [
+        "$\\sqrt{3}y = 3x + 1$",
+        "$\\sqrt{3}y = x + 3$",
+        "$2\\sqrt{3}y = 12x + 1$",
+        "$\\sqrt{3}y = - x - 12$"
+      ],
+      "correctIndex": 1,
+      "explanation": "y^2 = 4x की स्पर्श रेखा y = mx + $\\frac{1}{m}$ है\nयदि यह दिए गए वृत्त की स्पर्श रेखा है तो (3,0) से इसकी दूरी 3 के बराबर है\nअतः $\\left| \\frac{3m + \\frac{1}{m}}{\\sqrt{1 + m^{2}}} \\right| = 3$\n$\\Rightarrow \\left| 3m^{2} + 1 \\right| = 3m\\sqrt{1 + m^{2}}$\nदोनों पक्षों का वर्ग करने पर, हमें प्राप्त होता है\n$9m^{4} + 6m^{2} + 1 = 9m^{2} + 9m^{4} \\Rightarrow m = \\pm \\frac{1}{\\sqrt{3}}$\nअतः उभयनिष्ठ स्पर्श रेखाएँ हैं\n$y = \\frac{x}{\\sqrt{3}} + \\sqrt{3}$ या $y = - \\left( \\frac{x}{\\sqrt{3}} + \\sqrt{3} \\right)$",
+      "explanationEn": "Tangent to y^2 = 4x is y = mx +$\\frac{1}{m}$\nIf it is tangent to given circle its distance from (3,0) is equal to 3\n$\\ Hence\\ \\left| \\frac{3m + \\frac{1}{m}}{\\sqrt{1 + m^{2}}} \\right| = 3$\n$\\Rightarrow \\left| 3m^{2} + 1 \\right| = 3m\\sqrt{1 + m^{2}}$\nsquaring both sides, we get\n$9m^{4} + 6m^{2} + 1 = 9m^{2} + 9m^{4} \\Rightarrow m = \\pm \\frac{1}{\\sqrt{3}}$\nHence common tangents are\n$y = \\frac{x}{\\sqrt{3}} + \\sqrt{3}\\ or\\ y = - \\left( \\frac{x}{\\sqrt{3}} + \\sqrt{3} \\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11271
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "शंकु परिच्छेद",
+          "titleEn": "Conic Sections"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematicscb11-10-t1"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematicscb11-10-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11281",
+      "chapterId": 10,
+      "chapterTitle": "शंकु परिच्छेद",
+      "chapterTitleEn": "Conic Sections",
+      "topicId": "mathematicscb11-10-t1",
+      "subTopicId": "mathematicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक अतिपरवलय दीर्घवृत्त $\\frac{x^{2}}{25} + \\frac{y^{2}}{4} = 1$ की नाभि से होकर गुजरता है और इसके अनुप्रस्थ तथा संयुग्मी अक्ष क्रमशः x और y-अक्ष के संपाती हैं। साथ ही अतिपरवलय की उत्केंद्रता दीर्घवृत्त की उत्केंद्रता की व्युत्क्रम है। तब अतिपरवलय की एक नाभि का x-निर्देशांक है",
+      "questionEn": "A hyperbola passes through the focus of the ellipse\n$\\frac{x^{2}}{25} + \\frac{y^{2}}{4} = 1$ and its transverse and\nconjugate axes coincide with the x & y-axis respectively. Also the\neccentricity of the hyperbola is the reciprocal of the eccentricity of\nthe ellipse. Then x -coordinate of one of the focus of the hyperbola is",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "दीर्घवृत्त की उत्केंद्रता\n$= \\sqrt{\\frac{25 - 4}{25}} = \\frac{\\sqrt{21}}{5}$\n$\\therefore$ दीर्घवृत्त की नाभि $(\\sqrt{21},0)$ है, $e_{H} = \\frac{5}{\\sqrt{21}}$\nअतः इसका समीकरण है\n$\\frac{x^{2}}{a^{2}} - \\frac{y^{2}}{a^{2}\\left( \\frac{25}{21} - 1 \\right)} = 1$\n$\\Rightarrow \\frac{x^{2}}{a^{2}} - \\frac{21y^{2}}{4a^{2}} = 1$\nयह ($\\sqrt{21},0)$ से होकर गुजरता है $\\Rightarrow a^{2} = 21$\nअतः अतिपरवलय का समीकरण है\n$\\frac{x^{2}}{21} - \\frac{y^{2}}{4} = 1$\nअतिपरवलय की एक नाभि है\n$\\left( \\frac{5}{\\sqrt{21}} \\times \\sqrt{21},0 \\right) = (5,0)$",
+      "explanationEn": "Eccentricity of ellipse\n$= \\sqrt{\\frac{25 - 4}{25}} = \\frac{\\sqrt{21}}{5}$\n$\\therefore\\ Focus\\ of\\ ellipse\\ is(\\sqrt{21},0),e_{H} = \\frac{5}{\\sqrt{21}}$\nHence its equation is\n$\\frac{x^{2}}{a^{2}} - \\frac{y^{2}}{a^{2}\\left( \\frac{25}{21} - 1 \\right)} = 1$\n$\\Rightarrow \\frac{x^{2}}{a^{2}} - \\frac{21y^{2}}{4a^{2}} = 1$\nThis passes through ($\\sqrt{21},0) \\Rightarrow a^{2} = 21$\nHence equation of hyperbola is\n$\\frac{x^{2}}{21} - \\frac{y^{2}}{4} = 1\\ $\none of the focus of hyperbola is\n$\\left( \\frac{5}{\\sqrt{21}} \\times \\sqrt{21},0 \\right) = (5,0)\\ $",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:numerical",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11281
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "शंकु परिच्छेद",
+          "titleEn": "Conic Sections"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematicscb11-10-t1"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematicscb11-10-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11303",
+      "chapterId": 10,
+      "chapterTitle": "शंकु परिच्छेद",
+      "chapterTitleEn": "Conic Sections",
+      "topicId": "mathematicscb11-10-t1",
+      "subTopicId": "mathematicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि रेखा 3x + 4y - 11 = 0 के प्रत्येक बिंदु से एक परवलय पर खींची गई स्पर्श रेखाएँ समकोण पर हैं और रेखा 3x + 4y - 11 = 0 के प्रत्येक बिंदु के लिए परवलय पर स्पर्श बिंदुओं को मिलाने वाली जीवाएँ एक स्थिर बिंदु (2, 5) से होकर गुजरती हैं, तो परवलय के नाभिलंब की लंबाई किसके बराबर है:",
+      "questionEn": "If tangents drawn from each point on the line 3x + 4y - 11 = 0\nupon a parabola are at right angle and chords joining points of contact\non parabola for each point on line 3x + 4y - 11 = 0 pass through a\nfixed point (2, 5) then length of latus rectum of parabola is equal to:",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "5"
+      ],
+      "optionsEn": [
+        "3",
+        "6",
+        "12",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्पष्टतः 3x + 4y - 11 = 0 नियता होनी चाहिए तथा (2, 5) परवलय की नाभि होनी चाहिए\n$\\therefore$ नाभिलंब (LR) की लंबाई\n= 2 × (नाभि और नियता के बीच की दूरी)\n$= 2 \\times \\frac{|3.2 + 4.5 - 11|}{5} = 2.3 = 6$",
+      "explanationEn": "Clearly 3x + 4y - 11 = 0 must be directrix and (2, 5) must be\nfocus of P.B.\n$\\therefore$ Length of LR\n= 2 × (distance between focus and directrix)\n$= 2 \\times \\frac{|3.2 + 4.5 - 11|}{5} = 2.3 = 6$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11303
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "शंकु परिच्छेद",
+          "titleEn": "Conic Sections"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematicscb11-10-t1"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematicscb11-10-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11397",
+      "chapterId": 10,
+      "chapterTitle": "शंकु परिच्छेद",
+      "chapterTitleEn": "Conic Sections",
+      "topicId": "mathematicscb11-10-t1",
+      "subTopicId": "mathematicscb11-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि दीर्घवृत्त $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}}$ = 1(a > b) की नाभियों को मिलाने वाला रेखाखंड दीर्घवृत्त के किसी भी बिंदु पर समकोण अंतरित नहीं करता है, तो दीर्घवृत्त की उत्केंद्रता का परिसर है",
+      "questionEn": "If the line segment joining the foci of the ellipse $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}}$ = 1(a > b) does not subtend a right angle at any point on the ellipse, then the range of eccentricity of the ellipse is",
+      "options": [
+        "$\\left( \\frac{1}{2},1 \\right)$",
+        "$\\left( \\frac{1}{\\sqrt{2}},1 \\right)$",
+        "$\\left( 0,\\frac{1}{2} \\right)$",
+        "$\\left( 0,\\frac{1}{\\sqrt{2}} \\right)$"
+      ],
+      "optionsEn": [
+        "$\\left( \\frac{1}{2},1 \\right)$",
+        "$\\left( \\frac{1}{\\sqrt{2}},1 \\right)$",
+        "$\\left( 0,\\frac{1}{2} \\right)$",
+        "$\\left( 0,\\frac{1}{\\sqrt{2}} \\right)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\therefore$ $S_1S_2$ व्यास वाले वृत्त के साथ दीर्घवृत्त का कोई प्रतिच्छेदन बिंदु नहीं है\n$\\Rightarrow$ $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}}$ = 1 और x^2 + y^2 = a^2 - b^2\n$\\therefore$ a^2 - b^2 < b^2 $\\Rightarrow$ 2b^2 > a^2\n$\\Rightarrow$ $\\frac{b^{2}}{a^{2}} > \\frac{1}{2}$ अर्थात् e $< \\frac{1}{\\sqrt{2}}$",
+      "explanationEn": "$\\therefore$ No point of intersection of ellipse with the circle with S_1S_2 as diameter\n$\\Rightarrow$ $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}}$ = 1 and x^2 + y^2 = a^2 - b^2\n$\\therefore$ a^2 - b^2 < b^2 $\\Rightarrow$ 2b^2 > a^2\n$\\Rightarrow$ $\\frac{b^{2}}{a^{2}} > \\frac{1}{2}$ is e $< \\frac{1}{\\sqrt{2}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11397
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "शंकु परिच्छेद",
+          "titleEn": "Conic Sections"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "mathematicscb11-10-t1"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "mathematicscb11-10-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

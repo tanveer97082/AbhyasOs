@@ -3,7 +3,7 @@
   "chapterId": 6,
   "chapterTitle": "वैद्युतचुंबकीय प्रेरण",
   "chapterTitleEn": "Electromagnetic Induction",
-  "totalMcqs": 205,
+  "totalMcqs": 208,
   "mcqs": [
     {
       "id": "12-PH-M-CN-L2-0611",
@@ -68,6 +68,10 @@
         "ncert",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
         "pyq:multi-exam",
@@ -158,10 +162,18 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ],
@@ -240,8 +252,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -332,16 +349,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -350,7 +374,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -418,8 +442,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -512,16 +541,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -530,7 +566,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -601,8 +637,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -693,16 +734,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -711,7 +759,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -779,8 +827,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -873,16 +926,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -891,7 +951,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -960,8 +1020,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1053,13 +1116,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1137,8 +1205,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1230,13 +1301,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1315,8 +1391,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1408,13 +1487,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1491,8 +1575,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1588,13 +1675,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1673,8 +1765,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1766,13 +1861,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1848,8 +1948,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1944,13 +2047,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2029,8 +2137,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2124,13 +2235,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2209,8 +2325,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2304,13 +2423,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2389,8 +2513,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2484,13 +2611,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2569,8 +2701,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2664,13 +2799,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2749,8 +2889,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2844,13 +2987,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2929,8 +3077,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3024,13 +3175,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3109,8 +3265,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3204,13 +3363,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3287,6 +3451,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3378,10 +3546,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3457,6 +3633,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3548,10 +3728,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3627,6 +3815,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3718,10 +3910,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3797,6 +3997,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3888,10 +4092,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3967,6 +4179,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4058,10 +4274,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4137,6 +4361,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4228,10 +4456,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4307,6 +4543,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4398,10 +4638,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4477,6 +4725,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4568,10 +4820,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4647,6 +4907,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4738,10 +5002,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4817,6 +5089,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4908,10 +5184,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4987,6 +5271,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5078,10 +5366,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5157,6 +5453,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5248,10 +5548,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5327,6 +5635,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5418,10 +5730,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5498,6 +5818,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5589,10 +5913,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5669,6 +6001,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5760,10 +6096,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5840,6 +6184,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5931,10 +6279,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6011,6 +6367,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6102,10 +6462,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6182,6 +6550,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6273,10 +6645,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6353,6 +6733,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6444,10 +6828,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6524,6 +6916,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6615,10 +7011,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6695,6 +7099,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6786,10 +7194,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6866,6 +7282,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6957,10 +7377,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7037,6 +7465,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7128,10 +7560,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7208,6 +7648,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7299,10 +7743,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7379,6 +7831,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7470,10 +7926,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7550,6 +8014,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7641,10 +8109,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7721,6 +8197,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7812,10 +8292,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7892,6 +8380,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7983,10 +8475,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8063,6 +8563,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8154,10 +8658,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8234,6 +8746,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8325,10 +8841,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8405,6 +8929,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8496,10 +9024,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8576,6 +9112,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8667,10 +9207,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8745,6 +9293,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8838,10 +9390,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8916,6 +9476,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9009,10 +9573,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9087,6 +9659,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9180,10 +9756,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9258,6 +9842,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9351,10 +9939,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9429,6 +10025,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9522,10 +10122,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9600,6 +10208,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9693,10 +10305,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9771,6 +10391,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9864,10 +10488,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9942,6 +10574,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10035,10 +10671,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10113,6 +10757,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10206,10 +10854,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10284,6 +10940,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10377,10 +11037,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10455,6 +11123,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10548,10 +11220,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10626,6 +11306,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10719,10 +11403,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10797,6 +11489,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10890,10 +11586,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10968,6 +11672,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11061,10 +11769,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11139,6 +11855,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11232,10 +11952,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11310,6 +12038,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11403,10 +12135,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11481,6 +12221,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11574,10 +12318,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11652,6 +12404,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11745,10 +12501,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11823,6 +12587,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11916,10 +12684,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -28845,6 +29621,385 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10782",
+      "chapterId": 6,
+      "chapterTitle": "विद्युतचुंबकीय प्रेरण",
+      "chapterTitleEn": "Electromagnetic Induction",
+      "topicId": "physics-6-t2",
+      "subTopicId": "physics-6-t2-s2",
+      "topicCode": "6.2.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक प्रतिदीप्त लैंप चोक (एक छोटे ट्रांसफॉर्मर) में 100 V का उत्क्रम वोल्टेज उत्पन्न होता है जब चोक धारा 0.025 ms की अवधि में 0.25 A से एकसमान रूप से घटकर 0 हो जाती है। चोक का स्व-प्रेरकत्व (mH में) 2.5n अनुमानित है। n ज्ञात कीजिए।",
+      "questionEn": "In a fluorescent lamp choke (a small transformer) 100 V of\nreverse voltage is produced when the choke current changes uniformly\nfrom 0.25 A to 0 in a duration of 0.025 ms. The self-inductance of the\nchoke(in mH) is estimated to be 2.5n. Find n.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "$100 = \\frac{L(0.25)}{0.025} \\times 10^{3}$\n$\\therefore L = 100 \\times 10^{- 4}H$\n$= 10mH$",
+      "explanationEn": "$100 = \\frac{L(0.25)}{0.025} \\times 10^{3}$\n$\\therefore L = 100 \\times 10^{- 4}H$\n$= 10mH$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:6.2.2",
+        "subtype:numerical",
+        "topic:6.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10782
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "विद्युतचुंबकीय प्रेरण",
+          "titleEn": "Electromagnetic Induction"
+        },
+        "topic": {
+          "code": "6.2",
+          "id": "physics-6-t2",
+          "title": "गतिक EMF, भँवर धाराएँ, प्रेरकत्व एवं AC जनित्र",
+          "titleEn": "Motional EMF, Eddy Currents, Inductance & AC Generator"
+        },
+        "subTopic": {
+          "code": "6.2.2",
+          "id": "physics-6-t2-s2",
+          "title": "अन्योन्य प्रेरकत्व, स्वप्रेरकत्व एवं संचित चुंबकीय ऊर्जा",
+          "titleEn": "Inductance (6.7): Mutual Inductance, Self-Inductance & Energy Stored (½LI²)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10811",
+      "chapterId": 6,
+      "chapterTitle": "विद्युतचुंबकीय प्रेरण",
+      "chapterTitleEn": "Electromagnetic Induction",
+      "topicId": "physics-6-t1",
+      "subTopicId": "physics-6-t1-s2",
+      "topicCode": "6.1.2",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक क्षुद्रग्रह (asteroid) सीधे पृथ्वी के केंद्र की ओर बढ़ रहा है। जब यह पृथ्वी के केंद्र से 10R (R पृथ्वी की त्रिज्या है) की दूरी पर होता है, तब इसकी चाल 12 km/s होती है। पृथ्वी के वायुमंडल के प्रभाव को नगण्य मानते हुए, जब यह पृथ्वी की सतह से टकराएगा तब क्षुद्रग्रह की चाल क्या होगी (पृथ्वी से पलायन वेग 11.2 km/s है)?",
+      "questionEn": "An asteroid is moving directly towards the centre of the earth.\nwhen at a distance of 10R (R is theradius of the earth) from the earths\ncentre, it has a speed of 12 km/s. Neglecting the effect of\nearth'satmosphere, what will be the speed of the asteroid when it hits\nthe surface of the earth (escape velocityfrom the earth is 11.2",
+      "options": [
+        "14",
+        "12",
+        "16",
+        "18"
+      ],
+      "optionsEn": [
+        "14",
+        "12",
+        "16",
+        "18"
+      ],
+      "correctIndex": 2,
+      "explanation": "KE_i + PE_i = KE_f + PE_i\n$\\frac{1}{2}mu_{0}^{2} + \\left( - \\frac{GMm}{10R} \\right) = \\frac{1}{2}mv^{2} + \\left( - \\frac{GMm}{R} \\right)$\n$v^{2} = u_{0}^{2} + \\frac{2GM}{R}\\left\\lbrack 1 - \\frac{1}{10} \\right\\rbrack$\n$v = \\sqrt{u_{0}^{2} + \\frac{9}{5}\\frac{GM}{R}}$\n$= \\sqrt{12^{2} + \\left( \\frac{9}{5} \\right)\\frac{(11.2)^{2}}{2}}$\n$= \\sqrt{144 + 0.9(11.2)^{2}} = \\sqrt{256.896}$\n= 16.028 km/s $\\simeq 16$",
+      "explanationEn": "KE_i + PE_i = KE_f + PE_i\n$\\frac{1}{2}mu_{0}^{2} + \\left( - \\frac{GMm}{10R} \\right) = \\frac{1}{2}mv^{2} + \\left( - \\frac{GMm}{R} \\right)$\n$v^{2} = u_{0}^{2} + \\frac{2GM}{R}\\left\\lbrack 1 - \\frac{1}{10} \\right\\rbrack$\n$v = \\sqrt{u_{0}^{2} + \\frac{9}{5}\\frac{GM}{R}}$\n$= \\sqrt{12^{2} + \\left( \\frac{9}{5} \\right)\\frac{(11.2)^{2}}{2}}$\n$= \\sqrt{144 + 0.9(11.2)^{2}} = \\sqrt{256.896}$\n= 16.028 km/s $\\simeq 16$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:6.1.2",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10811
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "विद्युतचुंबकीय प्रेरण",
+          "titleEn": "Electromagnetic Induction"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "physics-6-t1",
+          "title": "चुंबकीय फ्लक्स, फैराडे एवं लेंज़ का नियम",
+          "titleEn": "Magnetic Flux, Faraday's & Lenz's Laws"
+        },
+        "subTopic": {
+          "code": "6.1.2",
+          "id": "physics-6-t1-s2",
+          "title": "लेंज़ का नियम एवं ऊर्जा संरक्षण",
+          "titleEn": "Lenz's Law and Conservation of Energy (6.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10856",
+      "chapterId": 6,
+      "chapterTitle": "विद्युतचुंबकीय प्रेरण",
+      "chapterTitleEn": "Electromagnetic Induction",
+      "topicId": "physics-6-t1",
+      "subTopicId": "physics-6-t1-s2",
+      "topicCode": "6.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक समान मीटर छड़ को फर्श पर एक सिरा रखकर ऊर्ध्वाधर पकड़ा गया है और उसे गिरने दिया जाता है। यह मानते हुए कि फर्श पर स्थित सिरा फिसलता नहीं है, जब दूसरा सिरा फर्श से टकराता है तो उसकी चाल है",
+      "questionEn": "A uniform metre stick is held vertically with one end on the\nfloor and is allowed to fall. The speed of theother end when it hits the\nfloor assuming that the end at the floor does not slip",
+      "options": [
+        "$\\sqrt{4g}$",
+        "$\\sqrt{3g}$",
+        "$\\sqrt{5g}$",
+        "$\\sqrt{g}$"
+      ],
+      "optionsEn": [
+        "$\\sqrt{4g}$",
+        "$\\sqrt{3g}$",
+        "$\\sqrt{5g}$",
+        "$\\sqrt{g}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऊर्जा संरक्षण का उपयोग करने पर\n$mg\\frac{\\mathcal{l}}{2} = \\frac{1}{2}I\\omega^{2}$\n$mg\\frac{\\mathcal{l}}{2} = \\frac{1}{2} \\cdot \\frac{m\\mathcal{l}^{2}}{3}\\omega^{2}$\n$= 1m$ $\\omega = \\sqrt{\\frac{3g}{}}$\n$V_{A} = \\omega = \\sqrt{3g} = (\\sqrt{3g})$",
+      "explanationEn": "using energy conservation\n$mg\\frac{\\mathcal{l}}{2} = \\frac{1}{2}I\\omega^{2}$\n$mg\\frac{\\mathcal{l}}{2} = \\frac{1}{2} \\cdot \\frac{m\\mathcal{l}^{2}}{3}\\omega^{2}$\n$= 1m$ $\\omega = \\sqrt{\\frac{3g}{}}$\n$V_{A} = \\omega = \\sqrt{3g} = (\\sqrt{3g})$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:6.1.2",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10856
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "विद्युतचुंबकीय प्रेरण",
+          "titleEn": "Electromagnetic Induction"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "physics-6-t1",
+          "title": "चुंबकीय फ्लक्स, फैराडे एवं लेंज़ का नियम",
+          "titleEn": "Magnetic Flux, Faraday's & Lenz's Laws"
+        },
+        "subTopic": {
+          "code": "6.1.2",
+          "id": "physics-6-t1-s2",
+          "title": "लेंज़ का नियम एवं ऊर्जा संरक्षण",
+          "titleEn": "Lenz's Law and Conservation of Energy (6.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

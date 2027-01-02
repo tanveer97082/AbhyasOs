@@ -3,7 +3,7 @@
   "chapterId": 12,
   "chapterTitle": "रैखिक प्रोग्रामन (Linear Programming)",
   "chapterTitleEn": "Linear Programming",
-  "totalMcqs": 236,
+  "totalMcqs": 251,
   "mcqs": [
     {
       "id": "12-MA-M-CN-L1-2139",
@@ -56,6 +56,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l1",
         "marks:1",
@@ -66,9 +67,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -150,18 +159,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -226,8 +245,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -312,9 +336,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -385,8 +417,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -471,9 +508,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -544,8 +589,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -630,9 +680,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -703,8 +761,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -789,9 +852,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -862,8 +933,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -948,9 +1024,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1021,8 +1105,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1107,9 +1196,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1180,8 +1277,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1266,9 +1368,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1339,8 +1449,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1425,9 +1540,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1498,8 +1621,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1584,9 +1712,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1657,8 +1793,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1743,9 +1884,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1816,8 +1965,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1902,9 +2056,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1975,8 +2137,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2061,9 +2228,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2134,8 +2309,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2220,9 +2400,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2293,8 +2481,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2379,9 +2572,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2452,8 +2653,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2538,9 +2744,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2611,8 +2825,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2697,9 +2916,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2770,8 +2997,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2856,9 +3088,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2929,8 +3169,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3015,9 +3260,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3088,8 +3341,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3174,9 +3432,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3247,8 +3513,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3333,9 +3604,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3406,8 +3685,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3492,9 +3776,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3565,8 +3857,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3651,9 +3948,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3724,8 +4029,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3810,9 +4120,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3883,8 +4201,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3969,9 +4292,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -30014,6 +30345,1886 @@
         "recent": true
       },
       "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10054",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2017,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $O$ मूल बिंदु है और $P Q R$ एक स्वेच्छ त्रिभुज है। बिंदु $S$ इस प्रकार है कि\n\n\\[\n\\overrightarrow{O P} \\cdot \\overrightarrow{O Q}+\\overrightarrow{O R} \\cdot \\overrightarrow{O S}=\\overrightarrow{O R} \\cdot \\overrightarrow{O P}+\\overrightarrow{O Q} \\cdot \\overrightarrow{O S}=\\overrightarrow{O Q} \\cdot \\overrightarrow{O R}+\\overrightarrow{O P} \\cdot \\overrightarrow{O S}\n\\]\n\nतो त्रिभुज $P Q R$ के लिए $S$ उसका है",
+      "questionEn": "Let $O$ be the origin and let $P Q R$ be an arbitrary triangle. The point $S$ is such that\n\n\\[\n\\overrightarrow{O P} \\cdot \\overrightarrow{O Q}+\\overrightarrow{O R} \\cdot \\overrightarrow{O S}=\\overrightarrow{O R} \\cdot \\overrightarrow{O P}+\\overrightarrow{O Q} \\cdot \\overrightarrow{O S}=\\overrightarrow{O Q} \\cdot \\overrightarrow{O R}+\\overrightarrow{O P} \\cdot \\overrightarrow{O S}\n\\]\n\nThen the triangle $P Q R$ has $S$ as its",
+      "options": [
+        "केंद्रक",
+        "परिकेंद्र",
+        "अंतःकेंद्र",
+        "लंबकेंद्र"
+      ],
+      "optionsEn": [
+        "centroid",
+        "circumcentre",
+        "incentre",
+        "orthocenter"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Adv 2017 पेपर 2 — सही विकल्प: (D) लंबकेंद्र",
+      "explanationEn": "JEE Adv 2017 Paper 2 — Correct Option: (D) orthocenter",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2017",
+        "pyq:jee",
+        "pyq:jee:2017",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10054
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2017
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2017
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10477",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $f : (0, \\infty) \\to \\mathbf{R}$ एक फलन है जो अपने प्रांत के सभी बिंदुओं पर अवकलनीय है तथा $f(1) = 4$ के साथ शर्त $x^2 f'(x) = 2x f(x) + 3$ को संतुष्ट करता है। तब $2 f(2)$ बराबर है:",
+      "questionEn": "Let $f : (0, \\infty) \\to \\mathbf{R}$ be a function which is differentiable at all points of its domain and satisfies the condition $x^2 f'(x) = 2x f(x) + 3$, with $f(1) = 4$. Then $2 f(2)$ is equal to:",
+      "options": [
+        "39",
+        "19",
+        "29",
+        "23"
+      ],
+      "optionsEn": [
+        "39",
+        "19",
+        "29",
+        "23"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 39",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 39",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10477
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10506",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $f: \\mathbb{R} \\to \\mathbb{R}$ एक दो बार अवकलनीय फलन इस प्रकार है कि सभी $x, y \\in \\mathbb{R}$ के लिए $f(x + y) = f(x) f(y)$ है। यदि $f'(0) = 4a$ तथा $f$, $f''(x) - 3a f'(x) - f(x) = 0$, $a > 0$ को संतुष्ट करता है, तो क्षेत्र $\\mathbb{R} = \\{(x, y) \\mid 0 \\leq y \\leq f(a x), 0 \\leq x \\leq 2\\}$ का क्षेत्रफल है:",
+      "questionEn": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a twice differentiable function such that $f(x + y) = f(x) f(y)$ for all $x, y \\in \\mathbb{R}$. If $f'(0) = 4a$ and $f$ satisfies $f''(x) - 3a f'(x) - f(x) = 0$, $a > 0$, then the area of the region $\\mathbb{R} = \\{(x, y) \\mid 0 \\leq y \\leq f(a x), 0 \\leq x \\leq 2\\}$ is:",
+      "options": [
+        "$e^2 - 1$",
+        "$e^2 + 1$",
+        "$e^4 + 1$",
+        "$e^4 - 1$"
+      ],
+      "optionsEn": [
+        "$e^2 - 1$",
+        "$e^2 + 1$",
+        "$e^4 + 1$",
+        "$e^4 - 1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $e^2 - 1$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $e^2 - 1$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10506
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10508",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए एक अतिपरवलय की नाभियाँ $(1, 14)$ तथा $(1, -12)$ हैं। यदि यह बिंदु $(1, 6)$ से होकर जाता है, तो इसके नाभिलंब की लंबाई है:",
+      "questionEn": "Let the foci of a hyperbola be $(1, 14)$ and $(1, -12)$. If it passes through the point $(1, 6)$, then the length of its latus-rectum is:",
+      "options": [
+        "$\\frac{24}{5}$",
+        "$\\frac{25}{6}$",
+        "$\\frac{144}{5}$",
+        "$\\frac{288}{5}$"
+      ],
+      "optionsEn": [
+        "$\\frac{24}{5}$",
+        "$\\frac{25}{6}$",
+        "$\\frac{144}{5}$",
+        "$\\frac{288}{5}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $\\frac{288}{5}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $\\frac{288}{5}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10508
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10518",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए फलन $f(x) = \\begin{cases} -3 a x^2 - 2, & x < 1 \\\\ a^2 + b x, & x \\geqslant 1 \\end{cases}$ सभी $x \\in \\mathbb{R}$ के लिए अवकलनीय है, जहाँ $a > 1$, $b \\in \\mathbb{R}$ है। यदि $y = f(x)$ तथा रेखा $y = -20$ द्वारा घिरे क्षेत्र का क्षेत्रफल $\\alpha + \\beta \\sqrt{3}$, $\\alpha, \\beta \\in \\mathbb{Z}$ है, तो $\\alpha + \\beta$ का मान है:",
+      "questionEn": "Let the function, $f(x) = \\begin{cases} -3 a x^2 - 2, & x < 1 \\\\ a^2 + b x, & x \\geqslant 1 \\end{cases}$ be differentiable for all $x \\in \\mathbb{R}$, where $a > 1$, $b \\in \\mathbb{R}$. If the area of the region enclosed by $y = f(x)$ and the line $y = -20$ is $\\alpha + \\beta \\sqrt{3}$, $\\alpha, \\beta \\in \\mathbb{Z}$, then the value of $\\alpha + \\beta$ is:",
+      "options": [
+        "33",
+        "34",
+        "35",
+        "37"
+      ],
+      "optionsEn": [
+        "33",
+        "34",
+        "35",
+        "37"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 34",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 34",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:numerical",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10518
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10575",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि फलन $f(x)=2x^3 - 9a x^2 + 12a^2 x + 1$, जहाँ $a>0$ है, अपना स्थानीय उच्चिष्ठ और स्थानीय निम्निष्ठ क्रमशः $p$ और $q$ पर इस प्रकार प्राप्त करता है कि $p^2 = q$ है, तो $f(3)$ किसके बराबर है:",
+      "questionEn": "If the function $f(x)=2x^3 - 9a x^2 + 12a^2 x + 1$, where $a>0$, attains its local maximum and local minimum at $p$ and $q$ respectively, such that $p^2 = q$, then $f(3)$ is equal to:",
+      "options": [
+        "55",
+        "10",
+        "23",
+        "37"
+      ],
+      "optionsEn": [
+        "55",
+        "10",
+        "23",
+        "37"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 37",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 37",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10575
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10638",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए अतिपरवलय H: \\(\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\) पर स्थित बिंदु P(4,2√3) की नाभीय दूरियों का गुणनफल 32 है। मान लीजिए H के संयुग्मी अक्ष की लंबाई p और इसके नाभिलंब की लंबाई q है। तब p² + q² किसके बराबर है:",
+      "questionEn": "Let the product of the focal distances of the point P(4,2√3) on the hyperbola H: \\(\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\) be 32. Let the length of the conjugate axis of H be p and the length of its latus rectum be q. Then p² + q² is equal to:",
+      "options": [
+        "119",
+        "120",
+        "121",
+        "123"
+      ],
+      "optionsEn": [
+        "119",
+        "120",
+        "121",
+        "123"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 120",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 120",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:numerical",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10638
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10642",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $a>0$ है। यदि फलन $f(x)=6x^{3}-45a x^{2}+108a^{2}x+1$ अपने स्थानीय उच्चिष्ठ और निम्निष्ठ मान क्रमशः बिंदुओं $x_{1}$ और $x_{2}$ पर इस प्रकार प्राप्त करता है कि $x_{1}x_{2}=54$ है, तो $a+x_{1}+x_{2}$ किसके बराबर है:",
+      "questionEn": "Let $a>0$. If the function $f(x)=6x^{3}-45a x^{2}+108a^{2}x+1$ attains its local maximum and minimum values at the points $x_{1}$ and $x_{2}$ respectively such that $x_{1}x_{2}=54$, then $a+x_{1}+x_{2}$ is equal to:",
+      "options": [
+        "15",
+        "18",
+        "24",
+        "13"
+      ],
+      "optionsEn": [
+        "15",
+        "18",
+        "24",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 18",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 18",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10642
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10703",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए किसी दीर्घवृत्त \\(\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1\\) के नाभिलंब (latus rectum) की लंबाई 10 है। यदि इसकी उत्केन्द्रता फलन \\(f(t) = t^2 + t + \\tfrac{11}{12}\\), \\(t \\in \\mathbb{R}\\) का न्यूनतम मान है, तो \\(a^2 + b^2\\) किसके बराबर है:",
+      "questionEn": "Let the length of a latus rectum of an ellipse \\(\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1\\) be 10. If its eccentricity is the minimum value of the function \\(f(t) = t^2 + t + \\tfrac{11}{12}\\), \\(t \\in \\mathbb{R}\\), then \\(a^2 + b^2\\) is equal to:",
+      "options": [
+        "125",
+        "126",
+        "120",
+        "115"
+      ],
+      "optionsEn": [
+        "125",
+        "126",
+        "120",
+        "115"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 126",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 126",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10703
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11190",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा कथन एक पुनरुक्ति (tautology) है?",
+      "questionEn": "Which of the following statement is a tautology?",
+      "options": [
+        "$( \\sim q \\land p) \\land q$",
+        "$( \\sim q \\land p) \\land (p \\land \\sim p)$",
+        "$( \\sim p \\land p) \\vee (p \\vee \\sim p)$",
+        "$(p \\land q) \\land ( \\sim (p \\land q))$"
+      ],
+      "optionsEn": [
+        "$( \\sim q \\land p) \\land q$",
+        "$( \\sim q \\land p) \\land (p \\land \\sim p)$",
+        "$( \\sim p \\land p) \\vee (p \\vee \\sim p)$",
+        "$(p \\land q) \\land ( \\sim (p \\land q))$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$( \\sim q \\land p) \\land q = f$\n(B)\n$( \\sim q \\land p) \\land (p \\land \\sim p) = ( \\sim q \\land p) \\land f = f$\n(C) $( \\sim p \\land p) \\vee (p \\vee \\sim p) = (f) \\vee (t) = t$\n(D) $(p \\land q) \\land ( \\sim (p \\land q)) = f$",
+      "explanationEn": "$( \\sim q \\land p) \\land q = f$\n(B)\n$( \\sim q \\land p) \\land (p \\land \\sim p) = ( \\sim q \\land p) \\land f = f$\n(C) $( \\sim p \\land p) \\vee (p \\vee \\sim p) = (f) \\vee (t) = t$\n(D) $(p \\land q) \\land ( \\sim (p \\land q)) = f$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11190
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11210",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए f: R→ R एक फलन है जो इस प्रकार परिभाषित है:\n$f(x) = \\left\\{ \\begin{matrix}\n5, & \\ यदि\\ & x \\leq 1 \\\\\na + bx, & \\ यदि\\ & 1 < x < 3 \\\\\nb + 5x, & \\ यदि\\ & 3 \\leq x < 5 \\\\\n30, & \\ यदि\\ & x \\geq 5\n\\end{matrix} \\right.\\ $\nतब, f है:",
+      "questionEn": "Let f: R→ R be a function defined as\n$f(x) = \\left\\{ \\begin{matrix}\n5, & \\ if\\ & x \\leq 1 \\\\\na + bx, & \\ if\\ & 1 < x < 3 \\\\\nb + 5x, & \\ if\\ & 3 \\leq x < 5 \\\\\n30, & \\ if\\ & x \\geq 5\n\\end{matrix} \\right.\\ $\nThen, f is",
+      "options": [
+        "a=0 और b=5 के लिए संतत",
+        "a और b के किसी भी मान के लिए संतत नहीं",
+        "a= -5 और b=10 के लिए संतत",
+        "a=5 और b=5 के लिए संतत"
+      ],
+      "optionsEn": [
+        "continuous of a=0 and b=5",
+        "not continuous for any values of a and b",
+        "continuous of a= -5 and b=10",
+        "continuous if a=5 and b=5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f(x) = \\left\\{ \\begin{matrix}\n5 &; & x \\leq 1 \\\\\na + bx &; & 1 < x < 3 \\\\\nb + 5x &; & 3 \\leq x < 5 \\\\\n30 &; & x \\geq 5\n\\end{matrix} \\right.\\ $\nx=1 पर फलन के संतत होने के लिए\n$f(1) = \\lim_{h \\rightarrow 0}\\mspace{2mu} f(1 + h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} f(1 - h)$\n$f(1) = 5$\n$\\lim_{h \\rightarrow 0}\\mspace{2mu} f(1 + h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} a + b(1 + h) = a + b$\n$\\lim_{h \\rightarrow 0}\\mspace{2mu} f(1 - h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} 5 = 5$\nअतः a+b=5.........(i)\nx=3 पर फलन के संतत होने के लिए\n$f(3) = \\lim_{h \\rightarrow 0}\\mspace{2mu} f(3 + h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} f(3 - h)$\n$f(3) = b + 15$\n$\\lim_{h \\rightarrow 0}\\mspace{2mu} f(3 + h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} b + 5(3 + h) = b + 15$\n$\\lim_{h \\rightarrow 0}\\mspace{2mu}$",
+      "explanationEn": "$f(x) = \\left\\{ \\begin{matrix}\n5 &; & x \\leq 1 \\\\\na + bx &; & 1 < x < 3 \\\\\nb + 5x &; & 3 \\leq x < 5 \\\\\n30 &; & x \\geq 5\n\\end{matrix} \\right.\\ $\nfor function to be continuous at x=1\n$f(1) = \\lim_{h \\rightarrow 0}\\mspace{2mu} f(1 + h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} f(1 - h)$\n$f(1) = 5$\n$\\lim_{h \\rightarrow 0}\\mspace{2mu} f(1 + h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} a + b(1 + h) = a + b$\n$\\lim_{h \\rightarrow 0}\\mspace{2mu} f(1 - h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} 5 = 5$\nhence a+b=5.........(i)\nfor function to be continuous at x=3\n$f(3) = \\lim_{h \\rightarrow 0}\\mspace{2mu} f(3 + h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} f(3 - h)$\n$f(3) = b + 15$\n$\\lim_{h \\rightarrow 0}\\mspace{2mu} f(3 + h) = \\lim_{h \\rightarrow 0}\\mspace{2mu} b + 5(3 + h) = b + 15$\n$\\lim_{h \\rightarrow 0}\\mspace{2mu}",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11210
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11335",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित कथनों पर विचार कीजिए\nP: सुमन बुद्धिमान है Q: सुमन अमीर है R: सुमन ईमानदार है\nकथन \"सुमन बुद्धिमान और बेईमान है यदि और केवल यदि सुमन अमीर है\" का निषेधन किस प्रकार व्यक्त किया जा सकता है?",
+      "questionEn": "Consider the following statements\nP: Suman is brilliant Q: Suman is rich R: Suman is honest\nThe negation of the statement \"Suman is brilliant and dishonest if and\nonly if Suman is rich\" can be expressed as.",
+      "options": [
+        "$\\left( (Q\\ \\land \\ R) \\longleftrightarrow \\ \\sim\\ P \\right)$",
+        "$\\left( Q \\longleftrightarrow (P\\ \\land \\ \\sim\\ R) \\right)$",
+        "$Q \\longleftrightarrow \\sim(P\\ \\land \\ \\sim\\ R)$",
+        "$\\sim\\left( (Q \\land R) \\longleftrightarrow P) \\right)$"
+      ],
+      "optionsEn": [
+        "$\\left( (Q\\ \\land \\ R) \\longleftrightarrow \\ \\sim\\ P \\right)$",
+        "$\\left( Q \\longleftrightarrow (P\\ \\land \\ \\sim\\ R) \\right)$",
+        "$Q \\longleftrightarrow \\sim(P\\ \\land \\ \\sim\\ R)$",
+        "$\\sim\\left( (Q \\land R) \\longleftrightarrow P) \\right)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "दिया गया कथन है\n$(P\\ \\land \\ \\sim\\ R) \\longleftrightarrow Q$ और इसका निषेधन है\n$(P\\ \\land \\ \\sim\\ R) \\leftrightarrow \\sim\\ Q$ या\n$\\sim\\ (P \\land \\sim\\ R) \\leftrightarrow Q$",
+      "explanationEn": "Given statement is\n$(P\\ \\land \\ \\sim\\ R) \\longleftrightarrow Q$ and its negation is\n$P\\ \\land \\ \\sim\\ R) \\leftrightarrow \\sim\\ Q$ or\n$\\sim\\ (P \\land \\sim\\ R) \\leftrightarrow Q\\ \\ $",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11335
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11381",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक चर त्रिभुज के शीर्ष (3, 4), (5cosθ, 5sinθ) और (5sinθ, - 5cosθ) हैं। तब इसके लंबकेंद्र का बिंदुपथ है",
+      "questionEn": "Vertices of a variable triangle are (3, 4), (5cosθ, 5sinθ) and\n(5sinθ, - 5cosθ). Then locus of its orthocenter is",
+      "options": [
+        "(x + y - 1)^2 + (x - y\n- 7)^2 = 100",
+        "(x + y - 7)^2 + (x - y - 1)^2 = 100",
+        "(x + y - 7)^2 + (x + y - 1)^2 = 100",
+        "(x + y - 7)^2 + (x - y + 1)^2 = 100"
+      ],
+      "optionsEn": [
+        "(x + y - 1)^2 + (x - y\n- 7)^2 = 100",
+        "(x + y - 7)^2 + (x - y - 1)^2 = 100",
+        "(x + y - 7)^2 + (x + y - 1)^2 = 100",
+        "(x + y - 7)^2 + (x - y + 1)^2 = 100"
+      ],
+      "correctIndex": 3,
+      "explanation": "OA = OB = OC $\\Rightarrow$ (0, 0) परिकेंद्र है\nचूँकि OG: GH = 1: 2 $\\Rightarrow$ H = 3G\n$\\Rightarrow$ x = 3 + 5cosθ + 5sinθ और y = 4 + 5sinθ - 5cosθ\n$\\Rightarrow$ x + y = 7 + 10sinθ और x - y = - 1 + 10cosθ\n$\\Rightarrow$ (x + y - 7)^2 + (x - y + 1)^2 = 10^2",
+      "explanationEn": "OA = OB = OC $\\Rightarrow$ (0, 0) is circumcentre\nas OG: GH = 1: 2 $\\Rightarrow$ H = 3G\n$\\Rightarrow$ x = 3 + 5cosθ + 5sinθ and y = 4 + 5sinθ - 5cosθ\n$\\Rightarrow$ x + y = 7 + 10sinθ and x - y = - 1 + 10cosθ\n$\\Rightarrow$ (x + y - 7)^2 + (x - y + 1)^2 = 10^2",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11381
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11387",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए p, q, r तीन कथन हैं, तो (p $\\rightarrow$ (q $\\rightarrow$ r)) $\\rightarrow$ ((p $\\rightarrow$ q) $\\rightarrow$ r), है एक",
+      "questionEn": "Let p, q, r be three statements, then (p $\\rightarrow$ (q\n$\\rightarrow$ r)) $\\rightarrow$ ((p $\\rightarrow$ q) $\\rightarrow$ r),\nis a",
+      "options": [
+        "पुनरुक्ति (Tautology)",
+        "विरोधाभास (Contradiction)",
+        "असत्योक्ति (Fallacy)",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "Tautology",
+        "Contradiction",
+        "Fallacy",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "explanation": "$p \\rightarrow (q \\rightarrow r) \\equiv \\sim p\\ v\\ (q \\rightarrow r) \\equiv \\sim pv( \\sim qvr)$\n$\\equiv \\left\\lbrack \\left( \\sim p \\vee ( \\sim q) \\right\\rbrack \\vee r \\equiv \\sim \\left( p^{\\land}q \\right) \\vee r \\equiv p^{\\land}q \\rightarrow r \\right.\\ $\n$\\therefore$ दिया गया कथन एक पुनरुक्ति (tautology) है।",
+      "explanationEn": "$p \\rightarrow (q \\rightarrow r) \\equiv \\sim p\\ v\\ (q \\rightarrow r) \\equiv \\sim pv( \\sim qvr)$\n$\\equiv \\left\\lbrack \\left( \\sim p \\vee ( \\sim q) \\right\\rbrack \\vee r \\equiv \\sim \\left( p^{\\land}q \\right) \\vee r \\equiv p^{\\land}q \\rightarrow r \\right.\\ $\n$\\therefore$ given statement is a tautology.",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11387
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11441",
+      "chapterId": 12,
+      "chapterTitle": "रैखिक प्रोग्रामन",
+      "chapterTitleEn": "Linear Programming",
+      "topicId": "mathematics-12-t1",
+      "subTopicId": "mathematics-12-t1-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि एक बहुपद को P(x) = 2x^5 + ax^4 + bx^3 + cx^2 + dx + e के रूप में इस प्रकार परिभाषित किया गया है कि P (0) = 4, P",
+      "questionEn": "If a polynomial is defined as P(x) = 2x^5 + ax^4 + bx^3 +\ncx^2 + dx + e such that P (0) = 4, P",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "P(x) = Q(x) + x2 + 4\nP(O) = Q(0) + 4 + 4\nQ(O) = 0\nQ(1) = 0\nइसी प्रकार, Q(2) = 0, Q(3) = 0, Q(4) = 0\nअतः P(x) = 2x (x - 1)(x - 2) (x - 3) (x - 4) + x^2 + 4\nP (5) = 269",
+      "explanationEn": "P(x) = Q(x) + x2 + 4\nP(O) = Q(0) + 4 + 4\nQ(O) = 0\nQ(1) = 0\nSimilarly, Q(2) = 0, Q(3) = 0, Q(4) = 0\nSo P(x) = 2x (x - 1)(x - 2) (x - 3) (x - 4) + x^2 + 4\nP (5) = 269",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.2.1",
+        "subtype:numerical",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11441
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "रैखिक प्रोग्रामन",
+          "titleEn": "Linear Programming"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "mathematics-12-t1",
+          "title": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+          "titleEn": "Linear Programming Problem and its Mathematical Formulation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "mathematics-12-t1-s1",
+          "title": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि",
+          "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "shortQuestions": [],
@@ -30074,8 +32285,13 @@
         "numerical",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:subjective",
         "skill:application",
@@ -30160,9 +32376,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ]

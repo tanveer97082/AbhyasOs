@@ -412,7 +412,7 @@ final class NotesRepository
         // Include neet_jee_bank packs when tier is neet/jee or class is neet_jee
         $cleanTier = strtolower(trim($tier));
         $cleanClass = strtolower(trim($class));
-        if (in_array($cleanTier, ['neet', 'jee'], true) || str_contains($cleanClass, 'neet') || str_contains($cleanClass, 'jee')) {
+        if (in_array($cleanTier, ['neet', 'jee', 'jee_adv'], true) || str_contains($cleanClass, 'neet') || str_contains($cleanClass, 'jee')) {
             $baseSubj = strtolower(preg_replace('/(cb12|cb11|bseb11|10|11|12|6|7|8|9)$/i', '', $subjectId) ?? $subject);
             foreach ($this->listJsonPackIds('neet_jee_bank') as $packId) {
                 $lowerPack = strtolower($packId);
@@ -422,7 +422,7 @@ final class NotesRepository
                 if ($cleanTier === 'neet' && str_contains($lowerPack, 'jee') && !str_contains($lowerPack, 'neet')) {
                     continue;
                 }
-                if ($cleanTier === 'jee' && str_contains($lowerPack, 'neet') && !str_contains($lowerPack, 'jee')) {
+                if (in_array($cleanTier, ['jee', 'jee_adv'], true) && str_contains($lowerPack, 'neet') && !str_contains($lowerPack, 'jee')) {
                     continue;
                 }
                 if ($chapterIds !== []) {
@@ -562,6 +562,15 @@ final class NotesRepository
                     || ($layer === 3 && !$allowNeet && $source !== 'neet')
                     || in_array($diff, ['hard', 'jee'], true)
                     || in_array($source, ['jee', 'advanced'], true)
+                ),
+            'jee_adv' => $allowJee
+                && !$isL1
+                && !$isL2
+                && (
+                    strtoupper((string) ($mcq['examLevel'] ?? '')) === 'JEE_ADV'
+                    || strtolower((string) ($mcq['qtype'] ?? '')) === 'jee-adv'
+                    || (is_array($mcq['exams'] ?? null) && in_array('JEE_ADV', $mcq['exams'], true))
+                    || (is_array($mcq['tags'] ?? null) && in_array('jee-adv', $mcq['tags'], true))
                 ),
             default => true,
         };

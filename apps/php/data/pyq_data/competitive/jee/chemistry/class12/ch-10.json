@@ -3,7 +3,7 @@
   "chapterId": 10,
   "chapterTitle": "अध्याय 10",
   "chapterTitleEn": "Chapter 10",
-  "totalMcqs": 193,
+  "totalMcqs": 216,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-1554",
@@ -57,6 +57,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -67,12 +68,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -153,13 +161,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -167,8 +185,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -234,12 +252,19 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -324,13 +349,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -338,8 +373,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -396,6 +431,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -406,12 +442,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -493,13 +536,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -507,8 +560,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -573,6 +626,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -666,10 +723,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -744,6 +809,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -837,10 +906,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -915,6 +992,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1008,10 +1089,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1086,6 +1175,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1179,10 +1272,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1257,6 +1358,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1350,10 +1455,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1428,6 +1541,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1521,10 +1638,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1600,6 +1725,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1689,10 +1818,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1769,6 +1906,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1860,10 +2001,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1940,6 +2089,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2031,10 +2184,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2111,6 +2272,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2202,10 +2367,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2282,6 +2455,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2373,10 +2550,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2453,6 +2638,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2544,10 +2733,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2623,6 +2820,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2713,10 +2914,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2792,6 +3001,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2882,10 +3095,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2961,6 +3182,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3051,10 +3276,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3130,6 +3363,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3220,10 +3457,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3299,6 +3544,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3389,10 +3638,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -25088,6 +25345,2920 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10866",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "TºC पर 1 मोल एथिल ऐल्कोहॉल, 1 मोल ऐसीटिक अम्ल और 1 मोल जल से प्रारंभ किए गए एक प्रयोग में, विश्लेषण पर साम्यावस्था मिश्रण दर्शाता है कि अम्ल का 54.3% एस्टरीकृत हो गया है। इस अभिक्रिया के साम्य स्थिरांक की गणना कीजिए।",
+      "questionEn": "In an experiment starting with 1 mole of ethyl alcohol, 1 mole\nof acetic acid and 1 mole of water at TºC, the equilibrium mixture on\nanalysis shows that 54.3 of the acid is esterfied. Calculate the\nequilibrium constant of this reaction.",
+      "options": [
+        "3.0",
+        "4.0",
+        "5.0",
+        "7.0"
+      ],
+      "optionsEn": [
+        "3.0",
+        "4.0",
+        "5.0",
+        "7.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "${CH}_{3}COOH(I) + C_{2}H_{5}OH(l) \\rightleftharpoons {CH}_{3}{COOC}_{2}H_{5}(l) + H_{2}O(l)$\nप्रारंभिक 1 1 0 1\nसाम्यावस्था पर 1 - x 1 - x x 1 + x\n1 - 0.543 1 - 0.543 0.543 1 + 0.543\n$\\left( 54.3\\%\\ of\\ 1mole = \\frac{1 \\times 54.3}{100} = 0.543mole \\right)$\nअतः दिया गया है x = 0.543 मोल\nद्रव्यमान क्रिया का नियम लागू करने पर\n$K_{C} = \\frac{\\lbrack\\ ester\\ \\rbrack\\lbrack\\ water\\ \\rbrack}{\\lbrack\\ acid\\ \\rbrack\\lbrack\\ alcohol\\ \\rbrack} = \\frac{0.543 \\times 1.543}{0.457 \\times 0.457} = 4.0$",
+      "explanationEn": "${CH}_{3}COOH(I) + C_{2}H_{5}OH(l) \\rightleftharpoons {CH}_{3}{COOC}_{2}H_{5}(l) + H_{2}O(l)$\nInitial 1 1 0 1\nAt equilibrium 1 - x 1 - x x 1 + x\n1 - 0.543 1 - 0.543 0.543 1 + 0.543\n$\\left( 54.3\\%\\ of\\ 1mole = \\frac{1 \\times 54.3}{100} = 0.543mole \\right)$\nHence given x = 0.543 mole\nApplying law of mass action\n$K_{C} = \\frac{\\lbrack\\ ester\\ \\rbrack\\lbrack\\ water\\ \\rbrack}{\\lbrack\\ acid\\ \\rbrack\\lbrack\\ alcohol\\ \\rbrack} = \\frac{0.543 \\times 1.543}{0.457 \\times 0.457} = 4.0$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10866
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10886",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "हीरे और ग्रेफाइट के घनत्व 3.5 और 2.3 g/mL हैं।\nC (diamond) $\\rightleftharpoons$ C (graphite) $\\Delta$rH = - 1.9\nहीरे के निर्माण के लिए अनुकूल परिस्थितियाँ हैं",
+      "questionEn": "Densities of diamond and graphite are 3.5 and 2.3 g/mL.\nC (diamond) $\\rightleftharpoons$ C (graphite) $\\Delta$rH = - 1.9\nfavorable conditions for formation of diamond are",
+      "options": [
+        "उच्च दाब और निम्न ताप",
+        "निम्न दाब और उच्च ताप",
+        "उच्च दाब और उच्च ताप",
+        "निम्न दाब और निम्न ताप"
+      ],
+      "optionsEn": [
+        "High pressure and low temperature",
+        "Low pressure and high temperature",
+        "High pressure and high temperature",
+        "Low pressure and low temperature"
+      ],
+      "correctIndex": 2,
+      "explanation": "उच्च तापमान पश्च अभिक्रिया के अनुकूल होगा क्योंकि अभिक्रिया ऊष्माक्षेपी है। जबकि दाब बढ़ाने पर अभिक्रिया उच्च घनत्व की दिशा में विस्थापित होगी।",
+      "explanationEn": "High temperature will favour backward reaction as reaction is\nexothermic. While on increasing pressure reaction will shift in\ndirection higher density.",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10886
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10894",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब बर्फ $\\rightleftharpoons$ जल निकाय पर दाब लगाया जाता है तो क्या होगा?",
+      "questionEn": "When the pressure is applied over system ice $\\rightleftharpoons$\nwater what will happen?",
+      "options": [
+        "अधिक जल बनेगा",
+        "अधिक बर्फ बनेगी",
+        "साम्यावस्था पर कोई प्रभाव नहीं पड़ेगा",
+        "जल H_2 और O_2 में अपघटित हो जाएगा"
+      ],
+      "optionsEn": [
+        "More water will form",
+        "More ice will form",
+        "There will be no effect over equilibrium",
+        "Water will decompose in H_2 and O_2"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\begin{matrix}\nIce \\\\\nmore\\ volume\n\\end{matrix} \\rightleftharpoons \\begin{matrix}\nWater \\\\\nless\\ volume\n\\end{matrix}$\nदाब बढ़ाने पर, साम्यावस्था अग्र दिशा में विस्थापित होती है।",
+      "explanationEn": "$\\begin{matrix}\nIce \\\\\nmore\\ volume\n\\end{matrix} \\rightleftharpoons \\begin{matrix}\nWater \\\\\nless\\ volume\n\\end{matrix}$\nOn increasing pressure, equilibrium shifts forward.",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10894
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10947",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि 300 K पर 1.0 dm3 के फ्लास्क में 10-4 dm3 जल डाला जाता है, तो साम्यावस्था स्थापित होने पर वाष्प प्रावस्था में जल के कितने मोल होंगे?\n(दिया गया है: 300 K पर H2O का वाष्प दाब 3170 Pa है; R= 8.314 J K-1 mol-1)",
+      "questionEn": "If 10-4 dm3 of water is introduced into a 1.0 dm3 flask at 300\nK, how many moles of water are in the vapour phase when equilibrium is\nestablished ?\n(Given: Vapour pressure of H2O at 300 K is 3170 Pa; R= 8.314 J K-1\nmol-1)",
+      "options": [
+        "5.56 × 10-3 mol",
+        "1.53 × 10-2 mol",
+        "4.46 × 10-2 mol",
+        "1.27 × 10-3 mol"
+      ],
+      "optionsEn": [
+        "5.56 × 10-3 mol",
+        "1.53 × 10-2 mol",
+        "4.46 × 10-2 mol",
+        "1.27 × 10-3 mol"
+      ],
+      "correctIndex": 3,
+      "explanation": "PV = nRT\nV = 1 dm3 = 10-3 m3\nP = 3170 Pa\nR = 8.314 J K-1 mol-1\nT = 300 K\n3170 × 10-3 = n × 8.314 × 300\nn = $\\frac{3170 \\times 10^{- 3}}{8.314 \\times 300}$ =1.27 × 10^-3 mol",
+      "explanationEn": "PV = nRT\nV = 1 dm3 = 10-3 m3\nP = 3170 Pa\nR = 8.314 J K-1 mol-1\nT = 300 K\n3170 × 10-3 = n × 8.314 × 300\nn = $\\frac{3170 \\times 10^{- 3}}{8.314 \\times 300}$ =1.27 × 10^-3 mol",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10947
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10951",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अभिक्रिया $A + B \\rightleftharpoons C + D$ के लिए 298 K पर साम्य स्थिरांक 100 है। यदि सभी चारों प्रजातियों की प्रारंभिक सांद्रता प्रत्येक 1 M थी, तो D की साम्यावस्था सांद्रता (mol L-1 में) होगी",
+      "questionEn": "The equilibrium constant at 298 K for a reaction\n$A + B \\rightleftharpoons C + D$ is 100. If the initial concentration of\nall the four species were 1 M each, then equilibrium concentration of D\n(in mol L-1) will be",
+      "options": [
+        "1.363",
+        "1.818",
+        "2.273",
+        "3.183"
+      ],
+      "optionsEn": [
+        "1.363",
+        "1.818",
+        "2.273",
+        "3.183"
+      ],
+      "correctIndex": 1,
+      "explanation": "$A\\ \\ \\ \\ \\ \\ \\ \\ \\ + \\ \\ \\ \\ \\ \\ \\ \\ \\ B\\ \\ \\ \\ \\ \\ \\ \\ \\ \\rightleftharpoons \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ C\\ \\ \\ \\ \\ \\ \\ \\ \\ + \\ \\ \\ \\ \\ \\ \\ \\ D$\nt = 0 1 1 1 1\n$t_{eq}$ $1 - x\\ $ $1 - x$ $1 + x$ $1 + x$\n$\\Rightarrow \\frac{(1 + x)^{2}}{(1 - x)^{2}} = 100 \\Rightarrow \\frac{1 + x}{1 - x} = 10$\n$\\Rightarrow 1 + x = 10 - 10x \\Rightarrow 11x = 9$\n$\\Rightarrow x = \\frac{9}{11}$\n$\\Rightarrow \\lbrack D\\rbrack = 1 + \\frac{9}{11} \\Rightarrow \\lbrack D\\rbrack = 1.818$",
+      "explanationEn": "$A\\ \\ \\ \\ \\ \\ \\ \\ \\ + \\ \\ \\ \\ \\ \\ \\ \\ \\ B\\ \\ \\ \\ \\ \\ \\ \\ \\ \\rightleftharpoons \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ C\\ \\ \\ \\ \\ \\ \\ \\ \\ + \\ \\ \\ \\ \\ \\ \\ \\ D$\nt = 0 1 1 1 1\n$t_{eq}$ $1 - x\\ $ $1 - x$ $1 + x$ $1 + x$\n$\\Rightarrow \\frac{(1 + x)^{2}}{(1 - x)^{2}} = 100 \\Rightarrow \\frac{1 + x}{1 - x} = 10$\n$\\Rightarrow 1 + x = 10 - 10x \\Rightarrow 11x = 9$\n$\\Rightarrow x = \\frac{9}{11}$\n$\\Rightarrow \\lbrack D\\rbrack = 1 + \\frac{9}{11} \\Rightarrow \\lbrack D\\rbrack = 1.818$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10951
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10958",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक लीटर पात्र में SO_3, CO, SO_2 और CO_2 प्रत्येक के 2 मोल लिए गए हैं। यदि ${SO}_{3}(g) + CO(g) \\rightleftharpoons {SO}_{2}(g) + {CO}_{2}(g)$ के लिए KC 9 है। तो",
+      "questionEn": "2 mole each of SO_3, CO, SO_2 and CO_2 is taken in a one lit.\nVessel. If KC for\n${SO}_{3}(g) + CO(g) \\rightleftharpoons {SO}_{2}(g) + {CO}_{2}(g)$. Is",
+      "options": [
+        "साम्यावस्था पर कुल मोलों की संख्या 8 से कम है",
+        "n(SO_3) + n(CO_2) = 4",
+        "[n(SO_2)/n(CO)] < 1",
+        "दोनों (B) और (C)।"
+      ],
+      "optionsEn": [
+        "Total no. of moles at equilibrium is less than 8",
+        "n(SO_3) + n(CO_2) = 4",
+        "[n(SO_2)/n(CO)] < 1",
+        "Both (B) and (C)."
+      ],
+      "correctIndex": 3,
+      "explanation": "${SO}_{3}(g) + CO(g) \\rightleftharpoons {SO}_{2}(g) + {CO}_{2}(g)$\n$9 = \\left( \\frac{2 + x}{2 - x} \\right)^{2}$\n2 2 2 2\n2+x 2+x 2-x 2-x x = 1\nn_eq = 3 + 3 + 1 + 1 = 8 n(SO_3) + n(CO_2) = 4\n$\\frac{n\\left( {SO}_{2} \\right)}{n(CO)} = \\frac{1}{2} < 1$\nइसलिए, विकल्प (D) सही है।",
+      "explanationEn": "${SO}_{3}(g) + CO(g) \\rightleftharpoons {SO}_{2}(g) + {CO}_{2}(g)$\n$9 = \\left( \\frac{2 + x}{2 - x} \\right)^{2}$\n2 2 2 2\n2+x 2+x 2-x 2-x x = 1\nn_eq = 3 + 3 + 1 + 1 = 8 n(SO_3) + n(CO_2) = 4\n$\\frac{n\\left( {SO}_{2} \\right)}{n(CO)} = \\frac{1}{2} < 1$\nTherefore, (D) option is correct.",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10958
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10974",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किस साम्य में निकाय के आयतन में परिवर्तन करने पर मोलों की संख्या में परिवर्तन नहीं होता है:",
+      "questionEn": "Change in volume of the system does not alter the number of moles in which of the following equilibriums:",
+      "options": [
+        "N2(g) + O2(g)[IMAGE] 2NO(g)",
+        "PCl5(g)[IMAGE] PCl3(g) + Cl2(g)",
+        "N2(g) + 3H2(g)[IMAGE] 2NH3(g)",
+        "SO2Cl2(g)[IMAGE] SO2(g) + Cl2(g)"
+      ],
+      "optionsEn": [
+        "N2(g) + O2(g)[IMAGE] 2NO(g)",
+        "PCl5(g)[IMAGE] PCl3(g) + Cl2(g)",
+        "N2(g) + 3H2(g)[IMAGE] 2NH3(g)",
+        "SO2Cl2(g)[IMAGE] SO2(g) + Cl2(g)"
+      ],
+      "correctIndex": 0,
+      "explanation": "इस अभिक्रिया में अभिकारकों और उत्पादों के मोलों की संख्या का अनुपात समान अर्थात् 2: 2 है, अतः आयतन में परिवर्तन से मोलों की संख्या परिवर्तित नहीं होगी।",
+      "explanationEn": "In this reaction the ratio of number of moles of reactants to products in same i.e., 2: 2, hence change in volume will not alter the number of moles.",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10974
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10975",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "445ºC पर सिल्वर ऑक्साइड का वियोजन दाब 207 atm है। इस ताप पर धातु और ऑक्सीजन से 1 मोल Ag_2O(s) के निर्माण के लिए $\\Delta$Gº की गणना कीजिए। (log 207 = 2.315)। अपना उत्तर Kcal में दीजिए तथा मान को निकटतम पूर्णांक तक पूर्णांकित कीजिए।",
+      "questionEn": "The dissociation pressure of silver oxide at 445ºC is 207 atm.\nCalculate $\\Delta$Gº for the formation of 1 mole Ag_2O(s) from metal\nand oxygen at this temperature. (log 207 = 2.315). Report your answer in\nKcal and round of the value to nearest integer.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "T = 445ºC = 445 + 273 = 718K\nP = 207atm\nn = 1 मोल\n${Ag}_{2}O \\rightleftharpoons 2Ag(s) + \\frac{1}{2}O_{2}(g)$\n$K_{p} = \\sqrt{P_{O_{2}}}$ = (207)^1/2 = 14.39\n$\\Delta G^{\\circ} = \\Delta G^{0}$ + 2.303 Rt log K_eq\nपरन्तु साम्य पर $\\Delta$G = 0\n$\\Delta$ G^0 = - 2.303 RT log K_eq.\nपरन्तु निर्माण के लिए\n$2Ag(s) + \\frac{1}{2}O_{2}(g) \\rightleftharpoons {Ag}_{2}O(s)$\n1 मोल\n$\\Delta G^{0}$ = - 2.303 × 8.312 × 718 log $\\frac{1}{(207)^{1/2}}$\n$\\Delta G^{0} = \\frac{2.303 \\times 8.312 \\times 718}{2}$ × log⁡207\n$\\Delta G^{0}$ = 6872.17 log 207\n$\\Delta G^{0}$ = 15915.75 J\n$\\Delta G^{0}$ = 3789.46 Cal\n$\\Delta G^{0}$ = 3.789 KCal\n$\\Delta G^{0}$ = 3.8 KCal",
+      "explanationEn": "T = 445ºC = 445 + 273 = 718K\nP = 207atm\nn = 1 mole\n${Ag}_{2}O \\rightleftharpoons 2Ag(s) + \\frac{1}{2}O_{2}(g)$\n$K_{p} = \\sqrt{P_{O_{2}}}$ = (207)^1/2 = 14.39\n$\\Delta G^{\\circ} = \\Delta G^{0}$ + 2.303 Rt log K_eq\nBut at eq. $\\Delta$G = 0\n$\\Delta$ G^0 = - 2.303 RT log K_eq.\nBut for formation\n$2Ag(s) + \\frac{1}{2}O_{2}(g) \\rightleftharpoons {Ag}_{2}O(s)$\n1 Mole\n$\\Delta G^{0}$ = - 2.303 × 8.312 × 718 log $\\frac{1}{(207)^{1/2}}$\n$\\Delta G^{0} = \\frac{2.303 \\times 8.312 \\times 718}{2}$ × log⁡207\n$\\Delta G^{0}$ = 6872.17 log 207\n$\\Delta G^{0}$ = 15915.75 J\n$\\Delta G^{0}$ = 3789.46 Cal\n$\\Delta G^{0}$ = 3.789 KCal\n$\\Delta G^{0}$ = 3.8 KCal",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10975
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10980",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t1",
+      "subTopicId": "chemistry-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "विभिन्न विधियों द्वारा निर्मित स्वर्ण के कोलॉइडी विलयन भिन्न-भिन्न रंगों के होते हैं क्योंकि",
+      "questionEn": "Colloidal solution of gold prepared by different methods of\ndifferent colors because of",
+      "options": [
+        "कोलॉइडी स्वर्ण कणों के व्यास भिन्न होते हैं",
+        "स्वर्ण की परिवर्ती संयोजकता होती है",
+        "स्वर्ण कणों की सांद्रता भिन्न होती है",
+        "विभिन्न विधियों द्वारा अशुद्धियाँ उत्पन्न होती हैं"
+      ],
+      "optionsEn": [
+        "different diameters of colloidal gold particles",
+        "variable valency of gold",
+        "different concentration of gold particles",
+        "impurities produced by different methods"
+      ],
+      "correctIndex": 0,
+      "explanation": "भिन्न कोलॉइडी कण सॉल को भिन्न रंग प्रदान करेंगे।",
+      "explanationEn": "Different colloidal particle will provide different color to\nthe sol.",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10980
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "chemistry-10-t1",
+          "title": "वर्गीकरण, नामकरण, C-X आबंध एवं विरचन",
+          "titleEn": "Classification, Nomenclature, C-X Bond & Preparation"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "chemistry-10-t1-s1",
+          "title": "वर्गीकरण, नामकरण, फिंकेल्स्टाइन, स्वार्ट्स एवं सैंडमेयर अभिक्रियाएँ",
+          "titleEn": "Classification (10.1), Nomenclature (10.2), Nature of C-X Bond (10.3) & Methods of Preparation (10.4: Finkelstein, Swarts, Sandmeyer)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10982",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t1",
+      "subTopicId": "chemistry-10-t1-s1",
+      "topicCode": "10.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि XY, X_2 तथा Y_2 (सभी द्विपरमाणुक अणु) की बंध वियोजन ऊर्जाएँ 1: 1: 0.5 के अनुपात में हैं तथा XY के निर्माण के लिए $\\Delta_{f}H$ $- 200kJ{mole}^{- 1}$ है। X_2 की बंध वियोजन ऊर्जा होगी",
+      "questionEn": "If the bond dissociation energies of XY, X_2 and Y_2 (all\ndiatomic molecules) are in the ratio of 1: 1: 0.5 and $\\Delta_{f}H$ for\nthe formation of XY is $- 200kJ{mole}^{- 1}$. The bond dissociation\nenergy of X_2 will be",
+      "options": [
+        "$100\\ k\\ J\\ {mole}^{- 1}$",
+        "$800\\ k\\ J\\ {mole}^{- 1}$",
+        "$300\\ k\\ J\\ {mole}^{- 1}$",
+        "$400\\ k\\ J\\ {mole}^{- 1}$"
+      ],
+      "optionsEn": [
+        "$100\\ k\\ J\\ {mole}^{- 1}$",
+        "$800\\ k\\ J\\ {mole}^{- 1}$",
+        "$300\\ k\\ J\\ {mole}^{- 1}$",
+        "$400\\ k\\ J\\ {mole}^{- 1}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$XY \\longrightarrow X_{(g)} + Y_{(g)};\\Delta H = + akJ/mole$....(i)\n$X_{2} \\longrightarrow 2X;\\Delta H = + akJ/mole$...(ii)\n$Y_{2} \\longrightarrow 2Y;\\Delta H = + 0.5akJ/mole$...(iii)\n$\\frac{1}{2} \\times (ii) + \\frac{1}{2} \\times (iii) - (i),$ से प्राप्त होता है\n$\\frac{1}{2}X_{2} + \\frac{1}{2}Y_{2} \\longrightarrow XY$\n$\\Delta H = ( + \\frac{a}{2} + \\frac{0.5}{2}a - a)kJ/mole$\n$+ \\frac{a}{2} + \\frac{0.5a}{2} - a = - 200$\n$a = 800$",
+      "explanationEn": "$XY \\longrightarrow X_{(g)} + Y_{(g)};\\Delta H = + akJ/mole$....(i)\n$X_{2} \\longrightarrow 2X;\\Delta H = + akJ/mole$...(ii)\n$Y_{2} \\longrightarrow 2Y;\\Delta H = + 0.5akJ/mole$...(iii)\n$\\frac{1}{2} \\times (ii) + \\frac{1}{2} \\times (iii) - (i),$ gives\n$\\frac{1}{2}X_{2} + \\frac{1}{2}Y_{2} \\longrightarrow XY$\n$\\Delta H = ( + \\frac{a}{2} + \\frac{0.5}{2}a - a)kJ/mole$\n$+ \\frac{a}{2} + \\frac{0.5a}{2} - a = - 200$\n$a = 800$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.1.1",
+        "subtype:concept",
+        "topic:10.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10982
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.1",
+          "id": "chemistry-10-t1",
+          "title": "वर्गीकरण, नामकरण, C-X आबंध एवं विरचन",
+          "titleEn": "Classification, Nomenclature, C-X Bond & Preparation"
+        },
+        "subTopic": {
+          "code": "10.1.1",
+          "id": "chemistry-10-t1-s1",
+          "title": "वर्गीकरण, नामकरण, फिंकेल्स्टाइन, स्वार्ट्स एवं सैंडमेयर अभिक्रियाएँ",
+          "titleEn": "Classification (10.1), Nomenclature (10.2), Nature of C-X Bond (10.3) & Methods of Preparation (10.4: Finkelstein, Swarts, Sandmeyer)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10985",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक विशेष ताप पर 4L के पात्र में साम्य ${SO}_{2}(g) + \\frac{1}{2}O_{2}(g) \\rightleftharpoons {SO}_{3}(g)$ स्थापित होता है। यदि साम्य पर SO_2, O_2 तथा SO_3 के मोलों की संख्या क्रमशः 2, 1 तथा 4 है, तो साम्य स्थिरांक का मान ज्ञात कीजिए।",
+      "questionEn": "The equilibrium\n${SO}_{2}(g) + \\frac{1}{2}O_{2}(g) \\rightleftharpoons {SO}_{3}(g)$ is\nestablished in a container of 4L at a particular temperature. If the\nnumber of moles of SO_2, O_2 and SO_3 at equilibrium are 2, 1 and 4\nrespectively then find the value of equilibrium constant.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "${SO}_{2}(g) + \\ \\ \\ \\ \\ \\ \\frac{1}{2}O_{2}(g)\\ \\ \\ \\rightleftharpoons \\ \\ \\ \\ {SO}_{3}(g)$\nमोलों की संख्या 2 1 4\nसांद्रता $\\frac{2}{4}$ $\\frac{1}{4}$ $\\frac{4}{4}$\n$K_{C} = \\frac{\\left\\lbrack {SO}_{3} \\right\\rbrack}{\\left\\lbrack {SO}_{2} \\right\\rbrack\\left\\lbrack O_{2} \\right\\rbrack^{1/2}} = \\frac{1}{(1/2)(1/4)^{1/2}} = \\frac{1}{(1/2) \\times (1/2)} = 4$",
+      "explanationEn": "${SO}_{2}(g) + \\ \\ \\ \\ \\ \\ \\frac{1}{2}O_{2}(g)\\ \\ \\ \\rightleftharpoons \\ \\ \\ \\ {SO}_{3}(g)$\nNo. of mole 2 1 4\nConc. $\\frac{2}{4}$ $\\frac{1}{4}$ $\\frac{4}{4}$\n$K_{C} = \\frac{\\left\\lbrack {SO}_{3} \\right\\rbrack}{\\left\\lbrack {SO}_{2} \\right\\rbrack\\left\\lbrack O_{2} \\right\\rbrack^{1/2}} = \\frac{1}{(1/2)(1/4)^{1/2}} = \\frac{1}{(1/2) \\times (1/2)} = 4$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10985
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11034",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सोडियम ऐसीटेट तथा ऐसीटिक अम्ल को मिलाकर pH 6 का बफर विलयन बनाने के लिए लवण और अम्ल की सांद्रता का अनुपात होना चाहिए (K_a = 10^-5)।",
+      "questionEn": "For preparing a buffer solution of pH 6 by mixing sodium\nacetate and acetic acid, the ratio of the concentration of salt and acid\nshould be (K_a = 10^-5).",
+      "options": [
+        "1: 10",
+        "10: 1",
+        "100: 1",
+        "1: 100"
+      ],
+      "optionsEn": [
+        "1: 10",
+        "10: 1",
+        "100: 1",
+        "1: 100"
+      ],
+      "correctIndex": 1,
+      "explanation": "CaOCl_2 में Ca^2+ आयनों के साथ दो ऋणायन Cl^- और OCl^- होते हैं।",
+      "explanationEn": "CaOCl_2 has two anions Cl^- and OCl^- along with\nCa^2+ ions.",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11034
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-11052",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "300 K पर एक दृढ़ पात्र में 15 atm पर अमोनिया गैस प्रवेश कराई जाती है। साम्य पर 300ºC पर पात्र का कुल दाब 40.11 atm पाया जाता है। NH3 की वियोजन मात्रा होगी",
+      "questionEn": "Ammonia gas at 15 atm is introduced in a rigid vessel at 300 K.\nAt equilibrium the total pressure of the vessel is found to be 40.11 atm\nat 300ºC. The degree of dissociation of NH3 will be",
+      "options": [
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.7"
+      ],
+      "optionsEn": [
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.7"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P_{1} = 15\\ atm\\;T_{1} = 300K$\nसाम्य ताप 300ºC अर्थात् 573 K है।\nअतः सबसे पहले हमें 573 K पर NH3 का दाब ज्ञात करना होगा।\n$\\frac{P_{1}}{T_{1}} = \\frac{P_{2}}{T_{2}} = \\frac{15}{300} = \\frac{P_{2}}{573}$\n$P_{2} = 28.65atm\\ at\\ 300^{\\circ}C$\n${NH}_{3}(g) \\rightleftharpoons \\frac{1}{2}N_{2}(g) + \\frac{3}{2}H_{2}(g)$\nt=0 28.65 atm 0 0\n$t = t_{eq}$ $\\lbrack 28.65 - x\\rbrack$ $\\frac{x}{2}\\ atm\\ $\n$\\frac{3}{2}x$\nपरन्तु प्रश्न के अनुसार।\n$P_{total\\ } = 28.65 - x + \\frac{x}{2} + \\frac{3}{2}x$ या\n$28.65 + x = 40.11$\n$x = 11.46$\n${NH}_{3}$ की वियोजन मात्रा $= \\frac{11.46}{28.65} = 0.4$",
+      "explanationEn": "$P_{1} = 15\\ atm\\;T_{1} = 300K$\nEquilibrium temperature is 300ºC that is 573 K.\nSo first of all we have to calculate pressure of NH3 at 573 K.\n$\\frac{P_{1}}{T_{1}} = \\frac{P_{2}}{T_{2}} = \\frac{15}{300} = \\frac{P_{2}}{573}$\n$P_{2} = 28.65atm\\ at\\ 300^{\\circ}C$\n${NH}_{3}(g) \\rightleftharpoons \\frac{1}{2}N_{2}(g) + \\frac{3}{2}H_{2}(g)$\nt=0 28.65 atm 0 0\n$t = t_{eq}$ $\\lbrack 28.65 - x\\rbrack$ $\\frac{x}{2}\\ atm\\ $\n$\\frac{3}{2}x$\nBut according to question.\n$P_{total\\ } = 28.65 - x + \\frac{x}{2} + \\frac{3}{2}x$ or\n$28.65 + x = 40.11$\n$x = 11.46$\nDegree of dissociation of ${NH}_{3} = \\frac{11.46}{28.65} = 0.4$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11052
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11073",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अभिक्रिया $H_{2}(g) + I_{2}(g) \\rightleftharpoons 2HI(g)$ के लिए\n350ºC पर K_c = 66.9 तथा 448ºC पर Kc = 50.0 है। अभिक्रिया में है",
+      "questionEn": "For the reaction$H_{2}(g) + I_{2}(g) \\rightleftharpoons 2HI(g)$\nK_c = 66.9 at 350ºC and Kc = 50.0 at 448ºC. The reaction has",
+      "options": [
+        "$\\Delta$H = + ve",
+        "$\\Delta$H = - ve",
+        "$\\Delta$H = zero",
+        "$\\Delta$H sign can not be determined"
+      ],
+      "optionsEn": [
+        "$\\Delta$H = + ve",
+        "$\\Delta$H = - ve",
+        "$\\Delta$H = zero",
+        "$\\Delta$H sign can not be determined"
+      ],
+      "correctIndex": 1,
+      "explanation": "$H_{2}(g) + I_{2}(g) \\rightleftharpoons 2HI(g)$\n$log\\frac{K_{2}}{K_{1}} = \\frac{\\Delta H}{2.303R}\\left\\lbrack \\frac{1}{T_{1}} - \\frac{1}{T_{2}} \\right\\rbrack$\n$log\\frac{50}{66.9} = \\frac{\\Delta H}{2.303R}\\left\\lbrack \\frac{1}{623} - \\frac{1}{721} \\right\\rbrack$\nगणना के बाद $\\Delta$H का ऋणात्मक मान प्राप्त होता है।",
+      "explanationEn": "$H_{2}(g) + I_{2}(g) \\rightleftharpoons 2HI(g)$\n$log\\frac{K_{2}}{K_{1}} = \\frac{\\Delta H}{2.303R}\\left\\lbrack \\frac{1}{T_{1}} - \\frac{1}{T_{2}} \\right\\rbrack$\n$log\\frac{50}{66.9} = \\frac{\\Delta H}{2.303R}\\left\\lbrack \\frac{1}{623} - \\frac{1}{721} \\right\\rbrack$\nAfter calculation negative value of $\\Delta$H is obtained.",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11073
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-11079",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "P_4 O_10 अणु में\n(A) 4 P-P बंध होते हैं\n(B) 8 P-O बंध होते हैं\n(C) बंध कोण 180° होता है\n(D) फॉस्फोरस परमाणु sp^3 संकरित होता है",
+      "questionEn": "In P_4 O_10 molecule\n(A) There are 4 P-P bond\n(B) There are 8 P-O bond\n(C) The bond angle is 180°\n(D) The phosphorus atom is sp^3 hybridised",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "P_4O_10 अणु में कोई P-P बंध नहीं होता है, 16 P-O बंध होते हैं, POP कोण लगभग 109°.28 होता है और P परमाणु sp^3 है",
+      "explanationEn": "P_4O_10 molecule has no P-P bonds, 16 P-O bonds POP angle is about 109°.28 & P atom is sp^3",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11079
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-11088",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि अभिक्रिया $2HI(g) \\rightleftharpoons H_{2}(g) + I_{2}(g)$ का साम्य स्थिरांक 0.25 है, तो अभिक्रिया $\\frac{1}{2}H_{2} + \\frac{1}{2}I_{2} \\rightleftharpoons HI(g)$ का साम्य स्थिरांक ज्ञात कीजिए।",
+      "questionEn": "If the equilibrium constant of the reaction\n$2HI(g) \\rightleftharpoons H_{2}(g) + I_{2}(g)$ is 0.25, find the\nequilibrium constant of the reaction.\n$\\frac{1}{2}H_{2} + \\frac{1}{2}I_{2} \\rightleftharpoons HI(g)$",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "$H_{2}(g) + I_{2}(g) \\rightleftharpoons 2HI(g)$\n$K^{'} = \\frac{1}{0.25} = 4$\nअभिक्रिया के लिए\n$\\frac{1}{2}H_{2} + \\frac{1}{2}I_{2} \\rightleftharpoons HI(g)$\n$K^{''} = \\sqrt{4}$",
+      "explanationEn": "$H_{2}(g) + I_{2}(g) \\rightleftharpoons 2HI(g)$\n$K^{'} = \\frac{1}{0.25} = 4$\nFor reaction\n$\\frac{1}{2}H_{2} + \\frac{1}{2}I_{2} \\rightleftharpoons HI(g)$\n$K^{''} = \\sqrt{4}$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11088
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11092",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "427º C पर अभिक्रिया $2H_{2}O(g) + 2{Cl}_{2}(g) \\rightleftharpoons 4HCl(g) + O_{2}(g)$ के लिए Kp का मान 0.03 atm है, जब आंशिक दाब को वायुमंडल (atmosphere) में व्यक्त किया जाता है तब उसी अभिक्रिया के लिए KC का मान है",
+      "questionEn": "The value of Kp for the reaction,\n$2H_{2}O(g) + 2{Cl}_{2}(g) \\rightleftharpoons 4HCl(g) + O_{2}(g)$ is\n0.03 atm at 427º C, when the partial pressure are expressed in\natmosphere then the value of KC for the same reaction is",
+      "options": [
+        "5.23 × 10^-4",
+        "7.34 × 10^-4",
+        "3.2 × 10^-3",
+        "5.43 × 10^-5"
+      ],
+      "optionsEn": [
+        "5.23 × 10^-4",
+        "7.34 × 10^-4",
+        "3.2 × 10^-3",
+        "5.43 × 10^-5"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2H_{2}O(g) + 2{Cl}_{2}(g) \\rightleftharpoons 4HCl(g) + O_{2}(g)$\nKp = 0.03 T = 427oC = 700 K\nKp = KC(RT)1\n$K_{C} = \\frac{K_{P}}{RT} = \\left\\lbrack \\frac{0.03}{0.082 \\times 700} \\right\\rbrack$\nKC = 5.23 × 10-4",
+      "explanationEn": "$2H_{2}O(g) + 2{Cl}_{2}(g) \\rightleftharpoons 4HCl(g) + O_{2}(g)$\nKp = 0.03 T = 427oC = 700 K\nKp = KC(RT)1\n$K_{C} = \\frac{K_{P}}{RT} = \\left\\lbrack \\frac{0.03}{0.082 \\times 700} \\right\\rbrack$\nKC = 5.23 × 10-4",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11092
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-11104",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "क्रमशः 60 mm of Hg तथा 42 mm of Hg आंशिक दाब वाली A2(g) तथा B2(g) एक बंद पात्र में उपस्थित हैं। साम्य पर, AB(g) का आंशिक दाब 28 mm of Hg है। यदि सभी मापन समान स्थिति में किए गए हैं, तो AB (g) के वियोजन का प्रतिशत परिकलित कीजिए।\n(उत्तर को निकटतम पूर्णांक तक पूर्णांकित कीजिए)।",
+      "questionEn": "A2(g) and B2(g) having partial pressures 60 mm of Hg & 42 mm of\nHg respectively, are present in a closed vessel. At equilibrium, partial\npressure of AB(g) is 28 mm of Hg. If all measurements are made under\nsimilar condition, then calculate percentage of dissociation of AB (g).\n(Round of answers to nearest integer).",
+      "options": [
+        "71",
+        "72",
+        "73",
+        "75"
+      ],
+      "optionsEn": [
+        "71",
+        "72",
+        "73",
+        "75"
+      ],
+      "correctIndex": 1,
+      "explanation": "$A_{2}(g) + B_{2}(g) \\rightleftharpoons 2AB(g)$\nt=0 पर 60 42 0\nसाम्य पर (60-x) (42-x) (2x)\n(आंशिक दाब)\n$\\Rightarrow 2x = 28 \\Rightarrow x = 14$\n$K_{p} = \\frac{\\left( P_{AB} \\right)^{2}}{\\left( P_{A_{2}} \\right)\\left( P_{B_{2}} \\right)} = \\frac{(28)^{2}}{(46)(28)} = \\frac{14}{23}$\n$\\Delta n_{g} = 0$ के लिए$;K_{p} = K_{C_{1}} = \\frac{14}{23}$\nमान लें AB के वियोजन की मात्रा है, तब\n$2AB(g) \\rightleftharpoons A_{2}(g) + B_{2}(g)\\left( K_{C_{2}} = \\frac{1}{K_{C_{1}}} = \\frac{23}{14} \\right)$\n1 0 0\nt = 0 पर (1 - x) x x\n$\\frac{\\left( \\frac{x}{2} \\right)\\left( \\frac{x}{2} \\right)}{(1 - x)^{2}} = \\frac{23}{14} \\rightarrow \\alpha = 0.719$\nअतः वियोजन का प्रतिशत $= 0.719 \\times 100 = 72\\%$",
+      "explanationEn": "$A_{2}(g) + B_{2}(g) \\rightleftharpoons 2AB(g)$\nat t=0 60 42 0\nat eq. (60-x) (42-x) (2x)\n(Partial pressures)\n$\\Rightarrow 2x = 28 \\Rightarrow x = 14$\n$K_{p} = \\frac{\\left( P_{AB} \\right)^{2}}{\\left( P_{A_{2}} \\right)\\left( P_{B_{2}} \\right)} = \\frac{(28)^{2}}{(46)(28)} = \\frac{14}{23}$\nFor $\\Delta n_{g} = 0;K_{p} = K_{C_{1}} = \\frac{14}{23}$\nLet degree of dissociation for AB is, then\n$2AB(g) \\rightleftharpoons A_{2}(g) + B_{2}(g)\\left( K_{C_{2}} = \\frac{1}{K_{C_{1}}} = \\frac{23}{14} \\right)$\n1 0 0\nat t = 0 (1 - x) x x\n$\\frac{\\left( \\frac{x}{2} \\right)\\left( \\frac{x}{2} \\right)}{(1 - x)^{2}} = \\frac{23}{14} \\rightarrow \\alpha = 0.719$\nHence percentage of dissociatin $= 0.719 \\times 100 = 72\\%$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11104
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11113",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किस अभिक्रिया में, स्थिर ताप पर आयतन में वृद्धि साम्यावस्था पर मोलों की संख्या को प्रभावित नहीं करती है:",
+      "questionEn": "In which of the following reactions, increase in the volume at\nconstant temperature don't effect the number of moles of at equilibrium:",
+      "options": [
+        "2NH3[IMAGE] N2 + 3H2",
+        "C (g) + (1/2) O2 (g)[IMAGE] CO (g)",
+        "H2 (g) + O2 (g)[IMAGE] H2O2 (g)",
+        "इनमें से कोई नहीं।"
+      ],
+      "optionsEn": [
+        "2NH3[IMAGE] N2 + 3H2",
+        "C (g) + (1/2) O2 (g)[IMAGE] CO (g)",
+        "H2 (g) + O2 (g)[IMAGE] H2O2 (g)",
+        "None of these."
+      ],
+      "correctIndex": 3,
+      "explanation": "यदि अभिक्रिया में अभिकारकों और उत्पादों के मोलों की संख्या का अनुपात समान अर्थात् 1: 1 हो, तो आयतन में परिवर्तन से मोलों की संख्या में कोई बदलाव नहीं होगा।",
+      "explanationEn": "If in the reaction the ratio of number of moles of reactants to\nproducts in same i.e., 1: 1, then change in volume will not alter the\nnumber of moles.",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11113
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11117",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अभिक्रिया ${CaCO}_{3}(s) \\rightleftharpoons CaO(s) + {CO}_{2}(g)$; K_c = 0.05 के लिए 6.50 litre के पात्र में साम्यावस्था स्थापित करने हेतु आवश्यक CaCO_3 (s) का न्यूनतम द्रव्यमान क्या है, जिससे कम होने पर यह पूर्णतः विघटित हो जाता है?",
+      "questionEn": "What is the minimum mass of CaCO_3 (s), below which it\ndecomposes completely, required to establish equilibrium in a 6.50 litre\ncontainer for the reaction:\n${CaCO}_{3}(s) \\rightleftharpoons CaO(s) + {CO}_{2}(g)$; K_c = 0.05",
+      "options": [
+        "32.5 g",
+        "24.6 g",
+        "40.9 g",
+        "8.0 g"
+      ],
+      "optionsEn": [
+        "32.5 g",
+        "24.6 g",
+        "40.9 g",
+        "8.0 g"
+      ],
+      "correctIndex": 0,
+      "explanation": "K_C = [CO_2] = 0.05 मोल/लीटर\nअतः CO_2 के मोल = 6.50 × 0.05 मोल = 0.3250 मोल\n${CaCO}_{3}(s) \\rightleftharpoons CaO(s) + {CO}_{2}(g)$\nCO_2 का 1 मोल = CaCO_3 का 1 मोल\nCO_2 के 0.3250 मोल = CaCO_3 के 0.3250 मोल = CaCO_3 का 0.3250 × 100 g\n= CaCO_3 का 32.5 gm",
+      "explanationEn": "K_C = [CO_2] = 0.05 mole/litre\nso moles of CO_2 = 6.50 × 0.05 moles = 0.3250 moles\n${CaCO}_{3}(s) \\rightleftharpoons CaO(s) + {CO}_{2}(g)$\n1 mole of CO_2 = 1 mole of CaCO_3\n0.3250 moles of CO_2 = 0.3250 moles of CaCO_3 = 0.3250 × 100 g of\nCaCO_3 = 32.5 gm of CaCO_3",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11117
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-11132",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s2",
+      "topicCode": "10.2.2",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किस यौगिक में सल्फर परमाणु अपनी अधिकतम ऑक्सीकरण अवस्था में है:\nX = H_2SO_4; Y = H_2SO_5; Z = H_2S_2O_8",
+      "questionEn": "Which of the following compounds have sulphur atom in its maximum\noxidation state:\nX = H_2SO_4; Y = H_2SO_5; Z = H_2S_2O_8",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "इन तीनों यौगिकों H_2SO_4; H_2SO_5; H_2S_2O_8 में\nअधिकतम ऑक्सीकरण अवस्था।\nH_2SO_4; H_2SO_5; H_2S_2O_8 +6",
+      "explanationEn": "In all these three compounds\nH_2SO_4; H_2SO_5; H_2S_2O_8 \nmaximum oxidation state.\n H_2SO_4; H_2SO_5; H_2S_2O_8 +6",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.2",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11132
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.2",
+          "id": "chemistry-10-t2-s2",
+          "title": "पॉलीहैलोजन यौगिक (क्लोरोफॉर्म, आयोडोफॉर्म, फ्रीऑन, DDT)",
+          "titleEn": "Polyhalogen Compounds (10.7): Dichloromethane, Chloroform, Iodoform, Freons & DDT"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11149",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "साम्य दाब P_0 पर SO_3 के वियोजन की मात्रा α (a) है।\n$2{SO}_{3}(g) \\rightleftharpoons 2{SO}_{2}(g) + O_{2}(g)$ के लिए Kp है:",
+      "questionEn": "The degree of dissociation of SO_3 is a at equilibrium pressure\nP_0.\nKp for $2{SO}_{3}(g) \\rightleftharpoons 2{SO}_{2}(g) + O_{2}(g)$ is",
+      "options": [
+        "$\\left\\lbrack \\left( P_{0}\\alpha^{3} \\right)/2(1 - \\alpha)^{3} \\right\\rbrack$",
+        "$\\left\\lbrack \\left( P_{0}\\alpha^{3} \\right)/(2 + \\alpha)(1 - \\alpha)^{2} \\right\\rbrack$",
+        "$\\left\\lbrack \\left( P_{0}\\alpha^{2} \\right)/2(1 - \\alpha)^{2} \\right\\rbrack$",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "$\\left\\lbrack \\left( P_{0}\\alpha^{3} \\right)/2(1 - \\alpha)^{3} \\right\\rbrack$",
+        "$\\left\\lbrack \\left( P_{0}\\alpha^{3} \\right)/(2 + \\alpha)(1 - \\alpha)^{2} \\right\\rbrack$",
+        "$\\left\\lbrack \\left( P_{0}\\alpha^{2} \\right)/2(1 - \\alpha)^{2} \\right\\rbrack$",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "2SO_3(g) $\\rightleftharpoons$ 2SO_2 (g) + O_2(g)\nt = 0 a 0 0\nt =t a(1-α) aα $a\\left( \\frac{\\alpha}{2} \\right)$\nसाम्यावस्था पर कुल मोल $= a\\left( 1 + \\frac{\\alpha}{2} \\right)$\n$P_{SO_{3}} = \\left( \\frac{1 - \\alpha}{1 + (\\alpha/2)} \\right)P_{0} = \\left\\lbrack \\frac{2(1 - \\alpha)}{2 + \\alpha} \\right\\rbrack \\times P_{0}$\n$P_{SO_{2}} = \\left( \\frac{\\alpha}{1 + (\\alpha/2)} \\right)P_{0} = \\left( \\frac{2\\alpha}{2 + \\alpha} \\right) \\times P_{0}$\n${PO}_{2} = \\left( \\frac{\\frac{\\alpha}{2}}{1 + \\left( \\frac{\\alpha}{2} \\right)} \\right)P_{0}$\n$K_{P} = \\frac{\\frac{4\\alpha^{2}\\left( P^{\\circ} \\right)^{2}}{(2 + \\alpha)^{2}} \\times \\left( \\frac{\\alpha}{2 + \\alpha} \\right) \\times P^{0}}{\\frac{4(1 - \\alpha)^{2}}{\\lbrack 2 + \\alpha\\rbrack^{2}} \\times \\left( P_{0} \\right)^{2}} = \\left\\lbrack \\frac{\\alpha^{3}p^{0}}{($",
+      "explanationEn": "2SO_3(g) $\\rightleftharpoons$ 2SO_2 (g) + O_2(g)\nt = 0 a 0 0\nt =t a(1-α) aα $a\\left( \\frac{\\alpha}{2} \\right)$\nTotal mole at eq. $= a\\left( 1 + \\frac{\\alpha}{2} \\right)$\n$P_{SO_{3}} = \\left( \\frac{1 - \\alpha}{1 + (\\alpha/2)} \\right)P_{0} = \\left\\lbrack \\frac{2(1 - \\alpha)}{2 + \\alpha} \\right\\rbrack \\times P_{0}$\n$P_{SO_{2}} = \\left( \\frac{\\alpha}{1 + (\\alpha/2)} \\right)P_{0} = \\left( \\frac{2\\alpha}{2 + \\alpha} \\right) \\times P_{0}$\n${PO}_{2} = \\left( \\frac{\\frac{\\alpha}{2}}{1 + \\left( \\frac{\\alpha}{2} \\right)} \\right)P_{0}$\n$K_{P} = \\frac{\\frac{4\\alpha^{2}\\left( P^{\\circ} \\right)^{2}}{(2 + \\alpha)^{2}} \\times \\left( \\frac{\\alpha}{2 + \\alpha} \\right) \\times P^{0}}{\\frac{4(1 - \\alpha)^{2}}{\\lbrack 2 + \\alpha\\rbrack^{2}} \\times \\left( P_{0} \\right)^{2}} = \\left\\lbrack \\frac{\\alpha^{3}p^{0}}{(",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11149
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11153",
+      "chapterId": 10,
+      "chapterTitle": "हैलोऐल्केन तथा हैलोऐरीन",
+      "chapterTitleEn": "Haloalkanes and Haloarenes",
+      "topicId": "chemistry-10-t2",
+      "subTopicId": "chemistry-10-t2-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक जलीय विलयन में pH और pOH का योग क्या होगा?",
+      "questionEn": "What will be the sum of pH and pOH in an aqueous solution?",
+      "options": [
+        "7",
+        "pk_w",
+        "शून्य",
+        "1"
+      ],
+      "optionsEn": [
+        "7",
+        "pk_w",
+        "Zero",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "$MX_{2} = M^{+} + \\frac{2X^{-}}{(25)^{2}};K_{m} = 4S^{3}$\n$S = \\sqrt[3]{\\frac{K_{ip}}{4}} = \\sqrt[3]{\\frac{1 \\times 10^{- 11}}{4}} = 1.35 \\times 10^{- 4}$",
+      "explanationEn": "$MX_{2} = M^{+} + \\frac{2X^{-}}{(25)^{2}};K_{m} = 4S^{3}\n$\n$S = \\sqrt[3]{\\frac{K_{ip}}{4}} = \\sqrt[3]{\\frac{1 \\times 10^{- 11}}{4}} = 1.35 \\times 10^{- 4}$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11153
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "हैलोऐल्केन तथा हैलोऐरीन",
+          "titleEn": "Haloalkanes and Haloarenes"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "chemistry-10-t2",
+          "title": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+          "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "chemistry-10-t2-s1",
+          "title": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ",
+          "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

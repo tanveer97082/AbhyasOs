@@ -3,7 +3,7 @@
   "chapterId": 15,
   "chapterTitle": "अध्याय 15",
   "chapterTitleEn": "Chapter 15",
-  "totalMcqs": 193,
+  "totalMcqs": 194,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-2519",
@@ -64,6 +64,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -144,10 +146,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -221,6 +227,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -301,10 +309,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -377,6 +389,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -457,10 +471,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -533,6 +551,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -612,10 +632,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -688,6 +712,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -767,10 +793,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -843,6 +873,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -923,10 +955,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -999,6 +1035,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1078,10 +1116,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1154,6 +1196,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1234,10 +1278,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1310,6 +1358,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1390,10 +1440,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1466,6 +1520,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1546,10 +1602,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1622,6 +1682,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1702,10 +1764,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1778,6 +1844,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1857,10 +1925,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1933,6 +2005,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2012,10 +2086,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2088,6 +2166,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2167,10 +2247,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2243,6 +2327,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2322,10 +2408,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2398,6 +2488,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2478,10 +2570,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2554,6 +2650,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2634,10 +2732,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2710,6 +2812,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2790,10 +2894,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -24703,6 +24811,129 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11675",
+      "chapterId": 15,
+      "chapterTitle": "बहुलक",
+      "chapterTitleEn": "Polymers",
+      "topicId": "chemistry-15-t1",
+      "subTopicId": "chemistry-15-t1-s1",
+      "topicCode": "15.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न बहुलकों में से कौन योगात्मक बहुलकन के द्वारा निर्मित किया जाता है?",
+      "questionEn": "Which one of the following polymers is prepared by addition polymerisation?",
+      "options": [
+        "टेफ्लॉन",
+        "नाइलॉन-66",
+        "नोवोलैक",
+        "डेक्रॉन"
+      ],
+      "optionsEn": [
+        "Teflon",
+        "Nylon-66",
+        "Novolac",
+        "Dacron"
+      ],
+      "correctIndex": 0,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (1) टेफ्लॉन",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (1) Teflon",
+      "tags": [
+        "board:all",
+        "chapter:ch15",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:15.1.1",
+        "subtype:concept",
+        "topic:15.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11675
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 15,
+          "code": "CH15",
+          "title": "बहुलक",
+          "titleEn": "Polymers"
+        },
+        "topic": {
+          "code": "15.1",
+          "id": "chemistry-15-t1",
+          "title": "बहुलकों का वर्गीकरण एवं बहुलकन अभिक्रियाओं के प्रकार",
+          "titleEn": "Classification & Types of Polymerisation Reactions"
+        },
+        "subTopic": {
+          "code": "15.1.1",
+          "id": "chemistry-15-t1-s1",
+          "title": "योगात्मक, संघनन, सहबहुलकन एवं रबड़ का वल्कनीकरण",
+          "titleEn": "Classification of Polymers (15.1) & Types of Polymerisation Reactions (15.2: Addition, Condensation, Copolymerisation, Rubber Vulcanisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

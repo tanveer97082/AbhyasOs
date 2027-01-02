@@ -3,7 +3,7 @@
   "chapterId": 12,
   "chapterTitle": "अध्याय 12",
   "chapterTitleEn": "Chapter 12",
-  "totalMcqs": 205,
+  "totalMcqs": 211,
   "mcqs": [
     {
       "id": "12-PH-M-CN-L1-1156",
@@ -70,8 +70,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -162,16 +167,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -180,7 +192,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -248,8 +260,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -342,16 +359,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -360,7 +384,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -430,8 +454,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -524,13 +551,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -609,8 +641,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -702,13 +737,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -785,8 +825,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -882,13 +925,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -965,8 +1013,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1061,13 +1112,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1146,8 +1202,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1240,13 +1299,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1325,8 +1389,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1419,13 +1486,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1504,8 +1576,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1598,13 +1673,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1683,8 +1763,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1777,13 +1860,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1862,8 +1950,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1956,13 +2047,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2041,8 +2137,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2135,13 +2234,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2220,8 +2324,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2314,13 +2421,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2399,8 +2511,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2493,13 +2608,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2578,8 +2698,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2672,13 +2795,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2757,8 +2885,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2851,13 +2982,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2936,8 +3072,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3030,13 +3169,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3115,8 +3259,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3209,13 +3356,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3294,8 +3446,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3388,13 +3543,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3473,8 +3633,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3567,13 +3730,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3652,8 +3820,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3746,13 +3917,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3829,6 +4005,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3919,10 +4099,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3998,6 +4186,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4088,10 +4280,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4167,6 +4367,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4257,10 +4461,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4336,6 +4548,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4426,10 +4642,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4505,6 +4729,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4595,10 +4823,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4673,6 +4909,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4766,10 +5006,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4844,6 +5092,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4937,10 +5189,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5015,6 +5275,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5108,10 +5372,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5186,6 +5458,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5279,10 +5555,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5357,6 +5641,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5450,10 +5738,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5528,6 +5824,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5621,10 +5921,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5699,6 +6007,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5792,10 +6104,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5870,6 +6190,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5963,10 +6287,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6041,6 +6373,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6134,10 +6470,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6212,6 +6556,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6305,10 +6653,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6383,6 +6739,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6476,10 +6836,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6554,6 +6922,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6647,10 +7019,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6725,6 +7105,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6818,10 +7202,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6896,6 +7288,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6989,10 +7385,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7067,6 +7471,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7160,10 +7568,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7238,6 +7654,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7331,10 +7751,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7409,6 +7837,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7502,10 +7934,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7580,6 +8020,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7673,10 +8117,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7751,6 +8203,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7844,10 +8300,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7922,6 +8386,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8015,10 +8483,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27846,6 +28322,786 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10004",
+      "chapterId": 12,
+      "chapterTitle": "परमाणु",
+      "chapterTitleEn": "Atoms",
+      "topicId": "physics-12-t2",
+      "subTopicId": "physics-12-t2-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अपनी मूल अवस्था में स्थित एक हाइड्रोजन परमाणु को 970 A तरंगदैर्ध्य के प्रकाश से विकिरित किया जाता है। $h c / e=1.237 \\times 10^{-6} \\mathrm{eV} \\mathrm{m}$ तथा हाइड्रोजन परमाणु की मूल अवस्था ऊर्जा $-13.6 \\mathrm{eV}$ लेते हुए, उत्सर्जन स्पेक्ट्रम में उपस्थित रेखाओं की संख्या क्या है?",
+      "questionEn": "A hydrogen atom in its ground state is irradiated by light of wavelength 970 A. Taking $h c / e=1.237 \\times 10^{-6} \\mathrm{eV} \\mathrm{m}$ and the ground state energy of hydrogen atom as $-13.6 \\mathrm{eV}$, what is the number of lines present in the emission spectrum?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 1 (पूर्णांक) — सही उत्तर: 6",
+      "explanationEn": "JEE Adv 2016 Paper 1 (Integer) — Correct Answer: 6",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.2.1",
+        "subtype:numerical",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10004
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "परमाणु",
+          "titleEn": "Atoms"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "physics-12-t2",
+          "title": "बोर मॉडल एवं डी-ब्रॉगली स्पष्टीकरण",
+          "titleEn": "Bohr's Model & de Broglie Explanation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "physics-12-t2-s1",
+          "title": "बोर मॉडल (त्रिज्या, वेग, ऊर्जा) एवं हाइड्रोजन स्पेक्ट्रम श्रेणियाँ",
+          "titleEn": "Bohr Model of the Hydrogen Atom (12.4) & The Line Spectra of the Hydrogen Atom (12.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10035",
+      "chapterId": 12,
+      "chapterTitle": "परमाणु",
+      "chapterTitleEn": "Atoms",
+      "topicId": "physics-12-t2",
+      "subTopicId": "physics-12-t2-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2017,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक हाइड्रोजन परमाणु में एक इलेक्ट्रॉन क्वांटम संख्या $n_{i}$ वाली कक्षा से क्वांटम संख्या $n_{f}$ वाली दूसरी कक्षा में संक्रमण करता है। $V_{i}$ और $V_{f}$ क्रमशः इलेक्ट्रॉन की प्रारंभिक और अंतिम स्थितिज ऊर्जाएँ हैं। यदि $\\frac{V_{i}}{V_{f}}=6.25$ है, तो न्यूनतम संभव $n_{f}$ क्या है?",
+      "questionEn": "An electron in a hydrogen atom undergoes a transition from an orbit with quantum number $n_{i}$ to another with quantum number $n_{f} . V_{i}$ and $V_{f}$ are respectively the initial and final potential energies of the electron. If $\\frac{V_{i}}{V_{f}}=6.25$, then what is the smallest possible $n_{f}$?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2017 पेपर 1 (पूर्णांक) — सही उत्तर: 5",
+      "explanationEn": "JEE Adv 2017 Paper 1 (Integer) — Correct Answer: 5",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2017",
+        "pyq:jee",
+        "pyq:jee:2017",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.2.1",
+        "subtype:numerical",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10035
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "परमाणु",
+          "titleEn": "Atoms"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "physics-12-t2",
+          "title": "बोर मॉडल एवं डी-ब्रॉगली स्पष्टीकरण",
+          "titleEn": "Bohr's Model & de Broglie Explanation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "physics-12-t2-s1",
+          "title": "बोर मॉडल (त्रिज्या, वेग, ऊर्जा) एवं हाइड्रोजन स्पेक्ट्रम श्रेणियाँ",
+          "titleEn": "Bohr Model of the Hydrogen Atom (12.4) & The Line Spectra of the Hydrogen Atom (12.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2017
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2017
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10083",
+      "chapterId": 12,
+      "chapterTitle": "परमाणु",
+      "chapterTitleEn": "Atoms",
+      "topicId": "physics-12-t2",
+      "subTopicId": "physics-12-t2-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एकल इलेक्ट्रॉन वाले परमाणु क्रमांक $Z$ के एक हाइड्रोजन-सदृश आयनित परमाणु पर विचार करें। इस परमाणु के उत्सर्जन स्पेक्ट्रम में, $n=2$ से $n=1$ संक्रमण में उत्सर्जित फोटॉन की ऊर्जा $n=3$ से $n=2$ संक्रमण में उत्सर्जित फोटॉन की ऊर्जा से $74.8 \\mathrm{eV}$ अधिक है। हाइड्रोजन परमाणु की आयनन ऊर्जा $13.6 \\mathrm{eV}$ है। $Z$ का मान क्या है?",
+      "questionEn": "Consider a hydrogen-like ionized atom with atomic number $Z$ with a single electron. In the emission spectrum of this atom, the photon emitted in the $n=2$ to $n=1$ transition has energy $74.8 \\mathrm{eV}$ higher than the photon emitted in the $n=3$ to $n=2$ transition. The ionization energy of the hydrogen atom is $13.6 \\mathrm{eV}$. What is the value of $Z$?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 3",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 3",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.2.1",
+        "subtype:numerical",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10083
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "परमाणु",
+          "titleEn": "Atoms"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "physics-12-t2",
+          "title": "बोर मॉडल एवं डी-ब्रॉगली स्पष्टीकरण",
+          "titleEn": "Bohr's Model & de Broglie Explanation"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "physics-12-t2-s1",
+          "title": "बोर मॉडल (त्रिज्या, वेग, ऊर्जा) एवं हाइड्रोजन स्पेक्ट्रम श्रेणियाँ",
+          "titleEn": "Bohr Model of the Hydrogen Atom (12.4) & The Line Spectra of the Hydrogen Atom (12.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10211",
+      "chapterId": 12,
+      "chapterTitle": "परमाणु",
+      "chapterTitleEn": "Atoms",
+      "topicId": "physics-12-t1",
+      "subTopicId": "physics-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "प्रयोगशाला निर्देश तंत्र में नाभिकीय अभिक्रिया ${ }_{7}{ }_{7} \\mathrm{~N}+$ ${ }_{2}^{4} \\mathrm{He} \\rightarrow{ }_{1}^{1} \\mathrm{H}+{ }_{8}^{19} \\mathrm{O}$ को कराने के लिए एक अल्फा कण द्वारा आवश्यक न्यूनतम गतिज ऊर्जा $n$ ($MeV$ में) है। मान लीजिए कि ${ }_{7}^{16} \\mathrm{~N}$ प्रयोगशाला निर्देश तंत्र में विरामावस्था में है। ${ }_{7}^{16} \\mathrm{~N},{ }_{2}^{4} \\mathrm{He},{ }_{1}^{1} \\mathrm{H}$ और ${ }_{8}^{19} \\mathrm{O}$ के द्रव्यमान क्रमशः $16.006 u, 4.003 u, 1.008 u$ और 19.003 $u$ लिए जा सकते हैं, जहाँ $1 u=930 \\mathrm{MeV}^{-2}$ है। $n$ का मान क्या है?",
+      "questionEn": "The minimum kinetic energy needed by an alpha particle to cause the nuclear reaction ${ }_{7}{ }_{7} \\mathrm{~N}+$ ${ }_{2}^{4} \\mathrm{He} \\rightarrow{ }_{1}^{1} \\mathrm{H}+{ }_{8}^{19} \\mathrm{O}$ in a laboratory frame is $n$ (in $M e V$ ). Assume that ${ }_{7}^{16} \\mathrm{~N}$ is at rest in the laboratory frame. The masses of ${ }_{7}^{16} \\mathrm{~N},{ }_{2}^{4} \\mathrm{He},{ }_{1}^{1} \\mathrm{H}$ and ${ }_{8}^{19} \\mathrm{O}$ can be taken to be $16.006 u, 4.003 u, 1.008 u$ and 19.003 $u$, respectively, where $1 u=930 \\mathrm{MeV}^{-2}$. What is the value of $n$?",
+      "options": [
+        "1.74",
+        "2.32",
+        "2.90",
+        "4.06"
+      ],
+      "optionsEn": [
+        "1.74",
+        "2.32",
+        "2.90",
+        "4.06"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2022 पेपर 1 (संख्यात्मक) — सही उत्तर: 2.32",
+      "explanationEn": "JEE Adv 2022 Paper 1 (Numeric) — Correct Answer: 2.32",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.1.1",
+        "subtype:numerical",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10211
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "परमाणु",
+          "titleEn": "Atoms"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "physics-12-t1",
+          "title": "अल्फा-कण प्रकीर्णन एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-Particle Scattering & Atomic Spectra"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "physics-12-t1-s1",
+          "title": "रदरफोर्ड का नाभिकीय मॉडल, निकटतम पहुँच की दूरी एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom (12.2) & Atomic Spectra (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10266",
+      "chapterId": 12,
+      "chapterTitle": "परमाणु",
+      "chapterTitleEn": "Atoms",
+      "topicId": "physics-12-t1",
+      "subTopicId": "physics-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक हाइड्रोजन-सदृश परमाणु का परमाणु क्रमांक $Z$ है। इन परमाणुओं में स्तर $n=4$ से स्तर $n=3$ में इलेक्ट्रॉनिक संक्रमणों में उत्सर्जित फोटॉनों का उपयोग एक लक्ष्य धातु पर प्रकाश-विद्युत प्रभाव प्रयोग करने के लिए किया जाता है। उत्पन्न प्रकाश-इलेक्ट्रॉनों की अधिकतम गतिज ऊर्जा $1.95 \\mathrm{eV}$ है। यदि लक्ष्य धातु के लिए प्रकाश-विद्युत देहली तरंगदैर्ध्य $310 \\mathrm{~nm}$ है, तो $Z$ का मान क्या है?\n\n\n\n[दिया गया है: $h c=1240 \\mathrm{eV}-\\mathrm{nm}$ और $R h c=13.6 \\mathrm{eV}$, जहाँ $R$ रिडबर्ग नियतांक है, $h$ प्लांक नियतांक है और $c$ निर्वात में प्रकाश की चाल है]",
+      "questionEn": "A Hydrogen-like atom has atomic number $Z$. Photons emitted in the electronic transitions from level $n=4$ to level $n=3$ in these atoms are used to perform photoelectric effect experiment on a target metal. The maximum kinetic energy of the photoelectrons generated is $1.95 \\mathrm{eV}$. If the photoelectric threshold wavelength for the target metal is $310 \\mathrm{~nm}$, what is the value of $Z$?\n\n\n\n[Given: $h c=1240 \\mathrm{eV}-\\mathrm{nm}$ and $R h c=13.6 \\mathrm{eV}$, where $R$ is the Rydberg constant, $h$ is the Planck's constant and $c$ is the speed of light in vacuum]",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 पेपर 1 (पूर्णांक) — सही उत्तर: 3",
+      "explanationEn": "JEE Adv 2023 Paper 1 (Integer) — Correct Answer: 3",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.1.1",
+        "subtype:numerical",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10266
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "परमाणु",
+          "titleEn": "Atoms"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "physics-12-t1",
+          "title": "अल्फा-कण प्रकीर्णन एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-Particle Scattering & Atomic Spectra"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "physics-12-t1-s1",
+          "title": "रदरफोर्ड का नाभिकीय मॉडल, निकटतम पहुँच की दूरी एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom (12.2) & Atomic Spectra (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10270",
+      "chapterId": 12,
+      "chapterTitle": "परमाणु",
+      "chapterTitleEn": "Atoms",
+      "topicId": "physics-12-t1",
+      "subTopicId": "physics-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सूची-I भिन्न रेडियोधर्मी क्षय प्रक्रमों को दर्शाती है और सूची-II संभावित उत्सर्जित कण प्रदान करती है। सूची-I की प्रत्येक प्रविष्टि का सूची-II से एक उपयुक्त प्रविष्टि के साथ मिलान कीजिए, और सही विकल्प चुनिए।\n\n\n\n\\textbf{सूची-I}\n\n\n\n(P) ${ }_{92}^{238} U \\rightarrow{ }_{91}^{234} \\mathrm{~Pa}$\n\n\n\n(Q) ${ }_{82}^{214} \\mathrm{~Pb} \\rightarrow{ }_{82}^{210} \\mathrm{~Pb}$\n\n\n\n(R) ${ }_{81}^{210} \\mathrm{Tl} \\rightarrow{ }_{82}^{206} \\mathrm{~Pb}$\n\n\n\n(S) ${ }_{91}^{228} \\mathrm{~Pa} \\rightarrow{ }_{88}^{224} \\mathrm{Ra}$\n\n\n\n\\textbf{सूची-II}\n\n\n\n(1) एक $\\alpha$ कण और एक $\\beta^{+}$ कण\n\n\n\n(2) तीन $\\beta^{-}$ कण और एक $\\alpha$ कण\n\n\n\n(3) दो $\\beta^{-}$ कण और एक $\\alpha$ कण\n\n\n\n(4) एक $\\alpha$ कण और एक $\\beta^{-}$ कण\n\n\n\n(5) एक $\\alpha$ कण और दो $\\beta^{+}$ कण",
+      "questionEn": "List-I shows different radioactive decay processes and List-II provides possible emitted particles. Match each entry in List-I with an appropriate entry from List-II, and choose the correct option.\n\n\n\n\\textbf{List-I}\n\n\n\n(P) ${ }_{92}^{238} U \\rightarrow{ }_{91}^{234} \\mathrm{~Pa}$\n\n\n\n(Q) ${ }_{82}^{214} \\mathrm{~Pb} \\rightarrow{ }_{82}^{210} \\mathrm{~Pb}$\n\n\n\n(R) ${ }_{81}^{210} \\mathrm{Tl} \\rightarrow{ }_{82}^{206} \\mathrm{~Pb}$\n\n\n\n(S) ${ }_{91}^{228} \\mathrm{~Pa} \\rightarrow{ }_{88}^{224} \\mathrm{Ra}$\n\n\n\n\\textbf{List-II}\n\n\n\n(1) one $\\alpha$ particle and one $\\beta^{+}$particle\n\n\n\n(2) three $\\beta^{-}$particles and one $\\alpha$ particle\n\n\n\n(3) two $\\beta^{-}$particles and one $\\alpha$ particle\n\n\n\n(4) one $\\alpha$ particle and one $\\beta^{-}$particle\n\n\n\n(5) one $\\alpha$ particle and two $\\beta^{+}$particles",
+      "options": [
+        "$P \\rightarrow 4, Q \\rightarrow 3, R \\rightarrow 2, S \\rightarrow 1$",
+        "$P \\rightarrow 4, Q \\rightarrow 1, R \\rightarrow 2, S \\rightarrow 5$",
+        "$P \\rightarrow 5, Q \\rightarrow 3, R \\rightarrow 1, S \\rightarrow 4$",
+        "$P \\rightarrow 5, Q \\rightarrow 1, R \\rightarrow 3, S \\rightarrow 2$"
+      ],
+      "optionsEn": [
+        "$P \\rightarrow 4, Q \\rightarrow 3, R \\rightarrow 2, S \\rightarrow 1$",
+        "$P \\rightarrow 4, Q \\rightarrow 1, R \\rightarrow 2, S \\rightarrow 5$",
+        "$P \\rightarrow 5, Q \\rightarrow 3, R \\rightarrow 1, S \\rightarrow 4$",
+        "$P \\rightarrow 5, Q \\rightarrow 1, R \\rightarrow 3, S \\rightarrow 2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2023 पेपर 1 — सही विकल्प: (A) $P \\rightarrow 4, Q \\rightarrow 3, R \\rightarrow 2, S \\rightarrow 1$",
+      "explanationEn": "JEE Adv 2023 Paper 1 — Correct Option: (A) $P \\rightarrow 4, Q \\rightarrow 3, R \\rightarrow 2, S \\rightarrow 1$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10270
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "परमाणु",
+          "titleEn": "Atoms"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "physics-12-t1",
+          "title": "अल्फा-कण प्रकीर्णन एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-Particle Scattering & Atomic Spectra"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "physics-12-t1-s1",
+          "title": "रदरफोर्ड का नाभिकीय मॉडल, निकटतम पहुँच की दूरी एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom (12.2) & Atomic Spectra (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

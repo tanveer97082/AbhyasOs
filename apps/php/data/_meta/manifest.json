@@ -1,10 +1,10 @@
 {
   "schemaVersion": "2.0.0",
   "layout": "v2",
-  "generatedAt": "2026-12-31T15:56:31.539988+00:00",
+  "generatedAt": "2027-01-02T15:33:45.296843+00:00",
   "migratedAt": "2026-12-30T19:22:10.656198+00:00",
-  "totalJsonFiles": 2628,
-  "totalBytes": 352737435,
+  "totalJsonFiles": 2638,
+  "totalBytes": 616757043,
   "indices": {
     "tagsRegistry": "_meta/tags_registry.json",
     "pathAliases": "_meta/path_aliases.json",
@@ -13,7 +13,6 @@
     "taxonomyIndex": "_meta/taxonomy/index.json",
     "revisionIndex": "revision_data/index.json",
     "under10Index": "pyq_data/under10/index.json",
-    "foundationIndex": "pyq_data/under10/foundation/index.json",
     "jnvstIndex": "pyq_data/under10/jnvst/index.json",
     "olympiadIndex": "pyq_data/competitive/olympiad_ntse/index.json",
     "modelPapersIndex": "model_papers/index.json",
@@ -38,14 +37,14 @@
     "competitiveExamsIndexBytes": 18360,
     "taxonomyUniqueFiles": 75,
     "taxonomySubjects": 79,
-    "indexedQuestions": 103399,
-    "indexedTags": 47
+    "indexedQuestions": 97964,
+    "indexedTags": 1041
   },
   "datasets": {
     "chapterNotes": {
       "files": 1055,
-      "bytes": 126069082,
-      "questions": 35758
+      "bytes": 185660786,
+      "questions": 28621
     },
     "revisionData": {
       "files": 1054,
@@ -54,38 +53,38 @@
     },
     "modelPapers": {
       "files": 41,
-      "bytes": 18673439,
+      "bytes": 44005120,
       "questions": 10564
     },
     "practiceBank": {
       "files": 79,
-      "bytes": 24745974,
+      "bytes": 59913747,
       "questions": 14853
     },
     "competitiveBank": {
       "neet": {
         "files": 92,
-        "bytes": 54122742
+        "bytes": 94255906
       },
       "jee": {
         "files": 84,
-        "bytes": 49739145
+        "bytes": 95788615
       },
-      "questions": 39789
+      "questions": 41491
     },
     "under10Jnvst": {
       "files": 25,
-      "bytes": 3204565,
+      "bytes": 7916603,
       "questions": 2014
     },
     "olympiadNtse": {
       "files": 26,
-      "bytes": 1737455,
+      "bytes": 5385814,
       "questions": 421
     },
     "examData": {
       "files": 68,
-      "bytes": 50816281,
+      "bytes": 87384557,
       "competitiveExams": 26
     },
     "taxonomyCache": {

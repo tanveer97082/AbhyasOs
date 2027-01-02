@@ -3,7 +3,7 @@
   "chapterId": 2,
   "chapterTitle": "अध्याय 2",
   "chapterTitleEn": "Chapter 2",
-  "totalMcqs": 205,
+  "totalMcqs": 233,
   "mcqs": [
     {
       "id": "12-PH-M-CN-L1-0254",
@@ -70,8 +70,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -161,16 +166,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -179,7 +191,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -247,8 +259,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -340,16 +357,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -358,7 +382,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -429,8 +453,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -521,16 +550,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -539,7 +575,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -607,8 +643,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -701,16 +742,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -719,7 +767,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -789,8 +837,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -882,13 +933,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -967,8 +1023,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1060,13 +1119,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1143,8 +1207,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1239,13 +1306,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1324,8 +1396,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1417,13 +1492,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1502,8 +1582,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1596,13 +1679,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1680,8 +1768,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1773,13 +1864,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1856,8 +1952,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1953,13 +2052,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2036,8 +2140,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2132,13 +2239,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2215,8 +2327,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2312,13 +2427,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2395,8 +2515,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2492,13 +2615,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2577,8 +2705,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2671,13 +2802,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2754,6 +2890,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2844,10 +2984,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2923,6 +3071,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3013,10 +3165,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3092,6 +3252,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3182,10 +3346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3261,6 +3433,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3351,10 +3527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3430,6 +3614,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3520,10 +3708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3599,6 +3795,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3689,10 +3889,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3768,6 +3976,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3858,10 +4070,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3937,6 +4157,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4027,10 +4251,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4106,6 +4338,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4196,10 +4432,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4275,6 +4519,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4365,10 +4613,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4444,6 +4700,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4534,10 +4794,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4613,6 +4881,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4703,10 +4975,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4782,6 +5062,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4872,10 +5156,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4951,6 +5243,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5041,10 +5337,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5120,6 +5424,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5210,10 +5518,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5289,6 +5605,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5379,10 +5699,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5458,6 +5786,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5548,10 +5880,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5627,6 +5967,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5717,10 +6061,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5797,6 +6149,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5888,10 +6244,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5967,6 +6331,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6057,10 +6425,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6137,6 +6513,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6228,10 +6608,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6307,6 +6695,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6397,10 +6789,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6477,6 +6877,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6568,10 +6972,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6647,6 +7059,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6737,10 +7153,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6817,6 +7241,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6908,10 +7336,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6987,6 +7423,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7077,10 +7517,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7157,6 +7605,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7248,10 +7700,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7327,6 +7787,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7417,10 +7881,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7497,6 +7969,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7588,10 +8064,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7667,6 +8151,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7757,10 +8245,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7837,6 +8333,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7928,10 +8428,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8007,6 +8515,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8097,10 +8609,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8177,6 +8697,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8268,10 +8792,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8347,6 +8879,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8437,10 +8973,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8517,6 +9061,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8608,10 +9156,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8687,6 +9243,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8777,10 +9337,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8857,6 +9425,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8948,10 +9520,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9027,6 +9607,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9117,10 +9701,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9197,6 +9789,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9288,10 +9884,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9367,6 +9971,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9457,10 +10065,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9537,6 +10153,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9628,10 +10248,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9707,6 +10335,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9797,10 +10429,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9877,6 +10517,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9968,10 +10612,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10047,6 +10699,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10137,10 +10793,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10217,6 +10881,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10308,10 +10976,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10387,6 +11063,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10477,10 +11157,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10557,6 +11245,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10648,10 +11340,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10726,6 +11426,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10819,10 +11523,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10897,6 +11609,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10990,10 +11706,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11068,6 +11792,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11161,10 +11889,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11239,6 +11975,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11332,10 +12072,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11410,6 +12158,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11503,10 +12255,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11581,6 +12341,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11674,10 +12438,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11752,6 +12524,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11845,10 +12621,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11923,6 +12707,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12016,10 +12804,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12094,6 +12890,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12187,10 +12987,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12265,6 +13073,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12358,10 +13170,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12436,6 +13256,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12529,10 +13353,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12607,6 +13439,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12700,10 +13536,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12778,6 +13622,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12871,10 +13719,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12949,6 +13805,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13042,10 +13902,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13120,6 +13988,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13213,10 +14085,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13292,6 +14172,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13382,10 +14266,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13461,6 +14353,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13551,10 +14447,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13630,6 +14534,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13720,10 +14628,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13799,6 +14715,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13889,10 +14809,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13968,6 +14896,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14058,10 +14990,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14137,6 +15077,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14227,10 +15171,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14306,6 +15258,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14396,10 +15352,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14475,6 +15439,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14565,10 +15533,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14644,6 +15620,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14734,10 +15714,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14813,6 +15801,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14903,10 +15895,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14982,6 +15982,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15072,10 +16076,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15151,6 +16163,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15241,10 +16257,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15320,6 +16344,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15410,10 +16438,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15489,6 +16525,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15579,10 +16619,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15658,6 +16706,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15748,10 +16800,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15827,6 +16887,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15917,10 +16981,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15996,6 +17068,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16086,10 +17162,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16165,6 +17249,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16255,10 +17343,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16334,6 +17430,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16424,10 +17524,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16503,6 +17611,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16593,10 +17705,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -30055,6 +31175,3599 @@
         "recent": true
       },
       "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10026",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक गतिशील घर्षणरहित पिस्टन वाले सिलेंडर में एक गैस बंद है। इसकी प्रारंभिक ऊष्मागतिक अवस्था दाब $P_{i}=10^{5} \\mathrm{~Pa}$ और आयतन $V_{i}=10^{-3} \\mathrm{~m}^{3}$ से एक रुद्धोष्म अर्ध-स्थैतिक प्रक्रम में अंतिम अवस्था $P_{f}=(1 / 32) \\times 10^{5} \\mathrm{~Pa}$ और $V_{f}=8 \\times 10^{-3} \\mathrm{~m}^{3}$ में इस प्रकार बदलती है कि $P^{3} V^{5}=$ नियतांक। एक अन्य ऊष्मागतिक प्रक्रम पर विचार करें जो निकाय को उसी प्रारंभिक अवस्था से उसी अंतिम अवस्था में दो चरणों में लाता है: $P_{i}$ पर एक समदाबी प्रसार और उसके बाद आयतन $V_{f}$ पर एक समआयतनिक प्रक्रम। दो-चरणीय प्रक्रम में निकाय को दी गई ऊष्मा की मात्रा लगभग है",
+      "questionEn": "A gas is enclosed in a cylinder with a movable frictionless piston. Its initial thermodynamic state at pressure $P_{i}=10^{5} \\mathrm{~Pa}$ and volume $V_{i}=10^{-3} \\mathrm{~m}^{3}$ changes to a final state at $P_{f}=(1 / 32) \\times 10^{5} \\mathrm{~Pa}$ and $V_{f}=8 \\times 10^{-3} \\mathrm{~m}^{3}$ in an adiabatic quasi-static process, such that $P^{3} V^{5}=$ constant. Consider another thermodynamic process that brings the system from the same initial state to the same final state in two steps: an isobaric expansion at $P_{i}$ followed by an isochoric (isovolumetric) process at volume $V_{f}$. The amount of heat supplied to the system in the two-step process is approximately",
+      "options": [
+        "$112 \\mathrm{~J}$",
+        "$294 \\mathrm{~J}$",
+        "$588 \\mathrm{~J}$",
+        "$813 \\mathrm{~J}$"
+      ],
+      "optionsEn": [
+        "$112 \\mathrm{~J}$",
+        "$294 \\mathrm{~J}$",
+        "$588 \\mathrm{~J}$",
+        "$813 \\mathrm{~J}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Adv 2016 पेपर 2 — सही विकल्प: (C) $588 \\mathrm{~J}$",
+      "explanationEn": "JEE Adv 2016 Paper 2 — Correct Option: (C) $588 \\mathrm{~J}$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:concept",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10026
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10036",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2017,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक स्थिर स्रोत आवृत्ति $f_{0}=492 \\mathrm{~Hz}$ की ध्वनि उत्सर्जित करता है। ध्वनि $2 \\mathrm{~ms}^{-1}$ की चाल से स्रोत की ओर आ रही एक बड़ी कार द्वारा परावर्तित होती है। परावर्तित संकेत स्रोत द्वारा प्राप्त किया जाता है और मूल ध्वनि के साथ अध्यारोपित होता है। परिणामी संकेत की विस्पंद आवृत्ति Hz में क्या होगी? (दिया गया है कि वायु में ध्वनि की चाल $330 \\mathrm{~ms}^{-1}$ है और कार प्राप्त हुई आवृत्ति पर ही ध्वनि को परावर्तित करती है)।",
+      "questionEn": "A stationary source emits sound of frequency $f_{0}=492 \\mathrm{~Hz}$. The sound is reflected by a large car approaching the source with a speed of $2 \\mathrm{~ms}^{-1}$. The reflected signal is received by the source and superposed with the original. What will be the beat frequency of the resulting signal in Hz? (Given that the speed of sound in air is $330 \\mathrm{~ms}^{-1}$ and the car reflects the sound at the frequency it has received).",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2017 पेपर 1 (पूर्णांक) — सही उत्तर: 6",
+      "explanationEn": "JEE Adv 2017 Paper 1 (Integer) — Correct Answer: 6",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2017",
+        "pyq:jee",
+        "pyq:jee:2017",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:numerical",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10036
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2017
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2017
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10047",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2017,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "तात्क्षणिक त्रिज्या $R$ वाले एक प्रसारित होते गोले पर विचार करें जिसका कुल द्रव्यमान नियत रहता है। प्रसार इस प्रकार है कि तात्क्षणिक घनत्व $\\rho$ संपूर्ण आयतन में एकसमान बना रहता है। घनत्व में आंशिक परिवर्तन की दर $\\left(\\frac{1}{\\rho} \\frac{d \\rho}{d t}\\right)$ नियत है। प्रसारित होते गोले की सतह पर किसी भी बिंदु का वेग $v$ समानुपाती है",
+      "questionEn": "Consider an expanding sphere of instantaneous radius $R$ whose total mass remains constant. The expansion is such that the instantaneous density $\\rho$ remains uniform throughout the volume. The rate of fractional change in density $\\left(\\frac{1}{\\rho} \\frac{d \\rho}{d t}\\right)$ is constant. The velocity $v$ of any point on the surface of the expanding sphere is proportional to",
+      "options": [
+        "$R$",
+        "$R^{3}$",
+        "$\\frac{1}{R}$",
+        "$R^{2 / 3}$"
+      ],
+      "optionsEn": [
+        "$R$",
+        "$R^{3}$",
+        "$\\frac{1}{R}$",
+        "$R^{2 / 3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2017 पेपर 2 — सही विकल्प: (A) $R$",
+      "explanationEn": "JEE Adv 2017 Paper 2 — Correct Option: (A) $R$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2017",
+        "pyq:jee",
+        "pyq:jee:2017",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10047
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "physics-2-t1-s1",
+          "title": "स्थिरवैद्युत विभव एवं बिंदु आवेश के कारण विभव",
+          "titleEn": "Electrostatic Potential (2.2) & Potential due to a Point Charge (2.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2017
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2017
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10063",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "तीव्रता $1.3 \\mathrm{~kW} \\mathrm{~m}^{-2}$ का सूर्य का प्रकाश फोकस दूरी $20 \\mathrm{~cm}$ वाले एक पतले उत्तल लेंस पर अभिलंबवत आपतित होता है। लेंस के कारण प्रकाश की ऊर्जा हानि को नगण्य मानें और मान लें कि लेंस के द्वारक का आकार इसकी फोकस दूरी से बहुत छोटा है। दूसरी ओर लेंस से $22 \\mathrm{~cm}$ की दूरी पर $\\mathrm{kW} \\mathrm{m}{ }^{-2}$ में प्रकाश की औसत तीव्रता क्या है?",
+      "questionEn": "Sunlight of intensity $1.3 \\mathrm{~kW} \\mathrm{~m}^{-2}$ is incident normally on a thin convex lens of focal length $20 \\mathrm{~cm}$. Ignore the energy loss of light due to the lens and assume that the lens aperture size is much smaller than its focal length. What is the average intensity of light, in $\\mathrm{kW} \\mathrm{m}{ }^{-2}$, at a distance $22 \\mathrm{~cm}$ from the lens on the other side?",
+      "options": [
+        "129",
+        "130",
+        "131",
+        "133"
+      ],
+      "optionsEn": [
+        "129",
+        "130",
+        "131",
+        "133"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 1 (संख्यात्मक) — सही उत्तर: 130",
+      "explanationEn": "JEE Adv 2018 Paper 1 (Numeric) — Correct Answer: 130",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:numerical",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10063
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10078",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "द्रव्यमान $10^{-3} \\mathrm{~kg}$ और आवेश $1.0 \\mathrm{C}$ का एक कण प्रारंभ में विरामावस्था में है। समय $t=0$ पर, कण एक विद्युत् क्षेत्र $\\vec{E}(t)=E_{0} \\sin \\omega t \\hat{i}$ के प्रभाव में आता है, जहाँ $E_{0}=1.0 \\mathrm{~N}^{-1}$ और $\\omega=10^{3} \\mathrm{rad} \\mathrm{s}^{-1}$ है। कण पर केवल वैद्युत बल के प्रभाव पर विचार करें। तो परवर्ती समय में कण द्वारा प्राप्त अधिकतम चाल $m s^{-1}$ में क्या है?",
+      "questionEn": "A particle, of mass $10^{-3} \\mathrm{~kg}$ and charge $1.0 \\mathrm{C}$, is initially at rest. At time $t=0$, the particle comes under the influence of an electric field $\\vec{E}(t)=E_{0} \\sin \\omega t \\hat{i}$, where $E_{0}=1.0 \\mathrm{~N}^{-1}$ and $\\omega=10^{3} \\mathrm{rad} \\mathrm{s}^{-1}$. Consider the effect of only the electrical force on the particle. Then what is the maximum speed, in $m s^{-1}$, attained by the particle at subsequent times?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 2",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 2",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10078
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10082",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक प्रकाश-विद्युत् प्रयोग में $200 \\mathrm{~W}$ शक्ति वाले एकवर्णी प्रकाश का एक समांतर पुंज कार्य फलन $6.25 \\mathrm{eV}$ वाले एक पूर्णतः अवशोषक कैथोड पर आपतित होता है। प्रकाश की आवृत्ति देहली आवृत्ति से ठीक ऊपर है ताकि प्रकाश-इलेक्ट्रॉन नगण्य गतिज ऊर्जा के साथ उत्सर्जित हों। मान लें कि प्रकाश-इलेक्ट्रॉन उत्सर्जन दक्षता $100 \\%$ है। कैथोड और एनोड के बीच $500 \\mathrm{~V}$ का विभवांतर अनुप्रयुक्त किया जाता है। सभी उत्सर्जित इलेक्ट्रॉन एनोड पर अभिलंबवत आपतित होते हैं और अवशोषित हो जाते हैं। इलेक्ट्रॉनों के संघट्ट के कारण एनोड $F=n \\times 10^{-4} N$ बल का अनुभव करता है। $n$ का मान क्या है?\n\nइलेक्ट्रॉन का द्रव्यमान $m_{e}=9 \\times 10^{-31} \\mathrm{~kg}$ और $1.0 \\mathrm{eV}=1.6 \\times 10^{-19} \\mathrm{~J}$ है।",
+      "questionEn": "In a photoelectric experiment a parallel beam of monochromatic light with power of $200 \\mathrm{~W}$ is incident on a perfectly absorbing cathode of work function $6.25 \\mathrm{eV}$. The frequency of light is just above the threshold frequency so that the photoelectrons are emitted with negligible kinetic energy. Assume that the photoelectron emission efficiency is $100 \\%$. A potential difference of $500 \\mathrm{~V}$ is applied between the cathode and the anode. All the emitted electrons are incident normally on the anode and are absorbed. The anode experiences a force $F=n \\times 10^{-4} N$ due to the impact of the electrons. What is the value of $n$?\n\nMass of the electron $m_{e}=9 \\times 10^{-31} \\mathrm{~kg}$ and $1.0 \\mathrm{eV}=1.6 \\times 10^{-19} \\mathrm{~J}$.",
+      "options": [
+        "23",
+        "24",
+        "25",
+        "27"
+      ],
+      "optionsEn": [
+        "23",
+        "24",
+        "25",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 24",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 24",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10082
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10100",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "धारिता $C$ के एक समांतर प्लेट संधारित्र की क्षेत्रफल $A$ वाली दो प्लेटों के बीच की दूरी $d$ है। प्लेटों के बीच का क्षेत्र इसकी प्लेटों के समांतर $N$ परावैद्युत परतों से भरा है, जिनमें से प्रत्येक की मोटाई $\\delta=\\frac{d}{N}$ है। $m^{\\text {वीं }}$ परत का परावैद्युतांक $K_{m}=K\\left(1+\\frac{m}{N}\\right)$ है। बहुत बड़े $N\\left(>10^{3}\\right)$ के लिए, धारिता $C$, $\\alpha\\left(\\frac{K \\epsilon_{0} A}{d \\ln 2}\\right)$ है। $\\alpha$ का मान क्या होगा? $\\left[\\epsilon_{0}\\right.$ मुक्त आकाश की विद्युत्शीलता है]",
+      "questionEn": "A parallel plate capacitor of capacitance $C$ has spacing $d$ between two plates having area $A$. The region between the plates is filled with $N$ dielectric layers, parallel to its plates, each with thickness $\\delta=\\frac{d}{N}$. The dielectric constant of the $m^{t h}$ layer is $K_{m}=K\\left(1+\\frac{m}{N}\\right)$. For a very large $N\\left(>10^{3}\\right)$, the capacitance $C$ is $\\alpha\\left(\\frac{K \\epsilon_{0} A}{d \\ln 2}\\right)$. What will be the value of $\\alpha$? $\\left[\\epsilon_{0}\\right.$ is the permittivity of free space]",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 1 (संख्यात्मक) — सही उत्तर: 1",
+      "explanationEn": "JEE Adv 2019 Paper 1 (Numeric) — Correct Answer: 1",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:numerical",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10100
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10151",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2020,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "धारिता मानों $C_{1}=2000 \\pm 10 \\mathrm{pF}$ और $C_{2}=3000 \\pm 15 \\mathrm{pF}$ वाले दो संधारित्र श्रेणीक्रम में जुड़े हैं। इस संयोजन के सिरों पर आरोपित वोल्टता $V=5.00 \\pm 0.02 \\mathrm{~V}$ है। संधारित्रों के इस संयोजन में संचित ऊर्जा की गणना में प्रतिशत त्रुटि क्या है?",
+      "questionEn": "Two capacitors with capacitance values $C_{1}=2000 \\pm 10 \\mathrm{pF}$ and $C_{2}=3000 \\pm 15 \\mathrm{pF}$ are connected in series. The voltage applied across this combination is $V=5.00 \\pm 0.02 \\mathrm{~V}$. What is the percentage error in the calculation of the energy stored in this combination of capacitors?",
+      "options": [
+        "1.0",
+        "1.3",
+        "1.6",
+        "2.2"
+      ],
+      "optionsEn": [
+        "1.0",
+        "1.3",
+        "1.6",
+        "2.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2020 पेपर 2 (संख्यात्मक) — सही उत्तर: 1.3",
+      "explanationEn": "JEE Adv 2020 Paper 2 (Numeric) — Correct Answer: 1.3",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2020",
+        "pyq:jee",
+        "pyq:jee:2020",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:numerical",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10151
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2020
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2020
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10152",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2020,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक घनाकार ठोस एल्युमिनियम (आयतन प्रत्यास्थता गुणांक $=-V \\frac{d P}{d V}=70 \\mathrm{GPa}$) ब्लॉक की पृथ्वी की सतह पर भुजा की लंबाई 1 m है। इसे $5 \\mathrm{~km}$ गहरे समुद्र के तल पर रखा गया है। जल का औसत घनत्व और गुरुत्वीय त्वरण क्रमशः $10^{3} \\mathrm{~kg} \\mathrm{~m}^{-3}$ और $10 \\mathrm{~ms}^{-2}$ लेते हुए, ब्लॉक की भुजा की लंबाई में $\\mathrm{mm}$ में परिवर्तन क्या है?",
+      "questionEn": "A cubical solid aluminium (bulk modulus $=-V \\frac{d P}{d V}=70 \\mathrm{GPa}$ block has an edge length of 1 m on the surface of the earth. It is kept on the floor of a $5 \\mathrm{~km}$ deep ocean. Taking the average density of water and the acceleration due to gravity to be $10^{3} \\mathrm{~kg} \\mathrm{~m}^{-3}$ and $10 \\mathrm{~ms}^{-2}$, respectively, what is the change in the edge length of the block in $\\mathrm{mm}$?",
+      "options": [
+        "0.18",
+        "0.24",
+        "0.30",
+        "0.42"
+      ],
+      "optionsEn": [
+        "0.18",
+        "0.24",
+        "0.30",
+        "0.42"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2020 पेपर 2 (संख्यात्मक) — सही उत्तर: 0.24",
+      "explanationEn": "JEE Adv 2020 Paper 2 (Numeric) — Correct Answer: 0.24",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2020",
+        "pyq:jee",
+        "pyq:jee:2020",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10152
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2020
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2020
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10153",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2020,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक पात्र जिसमें $1 \\mathrm{~kg}$ जल है, को धूप में रखा जाता है, जिससे जल परिवेश की तुलना में गर्म हो जाता है। सूर्य के प्रकाश के कारण प्रति एकांक समय में प्रति एकांक क्षेत्रफल पर प्राप्त औसत ऊर्जा $700 \\mathrm{Wm}^{-2}$ है और यह जल द्वारा $0.05 \\mathrm{~m}^{2}$ के प्रभावी क्षेत्रफल पर अवशोषित होती है। यह मानते हुए कि जल से परिवेश में ऊष्मा हानि न्यूटन के शीतलन नियम द्वारा नियंत्रित होती है, काफी समय बाद जल और परिवेश के तापमान में अंतर ( ${ }^{\\circ} \\mathrm{C}$ में) क्या होगा? (पात्र के प्रभाव की उपेक्षा करें, और न्यूटन के शीतलन नियम का स्थिरांक $=0.001 \\mathrm{~s}^{-1}$, जल की ऊष्मा धारिता $=4200 \\mathrm{~J} \\mathrm{~kg}^{-1} \\mathrm{~K}^{-1}$ लें)",
+      "questionEn": "A container with $1 \\mathrm{~kg}$ of water in it is kept in sunlight, which causes the water to get warmer than the surroundings. The average energy per unit time per unit area received due to the sunlight is $700 \\mathrm{Wm}^{-2}$ and it is absorbed by the water over an effective area of $0.05 \\mathrm{~m}^{2}$. Assuming that the heat loss from the water to the surroundings is governed by Newton's law of cooling, what will be the difference (in ${ }^{\\circ} \\mathrm{C}$ ) in the temperature of water and the surroundings after a long time? (Ignore effect of the container, and take constant for Newton's law of cooling $=0.001 \\mathrm{~s}^{-1}$, Heat capacity of water $=4200 \\mathrm{~J} \\mathrm{~kg}^{-1} \\mathrm{~K}^{-1}$ )",
+      "options": [
+        "6.25",
+        "8.33",
+        "10.41",
+        "14.57"
+      ],
+      "optionsEn": [
+        "6.25",
+        "8.33",
+        "10.41",
+        "14.57"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2020 पेपर 2 (संख्यात्मक) — सही उत्तर: 8.33",
+      "explanationEn": "JEE Adv 2020 Paper 2 (Numeric) — Correct Answer: 8.33",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2020",
+        "pyq:jee",
+        "pyq:jee:2020",
+        "section:objective",
+        "skill:application",
+        "skill:comparison",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:numerical",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10153
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2020
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2020
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10173",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जमीन पर एक बिंदु $\\mathrm{O}$ से एक प्रक्षेप्य को ऊर्ध्वाधर से $45^{\\circ}$ के कोण पर और $5 \\sqrt{2} \\mathrm{~m} / \\mathrm{s}$ की चाल से फेंका जाता है। प्रक्षेप्य अपने प्रक्षेप-पथ के उच्चतम बिंदु पर दो बराबर भागों में टूट जाता है। एक भाग टूटने के $0.5 \\mathrm{~s}$ बाद ऊर्ध्वाधर रूप से नीचे जमीन पर गिरता है। दूसरा भाग टूटने के $t$ सेकंड बाद बिंदु $\\mathrm{O}$ से $x$ मीटर की दूरी पर जमीन पर गिरता है। गुरुत्वीय त्वरण $g=10 \\mathrm{~m} / \\mathrm{s}^2$ है। $t$ का मान क्या है?",
+      "questionEn": "A projectile is thrown from a point $\\mathrm{O}$ on the ground at an angle $45^{\\circ}$ from the vertical and with a speed $5 \\sqrt{2} \\mathrm{~m} / \\mathrm{s}$. The projectile at the highest point of its trajectory splits into two equal parts. One part falls vertically down to the ground, $0.5 \\mathrm{~s}$ after the splitting. The other part, $t$ seconds after the splitting, falls to the ground at a distance $x$ meters from the point $\\mathrm{O}$. The acceleration due to gravity $g=10 \\mathrm{~m} / \\mathrm{s}^2$. What is the value of $t$?",
+      "options": [
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.8"
+      ],
+      "optionsEn": [
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.8"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2021 पेपर 1 (संख्यात्मक) — सही उत्तर: 0.5",
+      "explanationEn": "JEE Adv 2021 Paper 1 (Numeric) — Correct Answer: 0.5",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2021",
+        "pyq:jee",
+        "pyq:jee:2021",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10173
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10186",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक लोलक में द्रव्यमान $m=0.1 \\mathrm{~kg}$ का एक गोलक और लंबाई $L=1.0 \\mathrm{~m}$ की एक द्रव्यमानहीन अवितान्य डोरी है। इसे एक घर्षणरहित क्षैतिज फर्श से $H=0.9 \\mathrm{~m}$ की ऊँचाई पर एक स्थिर बिंदु से लटकाया गया है। प्रारंभ में, लोलक का गोलक निलंबन बिंदु के ठीक नीचे ऊर्ध्वाधर रूप से फर्श पर विरामावस्था में पड़ा है। किसी क्षण गोलक को एक क्षैतिज आवेग $P=0.2 \\mathrm{~kg}-\\mathrm{m} / \\mathrm{s}$ दिया जाता है। गोलक के कुछ दूरी तक फिसलने के बाद, डोरी तन जाती है और गोलक फर्श से ऊपर उठ जाता है। गोलक के ऊपर उठने से ठीक पहले निलंबन बिंदु के सापेक्ष लोलक के कोणीय संवेग का परिमाण $J \\mathrm{~kg}-\\mathrm{m}^2 / \\mathrm{s}$ है। ऊपर उठने के ठीक बाद लोलक की गतिज ऊर्जा $K$ जूल है। $J$ का मान क्या है?",
+      "questionEn": "A pendulum consists of a bob of mass $m=0.1 \\mathrm{~kg}$ and a massless inextensible string of length $L=1.0 \\mathrm{~m}$. It is suspended from a fixed point at height $H=0.9 \\mathrm{~m}$ above a frictionless horizontal floor. Initially, the bob of the pendulum is lying on the floor at rest vertically below the point of suspension. A horizontal impulse $P=0.2 \\mathrm{~kg}-\\mathrm{m} / \\mathrm{s}$ is imparted to the bob at some instant. After the bob slides for some distance, the string becomes taut and the bob lifts off the floor. The magnitude of the angular momentum of the pendulum about the point of suspension just before the bob lifts off is $J \\mathrm{~kg}-\\mathrm{m}^2 / \\mathrm{s}$. The kinetic energy of the pendulum just after the liftoff is $K$ Joules. What is the value of $J$?",
+      "options": [
+        "0.14",
+        "0.18",
+        "0.22",
+        "0.30"
+      ],
+      "optionsEn": [
+        "0.14",
+        "0.18",
+        "0.22",
+        "0.30"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2021 पेपर 2 (संख्यात्मक) — सही उत्तर: 0.18",
+      "explanationEn": "JEE Adv 2021 Paper 2 (Numeric) — Correct Answer: 0.18",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2021",
+        "pyq:jee",
+        "pyq:jee:2021",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:numerical",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10186
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10212",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समय $t=0$ पर, त्रिज्या $1 \\mathrm{~m}$ की एक चकती (disk) $\\alpha=\\frac{2}{3} \\mathrm{rads}^{-2}$ के कोणीय त्वरण से एक क्षैतिज तल पर बिना फिसले लुढ़कना शुरू करती है। चकती से एक छोटा पत्थर चिपका हुआ है। $t=0$ पर, यह चकती और तल के संपर्क बिंदु पर है। बाद में, समय $t=\\sqrt{\\pi} s$ पर, पत्थर स्वयं अलग हो जाता है और चकती से स्पर्शरेखीय रूप से उड़ जाता है। तल से मापी गई पत्थर द्वारा प्राप्त अधिकतम ऊँचाई ($m$ में) $\\frac{1}{2}+\\frac{x}{10}$ है। $x$ का मान क्या है? $\\left[\\right.$ मान लें $\\left.g=10 m s^{-2}.\\right]$",
+      "questionEn": "At time $t=0$, a disk of radius $1 \\mathrm{~m}$ starts to roll without slipping on a horizontal plane with an angular acceleration of $\\alpha=\\frac{2}{3} \\mathrm{rads}^{-2}$. A small stone is stuck to the disk. At $t=0$, it is at the contact point of the disk and the plane. Later, at time $t=\\sqrt{\\pi} s$, the stone detaches itself and flies off tangentially from the disk. The maximum height (in $m$ ) reached by the stone measured from the plane is $\\frac{1}{2}+\\frac{x}{10}$. What is the value of $x$? $\\left[\\right.$ Take $\\left.g=10 m s^{-2}.\\right]$",
+      "options": [
+        "0.39",
+        "0.52",
+        "0.65",
+        "0.91"
+      ],
+      "optionsEn": [
+        "0.39",
+        "0.52",
+        "0.65",
+        "0.91"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2022 पेपर 1 (संख्यात्मक) — सही उत्तर: 0.52",
+      "explanationEn": "JEE Adv 2022 Paper 1 (Numeric) — Correct Answer: 0.52",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10212
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10214",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक प्रक्षेप्य को क्षैतिज भूमि से चाल $v$ और प्रक्षेपण कोण $\\theta$ पर दागा जाता है। जब गुरुत्वीय त्वरण $g$ है, तो प्रक्षेप्य की परास $d$ है। यदि अपने प्रक्षेप-पथ के उच्चतम बिंदु पर, प्रक्षेप्य एक ऐसे भिन्न क्षेत्र में प्रवेश करता है जहाँ प्रभावी गुरुत्वीय त्वरण $g^{\\prime}=\\frac{g}{0.81}$ है, तो नई परास $d^{\\prime}=n d$ है। $n$ का मान क्या है?",
+      "questionEn": "A projectile is fired from horizontal ground with speed $v$ and projection angle $\\theta$. When the acceleration due to gravity is $g$, the range of the projectile is $d$. If at the highest point in its trajectory, the projectile enters a different region where the effective acceleration due to gravity is $g^{\\prime}=\\frac{g}{0.81}$, then the new range is $d^{\\prime}=n d$. What is the value of $n$?",
+      "options": [
+        "0.71",
+        "0.95",
+        "1.19",
+        "1.67"
+      ],
+      "optionsEn": [
+        "0.71",
+        "0.95",
+        "1.19",
+        "1.67"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2022 पेपर 1 (संख्यात्मक) — सही उत्तर: 0.95",
+      "explanationEn": "JEE Adv 2022 Paper 1 (Numeric) — Correct Answer: 0.95",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10214
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10215",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सूची I चार भिन्न निकायों में ऊष्मागतिक प्रक्रमों का वर्णन करती है। सूची II प्रक्रम के कारण निकाय की आंतरिक ऊर्जा में संभावित परिवर्तनों के परिमाण (या तो ठीक-ठीक या निकटतम सन्निकटन के रूप में) देती है।\nसूची-I\n(I) $100^{\\circ} \\mathrm{C}$ पर $10^{-3} \\mathrm{~kg}$ जल को $10^5 \\mathrm{~Pa}$ के दाब पर उसी तापमान पर भाप में परिवर्तित किया जाता है। प्रक्रम में निकाय का आयतन $10^{-6} \\mathrm{~m}^3$ से $10^{-3} \\mathrm{~m}^3$ में बदल जाता है। जल की गुप्त ऊष्मा $=2250 \\mathrm{~kJ} / \\mathrm{kg}$।\n(II) तापमान $500 \\mathrm{~K}$ पर आयतन $V$ वाली एक दृढ़ द्विपरमाणुक आदर्श गैस के 0.2 मोल का आयतन $3 \\mathrm{~V}$ तक समदाबीय प्रसार होता है। $R=8.0 \\mathrm{~J} \\mathrm{~mol}^{-1} \\mathrm{~K}^{-1}$ मान लें।\n(III) एक एकपरमाणुक आदर्श गैस के एक मोल को आयतन $V=\\frac{1}{3} m^3$ और दाब $2 \\mathrm{kPa}$ से आयतन $\\frac{V}{8}$ तक रुद्धोष्म रूप से संपीडित किया जाता है।\n(IV) एक द्विपरमाणुक आदर्श गैस के तीन मोल, जिसके अणु कंपन कर सकते हैं, को $9 \\mathrm{~kJ}$ ऊष्मा दी जाती है और इसका समदाबीय प्रसार होता है।\n\nसूची-II\n(P) $2 \\mathrm{~kJ}$\n(Q) $7 \\mathrm{~kJ}$\n(R) $4 \\mathrm{~kJ}$\n(S) $5 \\mathrm{~kJ}$\n(T) $3 \\mathrm{~kJ}$\n\nनिम्नलिखित में से कौन-सा विकल्प सही है?",
+      "questionEn": "List I describes thermodynamic processes in four different systems. List II gives the magnitudes (either exactly or as a close approximation) of possible changes in the internal energy of the system due to the process.\nList-I\n(I) $10^{-3} \\mathrm{~kg}$ of water at $100^{\\circ} \\mathrm{C}$ is converted to steam at the same temperature, at a pressure of $10^5 \\mathrm{~Pa}$. The volume of the system changes from $10^{-6} \\mathrm{~m}^3$ to $10^{-3} \\mathrm{~m}^3$ in the process. Latent heat of water $=2250 \\mathrm{~kJ} / \\mathrm{kg}$.\n(II) 0.2 moles of a rigid diatomic ideal gas with volume $V$ at temperature $500 \\mathrm{~K}$ undergoes an isobaric expansion to volume $3 \\mathrm{~V}$. Assume $R=8.0 \\mathrm{~J} \\mathrm{~mol}^{-1} \\mathrm{~K}^{-1}$.\n(III) One mole of a monatomic ideal gas is compressed adiabatically from volume $V=\\frac{1}{3} m^3$ and pressure $2 \\mathrm{kPa}$ to volume $\\frac{V}{8}$.\n(IV) Three moles of a diatomic ideal gas whose molecules can vibrate, is given $9 \\mathrm{~kJ}$ of heat and undergoes isobaric expansion.\n\nList-II\n(P) $2 \\mathrm{~kJ}$\n(Q) $7 \\mathrm{~kJ}$\n(R) $4 \\mathrm{~kJ}$\n(S) $5 \\mathrm{~kJ}$\n(T) $3 \\mathrm{~kJ}$\n\nWhich one of the following options is correct?\\",
+      "options": [
+        "$\\mathrm{I} \\rightarrow \\mathrm{T}$, II $\\rightarrow$ R, III $\\rightarrow \\mathrm{S}$, IV $\\rightarrow$ Q,",
+        "I $\\rightarrow \\mathrm{S}$, II $\\rightarrow$ P, III $\\rightarrow \\mathrm{T}$, IV $\\rightarrow$ P,",
+        "I $\\rightarrow$ P, II $\\rightarrow$ R, III $\\rightarrow$ T, IV $\\rightarrow$ Q.",
+        "I $\\rightarrow$ Q, II $\\rightarrow$ R, III $\\rightarrow \\mathrm{S}$, IV $\\rightarrow \\mathrm{T}$,"
+      ],
+      "optionsEn": [
+        "$\\mathrm{I} \\rightarrow \\mathrm{T}$, II $\\rightarrow$ R, III $\\rightarrow \\mathrm{S}$, IV $\\rightarrow$ Q,",
+        "I $\\rightarrow \\mathrm{S}$, II $\\rightarrow$ P, III $\\rightarrow \\mathrm{T}$, IV $\\rightarrow$ P,",
+        "I $\\rightarrow$ P, II $\\rightarrow$ R, III $\\rightarrow$ T, IV $\\rightarrow$ Q.",
+        "I $\\rightarrow$ Q, II $\\rightarrow$ R, III $\\rightarrow \\mathrm{S}$, IV $\\rightarrow \\mathrm{T}$,"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Adv 2022 पेपर 1 — सही विकल्प: (C) I $\\rightarrow$ P, II $\\rightarrow$ R, III $\\rightarrow$ T, IV $\\rightarrow$ Q.",
+      "explanationEn": "JEE Adv 2022 Paper 1 — Correct Option: (C) I $\\rightarrow$ P, II $\\rightarrow$ R, III $\\rightarrow$ T, IV $\\rightarrow$ Q.",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:concept",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10215
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10240",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब किसी दी गई तरंगदैर्ध्य का प्रकाश एक धात्विक सतह पर आपतित होता है, तो उत्सर्जित प्रकाश-इलेक्ट्रॉनों को रोकने के लिए आवश्यक न्यूनतम विभव $6.0 \\mathrm{~V}$ है। यह विभव घटकर $0.6 \\mathrm{~V}$ हो जाता है यदि पहले स्रोत की तुलना में चार गुनी तरंगदैर्ध्य और आधी तीव्रता वाला एक अन्य स्रोत उपयोग किया जाता है। क्रमशः पहले स्रोत की तरंगदैर्ध्य और धातु का कार्य फलन क्या हैं? [$\\frac{h c}{e}=1.24 \\times$ $10^{-6} \\mathrm{~J} \\mathrm{mC}^{-1}$ लें।]",
+      "questionEn": "When light of a given wavelength is incident on a metallic surface, the minimum potential needed to stop the emitted photoelectrons is $6.0 \\mathrm{~V}$. This potential drops to $0.6 \\mathrm{~V}$ if another source with wavelength four times that of the first one and intensity half of the first one is used. What are the wavelength of the first source and the work function of the metal, respectively? [Take $\\frac{h c}{e}=1.24 \\times$ $10^{-6} \\mathrm{~J} \\mathrm{mC}^{-1}$.]",
+      "options": [
+        "$1.72 \\times 10^{-7} \\mathrm{~m}, 1.20 \\mathrm{eV}$",
+        "$1.72 \\times 10^{-7} \\mathrm{~m}, 5.60 \\mathrm{eV}$",
+        "$3.78 \\times 10^{-7} \\mathrm{~m}, 5.60 \\mathrm{eV}$",
+        "$3.78 \\times 10^{-7} \\mathrm{~m}, 1.20 \\mathrm{eV}$"
+      ],
+      "optionsEn": [
+        "$1.72 \\times 10^{-7} \\mathrm{~m}, 1.20 \\mathrm{eV}$",
+        "$1.72 \\times 10^{-7} \\mathrm{~m}, 5.60 \\mathrm{eV}$",
+        "$3.78 \\times 10^{-7} \\mathrm{~m}, 5.60 \\mathrm{eV}$",
+        "$3.78 \\times 10^{-7} \\mathrm{~m}, 1.20 \\mathrm{eV}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2022 पेपर 2 — सही विकल्प: (A) $1.72 \\times 10^{-7} \\mathrm{~m}, 1.20 \\mathrm{eV}$",
+      "explanationEn": "JEE Adv 2022 Paper 2 — Correct Option: (A) $1.72 \\times 10^{-7} \\mathrm{~m}, 1.20 \\mathrm{eV}$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10240
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10264",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक आदर्श गैस का एक मोल प्रारंभिक अवस्था $\\left(T_{\\mathrm{A}}, V_{0}\\right)$ से अंतिम अवस्था $\\left(T_{\\mathrm{f}}, 5 V_{0}\\right)$ तक रुद्धोष्म रूप से प्रसारित होता है। उसी गैस का एक अन्य मोल एक भिन्न प्रारंभिक अवस्था $\\left(T_{\\mathrm{B}}, V_{0}\\right)$ से उसी अंतिम अवस्था $\\left(T_{\\mathrm{f}}, 5 V_{0}\\right)$ तक समतापीय रूप से प्रसारित होता है। इस आदर्श गैस के नियत दाब और नियत आयतन पर विशिष्ट ऊष्माओं का अनुपात $\\gamma$ है। अनुपात $T_{\\mathrm{A}} / T_{\\mathrm{B}}$ क्या है?",
+      "questionEn": "One mole of an ideal gas expands adiabatically from an initial state $\\left(T_{\\mathrm{A}}, V_{0}\\right)$ to final state $\\left(T_{\\mathrm{f}}, 5 V_{0}\\right)$. Another mole of the same gas expands isothermally from a different initial state $\\left(T_{\\mathrm{B}}, V_{0}\\right)$ to the same final state $\\left(T_{\\mathrm{f}}, 5 V_{0}\\right)$. The ratio of the specific heats at constant pressure and constant volume of this ideal gas is $\\gamma$. What is the ratio $T_{\\mathrm{A}} / T_{\\mathrm{B}}$ ?",
+      "options": [
+        "$5^{\\gamma-1}$",
+        "$5^{1-\\gamma}$",
+        "$5^{\\gamma}$",
+        "$5^{1+\\gamma}$"
+      ],
+      "optionsEn": [
+        "$5^{\\gamma-1}$",
+        "$5^{1-\\gamma}$",
+        "$5^{\\gamma}$",
+        "$5^{1+\\gamma}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2023 पेपर 1 — सही विकल्प: (A) $5^{\\gamma-1}$",
+      "explanationEn": "JEE Adv 2023 Paper 1 — Correct Option: (A) $5^{\\gamma-1}$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:concept",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10264
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10768",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "क्रमशः $R_{1}$ और $R_{2}$ त्रिज्याओं के दो आवेशित धात्विक गोलों $S_{1}$ और $S_{2}$ पर विचार कीजिए। उनकी सतहों पर विद्युत क्षेत्र $E_{1}$ ($S_{1}$ पर) और $E_{2}$ ($S_{2}$ पर) इस प्रकार हैं कि $E_{1}/E_{2} = R_{1}/R_{2}$। तब प्रत्येक गोले पर स्थिरवैद्युत विभवों का अनुपात $V_{1}(S_{1}\\text{ पर})/V_{2}(S_{2}\\text{ पर})$ है",
+      "questionEn": "Consider two charged metallic spheres $S_{1}$ and $S_{2}$ of\nradii$R_{1}$and $R_{2}$, respectively. The electric fields $E_{1}$(on\n$S_{1}$) and $E_{2}$ (on $S_{2}$) on their surfaces are such that\n$E_{1}/E_{2} = R_{1}/R_{2}$. Then the\nratio$V_{1}(onS_{1})/V_{2}(onS_{2})$ of the electrostatic potentials on\neach sphere is",
+      "options": [
+        "${(\\frac{R_{1}}{R_{2}})}^{3}$",
+        "$\\frac{R_{1}}{R_{2}}$",
+        "$(\\frac{R_{2}}{R_{1}})$",
+        "${(\\frac{R_{1}}{R_{2}})}^{2}$"
+      ],
+      "optionsEn": [
+        "${(\\frac{R_{1}}{R_{2}})}^{3}$",
+        "$\\frac{R_{1}}{R_{2}}$",
+        "$(\\frac{R_{2}}{R_{1}})$",
+        "${(\\frac{R_{1}}{R_{2}})}^{2}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\frac{E_{1}}{E_{2}} = \\frac{r_{1}}{r_{2}}$\n$\\frac{V_{1}}{V_{2}} = \\frac{E_{1}r_{1}}{E_{2}r_{2}} = \\frac{r_{1}}{r_{2}} \\times \\frac{r_{1}}{r_{2}} = {(\\frac{r_{1}}{r_{2}})}^{2}$",
+      "explanationEn": "$\\frac{E_{1}}{E_{2}} = \\frac{r_{1}}{r_{2}}$\n$\\frac{V_{1}}{V_{2}} = \\frac{E_{1}r_{1}}{E_{2}r_{2}} = \\frac{r_{1}}{r_{2}} \\times \\frac{r_{1}}{r_{2}} = {(\\frac{r_{1}}{r_{2}})}^{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10768
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10774",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "40 m ऊँचे एक टावर के शीर्ष से एक गेंद क्षैतिज रूप से फेंकी जाती है। गेंद टावर के आधार से 80 m की दूरी पर जमीन से टकराती है। जमीन से टकराने से ठीक पहले वेग सदिश क्षैतिज के साथ जो कोण बनाता है, वह ज्ञात कीजिए।",
+      "questionEn": "A ball is thrown horizontal from the top of a tower 40 m high. The\nball strikes the ground at a point 80 m from the bottom of the tower.\nFind the angle that the velocity vector makes with the horizontal just\nbefore the ball hits the ground.",
+      "options": [
+        "45°",
+        "90°",
+        "37°",
+        "53°"
+      ],
+      "optionsEn": [
+        "45°",
+        "90°",
+        "37°",
+        "53°"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main PYQ — सही उत्तर: 45°",
+      "explanationEn": "JEE Main PYQ — Correct Answer: 45°",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10774
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "physics-2-t1-s1",
+          "title": "स्थिरवैद्युत विभव एवं बिंदु आवेश के कारण विभव",
+          "titleEn": "Electrostatic Potential (2.2) & Potential due to a Point Charge (2.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10777",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "1 m भुजा वाले एक घनाकार पात्र में 32 g O_2 भरी है और इसे 127ºC तापमान पर रखा गया है। सार्वत्रिक गैस नियतांक R के पदों में गैस का समतापी आयतन प्रत्यास्थता गुणांक (isothermal bulk modulus of elasticity) है",
+      "questionEn": "32 g of O_2 is contained in a cubical container of side 1 m and\nmaintained at a temperature of 127ºC. The isothermal bulk modulus of\nelasticity of the gas in terms of universal gas constant R is",
+      "options": [
+        "127 R",
+        "400 R",
+        "200 R",
+        "560 R"
+      ],
+      "optionsEn": [
+        "127 R",
+        "400 R",
+        "200 R",
+        "560 R"
+      ],
+      "correctIndex": 1,
+      "explanation": "नियत ताप पर आयतन प्रत्यास्थता गुणांक\n$B = \\frac{dP}{dV/V} - = - V\\left( \\frac{dP}{dV} \\right)_{T} = + P = \\frac{nRT}{v}$\n$= \\frac{1 \\times R \\times 400}{1^{3}} = 400R$",
+      "explanationEn": "Bulk modulus of elasticity at constant temperature\n$B = \\frac{dP}{dV/V} - = - V\\left( \\frac{dP}{dV} \\right)_{T} = + P = \\frac{nRT}{v}$\n$= \\frac{1 \\times R \\times 400}{1^{3}} = 400R$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:concept",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10777
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10791",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि किसी समतल विद्युतचुंबकीय तरंग में चुंबकीय क्षेत्र $\\overset{\\rightarrow}{B} = 3 \\times 10^{- 8}sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{j}\\ T$ द्वारा दिया गया है, तो विद्युत क्षेत्र के लिए व्यंजक क्या होगा?",
+      "questionEn": "If the magnetic field in a plane electromagnetic wave is given\nby\n$\\overset{\\rightarrow}{B} = 3 \\times 10^{- 8}sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{j}\\ T$,\nthen what will be expression for electric field?",
+      "options": [
+        "$\\overset{\\rightarrow}{E} = \\left( 3 \\times 10^{- 8}sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{j}V/m \\right)$",
+        "$\\overset{\\rightarrow}{E} = \\left( 3 \\times 10^{- 8}sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{i}V/m \\right)$",
+        "$\\overset{\\rightarrow}{E} = \\left( 60sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{k}V/m \\right)$",
+        "$\\overset{\\rightarrow}{E} = \\left( 9sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{k}V/m \\right)$"
+      ],
+      "optionsEn": [
+        "$\\overset{\\rightarrow}{E} = \\left( 3 \\times 10^{- 8}sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{j}V/m \\right)$",
+        "$\\overset{\\rightarrow}{E} = \\left( 3 \\times 10^{- 8}sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{i}V/m \\right)$",
+        "$\\overset{\\rightarrow}{E} = \\left( 60sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{k}V/m \\right)$",
+        "$\\overset{\\rightarrow}{E} = \\left( 9sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)\\overset{\\hat{}}{k}V/m \\right)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\frac{E_{0}}{B_{0}} = C$ (निर्वात में प्रकाश की चाल)\n$E_{0} = B_{0}C = 3 \\times 10^{- 8} \\times 3 \\times 10^{8}$\n= 9 N/C\nअतः, $E = 9\\sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)$",
+      "explanationEn": "$\\frac{E_{0}}{B_{0}} = C$(speed of light in vacuum)\n$E_{0} = B_{0}C = 3 \\times 10^{- 8} \\times 3 \\times 10^{8}$\n= 9 N/C\nSo, $E = 9\\sin\\left( 1.6 \\times 10^{3}x + 48 \\times 10^{10}t \\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10791
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10803",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दो संधारित्रों C1 और C2 के समांतर संयोजन की प्रभावी धारिता $10\\mu F$ है। जब इन संधारित्रों को अलग-अलग 1V के वोल्टेज स्रोत से जोड़ा जाता है, तो संधारित्र C_2 में संचित ऊर्जा C_1 की तुलना में 4 गुना होती है। यदि इन संधारित्रों को श्रेणीक्रम में जोड़ा जाए, तो उनकी प्रभावी धारिता होगी",
+      "questionEn": "Effective capacitance of parallel combination of two capacitors\nC1 and C2 is 10$\\mu F$. When these capacitorsare individually connected\nto a voltage source of 1V, the energy stored in the capacitor C_2 is 4\ntimes thatof C_1. If these capacitors are connected in series, their\neffective capacitance will be",
+      "options": [
+        "$4.2\\mu F$",
+        "$8.4\\mu F$",
+        "$3.2\\mu F$",
+        "$1.6\\mu F$"
+      ],
+      "optionsEn": [
+        "$4.2\\mu F$",
+        "$8.4\\mu F$",
+        "$3.2\\mu F$",
+        "$1.6\\mu F$"
+      ],
+      "correctIndex": 3,
+      "explanation": "दिया है C_1 + C_2$= 10\\mu F$....(i)\n$4\\left( \\frac{1}{2}C_{1}V^{2} \\right) = \\frac{1}{2}C_{2}V^{2}$\n$\\Rightarrow$ 4C_1=C_2....(ii)\nसमीकरण (i) और (ii) से\n$C_{1} = 2\\mu F$\n$C_{2} = 8\\mu F$\nयदि वे श्रेणीक्रम में हैं\n$C_{eq} = \\frac{C_{1}C_{2}}{C_{1} + C_{2}} = 1.6\\mu F$",
+      "explanationEn": "Given C_1 + C_2$= 10\\mu F$....(i)\n$4\\left( \\frac{1}{2}C_{1}V^{2} \\right) = \\frac{1}{2}C_{2}V^{2}$\n$\\Rightarrow$ 4C_1=C_2....(ii)\nfrom equation (i) and (ii)\n$C_{1} = 2\\mu F$\n$C_{2} = 8\\mu F$\nIf they are in series\n$C_{eq} = \\frac{C_{1}C_{2}}{C_{1} + C_{2}} = 1.6\\mu F$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:concept",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10803
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10804",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक वर्गाकार प्लेट पर दाब को प्लेट पर लगने वाले बल और प्लेट की भुजाओं की लंबाई को मापकर मापा जाता है। यदि बल और लंबाई के मापन में अधिकतम त्रुटि क्रमशः 4% और 2% है, तो दाब के मापन में अधिकतम प्रतिशत त्रुटि क्या है?",
+      "questionEn": "The pressure on a square plate is measured by measuring the\nforce on the plate and the lengthof the sides of plate. If the maximum\nerror in themeasurement of force and length are respectively 4 and 2 then what is the maximum percentage error in themeasurement of pressure?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "6",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "$P = \\frac{F}{A};\\ \\ \\lbrack P\\rbrack = \\left\\lbrack \\frac{F}{A} \\right\\rbrack = \\left\\lbrack \\frac{{MLT}^{- 2}}{L^{2}} \\right\\rbrack = \\left\\lbrack {ML}^{- 1}T^{- 2} \\right\\rbrack$",
+      "explanationEn": "$P = \\frac{F}{A};\\ \\ \\lbrack P\\rbrack = \\left\\lbrack \\frac{F}{A} \\right\\rbrack = \\left\\lbrack \\frac{{MLT}^{- 2}}{L^{2}} \\right\\rbrack = \\left\\lbrack {ML}^{- 1}T^{- 2} \\right\\rbrack$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:concept",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10804
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10819",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक धनावेशित कण को एक बाह्य कारक द्वारा स्थिति x = -4 m से स्थिति x = -2 m तक दाईं ओर एक सरल रेखा में ले जाया जाता है। अंतरिक्ष में इन स्थितियों पर विद्युत विभव V(x = -4m) = -4 वोल्ट और V(x = -2m) = -2 वोल्ट हैं। इन स्थितियों के बीच आवेश को ले जाने में बाह्य कारक द्वारा किए गए कार्य और गतिमान आवेशित कण द्वारा अनुभव किए जाने वाले गति की दिशा के समांतर विद्युत क्षेत्र घटक के बारे में कौन-सा कथन सत्य है? मान लीजिए कि कण को नियत चाल से ले जाया जाता है।",
+      "questionEn": "A positively charged particle is moved in a straight line to\nthe right from position x = -4 m to position x = -2 m by an external\nagent. The electric potential at these positions in space are V(x =\n-4m) = -4 volts and V(x = -2m) = -2 volts. Which statement is true\nabout the work done by the external agent moving the charge between\nthese positions and the electric field component parallel to the\ndirection of motion that the moving charged particle experiences? Assume\nthe particle is moved at constant speed.",
+      "options": [
+        "बाह्य कारक ऋणात्मक कार्य करता है और विद्युत क्षेत्र दाईं ओर दिष्ट है।",
+        "बाह्य कारक धनात्मक कार्य करता है और विद्युत क्षेत्र दाईं ओर दिष्ट है।",
+        "बाह्य कारक ऋणात्मक कार्य करता है और विद्युत क्षेत्र बाईं ओर दिष्ट है।",
+        "बाह्य कारक धनात्मक कार्य करता है और विद्युत क्षेत्र बाईं ओर दिष्ट है।"
+      ],
+      "optionsEn": [
+        "The external agent does negative work and the electric field is\ndirected to the right.",
+        "The external agent does positive work and the electric field is\ndirected to the right.",
+        "The external agent does negative work and the electric field is\ndirected to the left.",
+        "The external agent does positive work and the electric field is\ndirected to the left."
+      ],
+      "correctIndex": 3,
+      "explanation": "wext = q (vs - vi) = q (-4 - (-2)) = -2q = -ve\nE उच्च विभव से निम्न विभव की ओर जाता है।",
+      "explanationEn": "wext = q (vs - vi) = q (-4 - (-2)) = -2q = -ve\nE goes from higher potential to lower potential.",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10819
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10833",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t3",
+      "subTopicId": "physics-2-t3-s1",
+      "topicCode": "2.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब केवल स्विच S1 को बंद किया जाता है और सबसे दाईं ओर की प्लेट अनावेशित है, तब पृथ्वी में प्रवाहित होने वाला आवेश है",
+      "questionEn": "The charge that will flow to earth when only switch S1 is closed\nand right most plate is uncharged is",
+      "options": [
+        "$- \\left( \\frac{Q}{2} \\right)$",
+        "$\\left( \\frac{Q}{2} \\right)$",
+        "Q",
+        "- Q"
+      ],
+      "optionsEn": [
+        "$- \\left( \\frac{Q}{2} \\right)$",
+        "$\\left( \\frac{Q}{2} \\right)$",
+        "Q",
+        "- Q"
+      ],
+      "correctIndex": 2,
+      "explanation": "बिंदु D पर $\\overrightarrow{E}$ शून्य होना चाहिए क्योंकि सबसे बाईं ओर की प्लेट का विभव शून्य है।\nअतः, x = 0\n${\\overrightarrow{E}}_{A} = 0$ (चालक)\nx = y + Q\ny = - Q",
+      "explanationEn": "At point D,$\\overrightarrow{E}$must be zero because potential\nof left most plate is zero.\nSo, x = 0\n${\\overrightarrow{E}}_{A} = 0$ (Conductor)\nx = y + Q\ny = - Q",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.3.1",
+        "subtype:concept",
+        "topic:2.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10833
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.3",
+          "id": "physics-2-t3",
+          "title": "संधारित्र, धारिता एवं संचित ऊर्जा",
+          "titleEn": "Capacitors, Capacitance & Energy Stored"
+        },
+        "subTopic": {
+          "code": "2.3.1",
+          "id": "physics-2-t3-s1",
+          "title": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव",
+          "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10835",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "25 GHz आवृत्ति की एक समतल विद्युतचुंबकीय तरंग निर्वात में z-दिशा के अनुदिश संचरित हो रही है। दिक् और समय के एक विशेष बिंदु पर चुंबकीय क्षेत्र $\\overset{\\rightarrow}{B} = 5 \\times 10^{- 8}\\overset{\\hat{}}{j}T$ द्वारा दिया जाता है। संगत विद्युत क्षेत्र E है (प्रकाश की चाल c = 3 × 10^8ms^-1)",
+      "questionEn": "A plane electromagnetic wave of frequency 25 GHz is propagating\nin vacuum along the z-direction. At aparticular point in space and time,\nthe magnetic field is given\nby$\\overset{\\rightarrow}{B} = 5 \\times 10^{- 8}\\overset{\\hat{}}{j}T$.The\ncorresponding electric field E is (Speed of light\nc = 3 × 10^8ms^-1)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{E}{B} = c$\n$\\overset{\\rightarrow}{E}$ = $\\overset{\\rightarrow}{B}$ × $\\overset{\\rightarrow}{c}$\n= $15\\overset{\\hat{}}{i} \\vee /m$",
+      "explanationEn": "$\\frac{E}{B} = c$\n$\\overset{\\rightarrow}{E}$ = $\\overset{\\rightarrow}{B}$ ×\n$\\overset{\\rightarrow}{c}$\n= $15\\overset{\\hat{}}{i} \\vee /m$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10835
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10852",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s3",
+      "topicCode": "2.1.3",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समान विमाओं वाली और एक ही पदार्थ से बनी चार धातु की छड़ें एक ही बिंदु पर एक साथ वेल्ड की गई हैं। विन्यास ऐसा है कि कोई भी दो छड़ें 120° पर उन्मुख हैं। तीन छड़ों के दूरस्थ सिरों को 90°C तापमान पर और चौथी छड़ के दूरस्थ सिरे को 30°C तापमान पर रखा गया है। संधि बिंदु का तापमान (डिग्री सेल्सियस में) है",
+      "questionEn": "Four metal rods all of identical dimensions and made of same\nmaterial are welded together at a single point. The configuration is\nsuch that any two rods are oriented at 120°. The far ends of three of\nthe rods are maintained at 90°C temperature and that of the fourth rod\nis maintained at 30°C temperature. The temperature of the junction point\nis ( in degree Celsius)",
+      "options": [
+        "74",
+        "75",
+        "76",
+        "78"
+      ],
+      "optionsEn": [
+        "74",
+        "75",
+        "76",
+        "78"
+      ],
+      "correctIndex": 1,
+      "explanation": "साम्यावस्था की स्थिति के लिए, संधि के अंदर और बाहर ऊष्मा का प्रवाह समान होना चाहिए। मान लीजिए k ऊष्मा चालकता से संबंधित कोई नियतांक है, जो छड़ों की विमाओं और पदार्थ पर निर्भर कर सकता है।\nk(T - 30) = 3k(90 - T)\n4T = 300\nT = 75°C",
+      "explanationEn": "For equilibrium condition, heat flow in and out of junction\nshould be same. Let k represent some constant representing heat content,\nwhich may depend on dimensions and material of the rods.\nk(T - 30) = 3k(90 - T)\n4T = 300\nT = 75°C",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.3",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10852
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.3",
+          "id": "physics-2-t1-s3",
+          "title": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध",
+          "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10853",
+      "chapterId": 2,
+      "chapterTitle": "स्थिरवैद्युत विभव तथा धारिता",
+      "chapterTitleEn": "Electrostatic Potential and Capacitance",
+      "topicId": "physics-2-t1",
+      "subTopicId": "physics-2-t1-s2",
+      "topicCode": "2.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "आघूर्ण $\\overset{\\rightarrow}{p} = ( - \\overset{\\hat{}}{i} - 3\\overset{\\hat{}}{j} + 2\\overset{\\hat{}}{k}) \\times 10^{- 29}$ cm का एक विद्युत द्विध्रुव मूल बिंदु (0,0,0) पर है। $\\overset{\\rightarrow}{r} = ( + \\overset{\\hat{}}{i} + 3\\overset{\\hat{}}{j} + 5\\overset{\\hat{}}{k})$ पर इस द्विध्रुव के कारण विद्युत क्षेत्र (ध्यान दें कि $\\overset{\\rightarrow}{r}.\\overset{\\rightarrow}{p} = 0$) किसके समानांतर है",
+      "questionEn": "An electric dipole of moment\n$\\overset{\\rightarrow}{p} = ( - \\overset{\\hat{}}{i} - 3\\overset{\\hat{}}{j} + 2\\overset{\\hat{}}{k}) \\times 10^{- 29}$\ncm. is at the origin (0,0,0). The electric fielddue to this dipole at\n$\\overset{\\rightarrow}{r} = ( + \\overset{\\hat{}}{i} + 3\\overset{\\hat{}}{j} + 5\\overset{\\hat{}}{k})$\n(note that$\\overset{\\rightarrow}{r}.\\overset{\\rightarrow}{p} = 0$) is\nparallel to",
+      "options": [
+        "$( + \\overset{\\hat{}}{i} + 3\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$",
+        "$( - \\overset{\\hat{}}{i} + 3\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$",
+        "$( + \\overset{\\hat{}}{i} - 3\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$",
+        "$( - \\overset{\\hat{}}{i} - 3\\overset{\\hat{}}{j} + 2\\overset{\\hat{}}{k})$"
+      ],
+      "optionsEn": [
+        "$( + \\overset{\\hat{}}{i} + 3\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$",
+        "$( - \\overset{\\hat{}}{i} + 3\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$",
+        "$( + \\overset{\\hat{}}{i} - 3\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$",
+        "$( - \\overset{\\hat{}}{i} - 3\\overset{\\hat{}}{j} + 2\\overset{\\hat{}}{k})$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\overset{\\rightarrow}{p} \\cdot \\overset{\\rightarrow}{r} = 0$\n$\\overset{\\rightarrow}{E}$ अवश्य ही $\\overset{\\rightarrow}{p}$ के प्रतिसमानांतर होना चाहिए\nअतः, $\\overset{\\rightarrow}{E} = - \\lambda(\\overset{\\rightarrow}{p})$\nजहाँ $\\lambda$ एक स्वेच्छ धनात्मक नियतांक है\nमान लीजिए\n$\\overset{\\rightarrow}{A} = a\\overset{\\hat{}}{i} + b\\overset{\\hat{}}{j} + c\\overset{\\hat{}}{k}$\n$\\overset{\\rightarrow}{E}$ के समानांतर है\n$\\frac{a}{\\lambda} = \\frac{b}{3\\lambda} = \\frac{c}{- 2\\lambda} = k$\nअतः\n$\\overset{\\rightarrow}{A} = \\lambda k(\\overset{\\hat{}}{i} + 3\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$",
+      "explanationEn": "$\\overset{\\rightarrow}{p} \\cdot \\overset{\\rightarrow}{r} = 0$\n$\\overset{\\rightarrow}{E}$must be antiparallel\nto$\\overset{\\rightarrow}{p}$\nSo, $\\overset{\\rightarrow}{E} = - \\lambda(\\overset{\\rightarrow}{p})$\nWhere $\\lambda$ is a arbitrary positive constant\nLet\n$\\overset{\\rightarrow}{A} = a\\overset{\\hat{}}{i} + b\\overset{\\hat{}}{j} + c\\overset{\\hat{}}{k}$\nis parallel to $\\overset{\\rightarrow}{E}$\n$\\frac{a}{\\lambda} = \\frac{b}{3\\lambda} = \\frac{c}{- 2\\lambda} = k$\nSo\n$\\overset{\\rightarrow}{A} = \\lambda k(\\overset{\\hat{}}{i} + 3\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.2",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10853
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "स्थिरवैद्युत विभव तथा धारिता",
+          "titleEn": "Electrostatic Potential and Capacitance"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.2",
+          "id": "physics-2-t1-s2",
+          "title": "विद्युत द्विध्रुव एवं आवेशों के निकाय के कारण विभव",
+          "titleEn": "Potential due to an Electric Dipole (2.4) & System of Charges (2.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "shortQuestions": [
@@ -31339,6 +36052,10 @@
         "multi-exam",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
         "pyq:multi-exam",
@@ -31429,10 +36146,18 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ],

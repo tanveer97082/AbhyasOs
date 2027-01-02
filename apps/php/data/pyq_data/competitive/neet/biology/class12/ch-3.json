@@ -3,7 +3,7 @@
   "chapterId": 3,
   "chapterTitle": "मानव जनन",
   "chapterTitleEn": "Human Reproduction",
-  "totalMcqs": 193,
+  "totalMcqs": 194,
   "mcqs": [
     {
       "id": "12-BI-M-CN-L2-3068",
@@ -66,6 +66,11 @@
         "neet",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2027",
         "pyq:recent",
@@ -152,9 +157,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "NEET": [
             2027
           ]
@@ -215,6 +228,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -225,9 +239,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -308,18 +330,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -373,6 +405,7 @@
         "exam:neet-aligned",
         "has:explanation",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -383,9 +416,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -465,18 +506,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -531,6 +582,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -541,9 +593,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -623,18 +683,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -688,6 +758,7 @@
         "exam:neet-aligned",
         "has:explanation",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -698,9 +769,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -780,18 +859,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -845,6 +934,7 @@
         "exam:neet-aligned",
         "has:explanation",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -855,9 +945,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -937,18 +1035,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -1003,6 +1111,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -1013,9 +1122,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -1096,18 +1213,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -1170,6 +1297,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1259,9 +1391,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1332,6 +1472,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1417,9 +1562,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1489,6 +1642,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1574,9 +1732,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1647,6 +1813,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1732,9 +1903,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1804,6 +1983,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1889,9 +2073,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1962,6 +2154,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2047,9 +2244,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2119,6 +2324,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2204,9 +2414,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2277,6 +2495,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2362,9 +2585,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2434,6 +2665,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2519,9 +2755,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2592,6 +2836,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2677,9 +2926,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2749,6 +3006,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2834,9 +3096,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2907,6 +3177,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2992,9 +3267,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3064,6 +3347,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3149,9 +3437,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3222,6 +3518,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3307,9 +3608,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3379,6 +3688,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3464,9 +3778,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3537,6 +3859,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3622,9 +3949,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3694,6 +4029,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3779,9 +4119,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3852,6 +4200,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3937,9 +4290,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4009,6 +4370,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4094,9 +4460,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4167,6 +4541,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4252,9 +4631,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4324,6 +4711,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4409,9 +4801,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4482,6 +4882,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4567,9 +4972,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4639,6 +5052,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4724,9 +5142,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4797,6 +5223,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4882,9 +5313,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4954,6 +5393,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5039,9 +5483,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5112,6 +5564,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5197,9 +5654,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5269,6 +5734,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5354,9 +5824,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5427,6 +5905,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5512,9 +5995,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5584,6 +6075,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5669,9 +6165,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5742,6 +6246,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5827,9 +6336,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5899,6 +6416,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5984,9 +6506,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6057,6 +6587,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6142,9 +6677,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6214,6 +6757,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6299,9 +6847,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6372,6 +6928,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6458,9 +7019,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6531,6 +7100,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6617,9 +7191,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6689,6 +7271,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6774,9 +7361,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6847,6 +7442,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6932,9 +7532,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7005,6 +7613,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7091,9 +7704,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7164,6 +7785,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7250,9 +7876,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7323,6 +7957,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7409,9 +8048,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7482,6 +8129,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7568,9 +8220,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7641,6 +8301,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7727,9 +8392,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7799,6 +8472,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7888,9 +8566,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7960,6 +8646,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -8049,9 +8740,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -8121,6 +8820,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -8210,9 +8914,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -8282,6 +8994,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -8371,9 +9088,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -8443,6 +9168,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -8532,9 +9262,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -8604,6 +9342,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -8693,9 +9436,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -8765,6 +9516,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -8854,9 +9610,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -8926,6 +9690,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -9015,9 +9784,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -9087,6 +9864,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -9176,9 +9958,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -9248,6 +10038,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -9337,9 +10132,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -9409,6 +10212,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -9498,9 +10306,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -9570,6 +10386,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -9659,9 +10480,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -9731,6 +10560,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -9820,9 +10654,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -9892,6 +10734,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -9981,9 +10828,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -10053,6 +10908,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -10142,9 +11002,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -10214,6 +11082,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -10303,9 +11176,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -10375,6 +11256,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -10464,9 +11350,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -10536,6 +11430,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -10625,9 +11524,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -10697,6 +11604,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -10786,9 +11698,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -10858,6 +11778,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -10947,9 +11872,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -26250,6 +27183,130 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11555",
+      "chapterId": 3,
+      "chapterTitle": "मानव जनन",
+      "chapterTitleEn": "Human Reproduction",
+      "topicId": "biology-3-t1",
+      "subTopicId": "biology-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से क्या फॉस्फोरस चक्र को त्वरित करेगा?",
+      "questionEn": "Which one of the following will accelerate phosphorus cycle?",
+      "options": [
+        "चट्टानों का अपक्षय",
+        "वर्षा और तूफान",
+        "जीवाश्म ईंधन का दहन",
+        "ज्वालामुखी सक्रियता"
+      ],
+      "optionsEn": [
+        "Weathering of rocks",
+        "Rainfall and storms",
+        "Burning of fossil fuels",
+        "Volcanic activity"
+      ],
+      "correctIndex": 0,
+      "explanation": "फॉस्फोरस फॉस्फेट-समृद्ध चट्टानों के अपक्षय से प्राप्त होता है, जो फॉस्फोरस चक्र को त्वरित करता है।",
+      "explanationEn": "Phosphorus is obtained from the weathering of phosphate-rich rocks, which accelerates the phosphorus cycle.",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11555
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "मानव जनन",
+          "titleEn": "Human Reproduction"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "biology-3-t1",
+          "title": "पुरुष जनन तंत्र",
+          "titleEn": "The Male Reproductive System"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "biology-3-t1-s1",
+          "title": "वृषण, शुक्रजनक नलिकाएँ, सर्टोली एवं लीडिग कोशिकाएँ",
+          "titleEn": "Testes, Seminiferous Tubules, Sertoli & Leydig Cells"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

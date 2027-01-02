@@ -3,7 +3,7 @@
   "chapterId": 9,
   "chapterTitle": "अध्याय 9",
   "chapterTitleEn": "Chapter 9",
-  "totalMcqs": 220,
+  "totalMcqs": 225,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-3001",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -499,10 +527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -580,6 +616,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -668,10 +708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27485,6 +27533,637 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-NU-L3-10776",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physicscb11-9-t1",
+      "subTopicId": "physicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक द्रव का पृष्ठ तनाव 5 न्यूटन प्रति मीटर है। यदि इस द्रव की एक फिल्म $0.02m^{2}$ क्षेत्रफल वाले वलय पर टिकी है, और इसकी पृष्ठीय ऊर्जा लगभग $\\left( n \\times 10^{- 1} \\right)$ जूल है, तो n है",
+      "questionEn": "The surface tension of a liquid is 5 Newton per meter. If a film\nof this liquid is held on a ring of area $0.02m^{2}$, if its surface\nenergy is about $\\left( n \\times 10^{- 1} \\right)$ Joule then n is",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "हम जानते हैं कि पृष्ठीय ऊर्जा\n$U_{s} = T \\times \\text{क्षेत्रफल}$\nयहाँ वलय के कारण 2 फिल्में बनती हैं।\nइसलिए $U_{s} = T \\times 2 \\times (A)$\n$= 5\\frac{N}{m} \\times 2 \\times 0.02m_{2} = 0.2J$",
+      "explanationEn": "We know that surface energy\n$U_{s} = T \\times \\ Area\\ $\nHere, as 2 films are formed because of ring.\nSo $U_{s} = T \\times 2 \\times (A)$\n$= 5\\frac{N}{m} \\times 2 \\times 0.02m_{2} = 0.2J$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:numerical",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10776
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics-9-t1",
+          "title": "परावर्तन, अपवर्तन एवं पूर्ण आंतरिक परावर्तन",
+          "titleEn": "Reflection, Refraction & Total Internal Reflection"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics-9-t1-s1",
+          "title": "गोलीय दर्पणों द्वारा परावर्तन एवं दर्पण समीकरण",
+          "titleEn": "Reflection of Light by Spherical Mirrors (9.2) & Mirror Equation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-NU-L3-10779",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physicscb11-9-t1",
+      "subTopicId": "physicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक अश्यान आदर्श तरल एक पाइप में ऊर्ध्वाधर नीचे की ओर बह रहा है। अनुप्रस्थ काट A पर क्षेत्रफल दूसरे अनुप्रस्थ काट B के क्षेत्रफल का दोगुना है। अनुप्रस्थ काट A और अनुप्रस्थ काट B के बीच की ऊर्ध्वाधर दूरी h है और नली (2) में जल स्तंभ की ऊँचाई नली (1) से अधिक है",
+      "questionEn": "A non-viscous ideal fluid is flowing vertically downwards in a\npipe. The area of cross-section at section is double that at\nsection Vertical distance between section A and section B is h\nand the height of water column in tube (2) is more than that in tube",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुप्रस्थ काट A और B के बीच बर्नौली का समीकरण लागू करने पर\n$P_{A} + \\frac{1}{2}\\rho v_{A}^{2} + \\rho{gh}_{A} = P_{B} + \\frac{1}{2}\\rho v_{B}^{2} + \\rho{gh}_{B}$\n$P_{A} + \\frac{1}{2}\\rho v^{2} + \\rho gh = P_{B} + \\frac{1}{2}\\rho(2v)^{2} + 0$\n$P_{B} - P_{A} = \\rho gh - \\frac{3}{2}\\rho v^{2}$\nऔर $P_{B} - P_{A} = \\rho g\\frac{h}{2}$\n$\\rho g\\frac{h}{2} = \\rho gh - \\frac{3}{2}\\rho v^{2}$\n$\\Rightarrow v = \\sqrt{\\frac{gh}{3}} = 3$",
+      "explanationEn": "Applying Bernoulli's equation between section A and B\n$P_{A} + \\frac{1}{2}\\rho v_{A}^{2} + \\rho{gh}_{A} = P_{B} + \\frac{1}{2}\\rho v_{B}^{2} + \\rho{gh}_{B}$\n$P_{A} + \\frac{1}{2}\\rho v^{2} + \\rho gh = P_{B} + \\frac{1}{2}\\rho(2v)^{2} + 0$\n$P_{B} - P_{A} = \\rho gh - \\frac{3}{2}\\rho v^{2}\\ $\nand $P_{B} - P_{A} = \\rho g\\frac{h}{2}$\n$\\rho g\\frac{h}{2} = \\rho gh - \\frac{3}{2}\\rho v^{2}$\n$\\Rightarrow v = \\sqrt{\\frac{gh}{3}} = 3$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:numerical",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10779
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics-9-t1",
+          "title": "परावर्तन, अपवर्तन एवं पूर्ण आंतरिक परावर्तन",
+          "titleEn": "Reflection, Refraction & Total Internal Reflection"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics-9-t1-s1",
+          "title": "गोलीय दर्पणों द्वारा परावर्तन एवं दर्पण समीकरण",
+          "titleEn": "Reflection of Light by Spherical Mirrors (9.2) & Mirror Equation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10787",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physicscb11-9-t1",
+      "subTopicId": "physicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब एक केशनली (capillary tube) को किसी द्रव में डुबोया जाता है, तो नली में द्रव h ऊँचाई तक चढ़ जाता है। नली के अंदर द्रव का मुक्त पृष्ठ अर्धगोलाकार आकृति का होता है। अब नली को नीचे धकेला जाता है ताकि द्रव के बाहर नली की ऊँचाई h से कम हो जाए।",
+      "questionEn": "When a capillary tube is dipped in a liquid, the liquid rises to\na height h in the tube. The free liquidsurface inside the tube is\nhemispherical in shape. The tube is now pushed down so that the height\nofthe tube outside the liquid is less than h.",
+      "options": [
+        "द्रव एक छोटे फव्वारे की तरह नली से बाहर आ जाएगा।",
+        "द्रव धीरे-धीरे नली से बाहर आ जाएगा।",
+        "द्रव नली को भर देगा परंतु इसके ऊपरी सिरे से बाहर नहीं आएगा।",
+        "नली के अंदर मुक्त द्रव पृष्ठ अर्धगोलाकार नहीं होगा।"
+      ],
+      "optionsEn": [
+        "The liquid will come out of the tube like in a small fountain.",
+        "The liquid will come out of the tube slowly.",
+        "The liquid will fill the tube but not come out of its upper end.",
+        "The free liquid surface inside the tube will not be hemispherical."
+      ],
+      "correctIndex": 2,
+      "explanation": "केशनली के अंदर द्रव के मुक्त पृष्ठ पर संपर्क कोण इस प्रकार बदल जाएगा कि पृष्ठ तनाव बलों का ऊर्ध्वाधर घटक द्रव स्तंभ के भार को ठीक संतुलित कर दे।",
+      "explanationEn": "The angle of contact at the free liquid surface inside the\ncapillary tube will change such that the vertical component of the\nsurface tension forces just balance the weight of the liquid column.",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10787
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics-9-t1",
+          "title": "परावर्तन, अपवर्तन एवं पूर्ण आंतरिक परावर्तन",
+          "titleEn": "Reflection, Refraction & Total Internal Reflection"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics-9-t1-s1",
+          "title": "गोलीय दर्पणों द्वारा परावर्तन एवं दर्पण समीकरण",
+          "titleEn": "Reflection of Light by Spherical Mirrors (9.2) & Mirror Equation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-NU-L3-10839",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physicscb11-9-t1",
+      "subTopicId": "physicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "0.5 mm आंतरिक त्रिज्या वाली एक ऊर्ध्वाधर केशनली को पानी में इस प्रकार डुबोया जाता है कि पानी की सतह के ऊपर इसके भाग की लंबाई h = 25 mm है। निर्मित नवचंद्रक (मेनिस्कस) की वक्रता त्रिज्या $\\frac{\\alpha}{10}mm$ है। $\\alpha$ ज्ञात कीजिए। (पानी का पृष्ठ तनाव = 0.075 N/m, पानी का घनत्व 1000kgm^-3, स्पर्श कोण = 0°)",
+      "questionEn": "A vertical capillary tube with inner radius 0.5 mm, is submerged\ninto water so that the length of its part above the water surface is h =\n25 mm. Radius of curvature of meniscuses formed is\n$\\frac{\\alpha}{10}mm$. Find $\\alpha$. (surface tension of water = 0.075\nN/m. Density of water 1000kgm^-3, angle of contact = 0°)",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "$h_{0} = \\frac{2{Scos}\\theta}{r_{0}\\rho g} = \\frac{2 \\times 7.5 \\times 10^{- 2}}{5 \\times 10^{- 4} \\times 10^{3} \\times 10}$\n$= \\frac{15 \\times 10^{- 2}}{5} = 3 \\times 10^{- 2}m = 30mm$\n$h_{0}r_{0} = hr$\n$\\Rightarrow r = \\frac{h_{0}}{h}\\ r_{0} = \\left( \\frac{30}{25} \\right)(0.5) = 0.6mm$",
+      "explanationEn": "$h_{0} = \\frac{2{Scos}\\theta}{r_{0}\\rho g} = \\frac{2 \\times 7.5 \\times 10^{- 2}}{5 \\times 10^{- 4} \\times 10^{3} \\times 10}$\n$= \\frac{15 \\times 10^{- 2}}{5} = 3 \\times 10^{- 2}m = 30mm$\n$h_{0}r_{0} = hr$\n$\\Rightarrow r = \\frac{h_{0}}{h}\\ r_{0} = \\left( \\frac{30}{25} \\right)(0.5) = 0.6mm$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:numerical",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10839
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics-9-t1",
+          "title": "परावर्तन, अपवर्तन एवं पूर्ण आंतरिक परावर्तन",
+          "titleEn": "Reflection, Refraction & Total Internal Reflection"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics-9-t1-s1",
+          "title": "गोलीय दर्पणों द्वारा परावर्तन एवं दर्पण समीकरण",
+          "titleEn": "Reflection of Light by Spherical Mirrors (9.2) & Mirror Equation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10861",
+      "chapterId": 9,
+      "chapterTitle": "द्रवों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Fluids",
+      "topicId": "physicscb11-9-t1",
+      "subTopicId": "physicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक आदर्श तरल असमान व्यास के पाइप से प्रवाहित (स्तरीय प्रवाह) होता है। पाइप के अधिकतम और न्यूनतम व्यास क्रमशः 6.4 cm और 4.8 cm हैं। इस पाइप में तरल के न्यूनतम और अधिकतम वेगों का अनुपात है",
+      "questionEn": "An ideal fluid flows (laminar flow) through a pipe of\nnon-uniform diameter. The maximum and minimum diameters of the pipes are\n6.4 cm and 4.8 cm, respectively. The ratio of the minimum and the\nmaximum velocities of fluid in this pipe is",
+      "options": [
+        "$\\frac{9}{16}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$\\frac{81}{256}$",
+        "$\\frac{8}{4}$"
+      ],
+      "optionsEn": [
+        "$\\frac{9}{16}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$\\frac{81}{256}$",
+        "$\\frac{8}{4}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "सांतत्य समीकरण का उपयोग करने पर\n$\\frac{V_{1}}{V_{2}} = \\frac{A_{2}}{A_{2}} = \\left( \\frac{4.8}{6.4} \\right)^{2} = \\frac{9}{16}$",
+      "explanationEn": "Using equation of continuity\n$\\frac{V_{1}}{V_{2}} = \\frac{A_{2}}{A_{2}} = \\left( \\frac{4.8}{6.4} \\right)^{2} = \\frac{9}{16}$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10861
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "द्रवों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Fluids"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "physics-9-t1",
+          "title": "परावर्तन, अपवर्तन एवं पूर्ण आंतरिक परावर्तन",
+          "titleEn": "Reflection, Refraction & Total Internal Reflection"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "physics-9-t1-s1",
+          "title": "गोलीय दर्पणों द्वारा परावर्तन एवं दर्पण समीकरण",
+          "titleEn": "Reflection of Light by Spherical Mirrors (9.2) & Mirror Equation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

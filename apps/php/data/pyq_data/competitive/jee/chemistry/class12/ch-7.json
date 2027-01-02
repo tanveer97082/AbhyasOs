@@ -3,7 +3,7 @@
   "chapterId": 7,
   "chapterTitle": "अध्याय 7",
   "chapterTitleEn": "Chapter 7",
-  "totalMcqs": 193,
+  "totalMcqs": 224,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-4497",
@@ -57,6 +57,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -67,12 +68,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -154,13 +162,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -168,8 +186,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -226,6 +244,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -236,12 +255,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -322,13 +348,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -336,8 +372,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -403,12 +439,19 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -493,13 +536,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -507,8 +560,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -575,6 +628,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -665,10 +722,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -744,6 +809,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -834,10 +903,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -912,6 +989,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1005,10 +1086,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1082,6 +1171,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1176,10 +1269,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1253,6 +1354,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1346,10 +1451,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1425,6 +1538,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1515,10 +1632,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1594,6 +1719,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1684,10 +1813,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1763,6 +1900,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1853,10 +1994,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1932,6 +2081,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2022,10 +2175,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2100,6 +2261,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2193,10 +2358,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2272,6 +2445,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2361,10 +2538,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2439,6 +2624,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2532,10 +2721,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2612,6 +2809,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2703,10 +2904,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2782,6 +2991,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2871,10 +3084,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2950,6 +3171,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3040,10 +3265,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3119,6 +3352,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3209,10 +3446,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3288,6 +3533,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3378,10 +3627,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3457,6 +3714,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3547,10 +3808,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3626,6 +3895,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3716,10 +3989,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3795,6 +4076,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3885,10 +4170,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3964,6 +4257,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4054,10 +4351,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4133,6 +4438,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4223,10 +4532,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4302,6 +4619,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4392,10 +4713,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4471,6 +4800,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4561,10 +4894,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4640,6 +4981,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4730,10 +5075,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4809,6 +5162,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4899,10 +5256,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4978,6 +5343,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5068,10 +5437,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5147,6 +5524,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5237,10 +5618,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5316,6 +5705,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5406,10 +5799,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5485,6 +5886,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5574,10 +5979,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5653,6 +6066,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5743,10 +6160,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5822,6 +6247,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5912,10 +6341,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5991,6 +6428,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6081,10 +6522,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6160,6 +6609,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6250,10 +6703,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6329,6 +6790,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6419,10 +6884,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6498,6 +6971,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6588,10 +7065,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6667,6 +7152,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6757,10 +7246,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6836,6 +7333,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6926,10 +7427,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7005,6 +7514,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7095,10 +7608,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7174,6 +7695,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7264,10 +7789,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7343,6 +7876,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7433,10 +7970,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7512,6 +8057,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7602,10 +8151,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7681,6 +8238,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7771,10 +8332,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7850,6 +8419,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7940,10 +8513,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8019,6 +8600,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8109,10 +8694,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8188,6 +8781,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8277,10 +8874,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -26301,6 +26906,3921 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10008",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित वर्ग 13 के तत्वों की परमाणु त्रिज्याओं का बढ़ता हुआ क्रम है",
+      "questionEn": "The increasing order of atomic radii of the following Group 13 elements is",
+      "options": [
+        "$\\mathrm{Al}<\\mathrm{Ga}<\\mathrm{In}<\\mathrm{Tl}$",
+        "$\\mathrm{Ga}<\\mathrm{Al}<\\mathrm{In}<\\mathrm{Tl}$",
+        "$\\mathrm{Al}<\\mathrm{In}<\\mathrm{Ga}<\\mathrm{Tl}$",
+        "$\\mathrm{Al}<\\mathrm{Ga}<\\mathrm{Tl}<\\mathrm{In}$"
+      ],
+      "optionsEn": [
+        "$\\mathrm{Al}<\\mathrm{Ga}<\\mathrm{In}<\\mathrm{Tl}$",
+        "$\\mathrm{Ga}<\\mathrm{Al}<\\mathrm{In}<\\mathrm{Tl}$",
+        "$\\mathrm{Al}<\\mathrm{In}<\\mathrm{Ga}<\\mathrm{Tl}$",
+        "$\\mathrm{Al}<\\mathrm{Ga}<\\mathrm{Tl}<\\mathrm{In}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 1 — सही विकल्प: (B) $\\mathrm{Ga}<\\mathrm{Al}<\\mathrm{In}<\\mathrm{Tl}$",
+      "explanationEn": "JEE Adv 2016 Paper 1 — Correct Option: (B) $\\mathrm{Ga}<\\mathrm{Al}<\\mathrm{In}<\\mathrm{Tl}$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10008
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10013",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t2",
+      "subTopicId": "chemistry-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उदासीन या हल्के क्षारीय विलयन में, परमैंगनेट ऋणायन के 8 मोल मात्रात्मक रूप से थायोसल्फेट ऋणायनों को ऑक्सीकृत करके सल्फर युक्त एक उत्पाद के $\\mathbf{X}$ मोल बनाते हैं। $\\mathbf{X}$ का परिमाण क्या है?",
+      "questionEn": "In neutral or faintly alkaline solution, 8 moles of permanganate anion quantitatively oxidize thiosulphate anions to produce $\\mathbf{X}$ moles of a sulphur containing product. What is the magnitude of $\\mathbf{X}$?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 1 (पूर्णांक) — सही उत्तर: 6",
+      "explanationEn": "JEE Adv 2016 Paper 1 (Integer) — Correct Answer: 6",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.2.1",
+        "subtype:numerical",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10013
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "chemistry-7-t2",
+          "title": "वर्ग 16 के तत्व (ऑक्सीजन परिवार)",
+          "titleEn": "Group 16 Elements (Oxygen Family)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "chemistry-7-t2-s1",
+          "title": "वर्ग 16 प्रवृत्तियाँ, ऑक्साइड, ओजोन एवं सल्फर अपररूप",
+          "titleEn": "Group 16 Trends (7.10), Dioxygen (7.11), Simple Oxides (7.12), Ozone (7.13) & Sulphur Allotropes (7.14)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10104",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t3",
+      "subTopicId": "chemistry-7-t3-s2",
+      "topicCode": "7.3.2",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$143 \\mathrm{~K}$ पर, $\\mathrm{XeF}_{4}$ की $\\mathrm{O}_{2} \\mathrm{~F}_{2}$ के साथ अभिक्रिया एक ज़ीनॉन यौगिक $\\mathrm{Y}$ उत्पन्न करती है। $\\mathrm{Y}$ के संपूर्ण अणु पर उपस्थित इलेक्ट्रॉनों के एकाकी युग्म(युग्मों) की कुल संख्या क्या है?",
+      "questionEn": "At $143 \\mathrm{~K}$, the reaction of $\\mathrm{XeF}_{4}$ with $\\mathrm{O}_{2} \\mathrm{~F}_{2}$ produces a xenon compound $\\mathrm{Y}$. What is the total number of lone pair(s) of electrons present on the whole molecule of $\\mathrm{Y}$?",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "22"
+      ],
+      "optionsEn": [
+        "18",
+        "19",
+        "20",
+        "22"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 1 (संख्यात्मक) — सही उत्तर: 19",
+      "explanationEn": "JEE Adv 2019 Paper 1 (Numeric) — Correct Answer: 19",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.3.2",
+        "subtype:numerical",
+        "topic:7.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10104
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.3",
+          "id": "chemistry-7-t3",
+          "title": "वर्ग 17 (हैलोजन) एवं वर्ग 18 (उत्कृष्ट गैसें)",
+          "titleEn": "Group 17 (Halogens) & Group 18 (Noble Gases)"
+        },
+        "subTopic": {
+          "code": "7.3.2",
+          "id": "chemistry-7-t3-s2",
+          "title": "उत्कृष्ट गैसें एवं जीनॉन यौगिकों की संरचना",
+          "titleEn": "Group 18 Elements (7.23): Xenon Fluorides (XeF₂, XeF₄, XeF₆) & Xenon-Oxygen Compounds"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10119",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सांद्र $\\mathrm{HNO}_{3}$ द्वारा 1 मोल विषमलंबाक्ष सल्फर के सल्फर की उच्चतम ऑक्सीकरण अवस्था वाले एक यौगिक में ऑक्सीकरण में उत्पन्न जल की मात्रा (g में) क्या है?\n\n(दिए गए आँकड़े: जल का मोलर द्रव्यमान $=18 \\mathrm{~g} \\mathrm{~mol}^{-1}$ )",
+      "questionEn": "What is the amount of water produced (in g) in the oxidation of 1 mole of rhombic sulphur by conc. $\\mathrm{HNO}_{3}$ to a compound with the highest oxidation state of sulphur?\n\n(Given data: Molar mass of water $=18 \\mathrm{~g} \\mathrm{~mol}^{-1}$ )",
+      "options": [
+        "287",
+        "288",
+        "289",
+        "291"
+      ],
+      "optionsEn": [
+        "287",
+        "288",
+        "289",
+        "291"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 2 (संख्यात्मक) — सही उत्तर: 288",
+      "explanationEn": "JEE Adv 2019 Paper 2 (Numeric) — Correct Answer: 288",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:numerical",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10119
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10134",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2020,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक शंक्वाकार फ्लास्क में लिए गए $0.10 \\mathrm{M}$ ऑक्सैलिक अम्ल विलयन के $5.00 \\mathrm{~mL}$ का फीनॉल्फथेलिन सूचक का उपयोग करके ब्यूरेट से $\\mathrm{NaOH}$ के विरुद्ध अनुमापन किया जाता है। स्थायी हल्के गुलाबी रंग के प्रकट होने के लिए आवश्यक $\\mathrm{NaOH}$ का आयतन पाँच प्रयोगों के लिए नीचे सारणीबद्ध किया गया है। $\\mathrm{NaOH}$ विलयन की सांद्रता, मोलरता में, क्या है?\n\n\\begin{center}\n\n\\begin{tabular}{|c|c|}\n\n\\hline\n\nप्रयोग सं. & NaOH का आयतन (mL) \\\\\n\n\\hline\n\n$\\mathbf{1}$ & 12.5 \\\\\n\n\\hline\n\n$\\mathbf{2}$ & 10.5 \\\\\n\n\\hline\n\n$\\mathbf{3}$ & 9.0 \\\\\n\n\\hline\n\n$\\mathbf{4}$ & 9.0 \\\\\n\n\\hline\n\n$\\mathbf{5}$ & 9.0 \\\\\n\n\\hline\n\n\\end{tabular}\n\n\\end{center}",
+      "questionEn": "$5.00 \\mathrm{~mL}$ of $0.10 \\mathrm{M}$ oxalic acid solution taken in a conical flask is titrated against $\\mathrm{NaOH}$ from a burette using phenolphthalein indicator. The volume of $\\mathrm{NaOH}$ required for the appearance of permanent faint pink color is tabulated below for five experiments. What is the concentration, in molarity, of the $\\mathrm{NaOH}$ solution?\n\n\\begin{center}\n\n\\begin{tabular}{|c|c|}\n\n\\hline\n\nExp. No. & Vol. of NaOH (mL) \\\\\n\n\\hline\n\n$\\mathbf{1}$ & 12.5 \\\\\n\n\\hline\n\n$\\mathbf{2}$ & 10.5 \\\\\n\n\\hline\n\n$\\mathbf{3}$ & 9.0 \\\\\n\n\\hline\n\n$\\mathbf{4}$ & 9.0 \\\\\n\n\\hline\n\n$\\mathbf{5}$ & 9.0 \\\\\n\n\\hline\n\n\\end{tabular}\n\n\\end{center}",
+      "options": [
+        "0.08",
+        "0.11",
+        "0.14",
+        "0.20"
+      ],
+      "optionsEn": [
+        "0.08",
+        "0.11",
+        "0.14",
+        "0.20"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2020 पेपर 1 (संख्यात्मक) — सही उत्तर: 0.11",
+      "explanationEn": "JEE Adv 2020 Paper 1 (Numeric) — Correct Answer: 0.11",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2020",
+        "pyq:jee",
+        "pyq:jee:2020",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:numerical",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10134
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2020
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2020
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10274",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$p \\mathrm{H}$ को 7 से घटाकर 2 करने पर, एक दुर्बल अम्ल (HX) के एक अल्प विलेय लवण (MX) की विलेयता $10^{-4} \\mathrm{~mol} \\mathrm{~L}^{-1}$ से बढ़कर $10^{-3} \\mathrm{~mol} \\mathrm{~L}^{-1}$ हो गई। $\\mathrm{HX}$ का $p\\mathrm{~K}_{\\mathrm{a}}$ है",
+      "questionEn": "On decreasing the $p \\mathrm{H}$ from 7 to 2, the solubility of a sparingly soluble salt (MX) of a weak acid (HX) increased from $10^{-4} \\mathrm{~mol} \\mathrm{~L}^{-1}$ to $10^{-3} \\mathrm{~mol} \\mathrm{~L}^{-1}$. The $p\\mathrm{~K}_{\\mathrm{a}}$ of $\\mathrm{HX}$ is",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 पेपर 1 — सही विकल्प: (B) 4",
+      "explanationEn": "JEE Adv 2023 Paper 1 — Correct Option: (B) 4",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10274
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10907",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सी अभिक्रियाएँ रासायनिक अक्रियता की ओर ले जाती हैं",
+      "questionEn": "Which of the following reactions lead to chemical inertness",
+      "options": [
+        "तनु H2SO4 के साथ लेड",
+        "सांद्र HCl के साथ लेड",
+        "ऑक्सीजन के साथ ऐलुमिनियम",
+        "उपरोक्त सभी अभिक्रियाएँ"
+      ],
+      "optionsEn": [
+        "Lead with dilute H2SO4",
+        "Lead with conc. HCl",
+        "Aluminium with oxygen",
+        "All of above reactions"
+      ],
+      "correctIndex": 3,
+      "explanation": "(1)\n$Pb + H_{2}{SO}_{4} \\longrightarrow {PbSO}_{4}\\ (layer) + H_{2} \\uparrow$\n(2)\n$Pb + Conc.HCl \\longrightarrow {PbCl}_{2}(\\ Coating) + H_{2} \\uparrow$\n(3) $2Al + 3/2O_{2} \\longrightarrow {Al}_{2}O_{3}(s)$",
+      "explanationEn": "(1)\n$Pb + H_{2}{SO}_{4} \\longrightarrow {PbSO}_{4}\\ (layer) + H_{2} \\uparrow$\n(2)\n$Pb + Conc.HCl \\longrightarrow {PbCl}_{2}(\\ Coating) + H_{2} \\uparrow$\n(3) $2Al + 3/2O_{2} \\longrightarrow {Al}_{2}O_{3}(s)$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10907
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10916",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s2",
+      "topicCode": "7.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "नाइट्रोजन की स्थिति में, NCl3 संभव है परंतु NCl5 नहीं, जबकि फॉस्फोरस की स्थिति में PCl3 के साथ-साथ PCl5 भी संभव है। इसका कारण है",
+      "questionEn": "In case of nitrogen, NCl3 is possible but no NCl5 while in case\nof phosphorus, PCl3 as well as PCl5 are possible. It is due to",
+      "options": [
+        "P में रिक्त d-कक्षक की उपलब्धता परंतु N में नहीं।",
+        "N की तुलना में P की कम विद्युतऋणात्मकता।",
+        "N की तुलना में P में H-बंध निर्माण की कम प्रवृत्ति।",
+        "कमरे के तापमान पर P का ठोस अवस्था में जबकि N का गैसीय अवस्था में पाया जाना।"
+      ],
+      "optionsEn": [
+        "Availability of vacant d-orbital in P but not in N.",
+        "Lower electronegativity of P then N.",
+        "Lower tendency of H bond formation in P than N.",
+        "Occurrence of P in solid while N in gaseous state at room\ntemperature."
+      ],
+      "correctIndex": 0,
+      "explanation": "फॉस्फोरस में रिक्त 3d-कक्षक उपलब्ध होते हैं। इसलिए यह अपनी सहसंयोजकता तीन से अधिक बढ़ा सकता है।",
+      "explanationEn": "In phosphorous the vacant 3d-orbitals are available. So it can\nincrease its covalence beyond three.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.2",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10916
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.2",
+          "id": "chemistry-7-t1-s2",
+          "title": "फॉस्फोरस के अपररूप, फॉस्फीन, हैलाइड एवं ऑक्सोअम्ल",
+          "titleEn": "Phosphorus Allotropes (7.6), Phosphine (7.7), Phosphorus Halides (7.8) & Oxoacids of Phosphorus (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10919",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "हाइड्रोजन परॉक्साइड क्रमशः KIO4 और NH2OH के साथ अपनी अभिक्रिया में किस रूप में कार्य कर रहा है",
+      "questionEn": "Hydrogen peroxide in its reaction with KIO4 and NH2OH\nrespectively, is acting as a",
+      "options": [
+        "अपचायक, ऑक्सीकारक",
+        "अपचायक, अपचायक",
+        "ऑक्सीकारक, ऑक्सीकारक",
+        "ऑक्सीकारक, अपचायक"
+      ],
+      "optionsEn": [
+        "reducing agent, oxidising agent",
+        "reducing agent, reducing agent",
+        "oxidising agent, oxidising agent",
+        "oxidising agent, reducing agent"
+      ],
+      "correctIndex": 0,
+      "explanation": "${KIO}_{4} + H_{2}O_{2} \\rightarrow {KIO}_{3} + H_{2}O + O_{2}$\n$H_{2}O_{2}$ एक अपचायक के रूप में कार्य करता है\n$2{NH}_{2}OH + H_{2}O_{2} \\rightarrow N_{2} + 4H_{2}O$\n$H_{2}O_{2}$ एक ऑक्सीकारक के रूप में कार्य करता है।",
+      "explanationEn": "${KIO}_{4} + H_{2}O_{2} \\rightarrow {KIO}_{3} + H_{2}O + O_{2}$\n$H_{2}O_{2}$ acts as a reductant \n$2{NH}_{2}OH + H_{2}O_{2} \\rightarrow N_{2} + 4H_{2}O$\n$H_{2}O_{2}$ acts as an oxidant.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10919
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10944",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कौन कांच पर नक्काशी (glass etching) कर सकता है?",
+      "questionEn": "Which can do glass etching?",
+      "options": [
+        "HIO4",
+        "HF",
+        "HNO3",
+        "SiF4"
+      ],
+      "optionsEn": [
+        "HIO4",
+        "HF",
+        "HNO3",
+        "SiF4"
+      ],
+      "correctIndex": 1,
+      "explanation": "SiO2 + 6HF → H2SiF6 + 2H2O",
+      "explanationEn": "SiO2 + 6HF → H2SiF6 + 2H2O",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10944
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10957",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "रंगहीन धातु सल्फेट $M$ का एक जलीय विलयन $NH4OH$ के साथ एक सफेद अवक्षेप देता है। यह $NH4OH$ के आधिक्य में विलेय था। इस विलयन में $H2S$ गैस प्रवाहित करने पर एक सफेद अवक्षेप बनता है। लवण में धातु $M$ है",
+      "questionEn": "An aqueous solution of colourless metal sulphate $M$, gives a\nwhite precipitate with $NH4OH$. This was soluble in excess of $NH4OH$.\nOn passing $H2S$ gas through this solution a white precipitate is\nformed. The metal $M$ in the salt is",
+      "options": [
+        "Ca",
+        "Ba",
+        "Al",
+        "Zn"
+      ],
+      "optionsEn": [
+        "Ca",
+        "Ba",
+        "Al",
+        "Zn"
+      ],
+      "correctIndex": 3,
+      "explanation": "${Zn}^{2 +} + 2{NH}_{4}OH \\longrightarrow Zn(OH)_{2} \\downarrow (\\ white\\ ) + 2{{NH}_{4}}^{+}$\n$Zn(OH)_{2} + 4{NH}_{4}OH \\longrightarrow Zn\\left( {NH}_{3} \\right)_{4} + 6H_{2}O$",
+      "explanationEn": "${Zn}^{2 +} + 2{NH}_{4}OH \\longrightarrow Zn(OH)_{2} \\downarrow (\\ white\\ ) + 2{{NH}_{4}}^{+}$\n$Zn(OH)_{2} + 4{NH}_{4}OH \\longrightarrow Zn\\left( {NH}_{3} \\right)_{4} + 6H_{2}O$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10957
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10969",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जहाजों के होम्स सिग्नल (Holmes signals) में प्रयुक्त पदार्थ किसका मिश्रण होता है:",
+      "questionEn": "The substance used in holmes singnals of the ship is a mixture of:",
+      "options": [
+        "CaC2 + Ca3P2",
+        "Ca3(PO4)2 + Pb3O4",
+        "H3PO4 + CaCl2",
+        "NH3 + HOCl"
+      ],
+      "optionsEn": [
+        "CaC2 + Ca3P2",
+        "Ca3(PO4)2 + Pb3O4",
+        "H3PO4 + CaCl2",
+        "NH3 + HOCl"
+      ],
+      "correctIndex": 0,
+      "explanation": "फॉस्फीन के स्वतः दहन का उपयोग तकनीकी रूप से होम्स के संकेतों (Holme's signals) में किया जाता है। कैल्शियम कार्बाइड और कैल्शियम फॉस्फाइड युक्त पात्रों में छेद करके समुद्र में फेंक दिया जाता है, तब निकलने वाली गैसें जलती हैं और संकेत के रूप में कार्य करती हैं।",
+      "explanationEn": "The spontaneous combustion of phosphine is technically used in\nHolme's signals. Containers containing calcium carbide and calcium\nphosphide are pierced and thrown in the sea when the gases evolved burn\nand serve as a signal.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10969
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10972",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "गोल्डश्मिट ऐलुमिनोथर्मिक प्रक्रम में, थर्माइट में होता है",
+      "questionEn": "In Goldschmidt aluminothermic process, thermite contains",
+      "options": [
+        "Al_2O_3 के 3 भाग और Al के 4 भाग",
+        "Fe_2O_3 के 3 भाग और Al के 2 भाग",
+        "Fe_2O_3 के 3 भाग और Al का 1 भाग",
+        "Fe_2O_3 का 1 भाग और Al का 1 भाग"
+      ],
+      "optionsEn": [
+        "3 parts of Al_2O_3 and 4 parts of Al",
+        "3 parts of Fe_2O_3 and 2 parts of Al",
+        "3 parts of Fe_2O_3 and 1 parts of Al",
+        "1 parts of Fe_2O_3 and 1 parts of Al"
+      ],
+      "correctIndex": 2,
+      "explanation": "गोल्डश्मिट ऐलुमिनोथर्मिक प्रक्रम में, थर्माइट में Fe_2O_3 के 3 भाग और Al का 1 भाग होता है।",
+      "explanationEn": "In Goldschmidt aluminothermic process, thermite contains 3\nparts of Fe_2O_3 and 1 part\nof Al.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10972
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10978",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उस अभिक्रिया की पहचान कीजिए जो हाइड्रोजन मुक्त नहीं करती है",
+      "questionEn": "Identify the reaction which does not liberate hydrogen",
+      "options": [
+        "जलीय क्षार के साथ जिंक की अभिक्रिया",
+        "Pt इलेक्ट्रोड का उपयोग करके अम्लीकृत जल का विद्युत-अपघटन।",
+        "द्रव अमोनिया में सोडियम के विलयन को रखा रहने देना।",
+        "B_2 H_6 के साथ लिथियम हाइड्राइड की अभिक्रिया।"
+      ],
+      "optionsEn": [
+        "Reaction of zinc with aqueous alkali",
+        "Electrolysis of acidified water using Pt electrodes.",
+        "Allowing a solution of sodium in liquid ammonia to stand.",
+        "Reaction of lithium hydride with B_2 H_6."
+      ],
+      "correctIndex": 3,
+      "explanation": "लिथियम हाइड्राइड इसके साथ अभिक्रिया करता है $U_{total\\ } = \\frac{1}{2}nRT + \\frac{5}{2}NRT - \\frac{5}{2}NRT$\n$= \\frac{1}{2}nRT$\nऔर अभिक्रिया को निम्न प्रकार व्यक्त किया जाता है,\n$a = a_{0}e^{\\frac{- bc}{m}}$\nउपरोक्त अभिक्रिया सिद्ध करती है कि हाइड्रोजन गैस का मुक्त होना संभव नहीं है।",
+      "explanationEn": "Lithium hydride reacts\nwith$U_{total\\ } = \\frac{1}{2}nRT + \\frac{5}{2}NRT - \\frac{5}{2}NRT$\n$= \\frac{1}{2}nRT$\nand the reaction is expressed as follows,\n$a = a_{0}e^{\\frac{- bc}{m}}$\nThe above reaction proves that the liberation of hydrogen gas is not\npossible.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10978
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11009",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किस उर्वरक के नियमित उपयोग से मृदा की अम्लता बढ़ती है?",
+      "questionEn": "Regular use of which of the following fertilizers increases the\nacidity of soil?",
+      "options": [
+        "लाइम का सुपरफॉस्फेट",
+        "अमोनियम सल्फेट",
+        "पोटैशियम नाइट्रेट",
+        "यूरिया"
+      ],
+      "optionsEn": [
+        "Superphosphate of lime",
+        "Ammonium sulphate",
+        "Potassium nitrate",
+        "Urea"
+      ],
+      "correctIndex": 1,
+      "explanation": "(NH4)2SO4 + 2H2O → (2H+ + SO42-) + 2NH4OH\nप्रबल अम्ल दुर्बल क्षार\n(NH_4)_2 SO_4 जल-अपघटन पर प्रबल अम्ल H_2SO_4 उत्पन्न करता है, जो मृदा की अम्लता को बढ़ाता है।",
+      "explanationEn": "(NH4)2SO4 + 2H2O → (2H+ + SO42-) + 2NH4OH\nStrong acid Weakbase\n(NH_4)_2 SO_4 on hydrolysis produces strong acid H_2SO_4, which increases the acidity of the soil.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11009
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11024",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन आयनिक लक्षण के बढ़ते क्रम में है?",
+      "questionEn": "Which of the following is in the increasing order of the ionic\ncharacter?",
+      "options": [
+        "PbCl_4 < PbCl_2 < CaCl_2 < NaCl",
+        "PbCl_2 < PbCl_4 < CaCl_2 < NaCl",
+        "PbCl_2 < PbCl_4 < NaCl < CaCl_2",
+        "PbCl_4 < PbCl_2 < NaCl < CaCl_2"
+      ],
+      "optionsEn": [
+        "PbCl_4 < PbCl_2 < CaCl_2 < NaCl",
+        "PbCl_2 < PbCl_4 < CaCl_2 < NaCl",
+        "PbCl_2 < PbCl_4 < NaCl < CaCl_2",
+        "PbCl_4 < PbCl_2 < NaCl < CaCl_2"
+      ],
+      "correctIndex": 0,
+      "explanation": "PbCl_4 < PbCl_2 < CaCl_2 < NaCl आयनिक लक्षण का बढ़ता क्रम है।",
+      "explanationEn": "PbCl_4 < PbCl_2 < CaCl_2 < NaCl is the increasing\norder of ionic character.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11024
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11025",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा कथन गलत है?",
+      "questionEn": "Which of the following statement is wrong?",
+      "options": [
+        "आवर्त सारणी के समूह 15 में NH3 से BiH3 तक हाइड्राइडों का स्थायित्व बढ़ता है",
+        "नाइट्रोजन dp-pp बंध नहीं बना सकता है।",
+        "एकल N - N बंध एकल P - P बंध से दुर्बल होता है।",
+        "N2O4 की दो अनुनादी संरचनाएँ होती हैं"
+      ],
+      "optionsEn": [
+        "The stability of hydrides increase from NH3 to BiH3 in group 15 of\nthe periodic table",
+        "Nitrogen cannot form dp-pp bond.",
+        "Single N - N bond is weaker than the single P - P bond.",
+        "N2O4 has two resonance structure"
+      ],
+      "correctIndex": 0,
+      "explanation": "NH3 से BiH3 तक हाइड्राइडों का स्थायित्व घटता है जिसे उनकी बंध वियोजन एन्थैल्पी से देखा जा सकता है। सही क्रम NH3 < PH3 < AsH3 < SbH3 < BiH है",
+      "explanationEn": "The stability of hydrides decreases from NH3 to BiH3 which can\nbe observed from their bond dissociation enthalpy. The correct order is\nNH3 < PH3 < AsH3 < SbH3 < BiH",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11025
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11029",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t3",
+      "subTopicId": "chemistry-7-t3-s1",
+      "topicCode": "7.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "हीलियम के संबंध में निम्नलिखित में से कौन-सा कथन गलत है?",
+      "questionEn": "Which one of the following statements regarding helium is\nincorrect?",
+      "options": [
+        "हाइड्रोजन के स्थान पर गैस के गुब्बारों में इसका उपयोग किया जाता है क्योंकि यह हल्की और अज्वलनशील है",
+        "कम ताप पर प्रयोग करने के लिए क्रायोजेनिक अभिकर्मक के रूप में इसका उपयोग किया जाता है",
+        "शक्तिशाली अतिचालक चुंबकों को उत्पन्न करने और बनाए रखने के लिए इसका उपयोग किया जाता है",
+        "गैस-शीतित नाभिकीय रिएक्टरों में इसका उपयोग किया जाता है"
+      ],
+      "optionsEn": [
+        "It is used to fill gas balloons instead of hydrogen because it is\nlighter and non-inflammable",
+        "It is used as a cryogenic agent for carrying out experiments at\nlow temperatures",
+        "It is used to produce and sustain powerful superconducting magnets",
+        "It is used in gas-cooled nuclear reactors"
+      ],
+      "correctIndex": 0,
+      "explanation": "RNA और DNA में राइबोज़ और डिऑक्सीराइबोज़ शर्कराएँ होती हैं, जो $2^{nd\\ }$ कार्बन पर हाइड्रॉक्सी समूह की अनुपस्थिति में भिन्न होती हैं",
+      "explanationEn": "RNA and DNA has ribose and deoxyribose sugars, which differs in\nabsence of hydroxy group at $2^{nd\\ }$ carbon",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.3.1",
+        "subtype:concept",
+        "topic:7.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11029
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.3",
+          "id": "chemistry-7-t3",
+          "title": "वर्ग 17 (हैलोजन) एवं वर्ग 18 (उत्कृष्ट गैसें)",
+          "titleEn": "Group 17 (Halogens) & Group 18 (Noble Gases)"
+        },
+        "subTopic": {
+          "code": "7.3.1",
+          "id": "chemistry-7-t3-s1",
+          "title": "हैलोजन, क्लोरीन, ऑक्सोअम्ल एवं अंतरहैलोजन यौगिक",
+          "titleEn": "Group 17 Trends (7.18), Chlorine (7.19), HCl (7.20), Oxoacids of Halogens (7.21) & Interhalogen Compounds (7.22)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11033",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अम्लीयता के सही क्रम वाला समुच्चय है:",
+      "questionEn": "The set with correct order of acidity is:",
+      "options": [
+        "HClO < HClO2 < HClO3 < HClO4",
+        "HClO4 < HClO3 < HClO2 < HClO",
+        "HClO < HClO4 < HClO3 < HClO2",
+        "HClO4 < HClO2 < HClO3 < HClO"
+      ],
+      "optionsEn": [
+        "HClO < HClO2 < HClO3 < HClO4",
+        "HClO4 < HClO3 < HClO2 < HClO",
+        "HClO < HClO4 < HClO3 < HClO2",
+        "HClO4 < HClO2 < HClO3 < HClO"
+      ],
+      "correctIndex": 0,
+      "explanation": "जैसे-जैसे आवेश परिक्षेपण बढ़ता है, संयुग्मी क्षार का स्थायित्व बढ़ता है और इस प्रकार अम्लीयता बढ़ती है।",
+      "explanationEn": "As charge dispersion increases, the stability of conjugated base increases and thus acidity increases.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11033
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-11045",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t3",
+      "subTopicId": "chemistry-7-t3-s1",
+      "topicCode": "7.3.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "${CH}_{3}{CH}_{2}Br$ में, ${CH}_{3}{CH}_{2}Br$ का Br $\\%$ है",
+      "questionEn": "In${CH}_{3}{CH}_{2}Br,\\%$ of Br is ${CH}_{3}{CH}_{2}Br$",
+      "options": [
+        "74",
+        "75",
+        "76",
+        "78"
+      ],
+      "optionsEn": [
+        "74",
+        "75",
+        "76",
+        "78"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\%\\ of\\ Br = \\frac{\\ Mass\\ of\\ Br}{\\ Mass\\ of\\ organic\\ compound\\ } \\times 100$\n$= \\frac{80}{109} \\times 100 = 73.39\\%$ या लगभग $75\\%$",
+      "explanationEn": "$\\%\\ of\\ Br = \\frac{\\ Mass\\ of\\ Br}{\\ Mass\\ of\\ organic\\ compound\\ } \\times 100$\n$= \\frac{80}{109} \\times 100 = 73.39\\%$or approx. $75\\%$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:hi",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.3.1",
+        "subtype:numerical",
+        "topic:7.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11045
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.3",
+          "id": "chemistry-7-t3",
+          "title": "वर्ग 17 (हैलोजन) एवं वर्ग 18 (उत्कृष्ट गैसें)",
+          "titleEn": "Group 17 (Halogens) & Group 18 (Noble Gases)"
+        },
+        "subTopic": {
+          "code": "7.3.1",
+          "id": "chemistry-7-t3-s1",
+          "title": "हैलोजन, क्लोरीन, ऑक्सोअम्ल एवं अंतरहैलोजन यौगिक",
+          "titleEn": "Group 17 Trends (7.18), Chlorine (7.19), HCl (7.20), Oxoacids of Halogens (7.21) & Interhalogen Compounds (7.22)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "hi"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11057",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कैल्सियम ऑक्साइड का व्यापारिक नाम है",
+      "questionEn": "The commercial name for calcium oxide is",
+      "options": [
+        "दूधिया चूना (Milk of lime)",
+        "बुझा चूना (Slaked lime)",
+        "चूना पत्थर (Limestone)",
+        "बिना बुझा चूना (Quick lime)"
+      ],
+      "optionsEn": [
+        "Milk of lime",
+        "Slaked lime",
+        "Limestone",
+        "Quick lime"
+      ],
+      "correctIndex": 3,
+      "explanation": "कैल्सियम ऑक्साइड का रासायनिक सूत्र $\\begin{matrix}\nE \\propto a^{2} \\\\\na \\propto E\n\\end{matrix}$ है और व्यापारिक रूप से इसे बिना बुझा चूना (quick lime) कहा जाता है।",
+      "explanationEn": "Calcium oxide has the chemical formula $\\begin{matrix}\nE \\propto a^{2} \\\\\na \\propto E\n\\end{matrix}$ and is commercially clled quick lime.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11057
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11086",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा ऑक्साइड उभयधर्मी प्रकृति का है?",
+      "questionEn": "Which of the following oxides is amphoteric in nature?",
+      "options": [
+        "N2O3",
+        "P4O6",
+        "Sb4O6",
+        "Bi2O3"
+      ],
+      "optionsEn": [
+        "N2O3",
+        "P4O6",
+        "Sb4O6",
+        "Bi2O3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sb4O6 NaOH के साथ अभिक्रिया करके आर्सेनाइट तथा HCl के साथ अभिक्रिया करके SbCl बनाता है",
+      "explanationEn": "Sb4O6 reacts with NaOH forming arsenite as well as HCl forming\nSbCl",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11086
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11087",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा गुण NO द्वारा प्रदर्शित नहीं किया जाता है?",
+      "questionEn": "Which of the following properties is not shown by NO ?",
+      "options": [
+        "यह गैसीय अवस्था में प्रतिचुंबकीय है",
+        "यह एक उदासीन ऑक्साइड है",
+        "यह ऑक्सीजन के साथ संयोजित होकर नाइट्रोजन डाइऑक्साइड बनाता है",
+        "इसका बंध क्रम 2.5 है"
+      ],
+      "optionsEn": [
+        "It is dimagnetic in gaseous state",
+        "It is a neutral oxide",
+        "It combines with oxygen to form nitrogen dioxide",
+        "It's bond order is 2.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "NO गैसीय अवस्था में अनुचुंबकीय है।",
+      "explanationEn": "NO is paramagnetic in gaseous state.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11087
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11096",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कम ताप पर द्रव NH3 में सोडियम धातु की मध्यम मात्रा घोलने पर, निम्नलिखित में से क्या नहीं होता है?",
+      "questionEn": "On dissolving moderate amount of sodium metal in liquid NH3 at\nlow temperature, which one of the following does not occur?",
+      "options": [
+        "नीले रंग का विलयन प्राप्त होता है",
+        "विलयन में Na+ आयन बनते हैं",
+        "द्रव NH3 विद्युत का सुचालक बन जाता है",
+        "द्रव NH3 प्रतिचुंबकीय बना रहता है।"
+      ],
+      "optionsEn": [
+        "Blue coloured solution is obtained",
+        "Na+ ions are formed in the solution",
+        "Liquid NH3 becomes good conductor of electricity",
+        "Liquid NH3 remains diamagnetic."
+      ],
+      "correctIndex": 3,
+      "explanation": "Na + (x + y) NH3 (मध्यम मात्रा) → [Na(NH3)x]+ +\nनीले रंग का विलयन विलायकित इलेक्ट्रॉनों के कारण होता है।\nमुख्यतः विलायकित इलेक्ट्रॉनों और विलायकित Na+ आयनों की उपस्थिति के कारण नीले रंग का विलयन अत्यधिक चालक होता है।\nविलायकित अयुग्मित इलेक्ट्रॉनों की उपस्थिति के कारण नीले रंग का विलयन प्रतिचुंबकीय नहीं बल्कि अनुचुंबकीय होता है।",
+      "explanationEn": "Na + (x + y) NH3 (moderate amount) → [Na(NH3)x]+ +\nThe blue colour solution is attributed to the solvated electrons.\nThe blue color solution is highly conducting due to the presence of\nmainly solvated electrons and solvated Na+ ions.\nThe blue color solution is not diamagnetic but paramagnetic due to the\npresence of solvated unpaired electrons.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11096
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11097",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब मैग्नीशियम अमोनियम आर्सेनेट के श्वेत क्रिस्टलीय अवक्षेप को अम्लीकृत सिल्वर नाइट्रेट विलयन के साथ अभिकृत किया जाता है, तो सिल्वर आर्सेनेट का अवक्षेप बनता है। अवक्षेप का रंग है",
+      "questionEn": "When white crystalline precipitate of magnesium ammonium\narsenate is treated with acidified silver nitrate solution, precipitate\nof silver arsenate is formed. The colour of precipitate is",
+      "options": [
+        "पीला",
+        "भूरा-लाल",
+        "श्वेत",
+        "भूरा-काला"
+      ],
+      "optionsEn": [
+        "Yellow",
+        "Brownish red",
+        "White",
+        "Brownish black\ntc vkflZusV"
+      ],
+      "correctIndex": 1,
+      "explanation": "$Mg\\left( {NH}_{4} \\right)_{2}{AsO}_{4} + 3{Ag}^{+} \\longrightarrow {Ag}_{3}{AsO}_{4} \\downarrow + {Mg}^{2 +} + {NH}_{4}^{+}$\n(भूरा-लाल)",
+      "explanationEn": "$Mg\\left( {NH}_{4} \\right)_{2}{AsO}_{4} + 3{Ag}^{+} \\longrightarrow {Ag}_{3}{AsO}_{4} \\downarrow + {Mg}^{2 +} + {NH}_{4}^{+}$\n(Brownish red)",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11097
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11101",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t3",
+      "subTopicId": "chemistry-7-t3-s1",
+      "topicCode": "7.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दिए गए विरंजक चूर्ण (bleaching powder) के नमूने में उपलब्ध क्लोरीन का अधिकतम संभावित प्रतिशत क्या हो सकता है (विरंजक चूर्ण का सूत्र CaOCl2 लें)?",
+      "questionEn": "What can be the maximum percentage of available chlorine\npossible in a given bleaching powder sample (Take formula of bleaching\npowder as CaOCl2) ?",
+      "options": [
+        "52.9",
+        "55.9",
+        "58",
+        "60"
+      ],
+      "optionsEn": [
+        "52.9",
+        "55.9",
+        "58",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "तनु अम्लों या CO2 के साथ अभिक्रिया पर विरंजक चूर्ण के दिए गए नमूने से प्राप्त उपलब्ध Cl2 का भार उपलब्ध क्लोरीन कहलाता है।\nउपलब्ध ${Cl}_{2}$ का अधिकतम $= \\frac{71}{127} \\times 100 = 55.9\\%$",
+      "explanationEn": "The weight of available Cl2 from the given sample of\nbleaching powder on reaction with dil acids or CO2 is called available\nchlorine.\nMax. of available of ${Cl}_{2} = \\frac{71}{127} \\times 100 = 55.9\\%$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.3.1",
+        "subtype:concept",
+        "topic:7.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11101
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.3",
+          "id": "chemistry-7-t3",
+          "title": "वर्ग 17 (हैलोजन) एवं वर्ग 18 (उत्कृष्ट गैसें)",
+          "titleEn": "Group 17 (Halogens) & Group 18 (Noble Gases)"
+        },
+        "subTopic": {
+          "code": "7.3.1",
+          "id": "chemistry-7-t3-s1",
+          "title": "हैलोजन, क्लोरीन, ऑक्सोअम्ल एवं अंतरहैलोजन यौगिक",
+          "titleEn": "Group 17 Trends (7.18), Chlorine (7.19), HCl (7.20), Oxoacids of Halogens (7.21) & Interhalogen Compounds (7.22)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11112",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सांद्र हाइड्रोक्लोरिक अम्ल को खुली हवा में रखने पर कभी-कभी श्वेत धूम्र का बादल उत्पन्न होता है। इसका कारण है",
+      "questionEn": "Concentrated hydrochloric acid when kept in open air sometimes\nproduces a cloud of white fumes. This is due to",
+      "options": [
+        "हवा में नमी के प्रति HCl गैस की प्रबल बंधुता के कारण द्रव विलयन की बूँदें बनती हैं जो बादल जैसे धुएँ के समान दिखाई देती हैं।",
+        "जल के प्रति प्रबल बंधुता, सांद्र HCl हवा की नमी को अपनी ओर खींचता है। नमी जल की बूँदें बनाती है और अतः बादल बनता है।",
+        "सांद्र HCl हर समय तीव्र गंध वाली HCl गैस उत्सर्जित करता है।",
+        "हवा में उपस्थित ऑक्सीजन उत्सर्जित HCl गैस के साथ अभिक्रिया करके क्लोरीन गैस का बादल बनाती है।"
+      ],
+      "optionsEn": [
+        "strong affinity of HCl gas for moisture in air results in forming\nof droplets of liquid solution which appears like a cloudy smoke.",
+        "strong affinity for water, conc. HCl pulls moisture of air\ntowards self. The moisture forms droplets of water and hence the\ncloud.",
+        "conc. HCl emits strongly smelling HCl gas all the time.",
+        "oxygen in air reacts with emitted HCl gas to form a cloud of chlorine gas."
+      ],
+      "correctIndex": 3,
+      "explanation": "4HCI + O_2 → 2CI_2 + 2H_2O श्वेत धूम्र बादल",
+      "explanationEn": "4HCI + O_2 → 2CI_2 + 2H_2O white fumes cloud",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11112
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11121",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "क्षार धातुओं के संदर्भ में सही कथन का चयन कीजिए।",
+      "questionEn": "Select the correct statement with respect to alkali metals.",
+      "options": [
+        "परमाणु क्रमांक बढ़ने के साथ गलनांक घटता है।",
+        "पोटैशियम, सोडियम से हल्का होता है।",
+        "Li से Cs के लवण ऑक्सीकारक ज्वाला (बुन्सन बर्नर की) को अभिलक्षणिक रंग प्रदान करते हैं।",
+        "ये सभी।"
+      ],
+      "optionsEn": [
+        "Melting point decrease with increasing atomic number.",
+        "Potassium is lighter than sodium.",
+        "Salts of Li to Cs impart characteristic colour to an oxidising\nflame (of Bunsen burner).",
+        "All of these."
+      ],
+      "correctIndex": 3,
+      "explanation": "(1) वर्ग में नीचे जाने पर आकार में वृद्धि के कारण धात्विक आबंध की प्रबलता घटती है, इसलिए गलनांक घटता है।\n(2) Na की तुलना में K का परमाणु आयतन बड़ा होता है। पोटैशियम के मामले में परमाणु द्रव्यमान में वृद्धि, बढ़े हुए परमाणु आयतन के प्रभाव को पार नहीं कर पाती है।\n(3) बड़े परमाणु आकार के कारण इनकी आयनन ऊर्जा कम होती है। ज्वाला की ऊष्मा सबसे बाहरी कक्षक के इलेक्ट्रॉन को उच्च ऊर्जा स्तर तक उत्तेजित करती है। जब उत्तेजित इलेक्ट्रॉन मूल अवस्था में लौटते हैं, तो दृश्य क्षेत्र में विकिरण का उत्सर्जन होता है।\nअतः Li से Cs के लवण ऑक्सीकारक ज्वाला (बुन्सन बर्नर की) को अभिलक्षणिक रंग प्रदान करते हैं।",
+      "explanationEn": "(1) Down the group due to increase in size the strength of\nmetallic bond decreases and so, melting point decreases.\n(2) Atomic volume of K is larger as compared to Na. Increase in atomic\nmass does not over come the effect of increase atomic volume in case of\npotassium.\n(3) They have low ionisation energies because of their larger atomic\nsize. The heat from the flame excites the outer most orbital electron\nto a higher energy level. When the excited electrons come back to the\nground state, there is emission of radiation in the visible region.\nHence, salts of Li to Cs impart characteristic colour to an oxidising\nflame (of Bunsen burner).",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11121
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11122",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "ऐलुमिनियम का निष्कर्षण किसके विद्युत-अपघटन द्वारा किया जाता है?",
+      "questionEn": "Aluminium is extracted by the electrolysis of",
+      "options": [
+        "ऐलुमिना",
+        "बॉक्साइट",
+        "गलित क्रायोलाइट।",
+        "गलित क्रायोलाइट के साथ मिश्रित ऐलुमिना"
+      ],
+      "optionsEn": [
+        "alumina",
+        "bauxite",
+        "molten cryolite.",
+        "alumina mixed with molten cryolite"
+      ],
+      "correctIndex": 3,
+      "explanation": "गलित अवस्था में ऐलुमिना को क्रायोलाइट के साथ मिलाया जाता है, जो ऐलुमिना को सुचालक बनाता है और संगलन ताप को भी कम करता है।",
+      "explanationEn": "Alumina is mixed with cryolite, in molten state which make\nalumina good conductor and lowers the fusion temperature also.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11122
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11137",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निर्जल AlCl_3 किससे प्राप्त किया जाता है?",
+      "questionEn": "Anhydrous AlCl_3  is obtained from",
+      "options": [
+        "HCl और ऐलुमिनियम धातु",
+        "ऐलुमिनियम और क्लोरीन गैस",
+        "हाइड्रोजन क्लोराइड गैस और ऐलुमिनियम धातु",
+        "उपरोक्त में से कोई नहीं"
+      ],
+      "optionsEn": [
+        "HCl and aluminium metal",
+        "Aluminium and chlorine gas",
+        "Hydrogen chloride gas and aluminium metal",
+        "None of the above"
+      ],
+      "correctIndex": 2,
+      "explanation": "2Al + 6HCl$\\rightarrow$ 2AlC_3 + 3H_2",
+      "explanationEn": "2Al + 6HCl$\\rightarrow$ 2AlC_3 + 3H_2",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11137
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11139",
+      "chapterId": 7,
+      "chapterTitle": "p-ब्लॉक के तत्व",
+      "chapterTitleEn": "The p-Block Elements",
+      "topicId": "chemistry-7-t1",
+      "subTopicId": "chemistry-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सल्फर के संबंध में निम्नलिखित में से कौन-सा कथन गलत है?",
+      "questionEn": "Which of the following statements regarding sulphur is incorrect\n?",
+      "options": [
+        "S2 अणु अनुचुंबकीय होता है।",
+        "200ºC पर वाष्प में मुख्यतः S8 वलय होते हैं।",
+        "600ºC पर गैस में मुख्यतः S2 अणु होते हैं।",
+        "सल्फर के यौगिकों में इसकी ऑक्सीकरण अवस्था कभी भी +4 से कम नहीं होती है।"
+      ],
+      "optionsEn": [
+        "S2 molecule is paramagnetic.",
+        "The vapour at 200ºC consists mostly of S8 rings.",
+        "At 600ºC the gas mainly consists of S2 molecules.",
+        "The oxidation state of sulphur is never less than +4 in its\ncompounds."
+      ],
+      "correctIndex": 3,
+      "explanation": "सल्फर + 2, + 4, + 6 ऑक्सीकरण अवस्थाएं दर्शाता है लेकिन + 4 और + 6 अधिक सामान्य हैं।",
+      "explanationEn": "Sulphur exhibit + 2, + 4, + 6 oxidation states but + 4 and + 6\nare more common.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11139
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "p-ब्लॉक के तत्व",
+          "titleEn": "The p-Block Elements"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

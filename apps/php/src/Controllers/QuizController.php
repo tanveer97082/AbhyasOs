@@ -9,6 +9,7 @@ use App\Middleware\RateLimitMiddleware;
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\SessionService;
 
 /**
  * CBT quiz generation (strips answer keys) and server-side scoring + analytics persistence.
@@ -42,7 +43,7 @@ final class QuizController
             $lang = '';
         }
 
-        if (!in_array($tier, ['foundation', 'board', 'neet', 'jee'], true)) {
+        if (!in_array($tier, ['foundation', 'board', 'neet', 'jee', 'jee_adv'], true)) {
             $tier = 'board';
         }
 
@@ -749,7 +750,7 @@ final class QuizController
     private function markingScheme(string $tier): array
     {
         return match ($tier) {
-            'neet', 'jee' => ['correct' => 4.0, 'negative' => 1.0, 'secondsPerQuestion' => 60],
+            'neet', 'jee', 'jee_adv' => ['correct' => 4.0, 'negative' => 1.0, 'secondsPerQuestion' => 60],
             'foundation' => ['correct' => 1.0, 'negative' => 0.0, 'secondsPerQuestion' => 45],
             default => ['correct' => 1.0, 'negative' => 0.0, 'secondsPerQuestion' => 50],
         };

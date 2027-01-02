@@ -3,7 +3,7 @@
   "chapterId": 13,
   "chapterTitle": "अध्याय 13",
   "chapterTitleEn": "Chapter 13",
-  "totalMcqs": 220,
+  "totalMcqs": 223,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-1021",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -26924,6 +26976,365 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11322",
+      "chapterId": 13,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematicscb11-13-t1",
+      "subTopicId": "mathematicscb11-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "200 प्रेक्षणों का माध्य 48 है और उनका मानक विचलन 3 है। तब सभी प्रेक्षणों के वर्गों का योग है।",
+      "questionEn": "The mean of the 200 observation is 48 and their standard\ndeviation is 3. Then sum of the squares of all the observations.",
+      "options": [
+        "46200",
+        "42600",
+        "62400",
+        "462600"
+      ],
+      "optionsEn": [
+        "46200",
+        "42600",
+        "62400",
+        "462600"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\overline{x} = 48,n = 200$ मानक विचलन = 3\nप्रसरण $= \\frac{\\sum x^{2}}{n} - \\left( \\frac{\\sum x}{n} \\right)^{2}$\n$9 = \\frac{\\sum x^{2}}{200} - (48)^{2}$\n$\\sum x^{2} = 462600$",
+      "explanationEn": "$\\overline{x} = 48,n = 200$ standard deviation = 3\nvariance $= \\frac{\\sum x^{2}}{n} - \\left( \\frac{\\sum x}{n} \\right)^{2}$\n$9 = \\frac{\\sum x^{2}}{200} - (48)^{2}$\n$\\sum x^{2} = 462600$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11322
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "सांख्यिकी",
+          "titleEn": "Statistics"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematicscb11-13-t1"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "mathematicscb11-13-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11357",
+      "chapterId": 13,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematicscb11-13-t1",
+      "subTopicId": "mathematicscb11-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "10 और 20 सदस्यों वाले दो समुच्चयों के उनके उभयनिष्ठ माध्य 5 से मापे गए मानक विचलन क्रमशः 2 और 3 हैं। 30 सदस्यों के पूरे समुच्चय का मानक विचलन है",
+      "questionEn": "The standard deviations of two sets containing 10 and 20 members\nare 2 and 3, respectively measured from their common mean 5. The SD for\nthe whole set of 30 members is",
+      "options": [
+        "$\\frac{2}{\\sqrt{3}}$",
+        "$\\sqrt{6}$",
+        "$\\sqrt{\\frac{22}{3}}$",
+        "$\\sqrt{3}$"
+      ],
+      "optionsEn": [
+        "$\\frac{2}{\\sqrt{3}}$",
+        "$\\sqrt{6}$",
+        "$\\sqrt{\\frac{22}{3}}$",
+        "$\\sqrt{3}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\sigma = \\sqrt{\\frac{n_{1}\\left( \\sigma_{1}^{2} + d_{1}^{2} \\right) + n_{2}\\left( \\sigma_{2}^{2} + d_{2}^{2} \\right)}{n_{1} + n_{2}}} = \\sqrt{\\frac{22}{3}}$",
+      "explanationEn": "$\\sigma = \\sqrt{\\frac{n_{1}\\left( \\sigma_{1}^{2} + d_{1}^{2} \\right) + n_{2}\\left( \\sigma_{2}^{2} + d_{2}^{2} \\right)}{n_{1} + n_{2}}} = \\sqrt{\\frac{22}{3}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11357
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "सांख्यिकी",
+          "titleEn": "Statistics"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematicscb11-13-t1"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "mathematicscb11-13-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11404",
+      "chapterId": 13,
+      "chapterTitle": "सांख्यिकी",
+      "chapterTitleEn": "Statistics",
+      "topicId": "mathematicscb11-13-t1",
+      "subTopicId": "mathematicscb11-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "10 पारियों में एक बल्लेबाज के स्कोर 70, 38, 34, 48, 55, 42, 63, 46, 54, 44 हैं। माध्यिका के सापेक्ष माध्य विचलन है",
+      "questionEn": "The scores of a batsman in 10 innings are\n70,38,34,48,55,42,63,46,54,44. The mean deviation about median is",
+      "options": [
+        "7.6",
+        "8.2",
+        "8.6",
+        "8.4"
+      ],
+      "optionsEn": [
+        "7.6",
+        "8.2",
+        "8.6",
+        "8.4"
+      ],
+      "correctIndex": 2,
+      "explanation": "माध्यिका\n34, 38, 42, 44, 46, 48, 54, 55, 63, 70 $\\therefore$ माध्यिका\n$\\frac{46 + 48}{2} = 47$\nअतः, $\\sum\\left| xi - M_{d} \\right| = \\sum|xi - 47| = 86$\n$\\therefore M.D\\left( M_{2} \\right) = \\frac{\\sum\\left| xi - M_{d} \\right|}{N}$\n$= \\frac{86}{10} = 8.6$",
+      "explanationEn": "Median\n34, 38, 42, 44, 46, 48, 54, 55, 63, 70 $\\therefore$ median\n$\\frac{46 + 48}{2} = 47$\nHence, $\\sum\\left| xi - M_{d} \\right| = \\sum|xi - 47| = 86$\n$\\therefore M.D\\left( M_{2} \\right) = \\frac{\\sum\\left| xi - M_{d} \\right|}{N}$\n$= \\frac{86}{10} = 8.6$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11404
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "सांख्यिकी",
+          "titleEn": "Statistics"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "mathematicscb11-13-t1"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "mathematicscb11-13-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -3,7 +3,7 @@
   "chapterId": 6,
   "chapterTitle": "अध्याय 6",
   "chapterTitleEn": "Chapter 6",
-  "totalMcqs": 220,
+  "totalMcqs": 230,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-2340",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -27022,6 +27074,1203 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11176",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "15 समान खिलौनों को 3 बच्चों में इस प्रकार बाँटने के तरीकों की संख्या कि उनमें से प्रत्येक को कम से कम दो खिलौने मिलें, बराबर है:",
+      "questionEn": "The number of ways in which 15 identical toys can be distributed\namong 3 children so that each of them gets at least two toys is equal to",
+      "options": [
+        "$\\ ^{11}C_{2}$",
+        "$\\ ^{10}C_{2}$",
+        "$\\ ^{10}C_{3}$",
+        "$\\ ^{11}C_{3}$"
+      ],
+      "optionsEn": [
+        "$\\ ^{11}C_{2}$",
+        "$\\ ^{10}C_{2}$",
+        "$\\ ^{10}C_{3}$",
+        "$\\ ^{11}C_{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$x_{1} + x_{2} + x_{3} = 15$\n$x_{i} \\geq 2,\\text{ माना } y_{i} = x_{i} - 2$\n$\\Rightarrow y_{1} + y_{2} + y_{3} = 9,y_{i} \\geq 0$\n$\\therefore$ तरीकों की संख्या $= \\ ^{11}C_{2}$",
+      "explanationEn": "$x_{1} + x_{2} + x_{3} = 15$\n$x_{i} \\geq 2,\\ let\\ y_{i} = x_{i} - 2$\n$\\Rightarrow y_{1} + y_{2} + y_{3} = 9,y_{i} \\geq 0$\n$\\therefore$ no. of ways $= \\ ^{11}C_{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11176
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11209",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "शब्द 'BHARAT' के अक्षरों से बनने वाले उन शब्दों की संख्या जिनमें B और H कभी एक साथ नहीं आएँगे, है:",
+      "questionEn": "The number of words from the letters of the word ' BHARAT in\nwhich B and H will never come together, is",
+      "options": [
+        "360",
+        "240",
+        "120",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "360",
+        "240",
+        "120",
+        "none of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "इन अक्षरों से बनने वाले कुल शब्दों की संख्या $= \\frac{6!}{2!} = 360$\nउन शब्दों की संख्या जिनमें B और H एक साथ आते हैं $= \\frac{5!.2!}{2!}$\nअतः अभीष्ट शब्दों की संख्या $= 360 - 120 = 240$",
+      "explanationEn": "Total number of words with these\nletters $= \\frac{6!}{2!} = 360$\n Number of words in which B and H come together $= \\frac{5!.2!}{2!}$\n so the required number of words $= 360 - 120 = 240$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11209
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11249",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अंकों 0, 1, 3, 7, 9 का उपयोग करके (पुनरावृत्ति की अनुमति है) 7000 से कम प्राकृतिक संख्याओं की संख्या है:",
+      "questionEn": "Number of natural number's less than 7000 using digit 0, 1, 3,\n7, 9 (repetition allowed) is",
+      "options": [
+        "375",
+        "275",
+        "274",
+        "374"
+      ],
+      "optionsEn": [
+        "375",
+        "275",
+        "274",
+        "374"
+      ],
+      "correctIndex": 3,
+      "explanation": "पहला दूसरा तीसरा चौथा\nस्थान स्थान स्थान स्थान\nपहले स्थान को भरने के 3 तरीके हैं (0, 1, 3) शेष अंकों के लिए 5 तरीके हैं।\n(0000 शामिल नहीं है)\nअतः अभीष्ट उत्तर = 3.5.5.5 - 1 = 375 - 1 = 374",
+      "explanationEn": "Ist 2st 3st 4st\nposition position position position\nThere are 3 way to fill I^st position (0, 1, 3) for remaining digits\nthere are 5 ways.\n(0000 is not included)\nhence required ans = 3.5.5.5 - 1 = 375- 1 = 374",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11249
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11294",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "5 लड़कियों और 7 लड़कों की एक कक्षा पर विचार कीजिए। इस कक्षा से 2 लड़कियों और 3 लड़कों की बनने वाली विभिन्न टीमों की संख्या, यदि दो विशिष्ट लड़के A और B एक ही टीम का सदस्य बनने से मना करते हैं, है",
+      "questionEn": "Consider a class of 5 girls and 7 boys. The number of different\nteams consisting of 2 girls and 3 boys that can be formed from this\nclass, if there are two specific boys A and B, who refuse to be the\nmembers of the same team, is",
+      "options": [
+        "300",
+        "350",
+        "500",
+        "200"
+      ],
+      "optionsEn": [
+        "300",
+        "350",
+        "500",
+        "200"
+      ],
+      "correctIndex": 0,
+      "explanation": "बिना किसी प्रतिबंध के, टीम बनाने के कुल तरीके $\\ ^{7}C_{3} \\times \\ ^{5}C_{2} = 350$ हैं। यदि दो विशिष्ट लड़के एक ही टीम में हैं तो टीम बनाने के कुल तरीके $\\ ^{5}C_{1} \\times \\ ^{5}C_{2} = 50$ तरीके हैं। कुल तरीके = 350 - 50 = 300 तरीके",
+      "explanationEn": "Without any restriction, total number of ways of forming team\nis $\\ ^{7}C_{3} \\times \\ ^{5}C_{2} = 350$. If two specific boys are in\nsame team then total number of ways of forming team equals to\n$\\ ^{5}C_{1} \\times \\ ^{5}C_{2} = 50$ways total ways =350 - 50=300 ways",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11294
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11338",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक व्यक्ति एक-एक रुपये के 101 सिक्के अपने तीन बेटों में इस शर्त के साथ बाँटना चाहता है कि किसी को भी अन्य दो के संयुक्त योग से अधिक धन न मिले। ऐसा करने के तरीकों की संख्या है",
+      "questionEn": "A man wants to distribute 101 coins of a rupee each; among his\nthree sons with the condition that no one receives more money that the\ncombined sum of other two. The number of ways of doing this",
+      "options": [
+        "$\\ ^{103}C_{2} - 3.\\ ^{51}C_{2}$",
+        "$\\ ^{103}C_{2} - 3.\\ ^{52}C_{2}$",
+        "$\\ ^{103}C_{101}$",
+        "$\\ ^{103}C_{101} - \\ ^{51}C_{2}$"
+      ],
+      "optionsEn": [
+        "$\\ ^{103}C_{2} - 3.\\ ^{51}C_{2}$",
+        "$\\ ^{103}C_{2} - 3.\\ ^{52}C_{2}$",
+        "$\\ ^{103}C_{101}$",
+        "$\\ ^{103}C_{101} - \\ ^{51}C_{2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "x, y, z राशियाँ हैं, तब\n$x \\leq y + z \\Rightarrow x \\leq 101 - x$\n$\\Rightarrow x \\leq 50$\nऔर $y,z \\leq 50$\nx + y + z = 101\n$\\therefore$ तरीकों की संख्या = $\\left( 1 + x + x^{2} + \\ldots\\ldots.. + x^{50} \\right)^{3}$ में $x^{101}$ का गुणांक\n$= \\ ^{103}C_{101} - 3.\\ ^{52}C_{50}$",
+      "explanationEn": "x, y, z are amounts, then\n$x \\leq y + z \\Rightarrow x \\leq 101 - x$\n$\\Rightarrow x \\leq 50$\nand $y,z \\leq 50$\nx + y + z = 101\n$\\therefore$ no. of ways = coefficient\nof $x^{101}$ in $\\left( 1 + x + x^{2} + \\ldots\\ldots.. + x^{50} \\right)^{3}$\n$= \\ ^{103}C_{101} - 3.\\ ^{52}C_{50}$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11338
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11351",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "4 व्यक्तियों में 15 एक जैसे कंबल वितरित करने के कुल तरीकों की संख्या ताकि उनमें से प्रत्येक को कम से कम दो कंबल मिलें, बराबर है",
+      "questionEn": "Total number of ways in which 15 identical blankets can be\ndistributed among 4 persons so that each of them gets at least two\nblankets, equal to",
+      "options": [
+        "$\\ ^{10}C_{3}$",
+        "$\\ ^{9}C_{3}$",
+        "$\\ ^{11}C_{3}$",
+        "$\\ ^{10}C_{4}$"
+      ],
+      "optionsEn": [
+        "$\\ ^{10}C_{3}$",
+        "$\\ ^{9}C_{3}$",
+        "$\\ ^{11}C_{3}$",
+        "$\\ ^{10}C_{4}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "माना 4 व्यक्तियों को $B_{1},B_{2},B_{3},B_{4}$ संख्या में कंबल प्राप्त होते हैं\n$\\therefore B_{1} + B_{2} + B_{3} + B_{4} = 15$\n$\\left\\{ B_{1},B_{2},B_{3},B_{4} \\geq 2 \\right\\}$\nइस प्रकार तरीकों की संख्या $= \\ ^{10}C_{3}$",
+      "explanationEn": "Let 4 persons receive $B_{1},B_{2},B_{3},B_{4}$ number of\nblankets\n$\\therefore B_{1} + B_{2} + B_{3} + B_{4} = 15$\n$\\left\\{ B_{1},B_{2},B_{3},B_{4} \\geq 2 \\right\\}$\nThus number of ways $= \\ ^{10}C_{3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11351
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11490",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समुच्चय से n चुना जाता है और संख्या 2^n + 3^n + 5^n बनाई जाती है। n को चुनने के कुल तरीकों की संख्या ताकि बनी हुई संख्या 4 से विभाज्य हो, बराबर है",
+      "questionEn": "n is selected from the set and the number\n2^n + 3^n + 5^n is formed. Total number of ways of selecting n so\nthat the formed number is divisible by 4 is equal to",
+      "options": [
+        "50",
+        "49",
+        "48",
+        "51"
+      ],
+      "optionsEn": [
+        "50",
+        "49",
+        "48",
+        "51"
+      ],
+      "correctIndex": 1,
+      "explanation": "यदि n विषम है।\n$3^{n} = 4\\lambda_{1} - 1,5^{n} = 4\\lambda_{2} + 1$\n$\\Rightarrow$ यदि n > 2 हो तो 2^n + 3^n + 5^n, 4 से विभाज्य है\nइस प्रकार, n = 3, 5, 7, 9.....",
+      "explanationEn": "If n is odd.\n$3^{n} = 4\\lambda_{1} - 1,5^{n} = 4\\lambda_{2} + 1$\n$\\Rightarrow$ 2^n + 3^n + 5^n  is divisible by 4 if n > 2\nThus, n = 3, 5, 7, 9.....",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11490
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11493",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अंकों 0, 2, 3, 5 का उपयोग करके (पुनरावृत्ति की अनुमति नहीं है) बनाई गई सभी 4 अंकों की संख्याओं का योगफल बराबर है",
+      "questionEn": "The sum of all the 4 digits numbers formed using digits 0,2,3,5\n(repetition is not allowed) is equal to",
+      "options": [
+        "64440",
+        "63330",
+        "62220",
+        "66440"
+      ],
+      "optionsEn": [
+        "64440",
+        "63330",
+        "62220",
+        "66440"
+      ],
+      "correctIndex": 0,
+      "explanation": "बनाई गई सभी चार अंकों की संख्याओं का योगफल = सभी संख्याओं का योगफल - पहले स्थान पर 0 वाली संख्याओं का योगफल\nसभी संख्याओं का योगफल = 6(2+3+5+0)(1000+100+10+1)= 66660\nपहले स्थान पर 0 वाली संख्याओं का योगफल = 2(2+3+5) (100+10+1) = 2220\nअतः, उत्तर = 66660 - 2220 = 64440",
+      "explanationEn": "Sum of all four digit numbers formed = sum of all numbers - sum\nof numbers with 0 in the first place\nSum of all the numbers = 6(2+3+5+0)(1000+100+10+1)= 66660\nSum of numbers with 0 in the first place = 2(2+3+5) (100+10+1) = 2220\nHence, the answer = 66660 - 2220 = 64440",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11493
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11511",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "7 समान गेंदों को 3 अलग-अलग बक्सों में इस प्रकार वितरित करने के तरीकों की संख्या n है कि कोई भी बक्सा खाली न रहे और p सबसे छोटी सम अभाज्य संख्या है, तो $\\left\\lbrack \\frac{n - p}{3} \\right\\rbrack$ किसके बराबर है जहाँ G.I.F. को दर्शाता है।",
+      "questionEn": "The number of ways in which 7 identical balls can be distributed\ninto 3 different boxes such that no box remains empty is n and p is the\nleast even prime number, then\n$\\left\\lbrack \\frac{n - p}{3} \\right\\rbrack$is equal to where \ndenotesG.I.F.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "$n = \\ ^{7 - 1}C_{4} = \\ ^{6}C_{2} = \\frac{6.5}{2} = 15$\nअब p = 2\n$\\left\\lbrack \\frac{n - p}{3} \\right\\rbrack = \\left\\lbrack \\frac{13}{3} \\right\\rbrack$",
+      "explanationEn": "$n = \\ ^{7 - 1}C_{4} = \\ ^{6}C_{2} = \\frac{6.5}{2} = 15$\nNew p =2\n$\\left\\lbrack \\frac{n - p}{3} \\right\\rbrack = \\left\\lbrack \\frac{13}{3} \\right\\rbrack$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:numerical",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11511
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11533",
+      "chapterId": 6,
+      "chapterTitle": "क्रमचय एवं संचय",
+      "chapterTitleEn": "Permutations and Combinations",
+      "topicId": "mathematicscb11-6-t1",
+      "subTopicId": "mathematicscb11-6-t1-s1",
+      "topicCode": "6.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि a और b समुच्चय से संबंधित कोई दो संख्याएँ हैं, तो ऐसे युग्मों (a, b) की संख्या ताकि a और b का गुणनफल 3 से विभाज्य हो, है:",
+      "questionEn": "If a and b are any two numbers belonging to the set, then the number of pairs (a, b) such that product of a\nand b is divisible by 3 is",
+      "options": [
+        "5478",
+        "5278",
+        "2739",
+        "2639"
+      ],
+      "optionsEn": [
+        "5478",
+        "5278",
+        "2739",
+        "2639"
+      ],
+      "correctIndex": 0,
+      "explanation": "$S = \\{ 1,2,3,\\ldots.100\\}$\nS के अवयव निम्न रूप के हैं: $3n\\:3,6,9$,......... $99 \\rightarrow 33$ संख्याएँ\n$3n + 1:1,4,7,$....... $100 \\rightarrow 34$ संख्याएँ\n$3n + 2:2,5,8,$....... $98 \\rightarrow 33$ संख्याएँ\nयदि a b को 3 से विभाज्य होना है, तो या तो a या b 3 से विभाज्य हो या a और b दोनों 3 से विभाज्य हों",
+      "explanationEn": "$S = \\{ 1,2,3,\\ldots.100\\}$\n elements of S are of form $3n\\:3,6,9$,......... $99 \\rightarrow 33$\nnumber\n$3n + 1:1,4,7,$....... $100 \\rightarrow 34$ number\n$3n + 2:2,5,8,$....... $98 \\rightarrow 33$ number\nIf a b is to be divisible by 3 either a or b is divisible by 3 or both\na and b are to be divisible by",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.1.1",
+        "subtype:concept",
+        "topic:6.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11533
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "क्रमचय एवं संचय",
+          "titleEn": "Permutations and Combinations"
+        },
+        "topic": {
+          "code": "6.1",
+          "id": "mathematicscb11-6-t1"
+        },
+        "subTopic": {
+          "code": "6.1.1",
+          "id": "mathematicscb11-6-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -17,7 +17,6 @@ import java.io.OutputStreamWriter
 import java.net.HttpURLConnection
 import java.net.URL
 import java.net.URLEncoder
-import java.util.Base64
 import java.util.Locale
 import java.util.UUID
 
@@ -882,7 +881,7 @@ private suspend fun uploadCommunityMessage(
             val mimeMatch = Regex("data:(image/[^;]+)(?:;base64)?").find(imagePath.substring(0, comma))
             mime = mimeMatch?.groups?.get(1)?.value ?: "image/jpeg"
             val base64 = imagePath.substring(comma + 1)
-            imageBytes = Base64.getDecoder().decode(base64)
+            imageBytes = android.util.Base64.decode(base64, android.util.Base64.DEFAULT)
             if (imageBytes.size > 8 * 1024 * 1024) throw RuntimeException("Image too large (max 8 MB)")
             val ext = when (mime) { "image/png" -> ".png"; "image/webp" -> ".webp"; else -> ".jpg" }
             tempFile = File(host.cacheDir, "comm_${System.currentTimeMillis()}$ext")

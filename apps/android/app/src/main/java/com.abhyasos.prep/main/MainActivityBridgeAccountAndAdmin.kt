@@ -247,8 +247,9 @@ internal fun MainActivity.bridgeEnterExamLockMode(
     }
 }
 
-internal fun MainActivity.bridgeExitExamLockMode() {
-    runOnUiThread { if (!isFinishing && !isDestroyed) exitNativeExamLockMode() }
+internal fun MainActivity.bridgeExitExamLockMode(hostWebView: WebView) {
+    if (!isTrustedBridgeWebViewSync(hostWebView)) return
+    runOnUiThread { if (isTrustedBridgeWebViewSync(hostWebView) && !isFinishing && !isDestroyed) exitNativeExamLockMode() }
 }
 
 internal fun MainActivity.bridgeDispatchOpenInternetConnectivityPanel(hostWebView: WebView) {
@@ -423,6 +424,10 @@ internal fun MainActivity.bridgeConfirmCloseActiveLiveTest(hostWebView: WebView)
 internal fun MainActivity.bridgeDispatchDashboardAdminCall(hostWebView: WebView, action: () -> Unit) {
     runOnUiThread {
         if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+        if (!GoogleSignInManager.isAdmin(this)) {
+            showActionError("Admin access denied.")
+            return@runOnUiThread
+        }
         action()
     }
 }

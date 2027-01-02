@@ -31,6 +31,7 @@ foreach ((new NotesRepository())->subjectsIndex() as $row) {
     <button type="button" class="btn btn-sm btn-outline-secondary" data-cbt-preset="board100" data-i18n="cbtPresetBoard100">Full 100Q Board Mock</button>
     <button type="button" class="btn btn-sm btn-outline-secondary" data-cbt-preset="neet" data-i18n="cbtPresetNeet">NEET UG (+4/-1)</button>
     <button type="button" class="btn btn-sm btn-outline-secondary" data-cbt-preset="jee" data-i18n="cbtPresetJee">JEE Main (+4/-1)</button>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-cbt-preset="jee_adv" data-i18n="cbtPresetJeeAdv">JEE Advanced (+4/-1)</button>
   </div>
 
   <form id="cbtSetupForm" class="card filter-bar" method="post" action="/api/quiz/generate">
@@ -78,6 +79,7 @@ foreach ((new NotesRepository())->subjectsIndex() as $row) {
         <option value="foundation" data-i18n="cbtTierFoundation">Foundation (+1 / 0)</option>
         <option value="neet" data-i18n="cbtTierNeet">NEET (+4 / -1)</option>
         <option value="jee" data-i18n="cbtTierJee">JEE (+4 / -1)</option>
+        <option value="jee_adv" data-i18n="cbtTierJeeAdv">JEE Advanced (+4 / -1)</option>
       </select>
     </label>
     <label class="field">

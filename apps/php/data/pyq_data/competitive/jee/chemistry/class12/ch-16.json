@@ -3,7 +3,7 @@
   "chapterId": 16,
   "chapterTitle": "अध्याय 16",
   "chapterTitleEn": "Chapter 16",
-  "totalMcqs": 193,
+  "totalMcqs": 202,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-2712",
@@ -63,6 +63,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -142,10 +144,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -218,6 +224,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -297,10 +305,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -373,6 +385,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -453,10 +467,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -529,6 +547,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -608,10 +628,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -685,6 +709,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -766,10 +792,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -843,6 +873,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -924,10 +956,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1001,6 +1037,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1082,10 +1120,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1159,6 +1201,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1240,10 +1284,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1317,6 +1365,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1398,10 +1448,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1475,6 +1529,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1556,10 +1612,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1633,6 +1693,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1714,10 +1776,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1791,6 +1857,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1872,10 +1940,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1949,6 +2021,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2030,10 +2104,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2107,6 +2185,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2188,10 +2268,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2265,6 +2349,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2346,10 +2432,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2423,6 +2513,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2504,10 +2596,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -24600,6 +24696,1134 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10870",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किसका उपयोग रॉकेट प्रणोदकों में नहीं किया जाता है",
+      "questionEn": "Which of the following is not used in rocket propellants",
+      "options": [
+        "$H_{2}(l)$",
+        "$O_{2}(l)$",
+        "$N_{2}H_{4}(l)$",
+        "ये सभी"
+      ],
+      "optionsEn": [
+        "$H_{2}(l)$",
+        "$O_{2}(l)$",
+        "$N_{2}H_{4}(l)$",
+        "All of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "सभी ईंधन हैं।",
+      "explanationEn": "All are fuel.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10870
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10896",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा एक जीवाणुनाशी (bactericidal) प्रतिजैविक है?",
+      "questionEn": "Which of the following is a bactericidal antibiotic ?",
+      "options": [
+        "एरिथ्रोमाइसिन",
+        "टेट्रासाइक्लिन",
+        "क्लोरैम्फेनिकॉल",
+        "ओफ़्लॉक्सासिन"
+      ],
+      "optionsEn": [
+        "Erythromycin",
+        "Tetracycline",
+        "Chloramphenicol",
+        "Ofloxacin"
+      ],
+      "correctIndex": 3,
+      "explanation": "ओफ़्लॉक्सासिन एक जीवाणुनाशी प्रतिजैविक है। दूसरी ओर, एरिथ्रोमाइसिन, टेट्रासाइक्लिन और क्लोरैम्फेनिकॉल जीवाणुस्थैतिक (bacteriostatic) प्रतिजैविक हैं।",
+      "explanationEn": "Ofloxacin is a bactericidal antibiotic. On the other\nhand,erythromycin, tetracycline and chloramphenicol arebacteriostatic\nantibiotic.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10896
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10901",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किसे विस्तृत स्पेक्ट्रम प्रतिजैविक (broad spectrum antibiotics) के रूप में जाना जाता है?",
+      "questionEn": "Which one of the following is known as broad spectrum\nantibiotics?",
+      "options": [
+        "स्ट्रेप्टोमाइसिन",
+        "एम्पिसिलिन",
+        "क्लोरैम्फेनिकॉल",
+        "पेनिसिलिन G"
+      ],
+      "optionsEn": [
+        "Streptomycin",
+        "Ampicillin",
+        "Chloramphenicol",
+        "Penicillin G"
+      ],
+      "correctIndex": 2,
+      "explanation": "क्लोरैम्फेनिकॉल एक विस्तृत स्पेक्ट्रम प्रतिजैविक है जिसका उपयोग टाइफाइड, पेचिश, तीव्र ज्वर के उपचार में किया जाता है।",
+      "explanationEn": "Chloramphenicol is broad spectrum antibiotic used in the treatment\nof typhoid, dysentery,\nacute fever.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10901
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10928",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "I से IV के क्वथनांक का घटता हुआ क्रम है\nमेथिलफॉर्मेट एथिलफॉर्मेट आइसो-प्रोपिलफॉर्मेट n-प्रोपिलफॉर्मेट\nI II III IV",
+      "questionEn": "Decreasing order of boiling point of I to IV follow\nMethylformate Ethylformate Iso-propylformate n-propylformate\nI II III IV",
+      "options": [
+        "I > II > III > IV",
+        "III > IV > II > I",
+        "IV > III > II > I",
+        "I > II > IV > III"
+      ],
+      "optionsEn": [
+        "I > II > III > IV",
+        "III > IV > II > I",
+        "IV > III > II > I",
+        "I > II > IV > III"
+      ],
+      "correctIndex": 2,
+      "explanation": "क्वथनांक µ अणुभार।",
+      "explanationEn": "Boiling point µ molecular weight.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10928
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10942",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किसका उपयोग बिना किसी लत और बिना किसी रूपांतरण के संभावित रूप से पीड़ाहारी (analgesic) के रूप में किया जा सकता है",
+      "questionEn": "Which of the following can possibly be used as analgesic without\ncausing addiction and any modification",
+      "options": [
+        "मॉर्फीन",
+        "N-ऐसीटिल पैराऐमीनो फ़ीनॉल",
+        "डायजेपाम",
+        "टेट्रा हाइड्रो-कैट-इनॉल"
+      ],
+      "optionsEn": [
+        "Morphine",
+        "N -acetyl paraamino phenol",
+        "Diazepam",
+        "Tetra hydro-cat-enol"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"डायजेपाम\" का उपयोग बिना लत और रूपांतरण के पीड़ाहारी के रूप में किया जा सकता है।",
+      "explanationEn": "\"Diazepam\" can be used as analgesic without addition and\nmodification.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10942
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10960",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सी पूतिरोधी (antiseptic) औषधि नहीं है",
+      "questionEn": "Which of the following is not an antiseptic drug",
+      "options": [
+        "आयोडोफॉर्म",
+        "डेटॉल",
+        "गैमेक्सीन",
+        "जेंशियन वॉयलेट"
+      ],
+      "optionsEn": [
+        "Iodoform",
+        "Dettol",
+        "Gammexane",
+        "Genatian violet"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह एक कीटनाशक है।",
+      "explanationEn": "It is an insecticide.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10960
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10979",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मॉर्फीन है",
+      "questionEn": "Morphine is",
+      "options": [
+        "निश्चेतक",
+        "पीड़ाहारी",
+        "रोगाणुरोधक",
+        "प्रतिजैविक"
+      ],
+      "optionsEn": [
+        "Anesthetic",
+        "Analgesic",
+        "Antiseptic",
+        "Antibiotics"
+      ],
+      "correctIndex": 1,
+      "explanation": "मॉर्फीन पीड़ाहारी (analgesic) है।",
+      "explanationEn": "Morphine is analgesic.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10979
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11001",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दमा (Asthma) के रोगी श्वसन के लिए ..... के मिश्रण का उपयोग करते हैं",
+      "questionEn": "Asthma patient use a mixture of..... for respiration",
+      "options": [
+        "$O_{2}$ और $N_{2}O$",
+        "$O_{2}$ और $He$",
+        "$O_{2}$ और $NH_{3}$",
+        "$O_{2}$ और $CO$"
+      ],
+      "optionsEn": [
+        "$O_{2}$ and $N_{2}O$",
+        "$O_{2}$ and $He$",
+        "$O_{2}$ and $NH_{3}$",
+        "$O_{2}$ and $CO$"
+      ],
+      "correctIndex": 1,
+      "explanation": "श्वसन के लिए $O_{2}$ और He के मिश्रण का उपयोग किया जाता है क्योंकि हीलियम अक्रिय तथा हल्की गैस है और तीव्रता से विसरित होती है।",
+      "explanationEn": "A mixture of $O_{2}$ and He is used for respiration as helium is\ninert and light gas and diffuse rapidly.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11001
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11158",
+      "chapterId": 16,
+      "chapterTitle": "दैनिक जीवन में रसायन",
+      "chapterTitleEn": "Chemistry in Everyday Life",
+      "topicId": "chemistry-16-t1",
+      "subTopicId": "chemistry-16-t1-s1",
+      "topicCode": "16.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "शरीर में कैंसर कोशिकाओं की आगे की वृद्धि को किसके द्वारा रोका जाता है?",
+      "questionEn": "Further growth of cancerous cells in the body is arrested by",
+      "options": [
+        "फिजियोथेरेपी",
+        "कीमोथेरेपी",
+        "इलेक्ट्रोथेरेपी",
+        "साइकोथेरेपी"
+      ],
+      "optionsEn": [
+        "Physiotherapy",
+        "Chemotherapy",
+        "Electrotherapy",
+        "Psychotherapy"
+      ],
+      "correctIndex": 1,
+      "explanation": "कीमोथेरेपी के जनक पॉल एहरलिच ने इसे मेजबान को कोई क्षति पहुँचाए बिना औषधियों के उपयोग द्वारा संक्रामक सूक्ष्मजीवों को क्षति पहुँचाने या नष्ट करने के रूप में परिभाषित किया।",
+      "explanationEn": "Paul Ehrlich, the father of chemotherapy defined it to injure or\ndestroy infection microorganism by the use of drugs without causing any\ninjury to the host.",
+      "tags": [
+        "board:all",
+        "chapter:ch16",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:16.1.1",
+        "subtype:concept",
+        "topic:16.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11158
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 16,
+          "code": "CH16",
+          "title": "दैनिक जीवन में रसायन",
+          "titleEn": "Chemistry in Everyday Life"
+        },
+        "topic": {
+          "code": "16.1",
+          "id": "chemistry-16-t1",
+          "title": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+          "titleEn": "Drugs, Classification & Therapeutic Action"
+        },
+        "subTopic": {
+          "code": "16.1.1",
+          "id": "chemistry-16-t1-s1",
+          "title": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी",
+          "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

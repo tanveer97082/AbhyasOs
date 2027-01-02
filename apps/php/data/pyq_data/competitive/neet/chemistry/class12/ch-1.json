@@ -3,7 +3,7 @@
   "chapterId": 1,
   "chapterTitle": "अध्याय 1",
   "chapterTitleEn": "Chapter 1",
-  "totalMcqs": 193,
+  "totalMcqs": 204,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L1-1361",
@@ -65,6 +65,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -145,10 +147,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -222,6 +228,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -303,10 +311,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -378,6 +390,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -457,10 +471,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -533,6 +551,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -612,10 +632,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -687,6 +711,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -766,10 +792,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -841,6 +871,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -923,10 +955,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -999,6 +1035,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1079,10 +1117,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1153,6 +1195,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1236,10 +1280,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1312,6 +1360,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1396,10 +1446,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1471,6 +1525,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1554,10 +1610,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1630,6 +1690,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1714,10 +1776,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1789,6 +1855,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1872,10 +1940,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1948,6 +2020,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2032,10 +2106,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2107,6 +2185,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2190,10 +2270,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2266,6 +2350,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2350,10 +2436,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2425,6 +2515,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2508,10 +2600,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2584,6 +2680,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2668,10 +2766,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2743,6 +2845,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2826,10 +2930,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2902,6 +3010,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2986,10 +3096,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3061,6 +3175,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3144,10 +3260,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3220,6 +3340,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3304,10 +3426,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3379,6 +3505,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3462,10 +3590,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3538,6 +3670,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3622,10 +3756,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3697,6 +3835,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3780,10 +3920,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3856,6 +4000,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3940,10 +4086,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4015,6 +4165,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4098,10 +4250,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4174,6 +4330,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4258,10 +4416,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4333,6 +4495,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4416,10 +4580,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4492,6 +4660,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4576,10 +4746,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4651,6 +4825,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4734,10 +4910,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4810,6 +4990,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4894,10 +5076,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4969,6 +5155,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5052,10 +5240,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5128,6 +5320,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5212,10 +5406,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5287,6 +5485,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5370,10 +5570,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5446,6 +5650,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5530,10 +5736,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5605,6 +5815,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5688,10 +5900,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5764,6 +5980,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5848,10 +6066,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5923,6 +6145,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6006,10 +6230,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6082,6 +6310,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6166,10 +6396,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6241,6 +6475,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6324,10 +6560,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6400,6 +6640,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6484,10 +6726,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6559,6 +6805,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6642,10 +6890,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6718,6 +6970,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6802,10 +7056,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6877,6 +7135,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6960,10 +7220,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7036,6 +7300,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7120,10 +7386,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7195,6 +7465,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7278,10 +7550,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7354,6 +7630,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7438,10 +7716,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7513,6 +7795,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7596,10 +7880,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7672,6 +7960,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7756,10 +8046,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7831,6 +8125,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7914,10 +8210,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7990,6 +8290,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8074,10 +8376,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8149,6 +8455,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8232,10 +8540,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8308,6 +8620,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8392,10 +8706,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8467,6 +8785,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8550,10 +8870,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8626,6 +8950,8 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8710,10 +9036,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8785,6 +9115,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8868,10 +9200,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8944,6 +9280,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9024,10 +9362,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9100,6 +9442,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9180,10 +9524,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9256,6 +9604,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9336,10 +9686,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9412,6 +9766,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9492,10 +9848,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9568,6 +9928,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9648,10 +10010,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9724,6 +10090,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9804,10 +10172,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9880,6 +10252,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9960,10 +10334,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10036,6 +10414,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10116,10 +10496,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10192,6 +10576,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10272,10 +10658,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10348,6 +10738,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10428,10 +10820,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10504,6 +10900,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10584,10 +10982,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10660,6 +11062,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10740,10 +11144,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10815,6 +11223,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10894,10 +11304,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10969,6 +11383,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11048,10 +11464,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11123,6 +11543,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11202,10 +11624,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11278,6 +11704,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11358,10 +11786,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11434,6 +11866,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11514,10 +11948,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11590,6 +12028,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11670,10 +12110,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11745,6 +12189,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11824,10 +12270,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11899,6 +12349,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11978,10 +12430,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12055,6 +12511,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12135,10 +12593,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12212,6 +12674,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12292,10 +12756,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12369,6 +12837,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12449,10 +12919,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12526,6 +13000,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12606,10 +13082,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12683,6 +13163,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12763,10 +13245,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12840,6 +13326,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12920,10 +13408,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12997,6 +13489,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13077,10 +13571,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13154,6 +13652,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13234,10 +13734,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13311,6 +13815,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13391,10 +13897,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13468,6 +13978,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13548,10 +14060,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13625,6 +14141,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13705,10 +14223,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13782,6 +14304,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13862,10 +14386,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13939,6 +14467,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14019,10 +14549,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14096,6 +14630,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14176,10 +14712,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14253,6 +14793,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14333,10 +14875,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14410,6 +14956,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14490,10 +15038,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14567,6 +15119,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14647,10 +15201,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14724,6 +15282,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14804,10 +15364,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14881,6 +15445,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14962,10 +15528,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15039,6 +15609,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15120,10 +15692,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15197,6 +15773,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15278,10 +15856,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15355,6 +15937,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15436,10 +16020,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15513,6 +16101,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15594,10 +16184,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15671,6 +16265,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15752,10 +16348,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15828,6 +16428,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -15908,10 +16510,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -15984,6 +16590,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16064,10 +16672,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16140,6 +16752,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16220,10 +16834,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16297,6 +16915,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16378,10 +16998,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16453,6 +17077,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16536,10 +17162,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16613,6 +17243,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16694,10 +17326,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16769,6 +17405,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -16852,10 +17490,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -16929,6 +17571,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -17010,10 +17654,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -17085,6 +17733,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -17168,10 +17818,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -17245,6 +17899,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -17326,10 +17982,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -17401,6 +18061,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -17484,10 +18146,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -17561,6 +18227,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -17642,10 +18310,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -17717,6 +18389,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -17800,10 +18474,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -17877,6 +18555,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -17958,10 +18638,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -18033,6 +18717,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -18116,10 +18802,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -18193,6 +18883,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -18274,10 +18966,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -18349,6 +19045,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -18432,10 +19130,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -18509,6 +19211,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -18590,10 +19294,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -18665,6 +19373,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -18748,10 +19458,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -18825,6 +19539,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -18906,10 +19622,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -18981,6 +19701,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -19064,10 +19786,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -19141,6 +19867,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -19222,10 +19950,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -19297,6 +20029,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -19380,10 +20114,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -19457,6 +20195,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -19538,10 +20278,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -19613,6 +20357,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -19696,10 +20442,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -19773,6 +20523,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -19854,10 +20606,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -19929,6 +20685,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -20012,10 +20770,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -20089,6 +20851,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -20170,10 +20934,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -20245,6 +21013,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -20328,10 +21098,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -20405,6 +21179,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -20486,10 +21262,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -20561,6 +21341,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -20644,10 +21426,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -20721,6 +21507,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -20802,10 +21590,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -20877,6 +21669,8 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -20960,10 +21754,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -28500,6 +29298,1369 @@
         "recent": true
       },
       "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11604",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t1",
+      "subTopicId": "chemistry-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न में से किस व्यवस्था में उनके सामने बताए गए गुणधर्म के अनुसार, उचित क्रम नहीं दिया गया है?",
+      "questionEn": "In which one of the following arrangements the given sequence is not strictly according to the properties indicated against it?",
+      "options": [
+        "HF < HCl < HBr < HI : आम्लीय सामर्थ्य के बढ़ते क्रम में",
+        "H₂O < H₂S < H₂Se < H₂Te : pKₐ मानों के बढ़ते क्रम में",
+        "NH₃ < PH₃ < AsH₃ < SbH₃ : आम्लीय लक्षण के बढ़ते क्रम में",
+        "CO₂ < SiO₂ < SnO₂ < PbO₂ : ऑक्सीकरण क्षमता के बढ़ते क्रम में"
+      ],
+      "optionsEn": [
+        "HF < HCl < HBr < HI : increasing acidic strength",
+        "H₂O < H₂S < H₂Se < H₂Te : increasing pKₐ values",
+        "NH₃ < PH₃ < AsH₃ < SbH₃ : increasing acidic character",
+        "CO₂ < SiO₂ < SnO₂ < PbO₂ : increasing oxidizing power"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) H₂O < H₂S < H₂Se < H₂Te : pKₐ मानों के बढ़ते क्रम में",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) H₂O < H₂S < H₂Se < H₂Te : increasing pKₐ values",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11604
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11611",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t1",
+      "subTopicId": "chemistry-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "ऐथेन के निम्नतम स्थायी संरूपण में द्विफलक कोण है :",
+      "questionEn": "The dihedral angle of the least stable conformer of ethane is:",
+      "options": [
+        "120°",
+        "180°",
+        "60°",
+        "0°"
+      ],
+      "optionsEn": [
+        "120°",
+        "180°",
+        "60°",
+        "0°"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) 0°",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) 0°",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11611
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11613",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t1",
+      "subTopicId": "chemistry-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "वाय्वा भट्टी में प्राप्त किया जा सकने वाला अधिकतम तापमान है :",
+      "questionEn": "The maximum temperature that can be achieved in blast furnace is:",
+      "options": [
+        "1200 K तक",
+        "2200 K तक",
+        "1900 K तक",
+        "5000 K तक"
+      ],
+      "optionsEn": [
+        "upto 1200 K",
+        "upto 2200 K",
+        "upto 1900 K",
+        "upto 5000 K"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) 2200 K तक",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) upto 2200 K",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11613
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11615",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t1",
+      "subTopicId": "chemistry-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "Zr (Z = 40) एवं Hf (Z = 72) के परमाण्विक एवं आयनिक त्रिज्याएँ समान हैं। इसका कारण है :",
+      "questionEn": "Zr (Z = 40) and Hf (Z = 72) have similar atomic and ionic radii because of:",
+      "options": [
+        "दोनों समान समूह के सदस्य हैं",
+        "विकर्ण सम्बन्ध",
+        "लैन्थेनाइड आकुंचन",
+        "दोनों के रासायनिक गुणधर्म समान हैं"
+      ],
+      "optionsEn": [
+        "belonging to same group",
+        "diagonal relationship",
+        "lanthanoid contraction",
+        "having similar chemical properties"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) लैन्थेनाइड आकुंचन",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) lanthanoid contraction",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11615
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11617",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t1",
+      "subTopicId": "chemistry-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समतापीय परिस्थितियों में किसी आदर्श गैस के अनुक्रमणीय प्रसरण के लिए सही विकल्प है :",
+      "questionEn": "The right option for the statement 'Irreversible expansion of an ideal gas under isothermal conditions' is:",
+      "options": [
+        "ΔU = 0, ΔS(total) = 0",
+        "ΔU ≠ 0, ΔS(total) ≠ 0",
+        "ΔU = 0, ΔS(total) ≠ 0",
+        "ΔU ≠ 0, ΔS(total) = 0"
+      ],
+      "optionsEn": [
+        "ΔU = 0, ΔS(total) = 0",
+        "ΔU ≠ 0, ΔS(total) ≠ 0",
+        "ΔU = 0, ΔS(total) ≠ 0",
+        "ΔU ≠ 0, ΔS(total) = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) ΔU = 0, ΔS(total) ≠ 0",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) ΔU = 0, ΔS(total) ≠ 0",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11617
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11632",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t1",
+      "subTopicId": "chemistry-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "आयनों के निम्नलिखित युग्मों में से कौन एक समइलेक्ट्रॉनिक युग्म नहीं है?",
+      "questionEn": "Which of the following pairs of ions is not an isoelectronic pair?",
+      "options": [
+        "O2-, F-",
+        "Na+, Mg2+",
+        "Mn2+, Fe3+",
+        "Fe2+, Mn2+"
+      ],
+      "optionsEn": [
+        "O2-, F-",
+        "Na+, Mg2+",
+        "Mn2+, Fe3+",
+        "Fe2+, Mn2+"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) Fe2+, Mn2+",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Fe2+, Mn2+",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11632
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11642",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t1",
+      "subTopicId": "chemistry-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न में से असत्य कथन है :",
+      "questionEn": "The incorrect statement among the following is:",
+      "options": [
+        "लैन्थेनाइड आकुंचन की तुलना में एक तत्व से दूसरे तत्व का एक्टिनाइड आकुंचन अधिक है।",
+        "अधिकांश त्रिसंयोजी लैन्थेनाइड आयन ठोस अवस्था में रंगहीन होते हैं।",
+        "लैन्थेनाइड ऊष्मा एवं विद्युत के अच्छे चालक होते हैं।",
+        "एक्टिनाइड अत्यधिक अभिक्रियाशील धातुएँ हैं, विशेष रूप से जब वे सूक्ष्म विभाजित हैं।"
+      ],
+      "optionsEn": [
+        "Actinoid contraction is greater for element to element than Lanthanoid contraction.",
+        "Most of the trivalent Lanthanoid ions are colorless in the solid state.",
+        "Lanthanoids are good conductors of heat and electricity.",
+        "Actinoids are highly reactive metals, especially when finely divided."
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) अधिकांश त्रिसंयोजी लैन्थेनाइड आयन ठोस अवस्था में रंगहीन होते हैं।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Most of the trivalent Lanthanoid ions are colorless in the solid state.",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11642
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11650",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t1",
+      "subTopicId": "chemistry-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उस यौगिक को पहचानें जो हिन्सबर्ग अभिकर्मक के साथ क्रिया करके ठोस बनाएगा जो क्षार में घुलनशील है :",
+      "questionEn": "Identify the compound that will react with Hinsberg's reagent to give a solid which dissolves in alkali:",
+      "options": [
+        "CH₃-CH₂-NO₂",
+        "CH₃-CH₂-NH-CH₃",
+        "CH₃-CH₂-NH₂",
+        "CH₃-CH₂-N-CH₂-CH₃\n   |\n   CH₃"
+      ],
+      "optionsEn": [
+        "CH₃-CH₂-NO₂",
+        "CH₃-CH₂-NH-CH₃",
+        "CH₃-CH₂-NH₂",
+        "CH₃-CH₂-N-CH₂-CH₃\n   |\n   CH₃"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) CH₃-CH₂-NH₂",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) CH₃-CH₂-NH₂",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11650
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11651",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t3",
+      "subTopicId": "chemistry-1-t3-s1",
+      "topicCode": "1.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न अभिक्रियाओं में से कौन धातु विस्थापन अभिक्रिया है? सही विकल्प चुनें।",
+      "questionEn": "Which of the following reactions is a metal displacement reaction? Choose the right option.",
+      "options": [
+        "2KClO₃ → 2KCl + 3O₂",
+        "Cr₂O₃ + 2Al → Al₂O₃ + 2Cr",
+        "Fe + 2HCl → FeCl₂ + H₂↑",
+        "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂↑"
+      ],
+      "optionsEn": [
+        "2KClO₃ → 2KCl + 3O₂",
+        "Cr₂O₃ + 2Al → Al₂O₃ + 2Cr",
+        "Fe + 2HCl → FeCl₂ + H₂↑",
+        "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂↑"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) Cr₂O₃ + 2Al → Al₂O₃ + 2Cr",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Cr₂O₃ + 2Al → Al₂O₃ + 2Cr",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.3.1",
+        "subtype:concept",
+        "topic:1.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11651
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.3",
+          "id": "chemistry-1-t3",
+          "title": "ठोसों में अपूर्णताएँ, विद्युतीय एवं चुंबकीय गुण",
+          "titleEn": "Imperfections in Solids, Electrical & Magnetic Properties"
+        },
+        "subTopic": {
+          "code": "1.3.1",
+          "id": "chemistry-1-t3-s1",
+          "title": "शॉट्की, फ्रेंकेल, धातु आधिक्य (F-केंद्र) एवं अशुद्धता दोष",
+          "titleEn": "Imperfections in Solids (1.9): Schottky, Frenkel, Metal Excess (F-Centres) & Impurity Defects"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11673",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t3",
+      "subTopicId": "chemistry-1-t3-s1",
+      "topicCode": "1.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न क्षारीय मृदा धातु हैलाइडों में से कौन सहसंयोजी एवं कार्बनिक विलायकों में घुलनशील है?",
+      "questionEn": "Which one of the following alkaline earth metal halides is covalent and soluble in organic solvents?",
+      "options": [
+        "कैल्सियम क्लोराइड",
+        "स्ट्रोंशियम क्लोराइड",
+        "मैग्नीशियम क्लोराइड",
+        "बेरीलियम क्लोराइड"
+      ],
+      "optionsEn": [
+        "Calcium chloride",
+        "Strontium chloride",
+        "Magnesium chloride",
+        "Beryllium chloride"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) बेरीलियम क्लोराइड",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Beryllium chloride",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.3.1",
+        "subtype:concept",
+        "topic:1.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11673
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.3",
+          "id": "chemistry-1-t3",
+          "title": "ठोसों में अपूर्णताएँ, विद्युतीय एवं चुंबकीय गुण",
+          "titleEn": "Imperfections in Solids, Electrical & Magnetic Properties"
+        },
+        "subTopic": {
+          "code": "1.3.1",
+          "id": "chemistry-1-t3-s1",
+          "title": "शॉट्की, फ्रेंकेल, धातु आधिक्य (F-केंद्र) एवं अशुद्धता दोष",
+          "titleEn": "Imperfections in Solids (1.9): Schottky, Frenkel, Metal Excess (F-Centres) & Impurity Defects"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11677",
+      "chapterId": 1,
+      "chapterTitle": "ठोस अवस्था",
+      "chapterTitleEn": "The Solid State",
+      "topicId": "chemistry-1-t2",
+      "subTopicId": "chemistry-1-t2-s1",
+      "topicCode": "1.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कुल 14 प्रकार के ब्रेवे जालकों की अंतःकेन्द्रित एकक कोष्ठिकाओं की संख्या के लिए सही विकल्प है :",
+      "questionEn": "The correct option for the number of body-centred unit cells in all 14 types of Bravais lattice unit cells is:",
+      "options": [
+        "7",
+        "5",
+        "2",
+        "3"
+      ],
+      "optionsEn": [
+        "7",
+        "5",
+        "2",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) 3",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) 3",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.2.1",
+        "subtype:concept",
+        "topic:1.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11677
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "ठोस अवस्था",
+          "titleEn": "The Solid State"
+        },
+        "topic": {
+          "code": "1.2",
+          "id": "chemistry-1-t2",
+          "title": "क्रिस्टल जालक, एकक कोष्ठिका, संकुलन क्षमता एवं घनत्व",
+          "titleEn": "Crystal Lattices, Unit Cells, Packing Efficiency & Density"
+        },
+        "subTopic": {
+          "code": "1.2.1",
+          "id": "chemistry-1-t2-s1",
+          "title": "एकक कोष्ठिका (SCC, BCC, FCC), निबिड़ संकुलन एवं रिक्तियाँ",
+          "titleEn": "Crystal Lattices and Unit Cells (1.4), Number of Atoms in a Unit Cell (1.5) & Close Packed Structures (1.6)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
     }
   ],
   "shortQuestions": [
@@ -29623,6 +31784,8 @@
         "neet",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
         "pyq:jee",
         "pyq:jee:2027",
         "pyq:multi-exam",
@@ -29705,10 +31868,14 @@
           2027
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
           "JEE": [
             2027
           ],

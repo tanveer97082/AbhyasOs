@@ -3,7 +3,7 @@
   "chapterId": 1,
   "chapterTitle": "अध्याय 1",
   "chapterTitleEn": "Chapter 1",
-  "totalMcqs": 220,
+  "totalMcqs": 222,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-0141",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -332,10 +348,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -413,6 +437,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -501,10 +529,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -582,6 +618,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -670,10 +710,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27564,6 +27612,254 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10816",
+      "chapterId": 1,
+      "chapterTitle": "मात्रक एवं मापन",
+      "chapterTitleEn": "Units and Measurement",
+      "topicId": "physicscb11-1-t1",
+      "subTopicId": "physicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "चार विकल्प दिए गए हैं",
+      "questionEn": "has four choices",
+      "options": [
+        ",",
+        ",",
+        ",",
+        "जिनमें से केवल एक सही है]"
+      ],
+      "optionsEn": [
+        ",",
+        ",",
+        ",",
+        "out of which ONLY ONE is correct]"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main PYQ — सही उत्तर: ,",
+      "explanationEn": "JEE Main PYQ — Correct Answer: ,",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10816
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "मात्रक एवं मापन",
+          "titleEn": "Units and Measurement"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10836",
+      "chapterId": 1,
+      "chapterTitle": "मात्रक एवं मापन",
+      "chapterTitleEn": "Units and Measurement",
+      "topicId": "physicscb11-1-t1",
+      "subTopicId": "physicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक भौतिक राशि A चार प्रेक्षणों a, b, c और d से इस प्रकार संबंधित है $A = \\frac{a^{2}b^{3}}{c\\sqrt{d}}$\na, b, c और d के मापन में प्रतिशत त्रुटियाँ क्रमशः 1, 3, 2 और 2 हैं। राशि A में प्रतिशत त्रुटि क्या है?",
+      "questionEn": "A physical quantity A is related to fourobservation a, b, c and\nd as follows$A = \\frac{a^{2}b^{3}}{c\\sqrt{d}}$\nThe percentage errors of measurement in a, b, c and d are 1, 3, 2 and 2 respectively. Whatis the percentage error in the quantity A ?",
+      "options": [
+        "12",
+        "7",
+        "5",
+        "14"
+      ],
+      "optionsEn": [
+        "12",
+        "7",
+        "5",
+        "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\frac{dA}{A} = 2\\frac{da}{a} + 3\\frac{db}{b} + \\frac{dc}{c} + \\frac{1}{2}\\frac{dd}{d}$\n$\\%\\frac{dA}{A} = 2*1 + 3*3 + 1*2 + \\frac{1}{2}*2 = 14\\%.$",
+      "explanationEn": "$\\frac{dA}{A} = 2\\frac{da}{a} + 3\\frac{db}{b} + \\frac{dc}{c} + \\frac{1}{2}\\frac{dd}{d}$\n$\\%\\frac{dA}{A} = 2*1 + 3*3 + 1*2 + \\frac{1}{2}*2 = 14\\%.$",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10836
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "मात्रक एवं मापन",
+          "titleEn": "Units and Measurement"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "physics-1-t1",
+          "title": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+          "titleEn": "Electric Charge & Conductors/Insulators"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "physics-1-t1-s1",
+          "title": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन",
+          "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

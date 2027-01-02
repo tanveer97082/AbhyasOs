@@ -2,11 +2,8 @@ package com.abhyasos.prep
 
 import android.webkit.WebView
 import androidx.lifecycle.lifecycleScope
-import kotlinx.coroutines.CoroutineName
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.withTimeoutOrNull
 import org.json.JSONArray
 import org.json.JSONObject
 import java.text.SimpleDateFormat
@@ -388,15 +385,12 @@ internal fun MainActivity.bridgeGetFirebaseIdToken(hostWebView: WebView): String
     if (cached.isNotBlank() && expiryMs > System.currentTimeMillis() + 60_000L) {
         return cached
     }
-    // Token is stale or missing — refresh synchronously with a bounded timeout so
-    // callers never receive an expired token.
-    return runBlocking(Dispatchers.IO + CoroutineName("bridgeGetFirebaseIdToken")) {
-        runCatching {
-            withTimeoutOrNull(5_000L) {
-                GoogleSignInManager.ensureFreshIdToken(this@bridgeGetFirebaseIdToken)
-            }
-        }.getOrDefault(cached).orEmpty().ifBlank { cached }
+    // Token is stale or missing — trigger a non-blocking refresh so callers
+    // using the async bridge get a fresh token without blocking the JS thread.
+    lifecycleScope.launch(Dispatchers.IO) {
+        runCatching { GoogleSignInManager.ensureFreshIdToken(this@bridgeGetFirebaseIdToken) }
     }
+    return cached
 }
 
 internal fun MainActivity.bridgeSetFeatureControlsJson(hostWebView: WebView, payloadJson: String?) {

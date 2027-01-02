@@ -3,7 +3,7 @@
   "chapterId": 7,
   "chapterTitle": "अध्याय 7",
   "chapterTitleEn": "Chapter 7",
-  "totalMcqs": 220,
+  "totalMcqs": 233,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-2560",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -26985,6 +27037,1576 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10095",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए\n\n\\[\nX=\\left({ }^{10} C_{1}\\right)^{2}+2\\left({ }^{10} C_{2}\\right)^{2}+3\\left({ }^{10} C_{3}\\right)^{2}+\\cdots+10\\left({ }^{10} C_{10}\\right)^{2}\n\\]\n\nजहाँ ${ }^{10} C_{r}, r \\in\\{1,2, \\cdots, 10\\}$ द्विपद गुणांकों को दर्शाते हैं। तो, $\\frac{1}{1430} X$ का मान क्या है?",
+      "questionEn": "Let\n\n\\[\nX=\\left({ }^{10} C_{1}\\right)^{2}+2\\left({ }^{10} C_{2}\\right)^{2}+3\\left({ }^{10} C_{3}\\right)^{2}+\\cdots+10\\left({ }^{10} C_{10}\\right)^{2}\n\\]\n\nwhere ${ }^{10} C_{r}, r \\in\\{1,2, \\cdots, 10\\}$ denote binomial coefficients. Then, what is the value of $\\frac{1}{1430} X$?",
+      "options": [
+        "645",
+        "646",
+        "647",
+        "649"
+      ],
+      "optionsEn": [
+        "645",
+        "646",
+        "647",
+        "649"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 646",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 646",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:numerical",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10095
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10415",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$n$ का न्यूनतम मान, जिसके लिए $(\\sqrt[3]{7} + \\sqrt[3]{11})^n$ के द्विपद प्रसार में पूर्णांक पदों की संख्या 183 है, है:",
+      "questionEn": "The least value of $n$ for which the number of integral terms in the Binomial expansion of $(\\sqrt[3]{7} + \\sqrt[3]{11})^n$ is 183, is:",
+      "options": [
+        "2184",
+        "2196",
+        "2148",
+        "2172"
+      ],
+      "optionsEn": [
+        "2184",
+        "2196",
+        "2148",
+        "2172"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 2184",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 2184",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10415
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11175",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\left( C_{0} + C_{1} \\right)\\left( C_{1} + C_{2} \\right)\\ldots\\left( C_{n} - 1 + C_{n} \\right) = mC_{1}C_{2}$......$C_{n - 1}$, तो m है:",
+      "questionEn": "If\n$\\left( C_{0} + C_{1} \\right)\\left( C_{1} + C_{2} \\right)\\ldots\\left( C_{n} - 1 + C_{n} \\right) = mC_{1}C_{2}$......$C_{n - 1}$,\nthen m is",
+      "options": [
+        "$\\frac{(n + 1)^{n}}{n!}$",
+        "$\\frac{(n + 1)^{n - 1}}{(n - 1)!}$",
+        "$\\frac{(n + 1)^{n + 1}}{n!}$",
+        "$\\frac{n^{n - 1}}{(n - 1)!}$"
+      ],
+      "optionsEn": [
+        "$\\frac{(n + 1)^{n}}{n!}$",
+        "$\\frac{(n + 1)^{n - 1}}{(n - 1)!}$",
+        "$\\frac{(n + 1)^{n + 1}}{n!}$",
+        "$\\frac{n^{n - 1}}{(n - 1)!}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\left( C_{0} + C_{1} \\right)\\left( C_{1} + C_{2} \\right)\\left( C_{2} + C_{3} \\right)$.......$\\left( C_{n} - 1 + C_{n} \\right)$\n$= C_{0}\\left( 1 + \\frac{C_{1}}{C_{0}} \\right)C_{1}\\left( 1 + \\frac{C_{2}}{C_{1}} \\right)C_{2}\\left( 1 + \\frac{C_{3}}{C_{2}} \\right)$.......$C_{n - 1}\\left( 1 + \\frac{C_{n}}{C_{n - 1}} \\right)$\n$= C_{0}C_{1}C_{2}$.......$C_{n - 1}\\left( \\frac{n + 1}{1} \\right)\\left( \\frac{n + 1}{2} \\right)\\left( \\frac{n + 1}{3} \\right)$........$\\left( \\frac{n + 1}{n} \\right)$",
+      "explanationEn": "$\\left( C_{0} + C_{1} \\right)\\left( C_{1} + C_{2} \\right)\\left( C_{2} + C_{3} \\right)$.......$\\left( C_{n} - 1 + C_{n} \\right)$\n$= C_{0}\\left( 1 + \\frac{C_{1}}{C_{0}} \\right)C_{1}\\left( 1 + \\frac{C_{2}}{C_{1}} \\right)C_{2}\\left( 1 + \\frac{C_{3}}{C_{2}} \\right)$.......$C_{n - 1}\\left( 1 + \\frac{C_{n}}{C_{n - 1}} \\right)$\n$= C_{0}C_{1}C_{2}$.......$C_{n - 1}\\left( \\frac{n + 1}{1} \\right)\\left( \\frac{n + 1}{2} \\right)\\left( \\frac{n + 1}{3} \\right)$........$\\left( \\frac{n + 1}{n} \\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11175
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11179",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "श्रेणी $\\ ^{20}C_{0} - \\ ^{20}C_{1} + \\ ^{20}C_{2} - \\ ^{20}C_{3} + \\ldots + \\ ^{20}C_{10}$ का योग है:",
+      "questionEn": "The sum of the\nseries $\\ ^{20}C_{0} - \\ ^{20}C_{1} + \\ ^{20}C_{2} - \\ ^{20}C_{3} + \\ldots + \\ ^{20}C_{10}\\ is\\ $",
+      "options": [
+        "$- \\ ^{20}C_{10}$",
+        "$\\frac{1}{2}\\ 20C_{10}$",
+        "0",
+        "$20C_{10}$"
+      ],
+      "optionsEn": [
+        "$- \\ ^{20}C_{10}$",
+        "$\\frac{1}{2}\\ 20C_{10}$",
+        "0",
+        "$20C_{10}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(1 + x)^{20} = \\ ^{20}C_{0} + \\ ^{20}C_{1}x + \\ ^{20}C_{2}x^{2} +$.....$\\ ^{20}C_{20}x^{20}$\nहै\nx = - 1 रखने पर\n$\\Rightarrow 0 = \\ ^{20}C_{0} - \\ ^{20}C_{1} + \\ ^{20}C_{2}$.........$- \\ ^{20}C_{9} + \\ ^{20}C_{10} - \\ ^{20}C_{11} +$.....$+ \\ ^{20}C_{20}$\n$\\Rightarrow 0 = 2\\left( \\ ^{20}C_{0} - \\ ^{20}C_{1} +_{.}\\ldots\\ldots.. - \\ ^{20}C_{9} + \\ ^{20}C_{10} \\right) - \\ ^{20}C_{10}$",
+      "explanationEn": "$(1 + x)^{20} = \\ ^{20}C_{0} + \\ ^{20}C_{1}x + \\ ^{20}C_{2}x^{2} +$.....$\\ ^{20}C_{20}x^{20}$\nis\nPut x = - 1\n$\\Rightarrow 0 = \\ ^{20}C_{0} - \\ ^{20}C_{1} + \\ ^{20}C_{2}$.........$- \\ ^{20}C_{9} + \\ ^{20}C_{10} - \\ ^{20}C_{11} +$.....$+ \\ ^{20}C_{20}$\n$\\Rightarrow 0 = 2\\left( \\ ^{20}C_{0} - \\ ^{20}C_{1} +_{.}\\ldots\\ldots.. - \\ ^{20}C_{9} + \\ ^{20}C_{10} \\right) - \\ ^{20}C_{10}$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11179
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11204",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि ${(1 + 2x + kx^{2})}^{10}$ के प्रसार में $x^{3}$ का गुणांक 1140 है, तो k का मान _____ है।",
+      "questionEn": "If the coefficient of $x^{3}$ is 1140 in the expansion of\n${(1 + 2x + kx^{2})}^{10}$, then the value of k is _____.",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "${(1 + 2x + kx^{2})}^{10}$ के प्रसार में व्यापक पद $= \\frac{10!}{p!q!r!} \\cdot 1^{p} \\cdot (2x)^{q} \\cdot {(kx^{2})}^{r}$\n$= \\frac{10!}{p!q!r!} \\cdot 2^{q} \\cdot k^{r} \\cdot x^{q + 2r}$\nशर्त के अंतर्गत\n$p + q + r = 10$\n$q + 2r = 3$\n ------------------------------------\n p q r\n ------------ ------------ ------------\n 7 3 0\n 8 1 1\n ------------------------------------\nअब, ${(1 + 2x + kx^{2})}^{10}$ में $x^{3}$ का गुणांक\n$= \\frac{10!}{7!3!0!} \\cdot 2^{3} \\cdot k^{0} + \\frac{10}{8!1!1!} \\cdot 2^{1} \\cdot k^{1}$\n$= 960 + 180k$\nअब, $960 + 180k = 1140$\n$\\Rightarrow 180k = 180$\n$\\Rightarrow k = 1$",
+      "explanationEn": "General term in the expansion of\n${(1 + 2x + kx^{2})}^{10}\\ is = \\frac{10!}{p!q!r!} \\cdot 1^{p} \\cdot (2x)^{q} \\cdot {(kx^{2})}^{r}$\n$= \\frac{10!}{p!q!r!} \\cdot 2^{q} \\cdot k^{r} \\cdot x^{q + 2r}$\nUnder the condition\n$p + q + r = 10$\n$q + 2r = 3$\n ------------------------------------\n p q r\n ------------ ------------ ------------\n 7 3 0\n 8 1 1\n ------------------------------------\nNow, the coefficient of $x^{3}$ in ${(1 + 2x + kx^{2})}^{10}$\n$= \\frac{10!}{7!3!0!} \\cdot 2^{3} \\cdot k^{0} + \\frac{10}{8!1!1!} \\cdot 2^{1} \\cdot k^{1}$\n$= 960 + 180k$\nNow, $960 + 180k = 1140$\n$\\Rightarrow 180k = 180$\n$\\Rightarrow k = 1$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:numerical",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11204
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11207",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\left( \\frac{1 - t^{6}}{1 - t} \\right)^{3}$ के प्रसार में t^4 का गुणांक है:",
+      "questionEn": "The coefficient of t^4 in the expansion of\n$\\left( \\frac{1 - t^{6}}{1 - t} \\right)^{3}$ is",
+      "options": [
+        "12",
+        "14",
+        "10",
+        "15"
+      ],
+      "optionsEn": [
+        "12",
+        "14",
+        "10",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "(1 - t^6)^3 (1 - t)^-3 में t^4 का गुणांक\n= (1 - 3t^6 + 3t^12 - t^18) (1 - t)^-3 में t^4 का गुणांक\n= 1 × ^3 + 4-1^C_4 = ^6C_4 = 15",
+      "explanationEn": "coefficient of t^4 in (1 - t^6)^3 (1 - t)^-3\n= coefficient of t^4 in (1 - 3t^6 + 3t^12 - t^18) (1 - t)^-3\n= 1 × ^3 + 4-1^C_4 = ^6C_4 = 15",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11207
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11221",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\left( 1 + x^{\\log_{2}x} \\right)^{5}$ के द्विपद प्रसार में तीसरा पद 2560 के बराबर है, तो x का एक संभावित मान है:",
+      "questionEn": "If the third term in the binomial expansion of\n$\\left( 1 + x^{\\log_{2}x} \\right)^{5}$ equals 2560, then a possible\nvalue of x is",
+      "options": [
+        "$4\\sqrt{2}$",
+        "$\\frac{1}{8}$",
+        "$2\\sqrt{2}$",
+        "$\\frac{1}{4}$"
+      ],
+      "optionsEn": [
+        "$4\\sqrt{2}$",
+        "$\\frac{1}{8}$",
+        "$2\\sqrt{2}$",
+        "$\\frac{1}{4}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\left( 1 + x^{\\log_{2}x} \\right)^{5}$ के प्रसार में\nमान लीजिए तीसरा पद $T_{3} = \\left( x^{\\log_{2}x} \\right)^{2} = 2560$\n$\\Rightarrow \\left( x^{\\log_{2}x} \\right)^{2} = 256$\nदोनों पक्षों में आधार 2 पर लघुगणक लेने पर\n$\\Rightarrow 2\\left( \\log_{2}x \\right)^{2} = 8 \\Rightarrow \\left( \\log_{2}x \\right) = \\pm 2$\n$\\Rightarrow x = 4,\\frac{1}{4}$\nयहाँ, $x = \\frac{1}{4}$",
+      "explanationEn": "In the expansion of $\\left( 1 + x^{\\log_{2}x} \\right)^{5}$\nThird term say $T_{3} = \\left( x^{\\log_{2}x} \\right)^{2} = 2560$\n$\\Rightarrow \\left( x^{\\log_{2}x} \\right)^{2} = 256$\nTaking logarithm to the base 2 on both sides\n$\\Rightarrow 2\\left( \\log_{2}x \\right)^{2} = 8 \\Rightarrow \\left( \\log_{2}x \\right) = \\pm 2$\n$\\Rightarrow x = 4,\\frac{1}{4}$\nHere, $x = \\frac{1}{4}$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11221
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11311",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि (1- x)^21 के प्रसार में संख्यात्मक रूप से महत्तम पद में संख्यात्मक रूप से महत्तम गुणांक है (x > 0), तो x के मानों का पूर्ण समुच्चय है।",
+      "questionEn": "If numerically greatest term in the expansion of (1- x)^21 has\nthe numerically greatest co-efficient is (x > 0) then complete set of\nvalues of x are.",
+      "options": [
+        "$\\left\\lbrack \\frac{5}{6},\\frac{6}{5} \\right\\rbrack$",
+        "$\\left( \\frac{5}{6},\\frac{6}{5} \\right)$",
+        "$\\left( \\frac{6}{7},\\frac{7}{6} \\right)$",
+        "$\\left\\lbrack \\frac{6}{7},\\frac{7}{6} \\right\\rbrack$"
+      ],
+      "optionsEn": [
+        "$\\left\\lbrack \\frac{5}{6},\\frac{6}{5} \\right\\rbrack$",
+        "$\\left( \\frac{5}{6},\\frac{6}{5} \\right)$",
+        "$\\left( \\frac{6}{7},\\frac{7}{6} \\right)$",
+        "$\\left\\lbrack \\frac{6}{7},\\frac{7}{6} \\right\\rbrack$"
+      ],
+      "correctIndex": 1,
+      "explanation": "संख्यात्मक रूप से महत्तम गुणांक $\\ ^{21}C_{10}$ या $\\ ^{21}C_{11}$ है\n$\\left| \\ ^{21}C_{10}x^{10} \\right| > \\left| \\ ^{21}C_{9}x^{9} \\right| \\Rightarrow x > \\frac{5}{6}$\nइसी प्रकार,\n$x < \\frac{6}{5} \\Rightarrow x \\in \\left( \\frac{5}{6},\\frac{6}{5} \\right)$",
+      "explanationEn": "Numerically greatest coefficient is\n$\\ ^{21}C_{10}\\ or\\ \\ ^{21}C_{11}$\n$\\left| \\ ^{21}C_{10}x^{10} \\right| > \\left| \\ ^{21}C_{9}x^{9} \\right| \\Rightarrow x > \\frac{5}{6}$\nSimilarly,\n$x < \\frac{6}{5} \\Rightarrow x \\in \\left( \\frac{5}{6},\\frac{6}{5} \\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11311
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11414",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\left( 1 + x + x^{2} + x^{3} \\right)^{11}$ के प्रसार में x^4 का गुणांक है (जहाँ $(n\\ r\\ ) = \\ ^{n}C_{r})$",
+      "questionEn": "The coefficient of x^4 in the expansion of\n$\\left( 1 + x + x^{2} + x^{3} \\right)^{11}$ is\n(where $(n\\ r\\ ) = \\ ^{n}C_{r})$",
+      "options": [
+        "$(11\\ 4\\ )$",
+        "$(11\\ 4\\ ) + (11\\ 2\\ )$",
+        "$(11\\ 4\\ ) + (11\\ 2\\ ) + (11\\ 4\\ ) \\cdot (11\\ 2\\ )$",
+        "$(11\\ 4\\ ) + (11\\ 2\\ ) + (11\\ 1\\ )(11\\ 2\\ )$"
+      ],
+      "optionsEn": [
+        "$(11\\ 4\\ )$",
+        "$(11\\ 4\\ ) + (11\\ 2\\ )$",
+        "$(11\\ 4\\ ) + (11\\ 2\\ ) + (11\\ 4\\ ) \\cdot (11\\ 2\\ )$",
+        "$(11\\ 4\\ ) + (11\\ 2\\ ) + (11\\ 1\\ )(11\\ 2\\ )$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$1 + x + x^{2} + x^{3} = (1 + x) + x^{2}(1 + x) = (1 + x)\\left( 1 + x^{2} \\right)$\n$\\left( 1 + x + x^{2} + x^{3} \\right)^{11} = (1 + x)^{11}\\left( 1 + x^{2} \\right)^{11}$\nहमें x^4 का गुणांक चाहिए\n$\\left( 1 + \\ ^{11}C_{1}.x + \\ ^{11}C_{2}.x^{2} + \\ ^{11}C_{3}.x^{3} + \\ ^{11}C_{4}.x^{4} + \\ldots \\right) \\times \\left( 1 + \\ ^{11}C_{1}.x^{2} + \\ ^{11}C_{2}.{\\ x}^{4} + \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ldots\\ldots. \\right)$\n$\\therefore$ x^4 का गुणांक है\n$\\ ^{11}C_{2} + \\ ^{11}C_{2}\\ ^{11}C_{1} + \\ ^{11}C_{4} = 55 + 605 + 330 = 990$",
+      "explanationEn": "$1 + x + x^{2} + x^{3} = (1 + x) + x^{2}(1 + x) = (1 + x)\\left( 1 + x^{2} \\right)$\n$\\left( 1 + x + x^{2} + x^{3} \\right)^{11} = (1 + x)^{11}\\left( 1 + x^{2} \\right)^{11}$\nWe want the coefficient of x^4\n$\\left( 1 + \\ ^{11}C_{1}.x + \\ ^{11}C_{2}.x^{2} + \\ ^{11}C_{3}.x^{3} + \\ ^{11}C_{4}.x^{4} + \\ldots \\right) \\times \\left( 1 + \\ ^{11}C_{1}.x^{2} + \\ ^{11}C_{2}.{\\ x}^{4} + \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ldots\\ldots. \\right)$\n$\\therefore$ The coefficient of x^4 is\n$\\ ^{11}C_{2} + \\ ^{11}C_{2}\\ ^{11}C_{1} + \\ ^{11}C_{4} = 55 + 605 + 330 = 990$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11414
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11435",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "(1 + t)^2n के प्रसार में महत्तम पद का गुणांक महत्तम होता है यदि और केवल यदि $t \\in \\left( \\frac{9}{10},\\frac{10}{9} \\right)$ हो। (1 + x - 2x^2)^n के प्रसार में x^5 का गुणांक है",
+      "questionEn": "Greatest term in the expansion of (1 + t)^2n has greatest\ncoefficient if and only if\n$t \\in \\left( \\frac{9}{10},\\frac{10}{9} \\right)$. The coefficient of\nx^5 in the expansion of (1 + x - 2x^2)^n is",
+      "options": [
+        "126",
+        "120",
+        "128",
+        "124"
+      ],
+      "optionsEn": [
+        "126",
+        "120",
+        "128",
+        "124"
+      ],
+      "correctIndex": 0,
+      "explanation": "(1 + x)^2n के प्रसार में महत्तम पद का गुणांक महत्तम होता है\n$\\ $यदि x $\\in \\left( \\frac{n}{n + 1},\\frac{n + 1}{n} \\right) \\Rightarrow$ n = 9\n(1 + x - 2x^2)^9 में x^5 का गुणांक\n$= \\left( 1 + x + \\left( - 2x^{2} \\right) \\right)^{9}$\n$= \\frac{9!(1)^{\\alpha_{1}}(x)^{\\alpha_{2}}\\left( - 2x^{2} \\right)^{\\alpha_{3}}}{\\alpha_{1}!\\alpha_{2}!\\alpha_{3}!}$\n ------------------------------------\n ------------ ------------ ------------\n 6 1 2\n 4 5 0\n ------------------------------------\nगुणांक = 126",
+      "explanationEn": "Greatest term in the expansion of (1 + x)^2n is having\ngreatest coefficient\n$\\ $If  x\n$\\in \\left( \\frac{n}{n + 1},\\frac{n + 1}{n} \\right) \\Rightarrow$n = 9\ncoefficient of x^5 in (1 + x - 2x^2)^9\n$= \\left( 1 + x + \\left( - 2x^{2} \\right) \\right)^{9}$\n$= \\frac{9!(1)^{\\alpha_{1}}(x)^{\\alpha_{2}}\\left( - 2x^{2} \\right)^{\\alpha_{3}}}{\\alpha_{1}!\\alpha_{2}!\\alpha_{3}!}$\n ------------------------------------\n ------------ ------------ ------------\n 6 1 2\n 4 5 0\n ------------------------------------\nCoeff = 126",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11435
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11456",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "श्रेणी $\\frac{\\ ^{50}C_{0}}{50!50!} + \\frac{\\ ^{50}C_{1}}{49!51!} + \\frac{\\ ^{50}C_{2}}{48!52!}$ +.........+ $\\frac{\\ ^{50}C_{50}}{100!}$ का योगफल बराबर है",
+      "questionEn": "The sum of\nseries $\\frac{\\ ^{50}C_{0}}{50!50!} + \\frac{\\ ^{50}C_{1}}{49!51!} + \\frac{\\ ^{50}C_{2}}{48!52!}$+.........+$\\frac{\\ ^{50}C_{50}}{100!}$ equal\nto",
+      "options": [
+        "$\\frac{1}{100!}\\ ^{150}C_{50}$",
+        "$\\frac{1}{100!}^{100}C_{50}$",
+        "$\\frac{1}{150!}\\ ^{100}C_{50}$",
+        "$\\frac{1}{50!}^{150}C_{50}$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{100!}\\ ^{150}C_{50}$",
+        "$\\frac{1}{100!}^{100}C_{50}$",
+        "$\\frac{1}{150!}\\ ^{100}C_{50}$",
+        "$\\frac{1}{50!}^{150}C_{50}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\sum_{r = 0}^{50}\\mspace{2mu}\\frac{\\ ^{50}C_{r}}{(50 - r)!(50 + r)!}$\n$= \\frac{1}{100!}\\sum_{r = 0}^{50}\\mspace{2mu}\\left( \\ ^{50}C_{r}\\ ^{100}C_{50 - r} \\right)$\n$= \\frac{1}{100!}\\left( \\ ^{50}C_{0}\\ ^{100}C_{50} + \\ ^{50}C_{1}\\ ^{100}C_{49} + \\ldots\\ldots\\ldots + \\ ^{50}C_{50}\\ ^{100}C_{0} \\right)$\n$= \\frac{1}{100!}\\left( \\ ^{150}C_{50} \\right)$",
+      "explanationEn": "$\\sum_{r = 0}^{50}\\mspace{2mu}\\frac{\\ ^{50}C_{r}}{(50 - r)!(50 + r)!}$\n$= \\frac{1}{100!}\\sum_{r = 0}^{50}\\mspace{2mu}\\left( \\ ^{50}C_{r}\\ ^{100}C_{50 - r} \\right)$\n$= \\frac{1}{100!}\\left( \\ ^{50}C_{0}\\ ^{100}C_{50} + \\ ^{50}C_{1}\\ ^{100}C_{49} + \\ldots\\ldots\\ldots + \\ ^{50}C_{50}\\ ^{100}C_{0} \\right)$\n$= \\frac{1}{100!}\\left( \\ ^{150}C_{50} \\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11456
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11492",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $(a + b + c)^{n} + (a + b - c)^{n}$ के प्रसार में पदों की संख्या 4 है और $\\sin^{- 1}\\left( \\frac{\\sqrt{x}}{n} \\right) + \\sin^{- 1}\\sqrt{1 - \\frac{x}{n^{2}}} + \\tan^{- 1}(y) = \\frac{2\\pi}{3}$ तो x^2 + 3y^2 का न्यूनतम मान है",
+      "questionEn": "If number of terms in expansion of\n$(a + b + c)^{n} + (a + b - c)^{n}\\ are\\ 4$ and\n$\\sin^{- 1}\\left( \\frac{\\sqrt{x}}{n} \\right) + \\sin^{- 1}\\sqrt{1 - \\frac{x}{n^{2}}} + \\tan^{- 1}(y) = \\frac{2\\pi}{3}$then\nminimum value of x^2 + 3y^2 is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(a + b + c)^{n} + (a + b - c)^{n} = 2\\left\\lbrack {}^{n}C_{0}(a + b)^{n} + nC_{2}(a + b)^{n - 2}C^{2} + \\ldots. \\right\\rbrack$\n$(n + 1) + (n - 1) = 4 \\Rightarrow n = 2$\n$0 \\leq \\frac{\\sqrt{x}}{2} \\leq 1,0 \\leq 1 - \\frac{x}{4} \\leq 1 \\Rightarrow 0 \\leq x \\leq 4$\n$\\frac{\\pi}{2} + \\tan^{- 1}y = \\frac{2\\pi}{3} \\Rightarrow y = \\frac{1}{\\sqrt{3}} \\Rightarrow 2y^{2} = 1$\n∴ न्यूनतम मान 0 + 1 = 1 है",
+      "explanationEn": "$(a + b + c)^{n} + (a + b - c)^{n} = 2\\left\\lbrack {}^{n}C_{0}(a + b)^{n} + nC_{2}(a + b)^{n - 2}C^{2} + \\ldots. \\right\\rbrack$\n$(n + 1) + (n - 1) = 4 \\Rightarrow n = 2$\n$0 \\leq \\frac{\\sqrt{x}}{2} \\leq 1,0 \\leq 1 - \\frac{x}{4} \\leq 1 \\Rightarrow 0 \\leq x \\leq 4$\n$\\frac{\\pi}{2} + \\tan^{- 1}y = \\frac{2\\pi}{3} \\Rightarrow y = \\frac{1}{\\sqrt{3}} \\Rightarrow 2y^{2} = 1$\n∴ minimum value is 0 +1=1",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:numerical",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11492
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11528",
+      "chapterId": 7,
+      "chapterTitle": "द्विपद प्रमेय",
+      "chapterTitleEn": "Binomial Theorem",
+      "topicId": "mathematicscb11-7-t1",
+      "subTopicId": "mathematicscb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $a_{n} = \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{1}{\\ ^{n}C_{r}},\\ then\\ \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{r}{\\ ^{n}C_{r}} = \\frac{k}{4}n \\cdot a_{n}$ तो k बराबर है",
+      "questionEn": "If\n$a_{n} = \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{1}{\\ ^{n}C_{r}},\\ then\\ \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{r}{\\ ^{n}C_{r}} = \\frac{k}{4}n \\cdot a_{n}$\nthen k is equal to",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "हमारे पास है\n$S = \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{r}{\\ ^{n}C_{r}} = \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{n - r}{\\ ^{n}C_{n - r}} = \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{n}{\\ ^{n}C_{r}} - \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{r}{\\ ^{n}C_{r}}$\n$= na_{n} - S$\n$\\Rightarrow S = \\frac{1}{2}na_{n} = \\frac{2}{4}na_{n} \\Rightarrow k = 2$",
+      "explanationEn": "We have\n$S = \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{r}{\\ ^{n}C_{r}} = \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{n - r}{\\ ^{n}C_{n - r}} = \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{n}{\\ ^{n}C_{r}} - \\sum_{r = 0}^{n}\\mspace{2mu}\\frac{r}{\\ ^{n}C_{r}}$\n$= na_{n} - S$\n$\\Rightarrow S = \\frac{1}{2}na_{n} = \\frac{2}{4}na_{n} \\Rightarrow k = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.1.1",
+        "subtype:numerical",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11528
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "द्विपद प्रमेय",
+          "titleEn": "Binomial Theorem"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "mathematicscb11-7-t1"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "mathematicscb11-7-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

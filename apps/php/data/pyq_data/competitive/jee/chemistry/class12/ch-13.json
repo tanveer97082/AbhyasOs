@@ -3,7 +3,7 @@
   "chapterId": 13,
   "chapterTitle": "अध्याय 13",
   "chapterTitleEn": "Chapter 13",
-  "totalMcqs": 193,
+  "totalMcqs": 196,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-2133",
@@ -57,6 +57,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -67,12 +68,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -154,13 +162,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -168,8 +186,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -226,6 +244,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -236,12 +255,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -323,13 +349,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -337,8 +373,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -395,6 +431,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -405,12 +442,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -491,13 +535,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -505,8 +559,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -563,6 +617,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -573,12 +628,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -660,13 +722,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -674,8 +746,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -740,6 +812,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -833,10 +909,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -911,6 +995,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1004,10 +1092,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1082,6 +1178,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1175,10 +1275,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1253,6 +1361,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1346,10 +1458,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1426,6 +1546,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1517,10 +1641,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1597,6 +1729,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1688,10 +1824,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1768,6 +1912,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1859,10 +2007,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1938,6 +2094,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2028,10 +2188,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2107,6 +2275,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2197,10 +2369,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2276,6 +2456,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2366,10 +2550,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2445,6 +2637,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2535,10 +2731,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2614,6 +2818,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2704,10 +2912,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2783,6 +2999,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2873,10 +3093,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -24861,6 +25089,383 @@
         "recent": true
       },
       "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11020",
+      "chapterId": 13,
+      "chapterTitle": "ऐमीन",
+      "chapterTitleEn": "Amines",
+      "topicId": "chemistry-13-t1",
+      "subTopicId": "chemistry-13-t1-s2",
+      "topicCode": "13.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "${CH}_{3}{CH}_{2}{CH}_{2}CN + 2H_{2}\\overset{Pd}{\\longrightarrow}$\nउपरोक्त अभिक्रिया में निम्नलिखित में से कौन-सा यौगिक बनता है?",
+      "questionEn": "${CH}_{3}{CH}_{2}{CH}_{2}CN + 2H_{2}\\overset{Pd}{\\longrightarrow}$\nWhich of the following compound is formed in the above reaction?",
+      "options": [
+        "${CH}_{3}{CH}_{2}{CH}_{2}{CH}_{2}{NH}_{2}$",
+        "${CH}_{3}{CH}_{2}{CH}_{2}{NH}_{2}$",
+        "${CH}_{3}{CH}_{2}{CH}_{2}{CH}_{2}{CH}_{2}{NH}_{2}$",
+        "उपरोक्त में से कोई नहीं"
+      ],
+      "optionsEn": [
+        "${CH}_{3}{CH}_{2}{CH}_{2}{CH}_{2}{NH}_{2}$",
+        "${CH}_{3}{CH}_{2}{CH}_{2}{NH}_{2}$",
+        "${CH}_{3}{CH}_{2}{CH}_{2}{CH}_{2}{CH}_{2}{NH}_{2}$",
+        "None of the above"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऐल्किल नाइट्राइलों का अपचयन उत्प्रेरक के रूप में पैलेडियम, प्लैटिनम या निकेल जैसी धातु का उपयोग करके किया जाता है।\nअतः,\n${CH}_{3}{CH}_{2}{CH}_{2}CN + 2H_{2}\\overset{Pd}{\\longrightarrow}{CH}_{3}{CH}_{2}{CH}_{2}{CH}_{2}{NH}_{2}$",
+      "explanationEn": "Alkyl nitriles are reduced using a metal like palladium,\nplatinum or nickel as a catalyst.\nSo,\n${CH}_{3}{CH}_{2}{CH}_{2}CN + 2H_{2}\\overset{Pd}{\\longrightarrow}{CH}_{3}{CH}_{2}{CH}_{2}{CH}_{2}{NH}_{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11020
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "ऐमीन",
+          "titleEn": "Amines"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "chemistry-13-t1",
+          "title": "ऐमीन: संरचना, विरचन, क्षारकता एवं अभिक्रियाएँ",
+          "titleEn": "Amines: Structure, Preparation, Basicity & Reactions"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "chemistry-13-t1-s2",
+          "title": "क्षारकता क्रम, कार्बिलऐमीन एवं हिन्सबर्ग परीक्षण",
+          "titleEn": "Physical Properties (13.5) & Chemical Reactions (13.6: Basicity Order, Carbylamine, Hinsberg Test, Aniline Substitution)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11046",
+      "chapterId": 13,
+      "chapterTitle": "ऐमीन",
+      "chapterTitleEn": "Amines",
+      "topicId": "chemistry-13-t2",
+      "subTopicId": "chemistry-13-t2-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब विभिन्न प्रकार के लवणों के विलेयता गुणनफल स्थिरांक Ksp लगभग समान हों, परन्तु एक से कम हों, तो सर्वाधिक विलेय लवण वह होता है",
+      "questionEn": "When different types of salts have nearly same solubility\nproduct constants Ksp, but less than one, the most soluble salt is that",
+      "options": [
+        "जो प्रति सूत्र इकाई अधिकतम संख्या में आयन उत्पन्न करता है",
+        "जो प्रति सूत्र इकाई न्यूनतम संख्या में आयन उत्पन्न करता है",
+        "जो अधिकतम आवेश वाले आयन उत्पन्न करता है",
+        "जो न्यूनतम आवेश वाले आयन उत्पन्न करता है"
+      ],
+      "optionsEn": [
+        "Which produces maximum number of ions per formula unit",
+        "Which produces minimum number of ions per formula unit",
+        "Which produces ions with maximum charge",
+        "Which produces ions with miniumum charge"
+      ],
+      "correctIndex": 0,
+      "explanation": "AB, AB2, AB3,.......... आदि विभिन्न लवणों के लिए क्रमशः Ksp = s2, 4s3, 27s4............ होते हैं। यदि विभिन्न लवणों के लिए Ksp समान हो, तो उस लवण के लिए s अधिक होता है जो अधिक संख्या में आयन उत्पन्न करता है।",
+      "explanationEn": "For different salts such as AB, AB2, AB3,..........etc. Ksp = s2, 4s3, 27s4............ respectively. If Ksp is same for different salts, then s is more for the salt in which produces more number of ions.",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11046
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "ऐमीन",
+          "titleEn": "Amines"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "chemistry-13-t2",
+          "title": "डाइऐज़ोनियम लवण",
+          "titleEn": "Diazonium Salts"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "chemistry-13-t2-s1",
+          "title": "डाइऐज़ोटीकरण, सैंडमेयर, गाटरमान एवं युग्मन अभिक्रियाएँ",
+          "titleEn": "Method of Preparation (13.7), Physical Properties (13.8), Chemical Reactions (13.9: Sandmeyer, Gattermann, Coupling) & Importance (13.10)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11054",
+      "chapterId": 13,
+      "chapterTitle": "ऐमीन",
+      "chapterTitleEn": "Amines",
+      "topicId": "chemistry-13-t1",
+      "subTopicId": "chemistry-13-t1-s2",
+      "topicCode": "13.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन गर्म करने पर विस्फोटित होता है?",
+      "questionEn": "Which of the following explode on heating?",
+      "options": [
+        "ऐज़ाइड",
+        "सल्फेट",
+        "क्लोराइड",
+        "फॉस्फाइड"
+      ],
+      "optionsEn": [
+        "Azides",
+        "Sulphates",
+        "Chlorides",
+        "Phosphides"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुछ प्रयोग कैल्सियम और बेरियम ऐज़ाइड तथा टेट्राज़ीन का वर्णन करते हैं, जो ठोस अवस्था में विस्फोटित होते हैं। गलित ऐज़ाइड का विस्फोट द्रव के स्व-तापन के कारण होता है। विघटित हो रहे द्रव के ऊपर अक्रिय गैस की उपस्थिति से विस्फोट सुगम होता है, द्रव ऐज़ाइड का स्व-तापन सतह के पास अभिक्रिया के ऊष्मा उत्पादों के प्रतिधारण के कारण होता है।",
+      "explanationEn": "some experiments describe on calcium and barium azid and\ntetrazene, which explode while they are solid. The explosion of the\nmolten azides is due to self heating of the liquid. Explosion is\nfacilitated by the presence of an inert gas above the decomposing liquid\nself heating of the liquid azides is due to the retention of heat\nproducts of reaction near the surface.",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11054
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "ऐमीन",
+          "titleEn": "Amines"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "chemistry-13-t1",
+          "title": "ऐमीन: संरचना, विरचन, क्षारकता एवं अभिक्रियाएँ",
+          "titleEn": "Amines: Structure, Preparation, Basicity & Reactions"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "chemistry-13-t1-s2",
+          "title": "क्षारकता क्रम, कार्बिलऐमीन एवं हिन्सबर्ग परीक्षण",
+          "titleEn": "Physical Properties (13.5) & Chemical Reactions (13.6: Basicity Order, Carbylamine, Hinsberg Test, Aniline Substitution)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "shortQuestions": [
@@ -24914,6 +25519,10 @@
         "multi-exam",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
         "pyq:multi-exam",
@@ -24998,10 +25607,18 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ],

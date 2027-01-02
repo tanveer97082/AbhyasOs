@@ -16,7 +16,7 @@ final class CorsMiddleware
     {
         $origin = Http::header('Origin');
         if ($origin !== '') {
-            $allowed = self::allowedOrigins();
+            $allowed = self::allowedOrigins($origin);
             if (in_array($origin, $allowed, true)) {
                 header('Access-Control-Allow-Origin: ' . $origin);
                 header('Vary: Origin');
@@ -36,7 +36,7 @@ final class CorsMiddleware
     /**
      * @return array<int, string>
      */
-    private static function allowedOrigins(): array
+    private static function allowedOrigins(string $origin = ''): array
     {
         $configured = Env::get('CORS_ALLOWED_ORIGINS', '');
         $appUrl = Env::get('APP_URL', '');

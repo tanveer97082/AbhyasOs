@@ -3,7 +3,7 @@
   "chapterId": 12,
   "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
   "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
-  "totalMcqs": 193,
+  "totalMcqs": 205,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-1940",
@@ -69,6 +69,10 @@
         "ncert",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
         "pyq:multi-exam",
@@ -160,10 +164,18 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ],
@@ -229,6 +241,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -239,12 +252,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -326,13 +346,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -340,8 +370,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -398,6 +428,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -408,12 +439,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -495,13 +533,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -509,8 +557,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -566,6 +614,7 @@
         "exam:neet-aligned",
         "has:explanation",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -576,12 +625,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -662,13 +718,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -676,8 +742,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -734,6 +800,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -744,12 +811,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -831,13 +905,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -845,8 +929,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -911,6 +995,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1005,10 +1093,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1083,6 +1179,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1176,10 +1276,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1254,6 +1362,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1347,10 +1459,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1425,6 +1545,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1518,10 +1642,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1596,6 +1728,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1689,10 +1825,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1767,6 +1911,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1860,10 +2008,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1938,6 +2094,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2031,10 +2191,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2110,6 +2278,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2200,10 +2372,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2278,6 +2458,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2367,10 +2551,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2446,6 +2638,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2536,10 +2732,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2616,6 +2820,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2707,10 +2915,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2787,6 +3003,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2878,10 +3098,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2957,6 +3185,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3047,10 +3279,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3126,6 +3366,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3216,10 +3460,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3296,6 +3548,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3387,10 +3643,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3466,6 +3730,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3556,10 +3824,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3635,6 +3911,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3725,10 +4005,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3804,6 +4092,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3894,10 +4186,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3973,6 +4273,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4063,10 +4367,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4142,6 +4454,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4232,10 +4548,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -25326,6 +25650,1522 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10279",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सूची-II में दी गई अभिक्रियाओं से प्राप्त मुख्य उत्पाद सूची-I में उल्लिखित नामित अभिक्रियाओं के लिए अभिकारक हैं। सूची-I को सूची-II से मिलाइए और सही विकल्प चुनिए।\n\n\n\n\\textbf{सूची-I}\n\n\n\n(P) ईटार्ड अभिक्रिया\n\n\n\n(Q) गैटरमान अभिक्रिया\n\n\n\n(R) गैटरमान-कॉख अभिक्रिया\n\n\n\n(S) रोसनमुंड अपचयन\n\n\n\n\n\n\n\n\\textbf{सूची-II}\n\n\n\n(1) ऐसिटोफीनोन $\\stackrel{\\mathrm{Zn}-\\mathrm{Hg}, \\mathrm{HCl}}{\\longrightarrow}$\n\n\n\n(2) टॉलूईन $\\underset{\\text{(ii)}\\mathrm{SOCl}_{2}}{\\stackrel{\\text { (i) } \\mathrm{KMnO}_{4}, \\mathrm{KOH}, \\Delta}{\\longrightarrow}}$\n\n\n\n\n\n(3) बेंजीन $\\underset{\\text { anhyd. } \\mathrm{AlCl}_{3}}{\\stackrel{\\mathrm{CH}_{3} \\mathrm{Cl}}{\\longrightarrow}}$\n\n\n\n(4) ऐनिलीन $\\underset{273-278 \\mathrm{~K}}{\\stackrel{\\mathrm{NaNO}_{2} / \\mathrm{HCl}}{\\longrightarrow}}$\n\n\n\n(5) फीनॉल $\\stackrel{\\mathrm{Zn}, \\Delta}{\\longrightarrow}$",
+      "questionEn": "The major products obtained from the reactions in List-II are the reactants for the named reactions mentioned in List-I. Match List-I with List-II and choose the correct option.\n\n\n\n\\textbf{List-I}\n\n\n\n(P) Etard reaction\n\n\n\n(Q) Gattermann reaction\n\n\n\n(R) Gattermann-Koch reaction\n\n\n\n(S) Rosenmund reduction\n\n\n\n\n\n\n\n\\textbf{List-II}\n\n\n\n(1) Acetophenone $\\stackrel{\\mathrm{Zn}-\\mathrm{Hg}, \\mathrm{HCl}}{\\longrightarrow}$\n\n\n\n(2) Toluene $\\underset{\\text{(ii)}\\mathrm{SOCl}_{2}}{\\stackrel{\\text { (i) } \\mathrm{KMnO}_{4}, \\mathrm{KOH}, \\Delta}{\\longrightarrow}}$\n\n\n\n\n\n(3) Benzene $\\underset{\\text { anhyd. } \\mathrm{AlCl}_{3}}{\\stackrel{\\mathrm{CH}_{3} \\mathrm{Cl}}{\\longrightarrow}}$\n\n\n\n(4) Aniline $\\underset{273-278 \\mathrm{~K}}{\\stackrel{\\mathrm{NaNO}_{2} / \\mathrm{HCl}}{\\longrightarrow}}$\n\n\n\n(5) Phenol $\\stackrel{\\mathrm{Zn}, \\Delta}{\\longrightarrow}$",
+      "options": [
+        "$\\mathrm{P} \\rightarrow 2$; $\\mathrm{Q} \\rightarrow 4 ; \\mathrm{R} \\rightarrow 1 ; \\mathrm{S} \\rightarrow 3$",
+        "$\\mathrm{P} \\rightarrow 1$; $\\mathrm{Q} \\rightarrow 3$; $\\mathrm{R} \\rightarrow 5$; $\\mathrm{S} \\rightarrow 2$",
+        "$\\mathrm{P} \\rightarrow 3$; $\\mathrm{Q} \\rightarrow 2 ; \\mathrm{R} \\rightarrow 1$; $\\mathrm{S} \\rightarrow 4$",
+        "$\\mathrm{P} \\rightarrow 3$; $\\mathrm{Q} \\rightarrow 4$; R $\\rightarrow 5$; $\\mathrm{S} \\rightarrow 2$"
+      ],
+      "optionsEn": [
+        "$\\mathrm{P} \\rightarrow 2$; $\\mathrm{Q} \\rightarrow 4 ; \\mathrm{R} \\rightarrow 1 ; \\mathrm{S} \\rightarrow 3$",
+        "$\\mathrm{P} \\rightarrow 1$; $\\mathrm{Q} \\rightarrow 3$; $\\mathrm{R} \\rightarrow 5$; $\\mathrm{S} \\rightarrow 2$",
+        "$\\mathrm{P} \\rightarrow 3$; $\\mathrm{Q} \\rightarrow 2 ; \\mathrm{R} \\rightarrow 1$; $\\mathrm{S} \\rightarrow 4$",
+        "$\\mathrm{P} \\rightarrow 3$; $\\mathrm{Q} \\rightarrow 4$; R $\\rightarrow 5$; $\\mathrm{S} \\rightarrow 2$"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Adv 2023 पेपर 1 — सही विकल्प: (D) $\\mathrm{P} \\rightarrow 3$; $\\mathrm{Q} \\rightarrow 4$; R $\\rightarrow 5$; $\\mathrm{S} \\rightarrow 2$",
+      "explanationEn": "JEE Adv 2023 Paper 1 — Correct Option: (D) $\\mathrm{P} \\rightarrow 3$; $\\mathrm{Q} \\rightarrow 4$; R $\\rightarrow 5$; $\\mathrm{S} \\rightarrow 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10279
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10876",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक निश्चित वेग से गतिमान एक कण X की डी-ब्रॉग्ली तरंगदैर्ध्य 1Aº है। यदि कण Y का द्रव्यमान और वेग X का 75% हो तो तरंगदैर्ध्य होगी",
+      "questionEn": "A particle X moving with certain velocity has a de-Broglie\nwavelength of 1Aº. If particle and\nvelocity 75 that of will be",
+      "options": [
+        "0.19 Aº",
+        "5.33 Aº",
+        "6.88 Aº",
+        "4.8 Aº"
+      ],
+      "optionsEn": [
+        "0.19 Aº",
+        "5.33 Aº",
+        "6.88 Aº",
+        "4.8 Aº"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{\\lambda_{x}}{\\lambda_{Y}} = \\left\\lbrack \\frac{m_{Y}}{m_{x}} \\right\\rbrack \\cdot \\left\\lbrack \\frac{V_{Y}}{V_{x}} \\right\\rbrack$\n= 2.25 × 0.75 = $\\frac{3}{16};\\lambda_{Y} = \\frac{16}{3}\\lambda_{x}$ =\n5.33 Aº",
+      "explanationEn": "$\\frac{\\lambda_{x}}{\\lambda_{Y}} = \\left\\lbrack \\frac{m_{Y}}{m_{x}} \\right\\rbrack \\cdot \\left\\lbrack \\frac{V_{Y}}{V_{x}} \\right\\rbrack$\n= 2.25 × 0.75 = $\\frac{3}{16};\\lambda_{Y} = \\frac{16}{3}\\lambda_{x}$ =\n5.33 Aº",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10876
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10911",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दिया गया है कि H-परमाणु में, n = 1 से n = 2 के लिए संक्रमण ऊर्जा 10.2 eV है, तो Be^3+ में इसी संक्रमण के लिए ऊर्जा है",
+      "questionEn": "Given that in H-atom, the transition energy for n = 1 to n = 2\nis 10.2 eV, the energy for the same transition in Be^3+ is",
+      "options": [
+        "20.4 eV",
+        "30.6 eV",
+        "40.8 eV",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "20.4 eV",
+        "30.6 eV",
+        "40.8 eV",
+        "None of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\Delta$E = z^2 x 10.2 ev\n=16 x 10.2 ev\n=162.3 ev",
+      "explanationEn": "$\\Delta$E = z^2 x 10.2 ev\n=16 x 10.2 ev\n=162.3 ev",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10911
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10937",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "0.1 mg द्रव्यमान के एक गतिमान पिंड की तरंगदैर्ध्य 3.31 × 10-29 m है। J में पिंड की गतिज ऊर्जा होगी",
+      "questionEn": "The wavelength of a moving body of mass 0.1 mg is 3.31 × 10-29\nm. The kinetic energy of the body in J would be",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\lambda = \\frac{h}{mv}$\n$mv = \\frac{h}{\\lambda}$\n$m^{2}v^{2} = \\frac{h^{2}}{m\\lambda^{2}}$\n$\\frac{1}{2}{mv}^{2} = \\frac{h^{2}}{2m\\lambda^{2}}$\n$KE = \\frac{h^{2}}{2m\\lambda^{2}} = \\frac{\\left( 6.6 \\times 10^{- 34} \\right)^{2}}{2 \\times 10^{- 4} \\times \\left( 3.31 \\times 10^{- 29} \\right)^{2}} = 2 \\times 10^{- 6}$",
+      "explanationEn": "$\\lambda = \\frac{h}{mv}$\n$mv = \\frac{h}{\\lambda}$\n$m^{2}v^{2} = \\frac{h^{2}}{m\\lambda^{2}}$\n$\\frac{1}{2}{mv}^{2} = \\frac{h^{2}}{2m\\lambda^{2}}$\n$KE = \\frac{h^{2}}{2m\\lambda^{2}} = \\frac{\\left( 6.6 \\times 10^{- 34} \\right)^{2}}{2 \\times 10^{- 4} \\times \\left( 3.31 \\times 10^{- 29} \\right)^{2}} = 2 \\times 10^{- 6}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:numerical",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10937
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10943",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जिंक ब्लेंड के समान संरचना किसमें पाई जाती है",
+      "questionEn": "Structure similar to zinc blende is found in",
+      "options": [
+        "AgCl",
+        "NaCl",
+        "CuCl",
+        "TlCl"
+      ],
+      "optionsEn": [
+        "AgCl",
+        "NaCl",
+        "CuCl",
+        "TlCl"
+      ],
+      "correctIndex": 2,
+      "explanation": "जिंक ब्लेंड (ZnS) की संरचना fcc होती है और यह 4: 4 उपसहसंयोजन संख्या वाला एक आयनिक क्रिस्टल है।",
+      "explanationEn": "Zinc blende (ZnS) has fcc structure and is an ionic crystal\nhaving 4: 4 co-ordination number.",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10943
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10946",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "1 atm और 298 K पर एक लीटर हाइड्रोजन गैस को परमाण्वीय हाइड्रोजन की प्रथम उत्तेजित अवस्था में उत्तेजित करने के लिए आवश्यक ऊर्जा की गणना कीजिए। H-H बंध के वियोजन के लिए ऊर्जा 436 kJ mol-1 है।",
+      "questionEn": "Calculate the energy required to excite one litre Hydrogen gas\nat 1 atm and 298 K to first excited state of atomic hydrogen. The energy\nfor the dissociation of H-H bond is 436 kJ mol-1.",
+      "options": [
+        "97",
+        "98",
+        "99",
+        "101"
+      ],
+      "optionsEn": [
+        "97",
+        "98",
+        "99",
+        "101"
+      ],
+      "correctIndex": 1,
+      "explanation": "हाइड्रोजन गैस के मोलों की संख्या का निर्धारण\n$n = \\frac{PV}{RT} = \\frac{1 \\times 1}{0.082 \\times 298} = 0.0409$\nसंबंधित अभिक्रिया है\n$H_{2} \\longrightarrow 2H;\\Delta H = kJ{mol}^{- 1}$\nहाइड्रोजन गैस के 0.0409 मोल को परमाण्वीय अवस्था में लाने के लिए आवश्यक ऊर्जा\n$= 436 \\times 0.0409 = 17.83kJ$\n1 मोल H2 गैस में 6.02 × 1023 अणु होते हैं\n0.0409 मोल H2 गैस $= \\frac{6.02 \\times 10^{23}}{1} \\times 0.0409$\nचूँकि 1 अणु H2 गैस में 2 हाइड्रोजन परमाणु होते हैं\n6.02 × 1023 × 0.0409 अणु H2 गैस\n$= 2 \\times 6.02 \\times 10^{23} \\times 0.0409\\ $\n$= 4.92 \\times 10^{22}\\ atoms$\nमूल अवस्था से अगली उत्तेजित अवस्था में इलेक्ट्रॉन को उत्तेजित करने के लिए आवश्यक ऊर्जा\n$= 13.6\\left( \\frac{1}{n_{1}^{2}} - \\frac{1}{n_{2}^{2}} \\right)eV = 13.6 \\times \\left( \\frac{1}{1} - \\frac{1}{4} \\right) = 13.6 \\times \\$",
+      "explanationEn": "Determination of number of moles of hydrogen gas\n$n = \\frac{PV}{RT} = \\frac{1 \\times 1}{0.082 \\times 298} = 0.0409$\nThe concerned reaction is\n$H_{2} \\longrightarrow 2H;\\Delta H = kJ{mol}^{- 1}$\nEnergy required to bring 0.0409 moles of hydrogen gas to atomic state\n$= 436 \\times 0.0409 = 17.83kJ$\n1 mole of H2 gas has 6.02 × 1023 molecules\n0.0409 mole of H2 gas $= \\frac{6.02 \\times 10^{23}}{1} \\times 0.0409$\nSince 1 molecule of H2 gas has 2 hydrogen atoms\n6.02 × 1023 × 0.0409 molecules of H2 gas\n$= 2 \\times 6.02 \\times 10^{23} \\times 0.0409\\ $\n$= 4.92 \\times 10^{22}\\ atoms$\nEnergy required to excite an electron from the ground state to the next\nexcited state\n$= 13.6\\left( \\frac{1}{n_{1}^{2}} - \\frac{1}{n_{2}^{2}} \\right)eV = 13.6 \\times \\left( \\frac{1}{1} - \\frac{1}{4} \\right) = 13.6 \\times \\",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:numerical",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10946
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11019",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "इलेक्ट्रॉन चक्रण के लिए क्वांटम संख्याएँ निरूपित करती हैं",
+      "questionEn": "The quantum numbers of for the electron spin\nrepresent",
+      "options": [
+        "क्रमशः दक्षिणावर्त और वामावर्त दिशा में इलेक्ट्रॉन का घूर्णन",
+        "क्रमशः वामावर्त और दक्षिणावर्त दिशा में इलेक्ट्रॉन का घूर्णन",
+        "क्रमशः ऊपर और नीचे की ओर इंगित इलेक्ट्रॉन का चुंबकीय आघूर्ण",
+        "दो क्वांटम यांत्रिक चक्रण अवस्थाएँ जिनका कोई चिरसम्मत अनुरूप नहीं है।"
+      ],
+      "optionsEn": [
+        "Rotation of the electron in clockwise and anticlockwise direction\nrespectively",
+        "Rotation of the electron in anticlockwise and clockwise direction\nrespectively",
+        "Magnetic moment of the electron pointing up and down respectively",
+        "Two quantum mechanical spin states which have no classical\nanalogue."
+      ],
+      "correctIndex": 3,
+      "explanation": "चक्रण क्वांटम संख्याएँ श्रोडिंगर के तरंग समीकरण का हल नहीं हैं। यह एक स्वेच्छ संख्या है जिसका कोई भौतिक अर्थ नहीं है।",
+      "explanationEn": "Spin quantum numbers are not solution of Schrodinger's wave\nequation. It is a an arbitrary number which has no physical meaning.",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11019
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-11050",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक परमाणु में, क्वांटम संख्याएँ n = 4, $\\left| m_{\\mathcal{l}} \\right| = 1$ तथा $m_{s} = - 1/2$ रखने वाले इलेक्ट्रॉनों की कुल संख्या है",
+      "questionEn": "In an atom, the total number of electrons having quantum numbers\nn = 4, $\\left| m_{\\mathcal{l}} \\right| = 1$ and $m_{s} = - 1/2$ is",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "n = 4 $m_{\\mathcal{l}} = 1$\nअतः $\\ \\mathcal{l}$ हो सकता है = 3,2,1\nअर्थात् Hf; 2 कक्षक\nHd; 2 कक्षक\nHp; 2 कक्षक\nअतः कुल 6 कक्षक, और हमें $ms\\ = \\ - \\frac{1}{2}$ चाहिए, अर्थात् केवल एक प्रकार का चक्रण। अतः, 6 इलेक्ट्रॉन।",
+      "explanationEn": "n = 4 $m_{\\mathcal{l}} = 1$\nHence$\\ \\mathcal{l}$ can be = 3,2,1\ni.e. Hf; 2 orbitals\nHd; 2 orbitals\nHp; 2 orbitals\nHence total of 6 orbitals, and we want $ms\\ = \\ - \\frac{1}{2}$, that\nis only one kind of spin. So, 6 electrons.",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:numerical",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11050
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11053",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "1g बर्फ को पिघलाने के लिए आवश्यक ऊर्जा 33J है। 10 g बर्फ को पिघलाने के लिए 4.67 ×10^13 sec^-1 आवृत्ति के विकिरण के कितने क्वांटा अवशोषित होने चाहिए",
+      "questionEn": "The energy required to melt 1g ice is 33J. The number of quanta\nof radiation of frequency 4.67 ×10^13 sec^-1, that must be absorbed\nto melt 10 g ice is",
+      "options": [
+        "1.065 ×10^22",
+        "3.205 ×10^23",
+        "9.076 ×10^20",
+        "None of these"
+      ],
+      "optionsEn": [
+        "1.065 ×10^22",
+        "3.205 ×10^23",
+        "9.076 ×10^20",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "explanation": "ΔE = n.h.(ν)\n33 x 10 J= n. $6.62 \\times 10⁻³⁴\\ J \\cdot s\\ $ 4.67 ×10^13 sec^-1\nn = 1.065 ×10^22",
+      "explanationEn": "ΔE = n.h.(ν) \n33 x 10 J= n. $6.62 \\times 10⁻³⁴\\ J \\cdot s\\ $ 4.67 ×10^13 sec^-1\nn = 1.065 ×10^22",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11053
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11083",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक परमाणु तीन इलेक्ट्रॉनों के ह्रास द्वारा एक आयन बनाता है। आयन का इलेक्ट्रॉनिक विन्यास है। आयन का प्रतीक है",
+      "questionEn": "A atom forms an ion by the loss of three electrons. The ion has\nan electronic configuration The symbol of the ion is",
+      "options": [
+        "Fe^3+",
+        "Ni3^+",
+        "Co^3+",
+        "Mn^+3"
+      ],
+      "optionsEn": [
+        "Fe^3+",
+        "Ni3^+",
+        "Co^3+",
+        "Mn^+3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ni: 4s^2",
+      "explanationEn": "Ni: 4s^2",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11083
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11116",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t1",
+      "subTopicId": "chemistry-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "H के एक कक्षक के त्रिज्यीय प्रायिकता वितरण वक्र में 4 स्थानीय उच्चिष्ठ हैं। यदि कक्षक में 3 कोणीय नोड हैं, तो कक्षक होगा:",
+      "questionEn": "The radial probability distribution curve of an orbital of H has\n4 local mixima. If orbital has 3 angular node then orbital will be",
+      "options": [
+        "7f",
+        "8f",
+        "7d",
+        "8d"
+      ],
+      "optionsEn": [
+        "7f",
+        "8f",
+        "7d",
+        "8d"
+      ],
+      "correctIndex": 0,
+      "explanation": "$n\\mathcal{- l} = 4$\n$\\mathcal{l =}3$\nn = 7: अतः 7f",
+      "explanationEn": "$n\\mathcal{- l} = 4$\n$\\mathcal{l =}3$\nn = 7: so 7f",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11116
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "chemistry-12-t1",
+          "title": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+          "titleEn": "Aldehydes and Ketones: Preparation & Reactions"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "chemistry-12-t1-s1",
+          "title": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ",
+          "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11123",
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "topicId": "chemistry-12-t2",
+      "subTopicId": "chemistry-12-t2-s1",
+      "topicCode": "12.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "प्रगलन द्वारा कॉपर के निष्कर्षण में किसे हटाने के लिए योगज के रूप में सिलिका का उपयोग किया जाता है?",
+      "questionEn": "Extraction of copper by smelting uses silica as an additive tore\nmove",
+      "options": [
+        "Cu_2 S",
+        "FeO",
+        "FeS",
+        "Cu_2 O"
+      ],
+      "optionsEn": [
+        "Cu_2 S",
+        "FeO",
+        "FeS",
+        "Cu_2 O"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रगलन प्रक्रिया में शामिल अभिक्रिया इस प्रकार दी जाती है,\n$Q = \\frac{\\pi r^{4}}{8\\eta}\\frac{\\Delta P}{L}$\n$\\frac{P_{1}r_{1}^{4}}{l_{1}} = \\frac{P_{2}r_{2}^{4}}{l_{2}}$\nइस प्रक्रिया में\n$\\frac{P_{r_{1}}^{4}}{l_{1}} = \\frac{4P_{1}r_{2}^{4}}{\\frac{I_{1}}{4}}$\n गालक (फ्लक्स) बनाता है और $u_{initial\\ } = \\frac{5}{2}$ NRT\n$r_{2}^{4} = \\frac{r_{1}^{4}}{16}$\n$r_{2} = \\frac{r_{1}}{2}$\nआधात्री (गैंग) बनाता है जिसके परिणामस्वरूप बनता है\n$u_{final\\ } = \\frac{3}{2}(2nRT) + \\frac{5}{2}(N - n)RT$\n$= \\frac{1}{2}nRT + \\frac{5}{2}NRT$",
+      "explanationEn": "The reaction involved in the smelting process is given by,\n$Q = \\frac{\\pi r^{4}}{8\\eta}\\frac{\\Delta P}{L}$\n$\\frac{P_{1}r_{1}^{4}}{l_{1}} = \\frac{P_{2}r_{2}^{4}}{l_{2}}$\nIn this prosses\n$\\frac{P_{r_{1}}^{4}}{l_{1}} = \\frac{4P_{1}r_{2}^{4}}{\\frac{I_{1}}{4}}$\n forms the flux and $u_{initial\\ } = \\frac{5}{2}$ NRT \n$r_{2}^{4} = \\frac{r_{1}^{4}}{16}$\n$r_{2} = \\frac{r_{1}}{2}$\nforms the gangue which results in the formation of\n$u_{final\\ } = \\frac{3}{2}(2nRT) + \\frac{5}{2}(N - n)RT$\n$= \\frac{1}{2}nRT + \\frac{5}{2}NRT$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:12.2.1",
+        "subtype:concept",
+        "topic:12.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11123
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+          "titleEn": "Aldehydes, Ketones and Carboxylic Acids"
+        },
+        "topic": {
+          "code": "12.2",
+          "id": "chemistry-12-t2",
+          "title": "कार्बोक्सिलिक अम्ल",
+          "titleEn": "Carboxylic Acids"
+        },
+        "subTopic": {
+          "code": "12.2.1",
+          "id": "chemistry-12-t2-s1",
+          "title": "कार्बोक्सिलिक अम्ल विरचन, अम्लीय प्रबलता एवं HVZ अभिक्रिया",
+          "titleEn": "Nomenclature (12.6), Methods of Preparation (12.7), Physical Properties (12.8), Chemical Reactions (12.9: Acidity, HVZ) & Uses (12.10)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

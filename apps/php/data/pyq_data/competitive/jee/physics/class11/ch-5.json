@@ -3,7 +3,7 @@
   "chapterId": 5,
   "chapterTitle": "अध्याय 5",
   "chapterTitleEn": "Chapter 5",
-  "totalMcqs": 220,
+  "totalMcqs": 227,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-2121",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -499,10 +527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -580,6 +616,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -668,10 +708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27557,6 +27605,887 @@
           ],
           "NEET": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-NU-L3-10268",
+      "chapterId": 5,
+      "chapterTitle": "कार्य, ऊर्जा एवं शक्ति",
+      "chapterTitleEn": "Work, Energy and Power",
+      "topicId": "physicscb11-5-t1",
+      "subTopicId": "physicscb11-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक बंद पात्र में एक आदर्श एकपरमाणुक गैस ($\\gamma=5 / 3$) के दो मोल और एक आदर्श द्विपरमाणुक गैस ($\\gamma=7 / 5$) के एक मोल का समांगी मिश्रण है। यहाँ, $\\gamma$ एक आदर्श गैस के नियत दाब और नियत आयतन पर विशिष्ट ऊष्माओं का अनुपात है। नियत दाब पर गर्म करने पर गैस मिश्रण 66 जूल कार्य करता है। इसकी आंतरिक ऊर्जा में परिवर्तन जूल में क्या है?",
+      "questionEn": "A closed container contains a homogeneous mixture of two moles of an ideal monatomic gas $(\\gamma=5 / 3)$ and one mole of an ideal diatomic gas $(\\gamma=7 / 5)$. Here, $\\gamma$ is the ratio of the specific heats at constant pressure and constant volume of an ideal gas. The gas mixture does a work of 66 Joule when heated at constant pressure. What is the change in its internal energy in Joule.",
+      "options": [
+        "120",
+        "121",
+        "122",
+        "124"
+      ],
+      "optionsEn": [
+        "120",
+        "121",
+        "122",
+        "124"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 पेपर 1 (पूर्णांक) — सही उत्तर: 121",
+      "explanationEn": "JEE Adv 2023 Paper 1 (Integer) — Correct Answer: 121",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:5.1.1",
+        "subtype:numerical",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10268
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कार्य, ऊर्जा एवं शक्ति",
+          "titleEn": "Work, Energy and Power"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "physics-5-t1",
+          "title": "छड़ चुंबक तथा चुंबकत्व एवं गॉस का नियम",
+          "titleEn": "The Bar Magnet & Magnetism and Gauss's Law"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "physics-5-t1-s1",
+          "title": "छड़ चुंबक, परिनालिका तुल्यता एवं एकसमान क्षेत्र में द्विध्रुव",
+          "titleEn": "The Bar Magnet (5.2): Field Lines, Equivalent Solenoid & Dipole in Uniform Field"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10778",
+      "chapterId": 5,
+      "chapterTitle": "कार्य, ऊर्जा एवं शक्ति",
+      "chapterTitleEn": "Work, Energy and Power",
+      "topicId": "physicscb11-5-t1",
+      "subTopicId": "physicscb11-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक संपीडन युक्ति द्वारा लगाया गया बल $0 \\leq x \\leq \\lambda$ के लिए $F(x) = kx(x - \\lambda)$ द्वारा दिया जाता है, जहाँ $\\lambda$ अधिकतम संभावित संपीडन है, x संपीडन है और k एक नियतांक है। युक्ति को d दूरी तक संपीडित करने के लिए आवश्यक कार्य अधिकतम होगा जब",
+      "questionEn": "The force exerted by a compression device is given by\n$F(x) = kx(x - \\lambda)$ for $0 \\leq x \\leq \\lambda$, where $\\lambda$\nis the maximum possible compression, x is the compression and k is a\nconstant. The work required to compress the device by a distance d will\nbe maximum when",
+      "options": [
+        "$d = \\lambda/4$",
+        "$d = \\lambda/\\sqrt{2}$",
+        "$d = \\lambda/2$",
+        "$d = \\lambda$"
+      ],
+      "optionsEn": [
+        "$d = \\lambda/4$",
+        "$d = \\lambda/\\sqrt{2}$",
+        "$d = \\lambda/2$",
+        "$d = \\lambda$"
+      ],
+      "correctIndex": 3,
+      "explanation": "W के अधिकतम होने के लिए\nअर्थात् $F(x) = 0 \\Rightarrow x = \\lambda, x = 0$\nस्पष्टतः $d = \\lambda$ के लिए किया गया कार्य अधिकतम है।",
+      "explanationEn": "For W to be maximum \ni.e. $F(x) = 0 \\Rightarrow x = \\lambda,x = 0$\nClearly for $d = \\lambda$,the work done is maximum.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10778
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कार्य, ऊर्जा एवं शक्ति",
+          "titleEn": "Work, Energy and Power"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "physics-5-t1",
+          "title": "छड़ चुंबक तथा चुंबकत्व एवं गॉस का नियम",
+          "titleEn": "The Bar Magnet & Magnetism and Gauss's Law"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "physics-5-t1-s1",
+          "title": "छड़ चुंबक, परिनालिका तुल्यता एवं एकसमान क्षेत्र में द्विध्रुव",
+          "titleEn": "The Bar Magnet (5.2): Field Lines, Equivalent Solenoid & Dipole in Uniform Field"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10792",
+      "chapterId": 5,
+      "chapterTitle": "कार्य, ऊर्जा एवं शक्ति",
+      "chapterTitleEn": "Work, Energy and Power",
+      "topicId": "physicscb11-5-t1",
+      "subTopicId": "physicscb11-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक कण की स्थितिज ऊर्जा x के साथ संबंध $U(x) = x^{2} - 4x$ के अनुसार परिवर्तित होती है। बिंदु x=2 किस प्रकार के साम्य का बिंदु है?",
+      "questionEn": "The potential energy of a particle varies with x according to\nthe relation $U(x) = x^{2} - 4x$. The point x=2 is a point of",
+      "options": [
+        "स्थायी साम्य",
+        "अस्थायी साम्य",
+        "उदासीन साम्य",
+        "उपरोक्त में से कोई नहीं"
+      ],
+      "optionsEn": [
+        "stable equilibrium",
+        "unstable equilibrium",
+        "neutral equilibrium",
+        "none of above"
+      ],
+      "correctIndex": 0,
+      "explanation": "$U(x) = x^{2} - 4x$\n$F = 0$\n$\\frac{dU(x)}{dx} = 0$\n$2x - 4 = 0$ से $x = 2$ प्राप्त होता है\n$\\frac{d^{2}U}{{dx}^{2}} = 2 > 0$ अर्थात् U न्यूनतम है, अतः x = 2 स्थायी साम्य का बिंदु है।",
+      "explanationEn": "$U(x) = x^{2} - 4x$\n$F = 0$\n$\\frac{dU(x)}{dx} = 0$\n$2x - 4 = 0\\ gives\\ \\ \\ x = 2$\n$\\frac{d^{2}U}{{dx}^{2}} = 2 > 0$ i.e. U is minimum hence x = 2 is a\npoint of stable equilibrium.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10792
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कार्य, ऊर्जा एवं शक्ति",
+          "titleEn": "Work, Energy and Power"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "physics-5-t1",
+          "title": "छड़ चुंबक तथा चुंबकत्व एवं गॉस का नियम",
+          "titleEn": "The Bar Magnet & Magnetism and Gauss's Law"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "physics-5-t1-s1",
+          "title": "छड़ चुंबक, परिनालिका तुल्यता एवं एकसमान क्षेत्र में द्विध्रुव",
+          "titleEn": "The Bar Magnet (5.2): Field Lines, Equivalent Solenoid & Dipole in Uniform Field"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10800",
+      "chapterId": 5,
+      "chapterTitle": "कार्य, ऊर्जा एवं शक्ति",
+      "chapterTitleEn": "Work, Energy and Power",
+      "topicId": "physicscb11-5-t1",
+      "subTopicId": "physicscb11-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "6 kg द्रव्यमान के एक पिंड पर एक बल कार्य करता है जिससे उसमें $x = \\frac{t^{2}}{4}$ मीटर का विस्थापन उत्पन्न होता है, जहाँ t सेकंड में समय है। 2 सेकंड में बल द्वारा किया गया कार्य है",
+      "questionEn": "A body of mass 6 kg is acted upon by a force which causes a\ndisplacement in it given by $x = \\frac{t^{2}}{4}$ metre where t is the\ntime in second. The work done by the force is 2 seconds is",
+      "options": [
+        "12 J",
+        "9 J",
+        "6 J",
+        "3 J"
+      ],
+      "optionsEn": [
+        "12 J",
+        "9 J",
+        "6 J",
+        "3 J"
+      ],
+      "correctIndex": 3,
+      "explanation": "समय t पर पिंड का वेग निम्न द्वारा दिया गया है\n$= \\frac{dx}{dt} = \\frac{d}{dt}(\\frac{t^{2}}{4}) = \\frac{t}{2}$\n$t = 0$ पर $u = 0$ और $t = 2s$ पर $1{ms}^{- 1}$, अब, किया गया कार्य = गतिज ऊर्जा में वृद्धि\n$= \\frac{1}{2}m - \\frac{1}{2}mu^{2} = \\frac{1}{2}m - 0$\n$= \\frac{1}{2}m = \\frac{1}{2} \\times 6 \\times (1)^{2} = 3J$",
+      "explanationEn": "The velocity of the body a time t is given by\n$= \\frac{dx}{dt} = \\frac{d}{dt}(\\frac{t^{2}}{4}) = \\frac{t}{2}$\nAt $t = 0, = u = 0\\ and\\ t = 2s, = 1{ms}^{- 1}$, Now, work done =\nincrease in KE\n$= \\frac{1}{2}m - \\frac{1}{2}mu^{2} = \\frac{1}{2}m - 0$\n$= \\frac{1}{2}m = \\frac{1}{2} \\times 6 \\times (1)^{2} = 3J$",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10800
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कार्य, ऊर्जा एवं शक्ति",
+          "titleEn": "Work, Energy and Power"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "physics-5-t1",
+          "title": "छड़ चुंबक तथा चुंबकत्व एवं गॉस का नियम",
+          "titleEn": "The Bar Magnet & Magnetism and Gauss's Law"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "physics-5-t1-s1",
+          "title": "छड़ चुंबक, परिनालिका तुल्यता एवं एकसमान क्षेत्र में द्विध्रुव",
+          "titleEn": "The Bar Magnet (5.2): Field Lines, Equivalent Solenoid & Dipole in Uniform Field"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10817",
+      "chapterId": 5,
+      "chapterTitle": "कार्य, ऊर्जा एवं शक्ति",
+      "chapterTitleEn": "Work, Energy and Power",
+      "topicId": "physicscb11-5-t1",
+      "subTopicId": "physicscb11-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक संरक्षी क्षेत्र में 1 kg द्रव्यमान के कण की स्थितिज ऊर्जा $U = (3x^{2}y^{2} + 6x)J$ के रूप में दी गई है, जहाँ x और y मीटर में मापे जाते हैं। प्रारंभ में कण (1,1) पर और विरामावस्था में है, तब",
+      "questionEn": "The potential energy of a particle of mass 1 kg in a\nconservative field is given as $U = (3x^{2}y^{2} + 6x)J$, where x and y\nare measured in meter. Initially particle is at (1,1) & at rest then",
+      "options": [
+        "कण का प्रारंभिक त्वरण $6\\sqrt{5}{ms}^{2}$ है।",
+        "यदि कण को मुक्त छोड़ दिया जाए तो वह एक सरल रेखा में गति नहीं करता है।",
+        "कण को धीरे-धीरे मूलबिंदु पर लाने के लिए किया गया कार्य - 9 J है।",
+        "उपरोक्त सभी"
+      ],
+      "optionsEn": [
+        "Initial acceleration of particle is $6\\sqrt{5}{ms}^{2}.$",
+        "If particle is left free it does not move in a straight line.",
+        "Work done to slowly bring the particle to origin is - 9 J.",
+        "All of the above"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\overset{\\rightarrow}{F} = - \\frac{\\partial u}{\\partial x}\\overset{\\hat{}}{i} - \\frac{\\partial u}{\\partial y}\\overset{\\hat{}}{j}$\n$\\overset{\\rightarrow}{F} = - (6xy^{2} + 6)\\overset{\\hat{}}{i} - (6x^{2}y)\\overset{\\hat{}}{j}$\n(1,1) पर\n$\\overset{\\rightarrow}{F} = - 12\\overset{\\hat{}}{i} - 6\\overset{\\hat{}}{j}$\n$|\\overset{\\rightarrow}{a}| = \\frac{|\\overset{\\rightarrow}{F}|}{m}$ =\n$\\sqrt{12^{2} + 6^{2}} = 6\\sqrt{5}ms^{- 2}$\nसाथ ही,\n$w_{ext} = \\Delta u = u_{f} - u_{i} = 0 - \\left( 3.1^{2}.1^{2} + 6.(1) \\right) = - 9J$",
+      "explanationEn": "$\\overset{\\rightarrow}{F} = - \\frac{\\partial u}{\\partial x}\\overset{\\hat{}}{i} - \\frac{\\partial u}{\\partial y}\\overset{\\hat{}}{j}$\n$\\overset{\\rightarrow}{F} = - (6xy^{2} + 6)\\overset{\\hat{}}{i} - (6x^{2}y)\\overset{\\hat{}}{j}$\nAt (1,1)\n$\\overset{\\rightarrow}{F} = - 12\\overset{\\hat{}}{i} - 6\\overset{\\hat{}}{j}$\n$|\\overset{\\rightarrow}{a}| = \\frac{|\\overset{\\rightarrow}{F}|}{m}$ =\n$\\sqrt{12^{2} + 6^{2}} = 6\\sqrt{5}ms^{- 2}$\nAlso,\n$w_{ext} = \\Delta u = u_{f} - u_{i} = 0 - \\left( 3.1^{2}.1^{2} + 6.(1) \\right) = - 9J$",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10817
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कार्य, ऊर्जा एवं शक्ति",
+          "titleEn": "Work, Energy and Power"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "physics-5-t1",
+          "title": "छड़ चुंबक तथा चुंबकत्व एवं गॉस का नियम",
+          "titleEn": "The Bar Magnet & Magnetism and Gauss's Law"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "physics-5-t1-s1",
+          "title": "छड़ चुंबक, परिनालिका तुल्यता एवं एकसमान क्षेत्र में द्विध्रुव",
+          "titleEn": "The Bar Magnet (5.2): Field Lines, Equivalent Solenoid & Dipole in Uniform Field"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10823",
+      "chapterId": 5,
+      "chapterTitle": "कार्य, ऊर्जा एवं शक्ति",
+      "chapterTitleEn": "Work, Energy and Power",
+      "topicId": "physicscb11-5-t1",
+      "subTopicId": "physicscb11-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक बल $\\overrightarrow{F} = \\left( 3t\\widehat{i} + 5\\widehat{j} \\right)N$ एक पिंड पर कार्य करता है जिसके कारण इसकी स्थिति $\\overrightarrow{s} = \\left( 2t^{2}\\widehat{i} - 5\\widehat{j} \\right)$ के रूप में परिवर्तित होती है। पहले दो सेकंड में इस बल द्वारा किया गया कार्य है",
+      "questionEn": "A force\n$\\overrightarrow{F} = \\left( 3t\\widehat{i} + 5\\widehat{j} \\right)N$ acts\non a body due to which its position varies as\n$\\overrightarrow{s} = \\left( 2t^{2}\\widehat{i} - 5\\widehat{j} \\right)$.\nWork done by this force in first two seconds is",
+      "options": [
+        "23 J",
+        "32 J",
+        "शून्य",
+        "प्राप्त नहीं किया जा सकता"
+      ],
+      "optionsEn": [
+        "23 J",
+        "32 J",
+        "zero",
+        "can't be obtained"
+      ],
+      "correctIndex": 1,
+      "explanation": "$W = \\int\\overline{F} \\cdot d\\overline{s} = \\int(3t\\ \\widehat{i} + 5\\widehat{j}).(4t\\ dt\\ \\widehat{i})$\n$= \\int_{0}^{2}\\mspace{2mu} 12t^{2}dt = \\frac{12\\left\\lbrack t^{3} \\right\\rbrack_{0}^{2}}{3} = 32\\ J$",
+      "explanationEn": "$W = \\int\\overline{F} \\cdot d\\overline{s} = \\int(3t\\ \\widehat{i} + 5\\widehat{j}).(4t\\ dt\\ \\widehat{i})$\n$= \\int_{0}^{2}\\mspace{2mu} 12t^{2}dt = \\frac{12\\left\\lbrack t^{3} \\right\\rbrack_{0}^{2}}{3} = 32\\ J$",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10823
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कार्य, ऊर्जा एवं शक्ति",
+          "titleEn": "Work, Energy and Power"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "physics-5-t1",
+          "title": "छड़ चुंबक तथा चुंबकत्व एवं गॉस का नियम",
+          "titleEn": "The Bar Magnet & Magnetism and Gauss's Law"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "physics-5-t1-s1",
+          "title": "छड़ चुंबक, परिनालिका तुल्यता एवं एकसमान क्षेत्र में द्विध्रुव",
+          "titleEn": "The Bar Magnet (5.2): Field Lines, Equivalent Solenoid & Dipole in Uniform Field"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10843",
+      "chapterId": 5,
+      "chapterTitle": "कार्य, ऊर्जा एवं शक्ति",
+      "chapterTitleEn": "Work, Energy and Power",
+      "topicId": "physicscb11-5-t1",
+      "subTopicId": "physicscb11-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक बल की क्रिया के अंतर्गत, एक 2 kg का पिंड इस प्रकार गति करता है कि समय के फलन के रूप में इसकी स्थिति x, $x = t^{3}/3$ द्वारा दी जाती है, जहाँ x मीटर में और t सेकंड में है। विरामावस्था से प्रारंभ करके पहले दो सेकंड में बल द्वारा किया गया कार्य है",
+      "questionEn": "Under the action of a force, a 2 kg body moves such that its\nposition x as a function of time is given by $x = t^{3}/3$,where xis in\nmeters and t is in seconds. The work done by the force in the first two\nseconds starting form rest is",
+      "options": [
+        "1600 J",
+        "160 J",
+        "16 J",
+        "1.6 J"
+      ],
+      "optionsEn": [
+        "1600 J",
+        "160 J",
+        "16 J",
+        "1.6 J"
+      ],
+      "correctIndex": 2,
+      "explanation": "$x = \\frac{t^{3}}{3}$\n$\\frac{dx}{dt} = \\frac{3t^{2}}{3}$\n$V = t^{2}$\n$V(2) = 4$\n$V(0) = 0$\n$\\Rightarrow \\Delta K = \\frac{1}{2}m\\left( 4^{2} \\right) - \\frac{1}{2}m\\left( 0^{2} \\right)$\n$\\Delta K = 16\\ J$\nकार्य-ऊर्जा प्रमेय से\nबल द्वारा किया गया कार्य = $\\Delta K = 16\\ J$",
+      "explanationEn": "$x = \\frac{t^{3}}{3}$\n$\\frac{dx}{dt} = \\frac{3t^{2}}{3}$\n$V = t^{2}$\n$V(2) = 4$\n$V(0) = 0$\n$\\Rightarrow \\Delta K = \\frac{1}{2}m\\left( 4^{2} \\right) - \\frac{1}{2}m\\left( 0^{2} \\right)$\n$\\Delta K = 16\\ J$\nFrom work energy theorem\nWork done by force = $\\Delta K = 16\\ J$",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10843
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "कार्य, ऊर्जा एवं शक्ति",
+          "titleEn": "Work, Energy and Power"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "physics-5-t1",
+          "title": "छड़ चुंबक तथा चुंबकत्व एवं गॉस का नियम",
+          "titleEn": "The Bar Magnet & Magnetism and Gauss's Law"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "physics-5-t1-s1",
+          "title": "छड़ चुंबक, परिनालिका तुल्यता एवं एकसमान क्षेत्र में द्विध्रुव",
+          "titleEn": "The Bar Magnet (5.2): Field Lines, Equivalent Solenoid & Dipole in Uniform Field"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

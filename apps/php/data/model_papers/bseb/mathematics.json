@@ -72,8 +72,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:objective",
           "skill:concept",
@@ -159,9 +164,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -230,8 +243,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:objective",
           "skill:concept",
@@ -313,9 +331,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -384,8 +410,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:objective",
           "skill:concept",
@@ -467,9 +498,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -538,8 +577,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:objective",
           "skill:concept",
@@ -621,9 +665,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -692,8 +744,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:objective",
           "skill:concept",
@@ -775,9 +832,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -963,8 +1028,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:objective",
           "skill:concept",
@@ -1046,9 +1116,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -13747,9 +13825,12 @@
           "pyq",
           "pyq:2012",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:subjective",
           "skill:application",
@@ -13838,7 +13919,8 @@
           "isPyq": true,
           "years": [
             2012,
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -13846,12 +13928,13 @@
           "byExam": {
             "BSEB": [
               2012,
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -13906,8 +13989,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:concept",
@@ -13990,9 +14078,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -15571,8 +15667,13 @@
           "ncert-exemplar",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -15671,9 +15772,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -15725,13 +15834,18 @@
           "has:answer-points",
           "has:explanation",
           "has:formula",
+          "high-yield",
           "level:l2",
           "marks:2",
           "medium:bilingual",
           "pyq",
           "pyq:2012",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "skill:formula",
@@ -15801,19 +15915,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2012
+            2012,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2012
+              2012,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -18083,8 +18199,13 @@
           "numerical",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:application",
@@ -18168,9 +18289,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -18580,8 +18709,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -18669,9 +18803,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -19084,8 +19226,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -19176,9 +19323,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -20336,9 +20491,12 @@
           "pyq",
           "pyq:2014",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:objective",
           "skill:concept",
@@ -20416,7 +20574,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -20424,12 +20583,13 @@
           "byExam": {
             "BSEB": [
               2014,
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -26148,14 +26308,19 @@
           "has:explanation",
           "has:formula",
           "has:options",
+          "high-yield",
           "level:l2",
           "marks:1",
           "mcq",
           "medium:bilingual",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -26215,19 +26380,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -33408,8 +33575,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -33503,9 +33675,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -36476,9 +36656,11 @@
           "pyq",
           "pyq:2014",
           "pyq:2023",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2023",
+          "pyq:bseb:2027",
           "pyq:recent",
           "pyq:repeated",
           "section:subjective",
@@ -36552,7 +36734,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2023
+            2023,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -36560,10 +36743,11 @@
           "byExam": {
             "BSEB": [
               2014,
-              2023
+              2023,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
           "recent": true
         },
@@ -36732,9 +36916,11 @@
           "pyq",
           "pyq:2014",
           "pyq:2023",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2023",
+          "pyq:bseb:2027",
           "pyq:recent",
           "pyq:repeated",
           "section:subjective",
@@ -36814,7 +37000,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2023
+            2023,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -36822,10 +37009,11 @@
           "byExam": {
             "BSEB": [
               2014,
-              2023
+              2023,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
           "recent": true
         },
@@ -37232,8 +37420,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -37324,9 +37517,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -39199,9 +39400,12 @@
           "pyq",
           "pyq:2014",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:objective",
           "skill:concept",
@@ -39279,7 +39483,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -39287,12 +39492,13 @@
           "byExam": {
             "BSEB": [
               2014,
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -44981,8 +45187,12 @@
           "medium:bilingual",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -45042,19 +45252,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -45643,14 +45855,19 @@
           "has:explanation",
           "has:formula",
           "has:options",
+          "high-yield",
           "level:l2",
           "marks:1",
           "mcq",
           "medium:bilingual",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -45718,19 +45935,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -46591,14 +46810,19 @@
           "has:explanation",
           "has:formula",
           "has:options",
+          "high-yield",
           "level:l2",
           "marks:1",
           "mcq",
           "medium:bilingual",
           "pyq",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -46665,19 +46889,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -51748,9 +51974,12 @@
           "pyq",
           "pyq:2012",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:subjective",
           "skill:application",
@@ -51839,7 +52068,8 @@
           "isPyq": true,
           "years": [
             2012,
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -51847,12 +52077,13 @@
           "byExam": {
             "BSEB": [
               2012,
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -53571,8 +53802,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -53666,9 +53902,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -55607,9 +55851,11 @@
           "pyq",
           "pyq:2014",
           "pyq:2023",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2023",
+          "pyq:bseb:2027",
           "pyq:recent",
           "pyq:repeated",
           "section:subjective",
@@ -55689,7 +55935,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2023
+            2023,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -55697,10 +55944,11 @@
           "byExam": {
             "BSEB": [
               2014,
-              2023
+              2023,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
           "recent": true
         },
@@ -56067,8 +56315,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -56154,9 +56407,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -60341,8 +60602,12 @@
           "medium:bilingual",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -60409,19 +60674,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -70457,9 +70724,12 @@
           "pyq",
           "pyq:2012",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:subjective",
           "skill:application",
@@ -70548,7 +70818,8 @@
           "isPyq": true,
           "years": [
             2012,
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -70556,12 +70827,13 @@
           "byExam": {
             "BSEB": [
               2012,
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -73764,8 +74036,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -73863,9 +74140,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -73923,9 +74208,11 @@
           "pyq",
           "pyq:2014",
           "pyq:2023",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2023",
+          "pyq:bseb:2027",
           "pyq:recent",
           "pyq:repeated",
           "section:subjective",
@@ -73999,7 +74286,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2023
+            2023,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -74007,10 +74295,11 @@
           "byExam": {
             "BSEB": [
               2014,
-              2023
+              2023,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
           "recent": true
         },
@@ -74860,8 +75149,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -74948,9 +75242,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -76534,9 +76836,12 @@
           "pyq",
           "pyq:2014",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:objective",
           "skill:concept",
@@ -76614,7 +76919,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -76622,12 +76928,13 @@
           "byExam": {
             "BSEB": [
               2014,
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -90595,8 +90902,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -90690,9 +91002,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -90749,8 +91069,12 @@
           "numerical",
           "pyq",
           "pyq:2012",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "skill:formula",
@@ -90819,19 +91143,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2012
+            2012,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2012
+              2012,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -94470,14 +94796,19 @@
           "has:explanation",
           "has:formula",
           "has:options",
+          "high-yield",
           "level:l2",
           "marks:1",
           "mcq",
           "medium:bilingual",
           "pyq",
           "pyq:2012",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -94544,19 +94875,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2012
+            2012,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2012
+              2012,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -99321,14 +99654,19 @@
           "has:explanation",
           "has:formula",
           "has:options",
+          "high-yield",
           "level:l2",
           "marks:1",
           "mcq",
           "medium:bilingual",
           "pyq",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -99388,19 +99726,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -102529,8 +102869,12 @@
           "medium:bilingual",
           "pyq",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -102597,19 +102941,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -108729,8 +109075,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -108824,9 +109175,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -120176,8 +120535,12 @@
           "medium:bilingual",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -120245,19 +120608,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -127271,8 +127636,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -127366,9 +127736,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -130718,8 +131096,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -130806,9 +131189,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -131287,14 +131678,19 @@
           "has:explanation",
           "has:formula",
           "has:options",
+          "high-yield",
           "level:l2",
           "marks:1",
           "mcq",
           "medium:bilingual",
           "pyq",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -131358,19 +131754,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -138666,8 +139064,12 @@
           "medium:bilingual",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -138739,19 +139141,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -144781,9 +145185,12 @@
           "pyq",
           "pyq:2012",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:subjective",
           "skill:application",
@@ -144872,7 +145279,8 @@
           "isPyq": true,
           "years": [
             2012,
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -144880,12 +145288,13 @@
           "byExam": {
             "BSEB": [
               2012,
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -146549,8 +146958,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -146644,9 +147058,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -148597,9 +149019,11 @@
           "pyq",
           "pyq:2014",
           "pyq:2023",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2023",
+          "pyq:bseb:2027",
           "pyq:recent",
           "pyq:repeated",
           "section:subjective",
@@ -148679,7 +149103,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2023
+            2023,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -148687,10 +149112,11 @@
           "byExam": {
             "BSEB": [
               2014,
-              2023
+              2023,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
           "recent": true
         },
@@ -149895,8 +150321,12 @@
           "medium:bilingual",
           "pyq",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -149960,19 +150390,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -150839,9 +151271,12 @@
           "pyq",
           "pyq:2014",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:objective",
           "skill:concept",
@@ -150918,7 +151353,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -150926,12 +151362,13 @@
           "byExam": {
             "BSEB": [
               2014,
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -153261,14 +153698,19 @@
           "has:explanation",
           "has:formula",
           "has:options",
+          "high-yield",
           "level:l2",
           "marks:1",
           "mcq",
           "medium:bilingual",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -153335,19 +153777,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -163362,9 +163806,12 @@
           "pyq",
           "pyq:2012",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
           "pyq:repeated",
           "section:subjective",
           "skill:application",
@@ -163453,7 +163900,8 @@
           "isPyq": true,
           "years": [
             2012,
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -163461,12 +163909,13 @@
           "byExam": {
             "BSEB": [
               2012,
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
-          "recent": false
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -165593,8 +166042,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -165688,9 +166142,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]
@@ -168752,8 +169214,12 @@
           "medium:bilingual",
           "pyq",
           "pyq:2012",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2012",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -168820,19 +169286,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2012
+            2012,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2012
+              2012,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -173611,8 +174079,12 @@
           "medium:bilingual",
           "pyq",
           "pyq:2014",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -173672,19 +174144,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2014
+            2014,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2014
+              2014,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "bilingual"
       },
@@ -185421,9 +185895,11 @@
           "pyq",
           "pyq:2014",
           "pyq:2023",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2014",
           "pyq:bseb:2023",
+          "pyq:bseb:2027",
           "pyq:recent",
           "pyq:repeated",
           "section:subjective",
@@ -185497,7 +185973,8 @@
           "isPyq": true,
           "years": [
             2014,
-            2023
+            2023,
+            2027
           ],
           "exams": [
             "BSEB"
@@ -185505,10 +185982,11 @@
           "byExam": {
             "BSEB": [
               2014,
-              2023
+              2023,
+              2027
             ]
           },
-          "frequency": 2,
+          "frequency": 3,
           "repeated": true,
           "recent": true
         },
@@ -185816,8 +186294,13 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
           "pyq:jee",
           "pyq:jee:2027",
+          "pyq:multi-exam",
           "pyq:recent",
           "section:subjective",
           "skill:derivation",
@@ -185911,9 +186394,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "JEE"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "JEE": [
               2027
             ]

@@ -1,6 +1,6 @@
 {
   "subjectId": "neet-physics11",
-  "totalMcqs": 3080,
+  "totalMcqs": 3081,
   "totalShort": 14,
   "totalLong": 0,
   "chapters": [
@@ -8,11 +8,11 @@
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "mcqCount": 220,
+      "mcqCount": 221,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-1.json",
-      "bytes": 566033
+      "bytes": 1056180
     },
     {
       "chapterId": 2,
@@ -22,7 +22,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-2.json",
-      "bytes": 540155
+      "bytes": 1027556
     },
     {
       "chapterId": 3,
@@ -32,7 +32,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-3.json",
-      "bytes": 529594
+      "bytes": 1010994
     },
     {
       "chapterId": 4,
@@ -42,7 +42,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-4.json",
-      "bytes": 548180
+      "bytes": 1032823
     },
     {
       "chapterId": 5,
@@ -52,7 +52,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-5.json",
-      "bytes": 524848
+      "bytes": 1015603
     },
     {
       "chapterId": 6,
@@ -62,7 +62,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-6.json",
-      "bytes": 581747
+      "bytes": 1081265
     },
     {
       "chapterId": 7,
@@ -72,7 +72,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-7.json",
-      "bytes": 555424
+      "bytes": 1038987
     },
     {
       "chapterId": 8,
@@ -82,7 +82,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-8.json",
-      "bytes": 530938
+      "bytes": 1019091
     },
     {
       "chapterId": 9,
@@ -92,7 +92,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-9.json",
-      "bytes": 525063
+      "bytes": 1016335
     },
     {
       "chapterId": 10,
@@ -102,7 +102,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-10.json",
-      "bytes": 521375
+      "bytes": 1009886
     },
     {
       "chapterId": 11,
@@ -112,7 +112,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-11.json",
-      "bytes": 539489
+      "bytes": 1020230
     },
     {
       "chapterId": 12,
@@ -122,7 +122,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-12.json",
-      "bytes": 535012
+      "bytes": 1019868
     },
     {
       "chapterId": 13,
@@ -132,7 +132,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-13.json",
-      "bytes": 526517
+      "bytes": 1004252
     },
     {
       "chapterId": 14,
@@ -142,7 +142,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-14.json",
-      "bytes": 541237
+      "bytes": 1016881
     }
   ],
   "unassignedFile": "general.json"

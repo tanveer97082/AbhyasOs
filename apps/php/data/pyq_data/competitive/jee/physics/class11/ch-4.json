@@ -3,7 +3,7 @@
   "chapterId": 4,
   "chapterTitle": "अध्याय 4",
   "chapterTitleEn": "Chapter 4",
-  "totalMcqs": 220,
+  "totalMcqs": 221,
   "mcqs": [
     {
       "id": "11-PH-M-NU-L3-1901",
@@ -70,6 +70,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -162,10 +166,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -244,6 +256,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -336,10 +352,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -418,6 +442,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -508,10 +536,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -589,6 +625,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -677,10 +717,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27639,6 +27687,131 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10840",
+      "chapterId": 4,
+      "chapterTitle": "गति के नियम",
+      "chapterTitleEn": "Laws of Motion",
+      "topicId": "physicscb11-4-t1",
+      "subTopicId": "physicscb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक भार W को क्षैतिज से $\\theta$ झुकाव वाले आनत तल के तल से शीर्ष तक ले जाना है। यदि इसे ऊर्ध्वाधर ऊपर उठाने की तुलना में तल के अनुदिश खींचने के लिए कम बल लगाना पड़े, तो घर्षण गुणांक ऐसा होना चाहिए कि",
+      "questionEn": "A weight W is to be moved from the bottom to the top of an\ninclined plane of inclination $\\theta$ to the horizontal. If a smaller\nforce is to be applied to drag it along the plane in comparison to lift\nit verticallyup, the coefficient of friction should be such that",
+      "options": [
+        "$\\mu > tan(\\frac{\\pi}{4} - \\frac{\\theta}{2})$",
+        "$\\mu < tan(\\frac{\\pi}{4} - \\frac{\\theta}{2})$",
+        "$\\mu < tan\\theta$",
+        "$\\mu > tan\\frac{\\pi}{4}$"
+      ],
+      "optionsEn": [
+        "$\\mu > tan(\\frac{\\pi}{4} - \\frac{\\theta}{2})$",
+        "$\\mu < tan(\\frac{\\pi}{4} - \\frac{\\theta}{2})$",
+        "$\\mu < tan\\theta$",
+        "$\\mu > tan\\frac{\\pi}{4}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "खींचने के लिए लगाया गया बल $F_{1} = Wsin\\theta + \\mu Wcos\\theta$\nउठाने के लिए लगाया गया बल $F_{2} = W$\nचूँकि, $F_{1} < F_{2} \\Rightarrow Wsin\\theta + \\mu Wcos\\theta < W$\n$\\Rightarrow \\mu < \\frac{1 - sin\\theta}{cos\\theta} = \\frac{\\sin^{2}\\frac{\\theta}{2} + \\cos^{2}\\frac{\\theta}{2} - 2sin\\frac{\\theta}{2}cos\\frac{\\theta}{2}}{\\cos^{2}\\frac{\\theta}{2} - \\sin^{2}\\frac{\\theta}{2}}$\n$= \\frac{{(cos\\frac{\\theta}{2} - sin\\frac{\\theta}{2})}^{2}}{(\\cos^{2}\\frac{\\theta}{2} - \\sin^{2}\\frac{\\theta}{2})} = \\frac{cos\\frac{\\theta}{2} - sin\\frac{\\theta}{2}}{cos\\frac{\\theta}{2} + sin\\frac{\\theta}{2}} = \\frac{1 - tan\\frac{\\theta}{2}}{1 + tan\\frac{\\theta}{2}}$\n$\\Rightarrow \\mu < tan(\\frac{\\pi}{4} - \\frac{\\theta}{2})$",
+      "explanationEn": "Force applied to drag$F_{1} = Wsin\\theta + \\mu Wcos\\theta$\nForce applied to lift $F_{2} = W$\nAs, $F_{1} < F_{2} \\Rightarrow Wsin\\theta + \\mu Wcos\\theta < W$\n$\\Rightarrow \\mu < \\frac{1 - sin\\theta}{cos\\theta} = \\frac{\\sin^{2}\\frac{\\theta}{2} + \\cos^{2}\\frac{\\theta}{2} - 2sin\\frac{\\theta}{2}cos\\frac{\\theta}{2}}{\\cos^{2}\\frac{\\theta}{2} - \\sin^{2}\\frac{\\theta}{2}}$\n$= \\frac{{(cos\\frac{\\theta}{2} - sin\\frac{\\theta}{2})}^{2}}{(\\cos^{2}\\frac{\\theta}{2} - \\sin^{2}\\frac{\\theta}{2})} = \\frac{cos\\frac{\\theta}{2} - sin\\frac{\\theta}{2}}{cos\\frac{\\theta}{2} + sin\\frac{\\theta}{2}} = \\frac{1 - tan\\frac{\\theta}{2}}{1 + tan\\frac{\\theta}{2}}$\n$\\Rightarrow \\mu < tan(\\frac{\\pi}{4} - \\frac{\\theta}{2})$",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10840
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "गति के नियम",
+          "titleEn": "Laws of Motion"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "physics-4-t1",
+          "title": "चुंबकीय बल एवं चुंबकीय क्षेत्र में गति",
+          "titleEn": "Magnetic Force & Motion in a Magnetic Field"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "physics-4-t1-s1",
+          "title": "चुंबकीय बल: लॉरेंट्ज बल एवं धारावाही चालक पर बल",
+          "titleEn": "Magnetic Force (4.2): Lorentz Force F = q(E + v×B) & Force on Current-Carrying Conductor"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

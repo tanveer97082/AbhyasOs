@@ -3,7 +3,7 @@
   "chapterId": 2,
   "chapterTitle": "अध्याय 2",
   "chapterTitleEn": "Chapter 2",
-  "totalMcqs": 220,
+  "totalMcqs": 256,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-1461",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -26934,6 +26986,4336 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10197",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\psi_1:[0, \\infty) \\rightarrow \\mathbb{R}, \\psi_2:[0, \\infty) \\rightarrow \\mathbb{R}, f:[0, \\infty) \\rightarrow \\mathbb{R}$ और $g:[0, \\infty) \\rightarrow \\mathbb{R}$ ऐसे फलन हैं कि\n\\[\\begin{aligned}\n& f(0)=\\mathrm{g}(0)=0, \\\\\n& \\psi_1(\\mathrm{x})=\\mathrm{e}^{-\\mathrm{x}}+\\mathrm{x}, \\quad \\mathrm{x} \\geq 0, \\\\\n& \\psi_2(\\mathrm{x})=\\mathrm{x}^2-2 \\mathrm{x}-2 \\mathrm{e}^{-\\mathrm{x}}+2, \\mathrm{x} \\geq 0, \\\\\n& f(\\mathrm{x})=\\int_{-\\mathrm{x}}^{\\mathrm{x}}\\left(|\\mathrm{t}|-\\mathrm{t}^2\\right) \\mathrm{e}^{-\\mathrm{t}^2} \\mathrm{dt}, \\mathrm{x}>0\n\\end{aligned}\\]\nतथा\n\\[g(x)=\\int_0^{x^2} \\sqrt{t} e^{-t} d t, x>0\\]। निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "questionEn": "Let $\\psi_1:[0, \\infty) \\rightarrow \\mathbb{R}, \\psi_2:[0, \\infty) \\rightarrow \\mathbb{R}, f:[0, \\infty) \\rightarrow \\mathbb{R}$ and $g:[0, \\infty) \\rightarrow \\mathbb{R}$ be functions such that\n\\[\\begin{aligned}\n& f(0)=\\mathrm{g}(0)=0, \\\\\n& \\psi_1(\\mathrm{x})=\\mathrm{e}^{-\\mathrm{x}}+\\mathrm{x}, \\quad \\mathrm{x} \\geq 0, \\\\\n& \\psi_2(\\mathrm{x})=\\mathrm{x}^2-2 \\mathrm{x}-2 \\mathrm{e}^{-\\mathrm{x}}+2, \\mathrm{x} \\geq 0, \\\\\n& f(\\mathrm{x})=\\int_{-\\mathrm{x}}^{\\mathrm{x}}\\left(|\\mathrm{t}|-\\mathrm{t}^2\\right) \\mathrm{e}^{-\\mathrm{t}^2} \\mathrm{dt}, \\mathrm{x}>0\n\\end{aligned}\\]\nand\n\\[g(x)=\\int_0^{x^2} \\sqrt{t} e^{-t} d t, x>0\\]. Which of the following statements is TRUE?",
+      "options": [
+        "$f(\\sqrt{\\ln 3})+g(\\sqrt{\\ln 3})=\\frac{1}{3}$",
+        "प्रत्येक $x>1$ के लिए, एक $\\alpha \\in(1, x)$ का अस्तित्व है इस प्रकार कि $\\psi_{1}(x)=1+\\alpha x$",
+        "प्रत्येक $x>0$ के लिए, एक $\\beta \\in(0, x)$ का अस्तित्व है इस प्रकार कि $\\psi_{2}(x)=2 x\\left(\\psi_{1}(\\beta)-1\\right)$",
+        "अंतराल $\\left[0, \\frac{3}{2}\\right]$ पर $f$ एक वर्धमान फलन है"
+      ],
+      "optionsEn": [
+        "$f(\\sqrt{\\ln 3})+g(\\sqrt{\\ln 3})=\\frac{1}{3}$",
+        "For every $x>1$, there exists an $\\alpha \\in(1, x)$ such that $\\psi_{1}(x)=1+\\alpha x$",
+        "For every $x>0$, there exists a $\\beta \\in(0, x)$ such that $\\psi_{2}(x)=2 x\\left(\\psi_{1}(\\beta)-1\\right)$",
+        "$f$ is an increasing function on the interval $\\left[0, \\frac{3}{2}\\right]$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Adv 2021 पेपर 2 — सही विकल्प: (C) प्रत्येक $x>0$ के लिए, एक $\\beta \\in(0, x)$ का अस्तित्व है इस प्रकार कि $\\psi_{2}(x)=2 x\\left(\\psi_{1}(\\beta)-1\\right)$",
+      "explanationEn": "JEE Adv 2021 Paper 2 — Correct Option: (C) For every $x>0$, there exists a $\\beta \\in(0, x)$ such that $\\psi_{2}(x)=2 x\\left(\\psi_{1}(\\beta)-1\\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2021",
+        "pyq:jee",
+        "pyq:jee:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10197
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10312",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\(f(x) = \\log_e x\\) और \\(g(x) = \\frac{x^4 - 2x^3 + 3x^2 - 2x + 2}{2x^2 - 2x + 1}\\) है। तब \\(f \\circ g\\) का प्रांत है",
+      "questionEn": "Let \\(f(x) = \\log_e x\\) and \\(g(x) = \\frac{x^4 - 2x^3 + 3x^2 - 2x + 2}{2x^2 - 2x + 1}\\). Then the domain of \\(f \\circ g\\) is",
+      "options": [
+        "\\([0, \\infty)\\)",
+        "\\([1, \\infty)\\)",
+        "\\((0, \\infty)\\)",
+        "\\(\\mathbf{R}\\)"
+      ],
+      "optionsEn": [
+        "\\([0, \\infty)\\)",
+        "\\([1, \\infty)\\)",
+        "\\((0, \\infty)\\)",
+        "\\(\\mathbf{R}\\)"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: \\(\\mathbf{R}\\)",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: \\(\\mathbf{R}\\)",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10312
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10342",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\alpha_\\theta$ और $\\beta_\\theta$, $2x^2 + (\\cos \\theta) x - 1 = 0, \\theta \\in (0, 2\\pi)$ के भिन्न मूल हैं। यदि $m$ और $M$, $\\alpha_\\theta^4 + \\beta_\\theta^4$ के क्रमशः न्यूनतम और अधिकतम मान हैं, तो $16(M + m)$ बराबर है:",
+      "questionEn": "Let $\\alpha_\\theta$ and $\\beta_\\theta$ be the distinct roots of $2x^2 + (\\cos \\theta) x - 1 = 0, \\theta \\in (0, 2\\pi)$. If $m$ and $M$ are the minimum and the maximum values of $\\alpha_\\theta^4 + \\beta_\\theta^4$, then $16(M + m)$ equals:",
+      "options": [
+        "24",
+        "25",
+        "17",
+        "27"
+      ],
+      "optionsEn": [
+        "24",
+        "25",
+        "17",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 25",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 25",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10342
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10355",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "किसी $n \\neq 10$ के लिए, मान लीजिए $(1 + x)^{n+4}$ के द्विपद प्रसार में 5वें, 6ठे और 7वें पदों के गुणांक समांतर श्रेणी (A.P.) में हैं। तब $(1 + x)^{n+4}$ के प्रसार में सबसे बड़ा गुणांक है:",
+      "questionEn": "For some $n \\neq 10$, let the coefficients of the 5th, 6th and 7th terms in the binomial expansion of $(1 + x)^{n+4}$ be in A.P. Then the largest coefficient in the expansion of $(1 + x)^{n+4}$ is:",
+      "options": [
+        "20",
+        "10",
+        "35",
+        "70"
+      ],
+      "optionsEn": [
+        "20",
+        "10",
+        "35",
+        "70"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 35",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 35",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10355
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10377",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\vec{a}=\\alpha \\hat{i}+\\beta \\hat{j}+\\gamma \\hat{k}$ के $\\vec{b}=\\hat{i}+\\hat{j}-\\hat{k}$ के अनुदिश तथा लंबवत घटक क्रमशः $\\frac{16}{11}(3 \\hat{i}+\\hat{j}-\\hat{k})$ और $\\frac{1}{11}(-4 \\hat{i}-5 \\hat{j}-17 \\hat{k})$ हैं, तो $\\alpha^2+\\beta^2+\\gamma^2$ बराबर है:",
+      "questionEn": "If the components of $\\vec{a}=\\alpha \\hat{i}+\\beta \\hat{j}+\\gamma \\hat{k}$ along and perpendicular to $\\vec{b}=\\hat{i}+\\hat{j}-\\hat{k}$ respectively, are $\\frac{16}{11}(3 \\hat{i}+\\hat{j}-\\hat{k})$ and $\\frac{1}{11}(-4 \\hat{i}-5 \\hat{j}-17 \\hat{k})$, then $\\alpha^2+\\beta^2+\\gamma^2$ is equal to:",
+      "options": [
+        "26",
+        "18",
+        "2",
+        "16"
+      ],
+      "optionsEn": [
+        "26",
+        "18",
+        "2",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 26",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 26",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10377
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10392",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\alpha + i\\beta$ और $\\gamma + i\\delta$, समीकरण $x^2 - (3 - 2i)x - (2i - 2) = 0$, $i = \\sqrt{-1}$ के मूल हैं, तो $\\alpha\\gamma + \\beta\\delta$ बराबर है:",
+      "questionEn": "If $\\alpha + i\\beta$ and $\\gamma + i\\delta$ are the roots of $x^2 - (3 - 2i)x - (2i - 2) = 0$, $i = \\sqrt{-1}$, then $\\alpha\\gamma + \\beta\\delta$ is equal to:",
+      "options": [
+        "-2",
+        "6",
+        "-6",
+        "2"
+      ],
+      "optionsEn": [
+        "-2",
+        "6",
+        "-6",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 2",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 2",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10392
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10409",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\mathbf{A}=\\left[a_{ij}\\right]=\\left[\\begin{array}{cc} \\log_5 128 & \\log_4 5 \\\\ \\log_5 8 & \\log_4 25 \\end{array}\\right]$ है। यदि $\\mathbf{A}_{ij}$, $\\mathbf{a}_{ij}$ का सहखंड है, $\\mathbf{C}_{ij}=\\sum_{k=1}^2 \\mathbf{a}_{ik} \\mathbf{A}_{jk}, 1 \\leq i, j \\leq 2$ है, और $\\mathbf{C}=\\left[\\mathbf{C}_{ij}\\right]$ है, तो $8|\\mathbf{C}|$ बराबर है:",
+      "questionEn": "Let $\\mathbf{A}=\\left[a_{ij}\\right]=\\left[\\begin{array}{cc} \\log_5 128 & \\log_4 5 \\\\ \\log_5 8 & \\log_4 25 \\end{array}\\right]$. If $\\mathbf{A}_{ij}$ is the cofactor of $\\mathbf{a}_{ij}$, $\\mathbf{C}_{ij}=\\sum_{k=1}^2 \\mathbf{a}_{ik} \\mathbf{A}_{jk}, 1 \\leq i, j \\leq 2$, and $\\mathbf{C}=\\left[\\mathbf{C}_{ij}\\right]$, then $8|\\mathbf{C}|$ is equal to:",
+      "options": [
+        "288",
+        "222",
+        "242",
+        "262"
+      ],
+      "optionsEn": [
+        "288",
+        "222",
+        "242",
+        "262"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 242",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 242",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10409
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10448",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए पूर्णांक $a, b \\in [-3, 3]$ इस प्रकार हैं कि $a + b \\neq 0$ है। तब ऐसे सभी संभावित क्रमित युग्मों $(a, b)$ की संख्या, जिनके लिए $\\left|\\frac{x+1}{x+b}\\right| = 1$ तथा $\\left|\\begin{array}{ccc} x+1 & \\omega & \\omega^2 \\\\ \\omega & z+\\omega^2 & 1 \\\\ \\omega^2 & 1 & z+\\omega \\end{array}\\right| = 1$, $z \\in \\mathbb{C}$, जहाँ $\\omega$ और $\\omega^2$ समीकरण $x^2 + x + 1 = 0$ के मूल हैं, बराबर है:",
+      "questionEn": "Let integers $a, b \\in [-3, 3]$ be such that $a + b \\neq 0$. Then the number of all possible ordered pairs $(a, b)$, for which $\\left|\\frac{x+1}{x+b}\\right| = 1$ and $\\left|\\begin{array}{ccc} x+1 & \\omega & \\omega^2 \\\\ \\omega & z+\\omega^2 & 1 \\\\ \\omega^2 & 1 & z+\\omega \\end{array}\\right| = 1$, $z \\in \\mathbb{C}$, where $\\omega$ and $\\omega^2$ are the roots of $x^2 + x + 1 = 0$, is equal to:",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "13"
+      ],
+      "optionsEn": [
+        "9",
+        "10",
+        "11",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 10",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 10",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10448
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10461",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $T_r$ किसी समांतर श्रेणी (A.P.) का $r^{\\text{th}}$ पद है। यदि किसी $m$ के लिए, $T_m = \\frac{1}{25}$, $T_{25} = \\frac{1}{20}$, तथा $20 \\sum_{r=1}^{25} T_r = 13$ है, तो $5m \\sum_{r=m}^{2m} T_r$ बराबर है",
+      "questionEn": "Let $T_r$ be the $r^{\\text{th}}$ term of an A.P. If for some $m$, $T_m = \\frac{1}{25}$, $T_{25} = \\frac{1}{20}$, and $20 \\sum_{r=1}^{25} T_r = 13$, then $5m \\sum_{r=m}^{2m} T_r$ is equal to",
+      "options": [
+        "98",
+        "126",
+        "142",
+        "112"
+      ],
+      "optionsEn": [
+        "98",
+        "126",
+        "142",
+        "112"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 126",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 126",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10461
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10464",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\langle a_n \\rangle$ एक अनुक्रम इस प्रकार है कि $a_0 = 0$, $a_1 = \\frac{1}{2}$ तथा $2 a_{n+2} = 5 a_{n+1} - 3 a_n$, $n = 0, 1, 2, 3, \\ldots$ है। तब $\\sum_{k=1}^{100} a_k$ बराबर है",
+      "questionEn": "Let $\\langle a_n \\rangle$ be a sequence such that $a_0 = 0$, $a_1 = \\frac{1}{2}$ and $2 a_{n+2} = 5 a_{n+1} - 3 a_n$, $n = 0, 1, 2, 3, \\ldots$. Then $\\sum_{k=1}^{100} a_k$ is equal to",
+      "options": [
+        "$3 a_{99} - 100$",
+        "$3 a_{100} - 100$",
+        "$3 a_{99} + 100$",
+        "$3 a_{100} + 100$"
+      ],
+      "optionsEn": [
+        "$3 a_{99} - 100$",
+        "$3 a_{100} - 100$",
+        "$3 a_{99} + 100$",
+        "$3 a_{100} + 100$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $3 a_{100} - 100$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $3 a_{100} - 100$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10464
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10472",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समूह A में 7 लड़के और 3 लड़कियाँ हैं, जबकि समूह B में 6 लड़के और 5 लड़कियाँ हैं। यदि उनमें से 5 को समूह $A$ से और शेष 3 को समूह $B$ से होना आवश्यक हो, तो पिकनिक के लिए 4 लड़कों और 4 लड़कियों को आमंत्रित करने के तरीकों की संख्या बराबर है:",
+      "questionEn": "Group A consists of 7 boys and 3 girls, while group B consists of 6 boys and 5 girls. The number of ways, 4 boys and 4 girls can be invited for a picnic if 5 of them must be from group $A$ and the remaining 3 from group $B$, is equal to:",
+      "options": [
+        "8750",
+        "9100",
+        "8925",
+        "8575"
+      ],
+      "optionsEn": [
+        "8750",
+        "9100",
+        "8925",
+        "8575"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 8925",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 8925",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10472
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10482",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\vec{a} = 3 \\hat{i} - \\hat{j} + 2 \\hat{k}$, $\\vec{b} = \\vec{a} \\times (\\hat{i} - 2 \\hat{k})$, तथा $\\vec{c} = \\vec{b} \\times \\hat{k}$ है। तब $\\vec{c} - 2 \\hat{j}$ का $\\vec{a}$ पर प्रक्षेप है:",
+      "questionEn": "Let $\\vec{a} = 3 \\hat{i} - \\hat{j} + 2 \\hat{k}$, $\\vec{b} = \\vec{a} \\times (\\hat{i} - 2 \\hat{k})$, and $\\vec{c} = \\vec{b} \\times \\hat{k}$. Then the projection of $\\vec{c} - 2 \\hat{j}$ on $\\vec{a}$ is:",
+      "options": [
+        "$2 \\sqrt{14}$",
+        "$\\sqrt{14}$",
+        "$3 \\sqrt{7}$",
+        "$2 \\sqrt{7}$"
+      ],
+      "optionsEn": [
+        "$2 \\sqrt{14}$",
+        "$\\sqrt{14}$",
+        "$3 \\sqrt{7}$",
+        "$2 \\sqrt{7}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $2 \\sqrt{14}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $2 \\sqrt{14}$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10482
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10484",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक समांतर श्रेणी में, यदि $S_{40} = 1030$ तथा $S_{12} = 57$ है, तो $S_{30} - S_{10}$ बराबर है:",
+      "questionEn": "In an arithmetic progression, if $S_{40} = 1030$ and $S_{12} = 57$, then $S_{30} - S_{10}$ is equal to:",
+      "options": [
+        "525",
+        "510",
+        "515",
+        "505"
+      ],
+      "optionsEn": [
+        "525",
+        "510",
+        "515",
+        "505"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 515",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 515",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10484
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10485",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए A तथा B क्रमशः $(1 + x)^{2n - 1}$ के द्विपद प्रसार में $30^{\\text{th}}$ तथा $12^{\\text{th}}$ पदों के गुणांक हैं। यदि $2A = 5B$ है, तो $n$ बराबर है:",
+      "questionEn": "Suppose A and B are the coefficients of $30^{\\text{th}}$ and $12^{\\text{th}}$ terms respectively in the binomial expansion of $(1 + x)^{2n - 1}$. If $2A = 5B$, then $n$ is equal to:",
+      "options": [
+        "22",
+        "20",
+        "21",
+        "19"
+      ],
+      "optionsEn": [
+        "22",
+        "20",
+        "21",
+        "19"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 21",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 21",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10485
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10500",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $f(x) = 7 \\tan^8 x + 7 \\tan^8 x - 3 \\tan^4 x - 3 \\tan^2 x$, $I_1 = \\int_0^{\\pi/4} f(x) \\mathrm{d}x$ तथा $I_2 = \\int_0^{\\pi/4} x f(x) \\mathrm{d}x$ है। तब $7 I_1 + 12 I_2$ बराबर है:",
+      "questionEn": "Let $f(x) = 7 \\tan^8 x + 7 \\tan^8 x - 3 \\tan^4 x - 3 \\tan^2 x$, $I_1 = \\int_0^{\\pi/4} f(x) \\mathrm{d}x$ and $I_2 = \\int_0^{\\pi/4} x f(x) \\mathrm{d}x$. Then $7 I_1 + 12 I_2$ is equal to:",
+      "options": [
+        "2",
+        "1",
+        "$2\\pi$",
+        "$\\pi$"
+      ],
+      "optionsEn": [
+        "2",
+        "1",
+        "$2\\pi$",
+        "$\\pi$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 1",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 1",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10500
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10513",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $A = \\{1, 2, 3, \\ldots, 10\\}$ तथा $B = \\left\\{\\frac{m}{n} : m, n \\in A, m < n \\text{ and } \\gcd(m, n) = 1\\right\\}$ है। तब $n(B)$ बराबर है:",
+      "questionEn": "Let $A = \\{1, 2, 3, \\ldots, 10\\}$ and $B = \\left\\{\\frac{m}{n} : m, n \\in A, m < n \\text{ and } \\gcd(m, n) = 1\\right\\}$. Then $n(B)$ is equal to:",
+      "options": [
+        "36",
+        "31",
+        "37",
+        "29"
+      ],
+      "optionsEn": [
+        "36",
+        "31",
+        "37",
+        "29"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 31",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 31",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10513
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10521",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\mathbf{A}=\\{(x, y) \\in \\mathbf{R} \\times \\mathbf{R} : |x+y| \\geqslant 3\\}$ तथा $\\mathbf{B}=\\{(x, y) \\in \\mathbf{R} \\times \\mathbf{R} : |x|+|y| \\leq 3\\}$ है। यदि $\\mathbf{C}=\\{(x, y) \\in \\mathbf{A} \\cap \\mathbf{B} : x=0 \\text{ or } y=0\\}$ है, तो $\\sum_{(x, y) \\in \\mathbf{C}}|x+y|$ है:",
+      "questionEn": "Let $\\mathbf{A}=\\{(x, y) \\in \\mathbf{R} \\times \\mathbf{R} : |x+y| \\geqslant 3\\}$ and $\\mathbf{B}=\\{(x, y) \\in \\mathbf{R} \\times \\mathbf{R} : |x|+|y| \\leq 3\\}$. If $\\mathbf{C}=\\{(x, y) \\in \\mathbf{A} \\cap \\mathbf{B} : x=0 \\text{ or } y=0\\}$, then $\\sum_{(x, y) \\in \\mathbf{C}}|x+y|$ is:",
+      "options": [
+        "15",
+        "24",
+        "18",
+        "12"
+      ],
+      "optionsEn": [
+        "15",
+        "24",
+        "18",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 12",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 12",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10521
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10536",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $(1 + x)^p (1 - x)^q$ के प्रसार में $x$ और $x^2$ के गुणांक क्रमशः 1 और -2 हैं, तो $p^2 + q^2$ बराबर है:",
+      "questionEn": "If in the expansion of $(1 + x)^p (1 - x)^q$, the coefficients of $x$ and $x^2$ are 1 and -2, respectively, then $p^2 + q^2$ is equal to:",
+      "options": [
+        "18",
+        "13",
+        "8",
+        "20"
+      ],
+      "optionsEn": [
+        "18",
+        "13",
+        "8",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 13",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 13",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10536
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10578",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $A$ सभी फलनों $f: \\mathbb{Z} \\to \\mathbb{Z}$ का समुच्चय है और $R$, $A$ पर एक संबंध इस प्रकार है कि $R = \\{(f,g): f(0)=g(1) \\text{ and } f(1)=g(0)\\}$ है। तब $R$ है:",
+      "questionEn": "Let $A$ be the set of all functions $f: \\mathbb{Z} \\to \\mathbb{Z}$ and $R$ be a relation on $A$ such that $R = \\{(f,g): f(0)=g(1) \\text{ and } f(1)=g(0)\\}$. Then $R$ is:",
+      "options": [
+        "सममित और संक्रामक है, परंतु स्वतुल्य नहीं है",
+        "सममित है, परंतु न तो स्वतुल्य है और न ही संक्रामक है",
+        "स्वतुल्य है, परंतु न तो सममित है और न ही संक्रामक है",
+        "संक्रामक है, परंतु न तो स्वतुल्य है और न ही सममित है"
+      ],
+      "optionsEn": [
+        "Symmetric and transitive but not reflective",
+        "Symmetric but neither reflective nor transitive",
+        "Reflexive but neither symmetric nor transitive",
+        "Transitive but neither reflexive nor symmetric"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: सममित है, परंतु न तो स्वतुल्य है और न ही संक्रामक है",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: Symmetric but neither reflective nor transitive",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10578
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10619",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\alpha$ और $\\beta$ समीकरण $x^2 + \\sqrt{3}\\,x - 16 = 0$ के मूल हैं, तथा $\\gamma$ और $\\delta$ समीकरण $x^2 + 3x - 1 = 0$ के मूल हैं। यदि $P_n = \\alpha^n + \\beta^n$ और $Q_n = \\gamma^n + \\delta^n$ है, तो\n$$\\frac{P_{25} + \\sqrt{3}\\,P_{24}}{2P_{23}} \\;+\\; \\frac{Q_{25} - Q_{23}}{Q_{24}}$$\nकिसके बराबर है:",
+      "questionEn": "Let $\\alpha$ and $\\beta$ be the roots of $x^2 + \\sqrt{3}\\,x - 16 = 0$, and $\\gamma$ and $\\delta$ be the roots of $x^2 + 3x - 1 = 0$. If $P_n = \\alpha^n + \\beta^n$ and $Q_n = \\gamma^n + \\delta^n$, then\n$$\\frac{P_{25} + \\sqrt{3}\\,P_{24}}{2P_{23}} \\;+\\; \\frac{Q_{25} - Q_{23}}{Q_{24}}$$\nis equal to:",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 5",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 5",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10619
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10649",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए फलनों $f(x)=\\log_{10}\\log_{10}\\bigl(8-\\log_{2}(x^2+4x+5)\\bigr)$ और $g(x)=\\sin^{-1}\\!\\bigl(\\tfrac{7x+10}{x-2}\\bigr)$ के प्रांत क्रमशः $(\\alpha,\\beta)$ और $[\\gamma,\\delta]$ हैं। तब $\\alpha^2+\\beta^2+\\gamma^2+\\delta^2$ किसके बराबर है:",
+      "questionEn": "Let the domains of the functions $f(x)=\\log_{10}\\log_{10}\\bigl(8-\\log_{2}(x^2+4x+5)\\bigr)$ and $g(x)=\\sin^{-1}\\!\\bigl(\\tfrac{7x+10}{x-2}\\bigr)$ be $(\\alpha,\\beta)$ and $[\\gamma,\\delta]$, respectively. Then $\\alpha^2+\\beta^2+\\gamma^2+\\delta^2$ is equal to:",
+      "options": [
+        "15",
+        "13",
+        "16",
+        "14"
+      ],
+      "optionsEn": [
+        "15",
+        "13",
+        "16",
+        "14"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 15",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 15",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10649
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10663",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि \\(\\displaystyle\\int \\frac{(\\sqrt{1+x^2}+x)^{10}}{(\\sqrt{1+x^2}-x)^{9}}\\,dx = \\frac{1}{m}\\bigl((\\sqrt{1+x^2}+x)^{n}(\\sqrt{1+x^2}-x)\\bigr)+C\\), जहाँ \\(C\\) समाकलन अचर है और \\(m,n\\in\\mathbb{N}\\) है, तो \\(m+n\\) किसके बराबर है:",
+      "questionEn": "If \\(\\displaystyle\\int \\frac{(\\sqrt{1+x^2}+x)^{10}}{(\\sqrt{1+x^2}-x)^{9}}\\,dx = \\frac{1}{m}\\bigl((\\sqrt{1+x^2}+x)^{n}(\\sqrt{1+x^2}-x)\\bigr)+C\\), where \\(C\\) is the constant of integration and \\(m,n\\in\\mathbb{N}\\), then \\(m+n\\) is equal to:",
+      "options": [
+        "378",
+        "379",
+        "380",
+        "382"
+      ],
+      "optionsEn": [
+        "378",
+        "379",
+        "380",
+        "382"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 379",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 379",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10663
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10664",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "52 पत्तों की एक गड्डी में से एक पत्ता खो जाता है। शेष 51 पत्तों में से, n पत्ते निकाले जाते हैं और वे हुकुम के पत्ते पाए जाते हैं। यदि खोए हुए पत्ते के हुकुम का पत्ता होने की प्रायिकता \\(\\tfrac{11}{50}\\) है, तो n किसके बराबर है:",
+      "questionEn": "A card from a pack of 52 cards is lost. From the remaining 51 cards, n cards are drawn and are found to be spades. If the probability of the lost card being a spade is \\(\\tfrac{11}{50}\\), then n is equal to:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 2",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 2",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10664
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10670",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "4 इंजीनियरों, 2 डॉक्टरों और 10 प्रोफेसरों में से कम से कम 3 इंजीनियरों और कम से कम 1 डॉक्टर वाली 12 व्यक्तियों की एक समिति बनाने की प्रायिकता है:",
+      "questionEn": "The probability of forming a 12-person committee from 4 engineers, 2 doctors and 10 professors containing at least 3 engineers and at least 1 doctor is:",
+      "options": [
+        "129/182",
+        "103/182",
+        "17/26",
+        "19/26"
+      ],
+      "optionsEn": [
+        "129/182",
+        "103/182",
+        "17/26",
+        "19/26"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 129/182",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 129/182",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10670
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10683",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उस दीर्घवृत्त के नाभिलंब की लंबाई, जिसकी नाभियाँ (2,5) और (2,-3) हैं तथा उत्केंद्रता \\tfrac{4}{5} है, है:",
+      "questionEn": "The length of the latus-rectum of the ellipse whose foci are (2,5) and (2,-3) and eccentricity is \\tfrac{4}{5} is:",
+      "options": [
+        "\\tfrac{6}{5}",
+        "\\tfrac{50}{3}",
+        "\\tfrac{10}{3}",
+        "\\tfrac{18}{5}"
+      ],
+      "optionsEn": [
+        "\\tfrac{6}{5}",
+        "\\tfrac{50}{3}",
+        "\\tfrac{10}{3}",
+        "\\tfrac{18}{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: \\tfrac{18}{5}",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: \\tfrac{18}{5}",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10683
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10689",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए A = \\{z \\in \\mathbb{C} : |z - 2 - i| = 3\\}, B = \\{z \\in \\mathbb{C} : \\Re(z - 2) = 2\\} और S = A \\cap B है। तब \\sum_{z \\in S} |z|^2 _____ के बराबर है",
+      "questionEn": "Let A = \\{z \\in \\mathbb{C} : |z - 2 - i| = 3\\}, B = \\{z \\in \\mathbb{C} : \\Re(z - 2) = 2\\} and S = A \\cap B. Then \\sum_{z \\in S} |z|^2 is equal to _____",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "25"
+      ],
+      "optionsEn": [
+        "21",
+        "22",
+        "23",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 22",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 22",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10689
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10693",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए सदिश \\(a\\) और \\(b\\) समान परिमाण के इस प्रकार हैं कि \\(\\frac{\\lvert a + b\\rvert + \\lvert a - b\\rvert}{\\lvert a + b\\rvert - \\lvert a - b\\rvert} = \\sqrt{2} + 1\\) है। तब \\(\\frac{\\lvert a + b\\rvert^2}{\\lvert a\\rvert^2}\\) है:",
+      "questionEn": "Let the vectors \\(a\\) and \\(b\\) be of the same magnitude such that \\(\\frac{\\lvert a + b\\rvert + \\lvert a - b\\rvert}{\\lvert a + b\\rvert - \\lvert a - b\\rvert} = \\sqrt{2} + 1\\). Then \\(\\frac{\\lvert a + b\\rvert^2}{\\lvert a\\rvert^2}\\) is:",
+      "options": [
+        "2 + 4\\sqrt{2}",
+        "1 + \\sqrt{2}",
+        "2 + \\sqrt{2}",
+        "4 + 2\\sqrt{2}"
+      ],
+      "optionsEn": [
+        "2 + 4\\sqrt{2}",
+        "1 + \\sqrt{2}",
+        "2 + \\sqrt{2}",
+        "4 + 2\\sqrt{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 2 + \\sqrt{2}",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 2 + \\sqrt{2}",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10693
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10694",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\(A = \\{(\\alpha, \\beta) \\in \\mathbb{R} \\times \\mathbb{R} : |\\alpha - 1| \\le 4 \\text{ and } |\\beta - 5| \\le 6\\}\\) और \\(B = \\{(\\alpha, \\beta) \\in \\mathbb{R} \\times \\mathbb{R} : 16(\\alpha - 2)^2 + 9(\\beta - 6)^2 \\le 144\\}\\) है। तब:",
+      "questionEn": "Let \\(A = \\{(\\alpha, \\beta) \\in \\mathbb{R} \\times \\mathbb{R} : |\\alpha - 1| \\le 4 \\text{ and } |\\beta - 5| \\le 6\\}\\) and \\(B = \\{(\\alpha, \\beta) \\in \\mathbb{R} \\times \\mathbb{R} : 16(\\alpha - 2)^2 + 9(\\beta - 6)^2 \\le 144\\}\\). Then:",
+      "options": [
+        "\\(B \\subset A\\)",
+        "\\(A \\cup B = \\{(x, y) : -4 \\le x \\le 4,\\; -1 \\le y \\le 11\\}\\)",
+        "न तो \\(A \\subset B\\) और न ही \\(B \\subset A\\)",
+        "\\(A \\subset B\\)"
+      ],
+      "optionsEn": [
+        "\\(B \\subset A\\)",
+        "\\(A \\cup B = \\{(x, y) : -4 \\le x \\le 4,\\; -1 \\le y \\le 11\\}\\)",
+        "neither \\(A \\subset B\\) nor \\(B \\subset A\\)",
+        "\\(A \\subset B\\)"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: \\(B \\subset A\\)",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: \\(B \\subset A\\)",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10694
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10701",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\(a_n\\) किसी समांतर श्रेणी (A.P.) का \\(n\\)वाँ पद है। यदि किसी \\(n\\) के लिए \\(S_n = a_1 + a_2 + \\dots + a_n = 700\\), \\(a_6 = 7\\) और \\(S_7 = 7\\) है, तो \\(a_n\\) किसके बराबर है:",
+      "questionEn": "Let \\(a_n\\) be the \\(n\\)th term of an A.P. If \\(S_n = a_1 + a_2 + \\dots + a_n = 700\\) for some \\(n\\), \\(a_6 = 7\\) and \\(S_7 = 7\\), then \\(a_n\\) is equal to:",
+      "options": [
+        "56",
+        "65",
+        "64",
+        "70"
+      ],
+      "optionsEn": [
+        "56",
+        "65",
+        "64",
+        "70"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 64",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 64",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10701
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10702",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि \\(z \\in \\mathbb{C}\\) का बिंदुपथ, जिसके लिए \\(\\Re\\bigl(\\tfrac{z-1}{2z + i}\\bigr) + \\Re\\bigl(\\tfrac{\\overline{z}-1}{2\\overline{z} - i}\\bigr) = 2\\), त्रिज्या \\(r\\) और केंद्र \\((a,b)\\) वाला एक वृत्त है, तो \\(\\tfrac{15ab}{r^2}\\) किसके बराबर है:",
+      "questionEn": "If the locus of \\(z \\in \\mathbb{C}\\), such that \\(\\Re\\bigl(\\tfrac{z-1}{2z + i}\\bigr) + \\Re\\bigl(\\tfrac{\\overline{z}-1}{2\\overline{z} - i}\\bigr) = 2\\), is a circle of radius \\(r\\) and center \\((a,b)\\), then \\(\\tfrac{15ab}{r^2}\\) is equal to:",
+      "options": [
+        "24",
+        "12",
+        "18",
+        "16"
+      ],
+      "optionsEn": [
+        "24",
+        "12",
+        "18",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 18",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 18",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10702
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10713",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि\n\\[ \\int \\left( \\frac{1}{x} + \\frac{1}{x^3} \\right) \\left( \\sqrt{3x^{-24} + x^{-26}} \\right) dx \\]\nका मान\n\\[ \\frac{\\alpha}{3(\\alpha + 1)} \\left(3x^{\\beta} + x^{\\gamma}\\right)^{\\frac{\\alpha + 1}{\\alpha}} + C,\\ x > 0, \\]\nके बराबर है, जहाँ \\(\\alpha, \\beta, \\gamma \\in \\mathbb{Z}\\) हैं, और \\(C\\) समाकलन अचर है, तो \\(\\alpha + \\beta + \\gamma\\) किसके बराबर है:",
+      "questionEn": "If \n\\[ \\int \\left( \\frac{1}{x} + \\frac{1}{x^3} \\right) \\left( \\sqrt{3x^{-24} + x^{-26}} \\right) dx \\] \nis equal to \n\\[ \\frac{\\alpha}{3(\\alpha + 1)} \\left(3x^{\\beta} + x^{\\gamma}\\right)^{\\frac{\\alpha + 1}{\\alpha}} + C,\\ x > 0, \\] \nwhere \\(\\alpha, \\beta, \\gamma \\in \\mathbb{Z}\\), and \\(C\\) is the constant of integration, then \\(\\alpha + \\beta + \\gamma\\) is equal to:",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "22"
+      ],
+      "optionsEn": [
+        "18",
+        "19",
+        "20",
+        "22"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 19",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 19",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10713
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10747",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "\\( |x + 2|^2 + |x - 2| - 2 = 0 \\) के मूलों के वर्गों और \\( x^2 - 2|x - 3| - 5 = 0 \\) के मूलों के वर्गों का योग है:",
+      "questionEn": "The sum of the squares of the roots of \\( |x + 2|^2 + |x - 2| - 2 = 0 \\) and the squares of the roots of \\( x^2 - 2|x - 3| - 5 = 0 \\), is:",
+      "options": [
+        "26",
+        "36",
+        "30",
+        "24"
+      ],
+      "optionsEn": [
+        "26",
+        "36",
+        "30",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 36",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 36",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10747
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10758",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\( x \\in \\mathbb{R} \\) के लिए \\( f(x) = x - 1 \\) और \\( g(x) = e^x \\) हैं। यदि\n\\[ \\frac{dy}{dx} = \\left( e^{-2\\sqrt{x}} g(f(f(f(x)))) - \\frac{y}{\\sqrt{x}} \\right), \\quad y(0) = 0, \\]\nतो \\( y(1) \\) है:",
+      "questionEn": "Let \\( f(x) = x - 1 \\) and \\( g(x) = e^x \\) for \\( x \\in \\mathbb{R} \\). If \\[ \\frac{dy}{dx} = \\left( e^{-2\\sqrt{x}} g(f(f(f(x)))) - \\frac{y}{\\sqrt{x}} \\right), \\quad y(0) = 0, \\] then \\( y(1) \\) is:",
+      "options": [
+        "\\( \\frac{1 - e^2}{e^4} \\)",
+        "\\( \\frac{2e - 1}{e^3} \\)",
+        "\\( \\frac{e - 1}{e^4} \\)",
+        "\\( \\frac{1 - e^3}{e^4} \\)"
+      ],
+      "optionsEn": [
+        "\\( \\frac{1 - e^2}{e^4} \\)",
+        "\\( \\frac{2e - 1}{e^3} \\)",
+        "\\( \\frac{e - 1}{e^4} \\)",
+        "\\( \\frac{1 - e^3}{e^4} \\)"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: \\( \\frac{e - 1}{e^4} \\)",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: \\( \\frac{e - 1}{e^4} \\)",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10758
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11161",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि संख्या $\\frac{2^{403}}{15}$ का भिन्नात्मक भाग $\\frac{k}{15}$ है, तो k किसके बराबर है?",
+      "questionEn": "If the fractional part of the number\n$\\frac{2^{403}}{15}$ is $\\frac{k}{15}$,then k is equal to",
+      "options": [
+        "14",
+        "8",
+        "6",
+        "4"
+      ],
+      "optionsEn": [
+        "14",
+        "8",
+        "6",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\left\\{ \\frac{2^{203}}{15} \\right\\}$\n8.2^200 $\\Rightarrow$ 8.16^50 = 8(1 + 15)^50 = 8(1 + 15)\nअतः शेषफल है",
+      "explanationEn": "$\\left\\{ \\frac{2^{203}}{15} \\right\\}$\n8.2^200 $\\Rightarrow$ 8.16^50 = 8(1 + 15)^50 = 8(1 + 15)\nHence remainder is",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11161
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11317",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दिया गया है $P(x) = x^{4} + ax^{3} + bx^{2} + cx + d$ इस प्रकार है कि x = 0, P'(x) = 0 का एकमात्र वास्तविक मूल है। यदि P (-1) < P",
+      "questionEn": "Given $P(x) = x^{4} + ax^{3} + bx^{2} + cx + d$ such that x = 0\nis the only real root of P'(x) = 0. If P (-1) < P",
+      "options": [
+        ", तो",
+        "न तो P(-1) न्यूनतम है न ही P",
+        "P (-1) न्यूनतम है और P",
+        "P (-1) न्यूनतम नहीं है लेकिन P"
+      ],
+      "optionsEn": [
+        ", then in the",
+        "Neither P(-1) is the minimum nor P",
+        "P (-1) is the minimum and P",
+        "P (-1) is not minimum but P"
+      ],
+      "correctIndex": 3,
+      "explanation": "$P^{'}(x) = 4x^{3} + 3ax^{2} + 2bx + c$\nचूँकि $P^{'}(0) = 0$ अतः $c = 0$\n$\\therefore$ $P^{'}(x) = x\\left( 4x^{2} + 3ax + 2b \\right)$\nचूँकि x = 0, $P^{'}(x) = 0$ का एकमात्र वास्तविक मूल है, 4x^2 + 3ax + 2b के मूल काल्पनिक होने चाहिए,\nइसलिए $4x^{2} + 3ax + 2b > 0\\forall x \\in R$\nइस प्रकार $x < 0$ के लिए $P^{'}(x) < 0$\n$x > 0$ के लिए P'(x) > 0",
+      "explanationEn": "$P^{'}(x) = 4x^{3} + 3ax^{2} + 2bx + c$\n$\\ As\\ P^{'}(0) = 0\\ so\\ c = 0$\n$\\therefore$ $P^{'}(x) = x\\left( 4x^{2} + 3ax + 2b \\right)$\nAs x = 0 is the only real root of $P^{'}(x)$ 0, roots of 4x^3 +\n3ax + 2b must have imaginary roots,\n Therefore $4x^{2} + 3ax + 2b > 0\\forall x \\in R$\n Thus $P^{'}(x) < 0\\ for\\ x < 0$\nP' (x) > 0 for x > 0",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11317
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11363",
+      "chapterId": 2,
+      "chapterTitle": "संबंध एवं फलन",
+      "chapterTitleEn": "Relations and Functions",
+      "topicId": "mathematicscb11-2-t1",
+      "subTopicId": "mathematicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि |z_1| = 2, |z_2| = 3, |z_3| = 4 और |2z_1 + 3z_2 + 4z_3| = 4, तो व्यंजक |8z_2z_3 + 27z_3z_1 + 64z_1z_2| बराबर है",
+      "questionEn": "If |z_1| = 2, |z_2| = 3, |z_3| = 4 and |2z_1 + 3z_2 +\n4z_3| = 4, then the expression |8z_2z_3 + 27z_3z_1 +\n64z_1z_2| equals",
+      "options": [
+        "95",
+        "96",
+        "97",
+        "99"
+      ],
+      "optionsEn": [
+        "95",
+        "96",
+        "97",
+        "99"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main PYQ — सही उत्तर: 96",
+      "explanationEn": "JEE Main PYQ — Correct Answer: 96",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:2.1.1",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11363
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "संबंध एवं फलन",
+          "titleEn": "Relations and Functions"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "mathematicscb11-2-t1"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "mathematicscb11-2-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

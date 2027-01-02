@@ -3,7 +3,7 @@
   "chapterId": 2,
   "chapterTitle": "अध्याय 2",
   "chapterTitleEn": "Chapter 2",
-  "totalMcqs": 220,
+  "totalMcqs": 221,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-1461",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -501,10 +529,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -582,6 +618,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -670,10 +710,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27531,6 +27579,131 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10837",
+      "chapterId": 2,
+      "chapterTitle": "सरल रेखा में गति",
+      "chapterTitleEn": "Motion in a Straight Line",
+      "topicId": "physicscb11-2-t1",
+      "subTopicId": "physicscb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक बिंदु मंदन av^2 के अधीन एक सरल रेखा में गति करता है, जहाँ a एक धनात्मक नियतांक है और v चाल है। यदि प्रारंभिक चाल u है, तो t सेकंड में तय की गई दूरी है",
+      "questionEn": "A point moves in a straight line under the retardation av^2,\nwhere is a positive constant and v is speed. If the initial speed\nis u, the distance covered in seconds is",
+      "options": [
+        "$\\ a\\ u\\ t\\ $",
+        "$\\frac{1}{a}ln(aut)$",
+        "$\\frac{1}{a}ln(1 + aut)$",
+        "$\\ a\\ In\\ (aut)$"
+      ],
+      "optionsEn": [
+        "$\\ a\\ u\\ t\\ $",
+        "$\\frac{1}{a}ln(aut)$",
+        "$\\frac{1}{a}ln(1 + aut)$",
+        "$\\ a\\ In\\ (aut)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "मंदन निम्न द्वारा दिया जाता है\n$\\frac{dv}{dt} = - av^{2}$\nउपयुक्त सीमाओं के बीच समाकलन करने पर\n$\\Rightarrow - \\int_{u}^{v}\\mspace{2mu}\\frac{dv}{v^{2}} = \\int_{0}^{t}\\mspace{2mu} adt$ या $\\frac{1}{v} = at + \\frac{1}{u}$\n$\\Rightarrow \\frac{dt}{dx} = at + \\frac{1}{u} \\Rightarrow dx = \\frac{udt}{1 + aut}$\nउपयुक्त सीमाओं के बीच समाकलन करने पर $\\Rightarrow \\int_{0}^{s}\\mspace{2mu} dx = \\int_{0}^{t}\\mspace{2mu}\\frac{udt}{1 + aut} \\Rightarrow S = \\frac{1}{a}\\ ln\\ (1 + \\ aut\\ )$",
+      "explanationEn": "The retardation is given by\n$\\frac{dv}{dt} = - av^{2}$\nintegrating between proper limits\n$\\Rightarrow - \\int_{u}^{v}\\mspace{2mu}\\frac{dv}{v^{2}} = \\int_{0}^{t}\\mspace{2mu} adt$or$\\frac{1}{v} = at + \\frac{1}{u}$\n$\\Rightarrow \\frac{dt}{dx} = at + \\frac{1}{u} \\Rightarrow dx = \\frac{udt}{1 + aut}$\nintegrating between proper\nlimits$\\Rightarrow \\int_{0}^{s}\\mspace{2mu} dx = \\int_{0}^{t}\\mspace{2mu}\\frac{udt}{1 + aut} \\Rightarrow S = \\frac{1}{a}\\ ln\\ (1 + \\ aut\\ )$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10837
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "सरल रेखा में गति",
+          "titleEn": "Motion in a Straight Line"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "physics-2-t1",
+          "title": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+          "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "physics-2-t1-s1",
+          "title": "स्थिरवैद्युत विभव एवं बिंदु आवेश के कारण विभव",
+          "titleEn": "Electrostatic Potential (2.2) & Potential due to a Point Charge (2.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -3,7 +3,7 @@
   "chapterId": 8,
   "chapterTitle": "अध्याय 8",
   "chapterTitleEn": "Chapter 8",
-  "totalMcqs": 193,
+  "totalMcqs": 204,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-4690",
@@ -67,6 +67,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -156,10 +160,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -235,6 +247,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -325,10 +341,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -394,6 +418,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -404,12 +429,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -490,13 +522,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -504,8 +546,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -570,6 +612,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -663,10 +709,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -742,6 +796,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -836,10 +894,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -915,6 +981,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1005,10 +1075,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1084,6 +1162,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1178,10 +1260,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1257,6 +1347,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1347,10 +1441,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1426,6 +1528,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1520,10 +1626,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1599,6 +1713,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1689,10 +1807,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1768,6 +1894,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1862,10 +1992,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1941,6 +2079,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2031,10 +2173,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2110,6 +2260,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2204,10 +2358,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2283,6 +2445,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2373,10 +2539,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2452,6 +2626,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2546,10 +2724,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2625,6 +2811,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2715,10 +2905,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2794,6 +2992,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2888,10 +3090,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2967,6 +3177,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3057,10 +3271,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3136,6 +3358,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3230,10 +3456,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3309,6 +3543,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3399,10 +3637,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3478,6 +3724,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3572,10 +3822,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3651,6 +3909,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3741,10 +4003,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3820,6 +4090,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3914,10 +4188,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3993,6 +4275,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4083,10 +4369,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4162,6 +4456,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4256,10 +4554,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4335,6 +4641,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4425,10 +4735,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4504,6 +4822,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4598,10 +4920,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4677,6 +5007,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4767,10 +5101,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4846,6 +5188,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4940,10 +5286,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5019,6 +5373,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5109,10 +5467,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5188,6 +5554,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5282,10 +5652,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5361,6 +5739,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5451,10 +5833,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5530,6 +5920,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5624,10 +6018,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5703,6 +6105,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5793,10 +6199,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5872,6 +6286,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5966,10 +6384,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6045,6 +6471,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6135,10 +6565,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6214,6 +6652,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6308,10 +6750,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6387,6 +6837,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6477,10 +6931,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6556,6 +7018,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6650,10 +7116,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6729,6 +7203,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6819,10 +7297,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6898,6 +7384,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6992,10 +7482,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7071,6 +7569,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7161,10 +7663,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7240,6 +7750,10 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7334,10 +7848,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7413,6 +7935,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7503,10 +8029,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7582,6 +8116,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7672,10 +8210,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7751,6 +8297,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7840,10 +8390,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7919,6 +8477,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8009,10 +8571,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8088,6 +8658,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8178,10 +8752,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8257,6 +8839,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8347,10 +8933,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8426,6 +9020,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8516,10 +9114,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8595,6 +9201,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8685,10 +9295,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -26638,6 +27256,1391 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10085",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s2",
+      "topicCode": "8.1.2",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक जलीय विलयन में घुले $\\mathrm{MnCl}_{2}$ की मात्रा को मापने के लिए, इसे अभिक्रिया $\\mathrm{MnCl}_{2}+\\mathrm{K}_{2} \\mathrm{~S}_{2} \\mathrm{O}_{8}+\\mathrm{H}_{2} \\mathrm{O} \\rightarrow \\mathrm{KMnO}_{4}+\\mathrm{H}_{2} \\mathrm{SO}_{4}+\\mathrm{HCl}$ (समीकरण संतुलित नहीं है) का उपयोग करके पूर्णतः $\\mathrm{KMnO}_{4}$ में परिवर्तित किया गया।\n\nइस विलयन में सांद्र $\\mathrm{HCl}$ की कुछ बूँदें मिलाई गईं और धीरे-धीरे गर्म किया गया। इसके बाद, जब तक परमैंगनेट आयन का रंग गायब नहीं हो गया, तब तक भागों में ऑक्सैलिक अम्ल (225 mg) मिलाया गया। प्रारंभिक विलयन में उपस्थित $\\mathrm{MnCl}_{2}$ की मात्रा ($\\mathrm{mg}$ में) है\n\n($\\mathrm{g} \\mathrm{mol}^{-1}$ में परमाणु भार: $\\mathrm{Mn}=55, \\mathrm{Cl}=35.5$ )",
+      "questionEn": "To measure the quantity of $\\mathrm{MnCl}_{2}$ dissolved in an aqueous solution, it was completely converted to $\\mathrm{KMnO}_{4}$ using the reaction, $\\mathrm{MnCl}_{2}+\\mathrm{K}_{2} \\mathrm{~S}_{2} \\mathrm{O}_{8}+\\mathrm{H}_{2} \\mathrm{O} \\rightarrow \\mathrm{KMnO}_{4}+\\mathrm{H}_{2} \\mathrm{SO}_{4}+\\mathrm{HCl}$ (equation not balanced).\n\nFew drops of concentrated $\\mathrm{HCl}$ were added to this solution and gently warmed. Further, oxalic acid (225 mg) was added in portions till the colour of the permanganate ion disappeared. The quantity of $\\mathrm{MnCl}_{2}$ (in $\\mathrm{mg}$ ) present in the initial solution is\n\n(Atomic weights in $\\mathrm{g} \\mathrm{mol}^{-1}: \\mathrm{Mn}=55, \\mathrm{Cl}=35.5$ )",
+      "options": [
+        "125",
+        "126",
+        "127",
+        "129"
+      ],
+      "optionsEn": [
+        "125",
+        "126",
+        "127",
+        "129"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 126",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 126",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.2",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10085
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "chemistry-8-t1-s2",
+          "title": "पोटैशियम डाइक्रोमेट (K₂Cr₂O₇) एवं पोटैशियम परमैंगनेट (KMnO₄)",
+          "titleEn": "Some Important Compounds of Transition Elements (8.4): K₂Cr₂O₇ & KMnO₄ Preparation and Oxidising Action"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10101",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "क्रोमियम(III) लवण के बोरेक्स मनका परीक्षण में उत्पन्न हरा रंग किसके कारण होता है",
+      "questionEn": "The green colour produced in the borax bead test of a chromium(III) salt is due to",
+      "options": [
+        "$\\mathrm{Cr}\\left(\\mathrm{BO}_{2}\\right)_{3}$",
+        "$\\mathrm{Cr}_{2}\\left(\\mathrm{~B}_{4} \\mathrm{O}_{7}\\right)_{3}$",
+        "$\\mathrm{Cr}_{2} \\mathrm{O}_{3}$",
+        "$\\mathrm{CrB}$"
+      ],
+      "optionsEn": [
+        "$\\mathrm{Cr}\\left(\\mathrm{BO}_{2}\\right)_{3}$",
+        "$\\mathrm{Cr}_{2}\\left(\\mathrm{~B}_{4} \\mathrm{O}_{7}\\right)_{3}$",
+        "$\\mathrm{Cr}_{2} \\mathrm{O}_{3}$",
+        "$\\mathrm{CrB}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Adv 2019 पेपर 1 — सही विकल्प: (C) $\\mathrm{Cr}_{2} \\mathrm{O}_{3}$",
+      "explanationEn": "JEE Adv 2019 Paper 1 — Correct Option: (C) $\\mathrm{Cr}_{2} \\mathrm{O}_{3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10101
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "chemistry-8-t1-s1",
+          "title": "इलेक्ट्रॉनिक विन्यास, ऑक्सीकरण अवस्था, रंग, चुंबकीय आघूर्ण एवं मिश्रधातु",
+          "titleEn": "Position (8.1), Electronic Configurations (8.2) & General Properties (8.3: Oxidation States, Colour, Magnetic Moment, Catalysts, Interstitial & Alloys)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10223",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s2",
+      "topicCode": "8.1.2",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सूची-I में दिए गए यौगिकों का सूची-II में दिए गए प्रेक्षणों से मिलान कीजिए, और सही विकल्प चुनिए।\n\nसूची-I\n\n(I) ऐनिलीन\n(II) $o$-क्रीसॉल\n(III) सिस्टीन\n(IV) कैप्रोलैक्टम\n\nसूची-II\n\n(P) यौगिक के सोडियम संगलन निष्कर्ष को $\\mathrm{FeSO}_{4}$ के साथ उबालने, तथा उसके बाद सांद्र $\\mathrm{H}_{2} \\mathrm{SO}_{4}$ के साथ अम्लीकृत करने पर प्रशियन नीला रंग प्राप्त होता है।\n(Q) यौगिक के सोडियम संगलन निष्कर्ष को सोडियम नाइट्रोप्रुसाइड के साथ उपचारित करने पर रक्त जैसा लाल रंग प्राप्त होता है।\n(R) $\\mathrm{NaHCO}_{3}$ के संतृप्त विलयन में यौगिक को मिलाने पर बुदबुदाहट होती है।\n(S) यौगिक ब्रोमीन जल के साथ अभिक्रिया करके श्वेत अवक्षेप देता है।\n(T) यौगिक को उदासीन $\\mathrm{FeCl}_{3}$ विलयन के साथ उपचारित करने पर बैंगनी रंग उत्पन्न होता है।",
+      "questionEn": "Match the compounds in LIST-I with the observations in LIST-II, and choose the correct option.\n\nLIST-I\n\n(I) Aniline\n(II) $o$-Cresol\n(III) Cysteine\n(IV) Caprolactam\n\nLIST-II\n\n(P) Sodium fusion extract of the compound on boiling with $\\mathrm{FeSO}_{4}$, followed by acidification with conc. $\\mathrm{H}_{2} \\mathrm{SO}_{4}$, gives Prussian blue color.\n(Q) Sodium fusion extract of the compound on treatment with sodium nitroprusside gives blood red color.\n(R) Addition of the compound to a saturated solution of $\\mathrm{NaHCO}_{3}$ results in effervescence.\n(S) The compound reacts with bromine water to give a white precipitate.\n(T) Treating the compound with neutral $\\mathrm{FeCl}_{3}$ solution produces violet color.",
+      "options": [
+        "$\\mathrm{I} \\rightarrow \\mathrm{P}, \\mathrm{Q}$; II $\\rightarrow \\mathrm{S}$; III $\\rightarrow \\mathrm{Q}$, R; IV $\\rightarrow \\mathrm{P}$",
+        "$\\mathrm{I} \\rightarrow \\mathrm{P}$; II $\\rightarrow \\mathrm{R}, \\mathrm{S}$; III $\\rightarrow \\mathrm{R}$; IV $\\rightarrow \\mathrm{Q}, \\mathrm{S}$",
+        "$\\mathrm{I} \\rightarrow \\mathrm{Q}, \\mathrm{S}$; II $\\rightarrow \\mathrm{P}, \\mathrm{T}$; III $\\rightarrow \\mathrm{P}$; IV $\\rightarrow \\mathrm{S}$",
+        "$\\mathrm{I} \\rightarrow \\mathrm{P}, \\mathrm{S}$; II $\\rightarrow \\mathrm{T}$; III $\\rightarrow \\mathrm{Q}, \\mathrm{R}$; IV $\\rightarrow \\mathrm{P}$"
+      ],
+      "optionsEn": [
+        "$\\mathrm{I} \\rightarrow \\mathrm{P}, \\mathrm{Q}$; II $\\rightarrow \\mathrm{S}$; III $\\rightarrow \\mathrm{Q}$, R; IV $\\rightarrow \\mathrm{P}$",
+        "$\\mathrm{I} \\rightarrow \\mathrm{P}$; II $\\rightarrow \\mathrm{R}, \\mathrm{S}$; III $\\rightarrow \\mathrm{R}$; IV $\\rightarrow \\mathrm{Q}, \\mathrm{S}$",
+        "$\\mathrm{I} \\rightarrow \\mathrm{Q}, \\mathrm{S}$; II $\\rightarrow \\mathrm{P}, \\mathrm{T}$; III $\\rightarrow \\mathrm{P}$; IV $\\rightarrow \\mathrm{S}$",
+        "$\\mathrm{I} \\rightarrow \\mathrm{P}, \\mathrm{S}$; II $\\rightarrow \\mathrm{T}$; III $\\rightarrow \\mathrm{Q}, \\mathrm{R}$; IV $\\rightarrow \\mathrm{P}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Adv 2022 पेपर 1 — सही विकल्प: (D) $\\mathrm{I} \\rightarrow \\mathrm{P}, \\mathrm{S}$; II $\\rightarrow \\mathrm{T}$; III $\\rightarrow \\mathrm{Q}, \\mathrm{R}$; IV $\\rightarrow \\mathrm{P}$",
+      "explanationEn": "JEE Adv 2022 Paper 1 — Correct Option: (D) $\\mathrm{I} \\rightarrow \\mathrm{P}, \\mathrm{S}$; II $\\rightarrow \\mathrm{T}$; III $\\rightarrow \\mathrm{Q}, \\mathrm{R}$; IV $\\rightarrow \\mathrm{P}$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10223
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "chemistry-8-t1-s2",
+          "title": "पोटैशियम डाइक्रोमेट (K₂Cr₂O₇) एवं पोटैशियम परमैंगनेट (KMnO₄)",
+          "titleEn": "Some Important Compounds of Transition Elements (8.4): K₂Cr₂O₇ & KMnO₄ Preparation and Oxidising Action"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10899",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s2",
+      "topicCode": "8.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "ऐल्किल क्लोराइड बनाने की सर्वोत्तम विधि है",
+      "questionEn": "Best method of preparing alkyl chloride is",
+      "options": [
+        "$ROH + SOCl_{2} \\rightarrow$",
+        "$ROH + PCl_{2} \\rightarrow$",
+        "$ROH + PCl_{3} \\rightarrow$",
+        "$ROH + HCl\\overset{anhy\\ ZnCl_{2}}{\\rightarrow}$"
+      ],
+      "optionsEn": [
+        "$ROH + SOCl_{2} \\rightarrow$",
+        "$ROH + PCl_{2} \\rightarrow$",
+        "$ROH + PCl_{3} \\rightarrow$",
+        "$ROH + HCl\\overset{anhy\\ ZnCl_{2}}{\\rightarrow}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$SOCl_{2}$ (थायोनिल क्लोराइड) द्वारा ऐल्कोहॉल का क्लोरीनीकरण ऐल्किल हैलाइड बनाने की सर्वोत्तम विधि है क्योंकि इस विधि में अन्य सभी उत्पाद गैसीय होते हैं और इस प्रकार हैलाइड काफी शुद्ध अवस्था में प्राप्त होते हैं\n$R - OH + SOCl_{2}\\overset{\\mathrm{\\Delta}}{\\rightarrow}R - Cl + HCl \\uparrow + SO_{2} \\uparrow$",
+      "explanationEn": "The chlorination of alcohol by $SOCl_{2}$ (thionyl chloride) is\nthe best method for the preparation of alkyl halides as in this method\nall the other product are gaseous and thus halides are obtained on quite\npure state\n$R - OH + SOCl_{2}\\overset{\\mathrm{\\Delta}}{\\rightarrow}R - Cl + HCl \\uparrow + SO_{2} \\uparrow$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10899
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "chemistry-8-t1-s2",
+          "title": "पोटैशियम डाइक्रोमेट (K₂Cr₂O₇) एवं पोटैशियम परमैंगनेट (KMnO₄)",
+          "titleEn": "Some Important Compounds of Transition Elements (8.4): K₂Cr₂O₇ & KMnO₄ Preparation and Oxidising Action"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10922",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "n = 3 वाले एक इलेक्ट्रॉन में केवल एक त्रिज्य नोड (radial node) है। इलेक्ट्रॉन का कक्षीय कोणीय संवेग होगा",
+      "questionEn": "For an electron, with n = 3 has only one radial node. The\norbital angular momentum of the electron will be",
+      "options": [
+        "0",
+        "$\\sqrt{6}\\frac{h}{2\\pi}$",
+        "$\\sqrt{2}\\frac{h}{2\\pi}$",
+        "$3(\\frac{h}{2\\pi})$"
+      ],
+      "optionsEn": [
+        "0",
+        "$\\sqrt{6}\\frac{h}{2\\pi}$",
+        "$\\sqrt{2}\\frac{h}{2\\pi}$",
+        "$3(\\frac{h}{2\\pi})$"
+      ],
+      "correctIndex": 2,
+      "explanation": "त्रिज्य नोडों की संख्या\n$= n\\mathcal{- l -}1 = 1,n = 3.\\therefore\\mathcal{l} = 1$\nकक्षीय कोणीय संवेग\n$= \\sqrt{\\mathcal{l}(\\mathcal{l} + 1)}\\frac{h}{2\\pi} = \\sqrt{2}\\frac{h}{2\\pi}$",
+      "explanationEn": "Number of radial nodes\n$= n\\mathcal{- l -}1 = 1,n = 3.\\therefore\\mathcal{l} = 1$\nOrbital angular momentum\n$= \\sqrt{\\mathcal{l}(\\mathcal{l} + 1)}\\frac{h}{2\\pi} = \\sqrt{2}\\frac{h}{2\\pi}$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10922
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "chemistry-8-t1-s1",
+          "title": "इलेक्ट्रॉनिक विन्यास, ऑक्सीकरण अवस्था, रंग, चुंबकीय आघूर्ण एवं मिश्रधातु",
+          "titleEn": "Position (8.1), Electronic Configurations (8.2) & General Properties (8.3: Oxidation States, Colour, Magnetic Moment, Catalysts, Interstitial & Alloys)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10945",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s2",
+      "topicCode": "8.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "फेरिक क्लोराइड लगाने से रक्तस्राव रुक जाता है। ऐसा इसलिए है क्योंकि",
+      "questionEn": "Bleeding is stopped by the application of ferric chloride. This\nis because",
+      "options": [
+        "रक्त विपरीत दिशा में बहने लगता है",
+        "रक्त अभिक्रिया करके एक ठोस बनाता है, जो रक्त वाहिका को बंद कर देता है",
+        "रक्त स्कंदित हो जाता है और इस प्रकार रक्त वाहिका बंद हो जाती है",
+        "फेरिक क्लोराइड रक्त वाहिका को बंद कर देता है।"
+      ],
+      "optionsEn": [
+        "the blood starts flowing in opposite direction",
+        "the blood reacts and forms a solid, which seals the blood vessel",
+        "the blood is coagulated and thus the blood vessel is sealed",
+        "the ferric chloride seals the blood vessel."
+      ],
+      "correctIndex": 2,
+      "explanation": "रक्त एक कोलॉइडी विलयन है जिसमें ऋणावेशित कोलॉइडी कण (ऐल्ब्यूमिनॉइड) होते हैं, फिटकरी या FeCl3 विलयन के उपयोग से रक्तस्राव को रोका जा सकता है। Al3+ या Fe3+ मिलाने से रक्त का स्कंदन हो जाता है, जिससे रक्तस्राव रुक जाता है।",
+      "explanationEn": "Blood is a colloidal solution containing a -ve charge\ncolloidal particle (Albuminoid), bleeding can be stopped by use of alum\nor FeCl3 solution. The addition of Al3+ or Fe3+ causes coagulation of\nblood, so bleeding stops.",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10945
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "chemistry-8-t1-s2",
+          "title": "पोटैशियम डाइक्रोमेट (K₂Cr₂O₇) एवं पोटैशियम परमैंगनेट (KMnO₄)",
+          "titleEn": "Some Important Compounds of Transition Elements (8.4): K₂Cr₂O₇ & KMnO₄ Preparation and Oxidising Action"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11091",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "काँच को रंग किसके मिश्रण द्वारा प्रदान किया जाता है",
+      "questionEn": "Colour is imported to glass by mixing",
+      "options": [
+        "संश्लेषित रंजक",
+        "धातु ऑक्साइड",
+        "अधातु के ऑक्साइड",
+        "रंगीन लवण"
+      ],
+      "optionsEn": [
+        "Synthetic dyes",
+        "Metal oxide",
+        "Oxides of non-metal",
+        "Coloured salt"
+      ],
+      "correctIndex": 1,
+      "explanation": "काँच को रंग प्रदान करने के लिए कुछ लवणों के धातु ऑक्साइडों को काँच के साथ संगलित किया जाता है।",
+      "explanationEn": "Metal oxides of some salts are fused with glass to imported\ncolour of glass.",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11091
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "chemistry-8-t1-s1",
+          "title": "इलेक्ट्रॉनिक विन्यास, ऑक्सीकरण अवस्था, रंग, चुंबकीय आघूर्ण एवं मिश्रधातु",
+          "titleEn": "Position (8.1), Electronic Configurations (8.2) & General Properties (8.3: Oxidation States, Colour, Magnetic Moment, Catalysts, Interstitial & Alloys)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11111",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s2",
+      "topicCode": "8.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "माणिक्य (ruby) और पन्ना (emerald) में रंग के लिए उत्तरदायी संक्रमण धातु आयन क्रमशः हैं",
+      "questionEn": "The transition metal ions responsible for color in ruby and\nemerald are, respectively",
+      "options": [
+        "${Cr}^{3 +}\\ and\\ {Co}^{3 +}$",
+        "${Co}^{3 +}\\ and\\ {Cr}^{3 +}$",
+        "${Co}^{3 +}\\ and\\ {Co}^{3}$",
+        "${Cr}^{3 +}\\ and\\ {Cr}^{3 +}$"
+      ],
+      "optionsEn": [
+        "${Cr}^{3 +}\\ and\\ {Co}^{3 +}$",
+        "${Co}^{3 +}\\ and\\ {Cr}^{3 +}$",
+        "${Co}^{3 +}\\ and\\ {Co}^{3}$",
+        "${Cr}^{3 +}\\ and\\ {Cr}^{3 +}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "माणिक्य और पन्ना में रंग के लिए संक्रमण धातु आयन -4500 J उत्तरदायी है।\nऐलुमिनियम ऑक्साइड को माणिक्य (ruby) के नाम से भी जाना जाता है। इसमें क्रोमियम आयन होते हैं। प्रत्येक ऐलुमिनियम और क्रोमियम आयन अष्टफलकीय रूप से छह ऑक्साइड आयनों से घिरा होता है। पन्ना (emerald) बेरिलियम ऐलुमिनियम सिलिकेट से बना होता है जिसमें क्रोमियम आयन छह सिलिकेट आयनों से घिरा होता है। इस प्रकार, दोनों ही स्थितियों में रंग के लिए क्रोमियम उत्तरदायी है।",
+      "explanationEn": "The transition metal ions -4500 J is responsible for color in\nruby and emerald.\nAluminum oxide is also known as ruby. It consists of chromium ions.\nEach aluminum and chromium ion is surrounded by six oxide ions in an\noctahedral manner. Emerald is composed of beryllium aluminum silicate\nin which chromium ions is surrounded by six silicate ions. Thus, in\nboth the cases, chromium is responsible for color.",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.2",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11111
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.2",
+          "id": "chemistry-8-t1-s2",
+          "title": "पोटैशियम डाइक्रोमेट (K₂Cr₂O₇) एवं पोटैशियम परमैंगनेट (KMnO₄)",
+          "titleEn": "Some Important Compounds of Transition Elements (8.4): K₂Cr₂O₇ & KMnO₄ Preparation and Oxidising Action"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11114",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किसके तापीय अपघटन द्वारा नाइट्रोजन सर्वोत्तम रूप से प्राप्त होता है?",
+      "questionEn": "Nitrogen is best obtained by the thermal decomposition of which\none of the following",
+      "options": [
+        "NH4Cl",
+        "NH4NO3",
+        "AgNO3",
+        "NH4NO2"
+      ],
+      "optionsEn": [
+        "NH4Cl",
+        "NH4NO3",
+        "AgNO3",
+        "NH4NO2"
+      ],
+      "correctIndex": 3,
+      "explanation": "NH4Cl से NH3 प्राप्त होता है, NH4NO3 से N2O प्राप्त होता है और AgNO3 से NO प्राप्त होता है।",
+      "explanationEn": "NH4Cl gives NH3, NH4NO3 gives N2O and AgNO3 gives NO",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11114
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "chemistry-8-t1-s1",
+          "title": "इलेक्ट्रॉनिक विन्यास, ऑक्सीकरण अवस्था, रंग, चुंबकीय आघूर्ण एवं मिश्रधातु",
+          "titleEn": "Position (8.1), Electronic Configurations (8.2) & General Properties (8.3: Oxidation States, Colour, Magnetic Moment, Catalysts, Interstitial & Alloys)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11119",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "किस स्थिति में ब्यूटेननाइट्राइल का बनना संभव है?",
+      "questionEn": "In which case formation of butane nitrile is possible",
+      "options": [
+        "$C_{3}H_{7}Br + KCN$",
+        "$C_{4}H_{9}Br + KCN$",
+        "$C_{3}H_{7}OH + KCN$",
+        "$C_{4}H_{9}OH + KCN$"
+      ],
+      "optionsEn": [
+        "$C_{3}H_{7}Br + KCN$",
+        "$C_{4}H_{9}Br + KCN$",
+        "$C_{3}H_{7}OH + KCN$",
+        "$C_{4}H_{9}OH + KCN$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$C_{3}H_{7}Br + KCN \\rightarrow C_{3}H_{7}CN + KBr$\nIUPAC प्रणाली में क्रियात्मक समूह के कार्बन को भी क्रमांकन में शामिल किया जाता है।\nअतः $C_{3}H_{7}CN$ ब्यूटेननाइट्राइल है।",
+      "explanationEn": "$C_{3}H_{7}Br + KCN \\rightarrow C_{3}H_{7}CN + KBr$\nIn IUPAC system the carbon of functional group also take in numbering.\nSo $C_{3}H_{7}CN$ is butane nitrile.",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11119
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "chemistry-8-t1-s1",
+          "title": "इलेक्ट्रॉनिक विन्यास, ऑक्सीकरण अवस्था, रंग, चुंबकीय आघूर्ण एवं मिश्रधातु",
+          "titleEn": "Position (8.1), Electronic Configurations (8.2) & General Properties (8.3: Oxidation States, Colour, Magnetic Moment, Catalysts, Interstitial & Alloys)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11120",
+      "chapterId": 8,
+      "chapterTitle": "d एवं f-ब्लॉक के तत्व",
+      "chapterTitleEn": "The d- and f-Block Elements",
+      "topicId": "chemistry-8-t1",
+      "subTopicId": "chemistry-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "गर्म सांद्र HNO3 ग्रेफाइट को किसमें परिवर्तित करता है?",
+      "questionEn": "Hot concentrated HNO3 converts graphite into",
+      "options": [
+        "ग्रेफाइट ऑक्साइड",
+        "बेंजीन हेक्साकार्बोक्सिलिक अम्ल",
+        "(A) और (B) दोनों",
+        "उपरोक्त में से कोई नहीं"
+      ],
+      "optionsEn": [
+        "graphite oxide",
+        "benzene hexacarboxylic acid",
+        "both (A) and (B)",
+        "none of the above"
+      ],
+      "correctIndex": 1,
+      "explanation": "गर्म सांद्र HNO के साथ ग्रेफाइट मेलिटिक अम्ल में परिवर्तित हो जाता है, जिसे बेंजीन हेक्सा-कार्बोक्सिलिक अम्ल भी कहा जाता है।",
+      "explanationEn": "Graphite changes to Mellitic acid also called benzene\nhexa-carboxylic acid with hot concentrated HNO",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11120
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "d एवं f-ब्लॉक के तत्व",
+          "titleEn": "The d- and f-Block Elements"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "chemistry-8-t1",
+          "title": "संक्रमण तत्व (d-ब्लॉक)",
+          "titleEn": "The Transition Elements (d-Block)"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "chemistry-8-t1-s1",
+          "title": "इलेक्ट्रॉनिक विन्यास, ऑक्सीकरण अवस्था, रंग, चुंबकीय आघूर्ण एवं मिश्रधातु",
+          "titleEn": "Position (8.1), Electronic Configurations (8.2) & General Properties (8.3: Oxidation States, Colour, Magnetic Moment, Catalysts, Interstitial & Alloys)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

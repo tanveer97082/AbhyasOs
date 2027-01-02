@@ -3,7 +3,7 @@
   "chapterId": 5,
   "chapterTitle": "अध्याय 5",
   "chapterTitleEn": "Chapter 5",
-  "totalMcqs": 220,
+  "totalMcqs": 221,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-2121",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -27059,6 +27111,126 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11442",
+      "chapterId": 5,
+      "chapterTitle": "रैखिक असमिकाएँ",
+      "chapterTitleEn": "Linear Inequalities",
+      "topicId": "mathematicscb11-5-t1",
+      "subTopicId": "mathematicscb11-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "m के उन पूर्णांक मानों की संख्या जिनके लिए असमिका $\\frac{x^{2} - mx - 2}{x^{2} - 3x + 4} > - 1$, x के सभी वास्तविक मानों द्वारा संतुष्ट होती है।",
+      "questionEn": "Number of integral values of m for which the inequality\n$\\frac{x^{2} - mx - 2}{x^{2} - 3x + 4} > - 1$ is satisfied by all real\nvalues of x.",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "दिया गया है सभी $x \\in R$ के लिए $\\frac{x^{2} - mx - 2}{x^{2} - 3x + 4}$ > - 1\n$\\Rightarrow$ x^2 - mx - 2 > - (x^2 - 3x + 4) $\\ $(चूँकि x^2 - 3x + 4 > 0 $\\forall$x $\\in$R)\n$\\Rightarrow 2x^{2} - (m + 3)x + 2 > 0$ सभी x $\\in$ R के लिए\n$\\Rightarrow$ विविक्तकर = (m + 3)^2 - 16 < 0\n$\\Rightarrow$ m^2 + 6x - 7 < 0\n$\\Rightarrow$ (m + 7) (m - 1) < 0\n$\\Rightarrow$ m $\\epsilon$ (-7, 1)\n$\\Rightarrow$ m के पूर्णांक मानों की संख्या 7 है",
+      "explanationEn": "Given  $\\frac{x^{2} - mx - 2}{x^{2} - 3x + 4}$> - 1 for\nall $x \\in R$\n$\\Rightarrow$ x^2 - mx - 2 > - (x^2 - 3x + 4) $\\ $(as x^2 -\n3x + 4 > 0 $\\forall$x $\\in$R)\n$\\Rightarrow 2x^{2} - (m + 3)x + 2 > 0$ for all x $\\in$ R\n$\\Rightarrow$ disc. = (m + 3)^2 - 16 < 0\n$\\Rightarrow$ m^2 + 6x - 7 < 0\n$\\Rightarrow$ (m + 7) (m - 1) < 0\n$\\Rightarrow$ m $\\epsilon$ (-7, 1)\n$\\Rightarrow$ no. of integral values of m is 7",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11442
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "रैखिक असमिकाएँ",
+          "titleEn": "Linear Inequalities"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "mathematicscb11-5-t1"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "mathematicscb11-5-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

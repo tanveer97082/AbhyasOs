@@ -16686,8 +16686,12 @@
           "medium:ur",
           "pyq",
           "pyq:2016",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2016",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -16748,19 +16752,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2016
+            2016,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2016
+              2016,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },
@@ -33819,13 +33825,18 @@
           "exam:cuet-aligned",
           "has:answer-points",
           "has:explanation",
+          "high-yield",
           "level:l2",
           "marks:2",
           "medium:ur",
           "pyq",
           "pyq:2016",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2016",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -33894,19 +33905,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2016
+            2016,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2016
+              2016,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },
@@ -52114,8 +52127,12 @@
           "medium:ur",
           "pyq",
           "pyq:2016",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2016",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -52184,19 +52201,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2016
+            2016,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2016
+              2016,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },
@@ -53264,13 +53283,18 @@
           "exam:cuet-aligned",
           "has:answer-points",
           "has:explanation",
+          "high-yield",
           "level:l2",
           "marks:2",
           "medium:ur",
           "pyq",
           "pyq:2016",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2016",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -53331,19 +53355,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2016
+            2016,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2016
+              2016,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },
@@ -70397,8 +70423,12 @@
           "medium:ur",
           "pyq",
           "pyq:2016",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2016",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -70467,19 +70497,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2016
+            2016,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2016
+              2016,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },
@@ -106663,13 +106695,18 @@
           "exam:cuet-aligned",
           "has:answer-points",
           "has:explanation",
+          "high-yield",
           "level:l2",
           "marks:2",
           "medium:ur",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -106737,19 +106774,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },
@@ -107418,13 +107457,18 @@
           "exam:cuet-aligned",
           "has:answer-points",
           "has:explanation",
+          "high-yield",
           "level:l2",
           "marks:2",
           "medium:ur",
           "pyq",
           "pyq:2016",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2016",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -107492,19 +107536,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2016
+            2016,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2016
+              2016,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },
@@ -125760,8 +125806,12 @@
           "medium:ur",
           "pyq",
           "pyq:2016",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2016",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -125833,19 +125883,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2016
+            2016,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2016
+              2016,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },
@@ -143357,8 +143409,12 @@
           "medium:ur",
           "pyq",
           "pyq:2015",
+          "pyq:2027",
           "pyq:bseb",
           "pyq:bseb:2015",
+          "pyq:bseb:2027",
+          "pyq:recent",
+          "pyq:repeated",
           "section:subjective",
           "skill:concept",
           "source:model-paper",
@@ -143430,19 +143486,21 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2015
+            2015,
+            2027
           ],
           "exams": [
             "BSEB"
           ],
           "byExam": {
             "BSEB": [
-              2015
+              2015,
+              2027
             ]
           },
-          "frequency": 1,
-          "repeated": false,
-          "recent": false
+          "frequency": 2,
+          "repeated": true,
+          "recent": true
         },
         "medium": "ur"
       },

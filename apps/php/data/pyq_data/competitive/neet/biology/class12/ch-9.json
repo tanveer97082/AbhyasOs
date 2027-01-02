@@ -3,7 +3,7 @@
   "chapterId": 9,
   "chapterTitle": "अध्याय 9",
   "chapterTitleEn": "Chapter 9",
-  "totalMcqs": 193,
+  "totalMcqs": 195,
   "mcqs": [
     {
       "id": "12-BI-M-CN-L2-4255",
@@ -62,6 +62,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -138,9 +141,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -208,6 +215,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -284,9 +294,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -354,6 +368,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -430,9 +447,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -500,6 +521,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -576,9 +600,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -646,6 +674,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -722,9 +753,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -792,6 +827,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -868,9 +906,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -938,6 +980,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1014,9 +1059,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1084,6 +1133,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1160,9 +1212,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1230,6 +1286,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1306,9 +1365,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1376,6 +1439,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1452,9 +1518,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1522,6 +1592,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1598,9 +1671,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1668,6 +1745,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1744,9 +1824,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1814,6 +1898,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1890,9 +1977,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1960,6 +2051,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2036,9 +2130,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2106,6 +2204,9 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2182,9 +2283,13 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -24104,6 +24209,254 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11586",
+      "chapterId": 9,
+      "chapterTitle": "खाद्य उत्पादन में वृद्धि की कार्यनीति",
+      "chapterTitleEn": "Strategies for Enhancement in Food Production",
+      "topicId": "biology-9-t1",
+      "subTopicId": "biology-9-t1-s2",
+      "topicCode": "9.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न में कौन मल्टीपल ओवुलेशन एम्ब्रयो ट्रांसफर तकनीक (MOET) का चरण नहीं है?",
+      "questionEn": "Which of the following is not a step in Multiple Ovulation Embryo Transfer Technology (MOET)?",
+      "options": [
+        "(1) गाय में उच्च अंडोत्सर्जन के लिए LH जैसी क्रिया वाला हार्मोन दिया जाता है।",
+        "(2) गाय एक समय में लगभग 6-8 अंडे उत्पन्न करती है।",
+        "(3) गाय को कृत्रिम वीर्यसेचन द्वारा निषेचित किया जाता है।",
+        "(4) निषेचित अंडे 8-32 कोशिका अवस्था में प्रतिरोपित माता में स्थानांतरित किये जाते हैं।"
+      ],
+      "optionsEn": [
+        "(1) Cow is administered hormone having LH-like activity for super ovulation.",
+        "(2) Cow yields about 6-8 eggs at a time.",
+        "(3) Cow is fertilized by artificial insemination.",
+        "(4) Fertilized eggs are transferred to surrogate mothers at 8-32 cell stage."
+      ],
+      "correctIndex": 0,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (1) (1) गाय में उच्च अंडोत्सर्जन के लिए LH जैसी क्रिया वाला हार्मोन दिया जाता है।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (1) (1) Cow is administered hormone having LH-like activity for super ovulation.",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:9.1.2",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11586
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "खाद्य उत्पादन में वृद्धि की कार्यनीति",
+          "titleEn": "Strategies for Enhancement in Food Production"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "biology-9-t1",
+          "title": "पशुपालन",
+          "titleEn": "Animal Husbandry"
+        },
+        "subTopic": {
+          "code": "9.1.2",
+          "id": "biology-9-t1-s2",
+          "title": "पशु प्रजनन: अंतःप्रजनन, बहिर्प्रजनन (हिसारडेल) एवं MOET तकनीक",
+          "titleEn": "Animal Breeding: Inbreeding, Out-crossing, Cross-breeding (Hisardale), Interspecific & MOET"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11645",
+      "chapterId": 9,
+      "chapterTitle": "खाद्य उत्पादन में वृद्धि की कार्यनीति",
+      "chapterTitleEn": "Strategies for Enhancement in Food Production",
+      "topicId": "biology-9-t1",
+      "subTopicId": "biology-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "चरघातांकी वृद्धि समीकरण N₁ = N₀e^rt में, e किसे निरूपित करता है?",
+      "questionEn": "In the exponential growth equation N₁ = N₀e^rt, e represents:",
+      "options": [
+        "संख्या लघुगणक का आधार",
+        "चरघातांकी लघुगणक का आधार",
+        "प्राकृतिक लघुगणक का आधार",
+        "ज्यामितिक लघुगणक का आधार"
+      ],
+      "optionsEn": [
+        "The base of number logarithms",
+        "The base of exponential logarithms",
+        "The base of natural logarithms",
+        "The base of geometric logarithms"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) प्राकृतिक लघुगणक का आधार",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) The base of natural logarithms",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11645
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "खाद्य उत्पादन में वृद्धि की कार्यनीति",
+          "titleEn": "Strategies for Enhancement in Food Production"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "biology-9-t1",
+          "title": "पशुपालन",
+          "titleEn": "Animal Husbandry"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "biology-9-t1-s1",
+          "title": "डेयरी, कुक्कुट, मधुमक्खी पालन एवं मत्स्यकी प्रबंधन",
+          "titleEn": "Management of Farms and Farm Animals (Dairy, Poultry, Bee-keeping & Fisheries)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

@@ -223,9 +223,9 @@ final class Media
 
             $destPath = $uploadDirReal . DIRECTORY_SEPARATOR . $uniqueName;
 
-            // Final confinement check: dest must be inside uploadDirReal.
+            // Final confinement check: dest must be inside uploadDirReal (trailing separator handles equality).
             $destParentReal = realpath(dirname($destPath));
-            if ($destParentReal === false || !str_starts_with($destParentReal, $uploadDirReal . DIRECTORY_SEPARATOR)) {
+            if ($destParentReal === false || !str_starts_with($destParentReal . DIRECTORY_SEPARATOR, $uploadDirReal . DIRECTORY_SEPARATOR)) {
                 continue;
             }
 

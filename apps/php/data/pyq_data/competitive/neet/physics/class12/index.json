@@ -1,6 +1,6 @@
 {
   "subjectId": "neet-physics12",
-  "totalMcqs": 3075,
+  "totalMcqs": 3112,
   "totalShort": 14,
   "totalLong": 7,
   "chapters": [
@@ -8,41 +8,41 @@
       "chapterId": 1,
       "chapterTitle": "वैद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "mcqCount": 205,
+      "mcqCount": 222,
       "shortCount": 7,
       "longCount": 3,
       "file": "ch-1.json",
-      "bytes": 381038
+      "bytes": 1088955
     },
     {
       "chapterId": 2,
       "chapterTitle": "अध्याय 2",
       "chapterTitleEn": "Chapter 2",
-      "mcqCount": 205,
+      "mcqCount": 213,
       "shortCount": 5,
       "longCount": 3,
       "file": "ch-2.json",
-      "bytes": 439734
+      "bytes": 1074443
     },
     {
       "chapterId": 3,
       "chapterTitle": "विद्युत धारा",
       "chapterTitleEn": "Current Electricity",
-      "mcqCount": 205,
+      "mcqCount": 208,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-3.json",
-      "bytes": 379204
+      "bytes": 979189
     },
     {
       "chapterId": 4,
       "chapterTitle": "अध्याय 4",
       "chapterTitleEn": "Chapter 4",
-      "mcqCount": 205,
+      "mcqCount": 207,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-4.json",
-      "bytes": 423464
+      "bytes": 1024928
     },
     {
       "chapterId": 5,
@@ -52,7 +52,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-5.json",
-      "bytes": 519956
+      "bytes": 1041345
     },
     {
       "chapterId": 6,
@@ -62,17 +62,17 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-6.json",
-      "bytes": 504655
+      "bytes": 1051275
     },
     {
       "chapterId": 7,
       "chapterTitle": "अध्याय 7",
       "chapterTitleEn": "Chapter 7",
-      "mcqCount": 205,
+      "mcqCount": 207,
       "shortCount": 1,
       "longCount": 0,
       "file": "ch-7.json",
-      "bytes": 431590
+      "bytes": 1002327
     },
     {
       "chapterId": 8,
@@ -82,7 +82,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-8.json",
-      "bytes": 584590
+      "bytes": 1092651
     },
     {
       "chapterId": 9,
@@ -92,7 +92,7 @@
       "shortCount": 0,
       "longCount": 1,
       "file": "ch-9.json",
-      "bytes": 381917
+      "bytes": 997243
     },
     {
       "chapterId": 10,
@@ -102,37 +102,37 @@
       "shortCount": 1,
       "longCount": 0,
       "file": "ch-10.json",
-      "bytes": 508182
+      "bytes": 1043162
     },
     {
       "chapterId": 11,
       "chapterTitle": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
       "chapterTitleEn": "Dual Nature of Radiation and Matter",
-      "mcqCount": 205,
+      "mcqCount": 207,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-11.json",
-      "bytes": 491148
+      "bytes": 1037178
     },
     {
       "chapterId": 12,
       "chapterTitle": "अध्याय 12",
       "chapterTitleEn": "Chapter 12",
-      "mcqCount": 205,
+      "mcqCount": 207,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-12.json",
-      "bytes": 475919
+      "bytes": 989549
     },
     {
       "chapterId": 13,
       "chapterTitle": "अध्याय 13",
       "chapterTitleEn": "Chapter 13",
-      "mcqCount": 205,
+      "mcqCount": 206,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-13.json",
-      "bytes": 417307
+      "bytes": 976022
     },
     {
       "chapterId": 14,
@@ -142,7 +142,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-14.json",
-      "bytes": 400998
+      "bytes": 927841
     },
     {
       "chapterId": 15,
@@ -152,7 +152,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-15.json",
-      "bytes": 443545
+      "bytes": 944240
     }
   ]
 }

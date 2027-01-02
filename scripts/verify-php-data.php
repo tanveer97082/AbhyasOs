@@ -285,6 +285,7 @@ if ($mpMissing !== []) {
 // 5. RBAC `can(...)` capability-rule validity (Phase 3.1)
 //    Validates the action->capability rule table without needing a DB.
 // ------------------------------------------------------------------
+require_once "$phpRoot/autoload.php";
 require_once "$phpRoot/src/Middleware/RoleMiddleware.php";
 use App\Middleware\RoleMiddleware;
 

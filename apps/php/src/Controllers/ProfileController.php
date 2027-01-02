@@ -9,6 +9,7 @@ use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\SessionService;
 
 /**
  * Student profile management (DB-backed with localStorage guest fallback on the client)

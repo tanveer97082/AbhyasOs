@@ -1,49 +1,49 @@
 {
   "schemaVersion": "3.1.0",
-  "updatedAt": "2026-12-31T19:11:46.729Z",
+  "updatedAt": "2027-01-02T15:33:00.058Z",
   "totals": {
     "files": 1412,
-    "questions": 114438,
-    "distinctTags": 1018,
-    "totalTagAssignments": 3222577,
-    "avgTagsPerQuestion": 28.16,
+    "questions": 116140,
+    "distinctTags": 1059,
+    "totalTagAssignments": 3458972,
+    "avgTagsPerQuestion": 29.78,
     "withUnit": 32241,
-    "withChapter": 113390,
-    "withTopic": 62105,
-    "withSubTopic": 61531,
+    "withChapter": 115092,
+    "withTopic": 63807,
+    "withSubTopic": 63233,
     "withSuperSubTopic": 35,
-    "pyqCount": 65848,
+    "pyqCount": 76689,
     "repeatedPyq": 596,
     "mediumCounts": {
-      "bilingual": 103741,
-      "en": 7283,
+      "bilingual": 105437,
+      "en": 7288,
       "ur-en": 1664,
-      "hi": 153,
+      "hi": 154,
       "ur": 1597
     }
   },
   "groups": {
     "status": {
       "distinct": 1,
-      "totalAssignments": 114438,
+      "totalAssignments": 116140,
       "top": [
         [
           "status:live",
-          114438
+          116140
         ]
       ]
     },
     "medium": {
       "distinct": 5,
-      "totalAssignments": 114438,
+      "totalAssignments": 116140,
       "top": [
         [
           "medium:bilingual",
-          103741
+          105437
         ],
         [
           "medium:en",
-          7283
+          7288
         ],
         [
           "medium:ur-en",
@@ -55,25 +55,25 @@
         ],
         [
           "medium:hi",
-          153
+          154
         ]
       ]
     },
     "has": {
       "distinct": 7,
-      "totalAssignments": 280717,
+      "totalAssignments": 285701,
       "top": [
         [
           "has:explanation",
-          93356
+          95058
         ],
         [
           "has:options",
-          89479
+          91181
         ],
         [
           "has:formula",
-          72523
+          74103
         ],
         [
           "has:answer-points",
@@ -93,35 +93,13 @@
         ]
       ]
     },
-    "marks": {
-      "distinct": 4,
-      "totalAssignments": 110818,
-      "top": [
-        [
-          "marks:1",
-          89479
-        ],
-        [
-          "marks:2",
-          14761
-        ],
-        [
-          "marks:5",
-          6574
-        ],
-        [
-          "marks:3",
-          4
-        ]
-      ]
-    },
     "section": {
       "distinct": 2,
-      "totalAssignments": 110818,
+      "totalAssignments": 112520,
       "top": [
         [
           "section:objective",
-          89479
+          91181
         ],
         [
           "section:subjective",
@@ -131,11 +109,11 @@
     },
     "type": {
       "distinct": 4,
-      "totalAssignments": 114438,
+      "totalAssignments": 116140,
       "top": [
         [
           "type:mcq",
-          89479
+          91181
         ],
         [
           "type:short",
@@ -153,19 +131,19 @@
     },
     "general": {
       "distinct": 60,
-      "totalAssignments": 494456,
+      "totalAssignments": 515442,
       "top": [
         [
           "mcq",
-          89195
+          90897
+        ],
+        [
+          "pyq",
+          76689
         ],
         [
           "ncert",
           74249
-        ],
-        [
-          "pyq",
-          65848
         ],
         [
           "concept",
@@ -173,15 +151,15 @@
         ],
         [
           "multi-exam",
-          22639
-        ],
-        [
-          "neet",
-          21332
+          22940
         ],
         [
           "jee-main",
-          21159
+          22394
+        ],
+        [
+          "neet",
+          21498
         ],
         [
           "definition",
@@ -190,6 +168,10 @@
         [
           "multi-board",
           17278
+        ],
+        [
+          "high-yield",
+          15192
         ],
         [
           "competitive",
@@ -208,16 +190,12 @@
           9860
         ],
         [
-          "high-yield",
-          9232
-        ],
-        [
           "ncert-exemplar",
           7013
         ],
         [
           "numerical",
-          5874
+          6354
         ],
         [
           "vvi",
@@ -237,21 +215,133 @@
         ]
       ]
     },
+    "marks": {
+      "distinct": 5,
+      "totalAssignments": 112520,
+      "top": [
+        [
+          "marks:1",
+          89479
+        ],
+        [
+          "marks:2",
+          14761
+        ],
+        [
+          "marks:5",
+          6574
+        ],
+        [
+          "marks:4",
+          1702
+        ],
+        [
+          "marks:3",
+          4
+        ]
+      ]
+    },
+    "pyq": {
+      "distinct": 64,
+      "totalAssignments": 355301,
+      "top": [
+        [
+          "pyq:recent",
+          70507
+        ],
+        [
+          "pyq:2025",
+          60358
+        ],
+        [
+          "pyq:jee",
+          32345
+        ],
+        [
+          "pyq:neet",
+          30906
+        ],
+        [
+          "pyq:jee:2025",
+          30573
+        ],
+        [
+          "pyq:neet:2025",
+          30532
+        ],
+        [
+          "pyq:multi-exam",
+          13731
+        ],
+        [
+          "pyq:bseb",
+          13710
+        ],
+        [
+          "pyq:2026",
+          6349
+        ],
+        [
+          "pyq:cbse",
+          5671
+        ],
+        [
+          "pyq:repeated",
+          5281
+        ],
+        [
+          "pyq:2023",
+          4346
+        ],
+        [
+          "pyq:2024",
+          4016
+        ],
+        [
+          "pyq:jnvst",
+          3304
+        ],
+        [
+          "pyq:olympiad_ntse",
+          2698
+        ],
+        [
+          "pyq:jnvst:2025",
+          2244
+        ],
+        [
+          "pyq:jnvst:2023",
+          2241
+        ],
+        [
+          "pyq:jnvst:2024",
+          2241
+        ],
+        [
+          "pyq:2021",
+          1803
+        ],
+        [
+          "pyq:bseb:2021",
+          1623
+        ]
+      ]
+    },
     "skill": {
       "distinct": 13,
-      "totalAssignments": 248774,
+      "totalAssignments": 254167,
       "top": [
         [
           "skill:formula",
-          67635
+          69070
         ],
         [
           "skill:concept",
-          62391
+          63613
         ],
         [
           "skill:hots",
-          47277
+          48979
         ],
         [
           "skill:definition",
@@ -271,15 +361,15 @@
         ],
         [
           "skill:application",
-          4885
+          5365
         ],
         [
           "skill:numerical",
-          4711
+          5191
         ],
         [
           "skill:comparison",
-          3146
+          3220
         ],
         [
           "skill:derivation",
@@ -297,11 +387,11 @@
     },
     "subtype": {
       "distinct": 10,
-      "totalAssignments": 114438,
+      "totalAssignments": 116140,
       "top": [
         [
           "subtype:concept",
-          62391
+          63613
         ],
         [
           "subtype:definition",
@@ -321,7 +411,7 @@
         ],
         [
           "subtype:numerical",
-          4711
+          5191
         ],
         [
           "subtype:explanation",
@@ -341,95 +431,9 @@
         ]
       ]
     },
-    "pyq": {
-      "distinct": 25,
-      "totalAssignments": 181423,
-      "top": [
-        [
-          "pyq:recent",
-          58827
-        ],
-        [
-          "pyq:2025",
-          49563
-        ],
-        [
-          "pyq:neet",
-          19825
-        ],
-        [
-          "pyq:jee",
-          19797
-        ],
-        [
-          "pyq:bseb",
-          8580
-        ],
-        [
-          "pyq:2026",
-          5891
-        ],
-        [
-          "pyq:jnvst",
-          3304
-        ],
-        [
-          "pyq:olympiad_ntse",
-          2698
-        ],
-        [
-          "pyq:2023",
-          1861
-        ],
-        [
-          "pyq:2024",
-          1516
-        ],
-        [
-          "pyq:2021",
-          1157
-        ],
-        [
-          "pyq:2015",
-          1016
-        ],
-        [
-          "pyq:2018",
-          899
-        ],
-        [
-          "pyq:2019",
-          879
-        ],
-        [
-          "pyq:2012",
-          807
-        ],
-        [
-          "pyq:2014",
-          798
-        ],
-        [
-          "pyq:2016",
-          775
-        ],
-        [
-          "pyq:2013",
-          757
-        ],
-        [
-          "pyq:cbse",
-          655
-        ],
-        [
-          "pyq:repeated",
-          596
-        ]
-      ]
-    },
     "board": {
       "distinct": 3,
-      "totalAssignments": 131716,
+      "totalAssignments": 133418,
       "top": [
         [
           "board:bseb",
@@ -437,7 +441,7 @@
         ],
         [
           "board:all",
-          50053
+          51755
         ],
         [
           "board:cbse",
@@ -447,7 +451,7 @@
     },
     "level": {
       "distinct": 4,
-      "totalAssignments": 114438,
+      "totalAssignments": 116140,
       "top": [
         [
           "level:l2",
@@ -455,7 +459,7 @@
         ],
         [
           "level:l3",
-          46029
+          47731
         ],
         [
           "level:l1",
@@ -468,28 +472,28 @@
       ]
     },
     "exam": {
-      "distinct": 32,
-      "totalAssignments": 346667,
+      "distinct": 33,
+      "totalAssignments": 352291,
       "top": [
         [
           "exam:jee-aligned",
-          54061
+          55666
         ],
         [
           "exam:neet-aligned",
-          52090
+          52809
         ],
         [
           "exam:cuet-aligned",
-          51254
+          52551
         ],
         [
           "exam:jee",
-          31305
+          32841
         ],
         [
           "exam:neet",
-          31285
+          31451
         ],
         [
           "exam:bseb-12",
@@ -555,15 +559,15 @@
     },
     "class": {
       "distinct": 8,
-      "totalAssignments": 114438,
+      "totalAssignments": 116140,
       "top": [
         [
           "class:12",
-          51254
+          52551
         ],
         [
           "class:11",
-          30235
+          30640
         ],
         [
           "class:multi",
@@ -593,7 +597,7 @@
     },
     "diff": {
       "distinct": 8,
-      "totalAssignments": 110818,
+      "totalAssignments": 112520,
       "top": [
         [
           "diff:ncert",
@@ -601,15 +605,15 @@
         ],
         [
           "diff:easy",
-          24848
+          25055
         ],
         [
           "diff:medium",
-          23594
+          24557
         ],
         [
           "diff:hard",
-          9082
+          9614
         ],
         [
           "diff:vvi",
@@ -631,7 +635,7 @@
     },
     "source": {
       "distinct": 22,
-      "totalAssignments": 136192,
+      "totalAssignments": 137894,
       "top": [
         [
           "source:ncert",
@@ -666,6 +670,10 @@
           5093
         ],
         [
+          "source:pyq",
+          2598
+        ],
+        [
           "source:jnvst",
           2402
         ],
@@ -684,10 +692,6 @@
         [
           "source:board",
           1042
-        ],
-        [
-          "source:pyq",
-          896
         ],
         [
           "source:board-official",
@@ -717,71 +721,71 @@
     },
     "chapter": {
       "distinct": 40,
-      "totalAssignments": 113200,
+      "totalAssignments": 114902,
       "top": [
         [
           "chapter:ch01",
-          23226
+          23518
         ],
         [
           "chapter:ch02",
-          13362
-        ],
-        [
-          "chapter:ch03",
-          7643
+          13586
         ],
         [
           "chapter:ch04",
-          7609
+          7859
+        ],
+        [
+          "chapter:ch03",
+          7721
         ],
         [
           "chapter:ch05",
-          7607
+          7703
         ],
         [
           "chapter:ch06",
-          7214
+          7282
         ],
         [
           "chapter:ch07",
-          5504
+          5630
         ],
         [
           "chapter:ch09",
-          5424
+          5490
         ],
         [
           "chapter:ch08",
-          5134
+          5279
         ],
         [
           "chapter:ch10",
-          4592
+          4649
         ],
         [
           "chapter:ch11",
-          4414
+          4599
         ],
         [
           "chapter:ch12",
-          4184
+          4235
         ],
         [
           "chapter:ch13",
-          4171
+          4211
         ],
         [
           "chapter:ch14",
-          3312
+          3318
         ],
         [
           "chapter:ch15",
-          2390
+          2399
         ],
         [
           "chapter:ch16",
-          1720
+          1729
         ],
         [
           "chapter:ch17",
@@ -803,23 +807,23 @@
     },
     "subject": {
       "distinct": 18,
-      "totalAssignments": 114438,
+      "totalAssignments": 116140,
       "top": [
         [
+          "subject:mathematics",
+          21976
+        ],
+        [
           "subject:physics",
-          21716
+          21930
         ],
         [
           "subject:chemistry",
-          21491
-        ],
-        [
-          "subject:mathematics",
-          20993
+          21899
         ],
         [
           "subject:biology",
-          13172
+          13269
         ],
         [
           "subject:english",
@@ -881,87 +885,87 @@
     },
     "topic": {
       "distinct": 215,
-      "totalAssignments": 62105,
+      "totalAssignments": 63807,
       "top": [
         [
           "topic:1.1",
-          4327
+          4447
         ],
         [
           "topic:5.1",
-          3077
+          3100
         ],
         [
           "topic:2.1",
-          2738
+          2805
         ],
         [
           "topic:4.1",
-          2689
+          2789
         ],
         [
           "topic:3.1",
-          2661
+          2690
         ],
         [
           "topic:6.1",
-          2600
+          2614
         ],
         [
           "topic:1.2",
-          1998
+          2069
         ],
         [
           "topic:9.1",
-          1589
-        ],
-        [
-          "topic:7.1",
-          1556
+          1616
         ],
         [
           "topic:8.1",
-          1519
+          1610
+        ],
+        [
+          "topic:7.1",
+          1606
         ],
         [
           "topic:11.1",
-          1401
+          1418
         ],
         [
           "topic:4.2",
-          1310
-        ],
-        [
-          "topic:6.2",
-          1267
-        ],
-        [
-          "topic:10.1",
-          1266
-        ],
-        [
-          "topic:12.1",
-          1184
+          1347
         ],
         [
           "topic:2.2",
-          1181
+          1313
+        ],
+        [
+          "topic:10.1",
+          1282
+        ],
+        [
+          "topic:6.2",
+          1277
+        ],
+        [
+          "topic:12.1",
+          1214
         ],
         [
           "topic:3.2",
-          1141
+          1165
         ],
         [
           "topic:13.1",
-          1131
+          1152
         ],
         [
           "topic:1.4",
-          946
+          1010
         ],
         [
           "topic:1.3",
-          919
+          954
         ]
       ]
     },
@@ -1021,83 +1025,83 @@
     },
     "subtopic": {
       "distinct": 522,
-      "totalAssignments": 61531,
+      "totalAssignments": 63233,
       "top": [
         [
           "subtopic:1.1.1",
-          2430
+          2543
         ],
         [
           "subtopic:4.1.1",
-          1660
+          1754
         ],
         [
           "subtopic:5.1.1",
-          1641
+          1663
         ],
         [
           "subtopic:2.1.1",
-          1573
+          1623
         ],
         [
           "subtopic:3.1.1",
-          1396
+          1412
         ],
         [
           "subtopic:6.1.1",
-          1274
+          1286
         ],
         [
           "subtopic:1.2.1",
-          920
-        ],
-        [
-          "subtopic:4.2.1",
-          841
+          989
         ],
         [
           "subtopic:2.2.1",
-          769
+          892
+        ],
+        [
+          "subtopic:4.2.1",
+          861
+        ],
+        [
+          "subtopic:8.1.1",
+          755
+        ],
+        [
+          "subtopic:7.1.1",
+          737
         ],
         [
           "subtopic:6.1.2",
-          726
+          728
         ],
         [
           "subtopic:1.1.3",
           705
         ],
         [
-          "subtopic:7.1.1",
-          689
-        ],
-        [
-          "subtopic:8.1.1",
-          669
-        ],
-        [
           "subtopic:3.2.1",
-          667
+          691
         ],
         [
           "subtopic:9.1.1",
-          659
+          682
         ],
         [
           "subtopic:3.1.2",
-          626
+          639
         ],
         [
           "subtopic:11.1.1",
-          616
-        ],
-        [
-          "subtopic:1.2.2",
-          605
+          633
         ],
         [
           "subtopic:1.1.2",
-          601
+          608
+        ],
+        [
+          "subtopic:1.2.2",
+          607
         ],
         [
           "subtopic:5.1.4",

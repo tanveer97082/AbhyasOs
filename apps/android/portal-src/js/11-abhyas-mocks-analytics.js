@@ -37,15 +37,23 @@
         const l = item.level;
         return l === "easy" || l === "hard" || l === "normal" ? l : "normal";
       };
+      const isJeeAdv = (item) => {
+        const el = String(item.examLevel || "").toUpperCase();
+        const qt = String(item.qtype || "").toLowerCase();
+        return el === "JEE_ADV" || qt === "jee-adv" || (Array.isArray(item.exams) && item.exams.includes("JEE_ADV")) || (Array.isArray(item.tags) && item.tags.includes("jee-adv"));
+      };
       const renderQuestions = (chapter, subject) => {
         currentChapter = chapter;
         questionsShownAt = Date.now();
         attemptTimes.clear();
         currentSubjectForLevel = subject;
         const activeLevel = wrap.dataset.abhyasLevel || "all";
-        const counts = { all: chapter.questions.length, easy: 0, normal: 0, hard: 0 };
-        for (const item of chapter.questions) counts[levelOf(item)] = (counts[levelOf(item)] || 0) + 1;
-        const filtered = activeLevel === "all" ? chapter.questions : chapter.questions.filter((item) => levelOf(item) === activeLevel);
+        const counts = { all: chapter.questions.length, easy: 0, normal: 0, hard: 0, "jee-adv": 0 };
+        for (const item of chapter.questions) {
+          counts[levelOf(item)] = (counts[levelOf(item)] || 0) + 1;
+          if (isJeeAdv(item)) counts["jee-adv"] += 1;
+        }
+        const filtered = activeLevel === "all" ? chapter.questions : activeLevel === "jee-adv" ? chapter.questions.filter((item) => isJeeAdv(item)) : chapter.questions.filter((item) => levelOf(item) === activeLevel);
         const capped = filtered.slice(0, 25);
         currentBankItems = capped;
         const chLabel = `${chapter.classLabel} · ${isEn ? chapter.titleEn : chapter.titleHi}`;
@@ -54,8 +62,9 @@
           status: chapter.status,
           level: levelOf(item)
         }));
-        const levelChips = ["all", "easy", "normal", "hard"].map(
-          (lvl) => `<button type="button" class="ep-tab ${activeLevel === lvl ? "ep-active" : ""}" data-abhyas-level-btn="${lvl}">${lvl === "all" ? isEn ? "All levels" : "सभी levels" : lvl === "easy" ? isEn ? "Easy" : "आसान" : lvl === "normal" ? isEn ? "Normal" : "सामान्य" : isEn ? "Hard" : "कठिन"} (${counts[lvl] || 0})</button>`
+        const levelKeys = exam === "JEE" ? ["all", "easy", "normal", "hard", "jee-adv"] : ["all", "easy", "normal", "hard"];
+        const levelChips = levelKeys.map(
+          (lvl) => `<button type="button" class="ep-tab ${activeLevel === lvl ? "ep-active" : ""}" data-abhyas-level-btn="${lvl}">${lvl === "all" ? isEn ? "All levels" : "सभी levels" : lvl === "easy" ? isEn ? "Easy" : "आसान" : lvl === "normal" ? isEn ? "Normal" : "सामान्य" : lvl === "jee-adv" ? "⭐ JEE Advanced" : isEn ? "Hard" : "कठिन"} (${counts[lvl] || 0})</button>`
         ).join("");
         const activeMode = wrap.dataset.abhyasMode || "practice";
         const modeChips = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
@@ -76,7 +85,11 @@
       const renderChapters = (subject) => {
         if (!dataBySubject) return;
         const chapters = dataBySubject.get(subject) || [];
-        const chip = (c, idx) => `<button type="button" class="ep-tab" data-abhyas-chapter-idx="${idx}">${esc(c.classLabel)} · ${esc(isEn ? c.titleEn : c.titleHi)} (${c.questions.length})</button>`;
+        const chip = (c, idx) => {
+          const advCount = exam === "JEE" ? c.questions.filter((q) => isJeeAdv(q)).length : 0;
+          const advBadge = advCount > 0 ? ` · ${advCount} Adv` : "";
+          return `<button type="button" class="ep-tab" data-abhyas-chapter-idx="${idx}">${esc(c.classLabel)} · ${esc(isEn ? c.titleEn : c.titleHi)} (${c.questions.length}${advBadge})</button>`;
+        };
         const currentIdxs = chapters.map((c, i) => ({ c, i })).filter(({ c }) => c.status === "current");
         const extraIdxs = chapters.map((c, i) => ({ c, i })).filter(({ c }) => c.status === "extra");
         chaptersEl.innerHTML = `<div style="display:flex;gap:6px;flex-wrap:wrap">${currentIdxs.map(({ c, i }) => chip(c, i)).join("")}` + (extraIdxs.length ? `<span data-abhyas-extra-chapters style="display:none">${extraIdxs.map(({ c, i }) => chip(c, i)).join("")}</span>` : "") + `</div>`;

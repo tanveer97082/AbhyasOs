@@ -3,7 +3,7 @@
   "chapterId": 5,
   "chapterTitle": "अध्याय 5",
   "chapterTitleEn": "Chapter 5",
-  "totalMcqs": 193,
+  "totalMcqs": 206,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-4111",
@@ -64,6 +64,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -144,10 +146,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -220,6 +226,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -300,10 +308,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -376,6 +388,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -456,10 +470,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -532,6 +550,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -612,10 +632,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -687,6 +711,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -766,10 +792,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -839,6 +869,8 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -921,10 +953,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -997,6 +1033,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1077,10 +1115,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1154,6 +1196,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1235,10 +1279,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1312,6 +1360,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1393,10 +1443,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1469,6 +1523,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1549,10 +1605,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1626,6 +1686,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1707,10 +1769,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1784,6 +1850,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1865,10 +1933,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1942,6 +2014,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2023,10 +2097,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2099,6 +2177,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2178,10 +2258,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2254,6 +2338,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2334,10 +2420,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2410,6 +2500,8 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2490,10 +2582,14 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -24706,6 +24802,1640 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10296",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कोलॉइडों से संबंधित निम्नलिखित कथनों पर विचार कीजिए।\n\n\n\n(I) द्रव-विरोधी कोलॉइड परिक्षिप्त प्रावस्था और परिक्षेपण माध्यम को सरलता से मिलाने पर नहीं बनते हैं।\n\n\n\n(II) पायसों (इमल्शन) के लिए, परिक्षिप्त प्रावस्था और परिक्षेपण माध्यम दोनों ही द्रव होते हैं।\n\n\n\n(III) किसी भी ताप पर किसी भी विलायक में एक पृष्ठसक्रियक (सर्फेक्टैंट) को घोलकर मिसेल बनाए जाते हैं।\n\n\n\n(IV) टिंडल प्रभाव ऐसे कोलॉइडी विलयन से देखा जा सकता है जिसकी परिक्षिप्त प्रावस्था का अपवर्तनांक परिक्षेपण माध्यम के अपवर्तनांक के समान हो।\n\n\n\nसही कथनों के समुच्चय वाला विकल्प है",
+      "questionEn": "Consider the following statements related to colloids.\n\n\n\n(I) Lyophobic colloids are not formed by simple mixing of dispersed phase and dispersion medium.\n\n\n\n(II) For emulsions, both the dispersed phase and the dispersion medium are liquid.\n\n\n\n(III) Micelles are produced by dissolving a surfactant in any solvent at any temperature.\n\n\n\n(IV) Tyndall effect can be observed from a colloidal solution with dispersed phase having the same refractive index as that of the dispersion medium.\n\n\n\nThe option with the correct set of statements is",
+      "options": [
+        "(I) और (II)",
+        "(II) और (III)",
+        "(III) और (IV)",
+        "(II) और (IV)"
+      ],
+      "optionsEn": [
+        "(I) and (II)",
+        "(II) and (III)",
+        "(III) and (IV)",
+        "(II) and (IV)"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2023 Paper 2 — सही विकल्प: (A) (I) और (II)",
+      "explanationEn": "JEE Adv 2023 Paper 2 — Correct Option: (A) (I) and (II)",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10296
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "chemistry-5-t2",
+          "title": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+          "titleEn": "Colloids, Classification, Properties & Emulsions"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "chemistry-5-t2-s1",
+          "title": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ",
+          "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10897",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक उत्प्रेरक अभिक्रिया की दर को किसके द्वारा बढ़ाता है",
+      "questionEn": "A catalyst increases rate of reaction by",
+      "options": [
+        "एन्थैल्पी कम करके",
+        "आंतरिक ऊर्जा कम करके",
+        "सक्रियण ऊर्जा कम करके",
+        "सक्रियण ऊर्जा बढ़ाकर"
+      ],
+      "optionsEn": [
+        "Decreasing enthalpy",
+        "Decreasing internal energy",
+        "Decreasing activation energy",
+        "Increasing activation energy"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्प्रेरक रासायनिक अभिक्रिया को नया पथ प्रदान करता है जिसकी सक्रियण ऊर्जा का मान कम होता है। अभिकारक और उत्पाद प्रभावित नहीं होंगे, इसलिए एन्थैल्पी और आंतरिक ऊर्जा जैसे अवस्था प्राचलों में कोई परिवर्तन नहीं होगा।",
+      "explanationEn": "Catalyst provides new path to the chemical reaction which has\nlower value of activation energy. Reactant and product will not be\naffected, so there will not be any change in state parameter like\nenthalpy and internal energy.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10897
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "chemistry-5-t1",
+          "title": "अधिशोषण एवं उत्प्रेरण",
+          "titleEn": "Adsorption & Catalysis"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "chemistry-5-t1-s1",
+          "title": "भौतिक बनाम रासायनिक अधिशोषण एवं फ्रॉयंडलिक समतापी",
+          "titleEn": "Adsorption (5.1): Physisorption vs Chemisorption & Freundlich Adsorption Isotherm"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10924",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "पेप्टीकरण (Peptisation) है",
+      "questionEn": "Peptisation is",
+      "options": [
+        "कोलॉइड का अवक्षेप रूप में रूपांतरण",
+        "अवक्षेप का कोलॉइडी सॉल में रूपांतरण",
+        "विद्युत धारा प्रवाहित करके धातु का कोलॉइडी सॉल में रूपांतरण",
+        "कोलॉइडी सॉल का वृहदअणुओं में रूपांतरण"
+      ],
+      "optionsEn": [
+        "Conversion of a colloidal into precipitate form",
+        "Conversion of precipitate into colloidal sol",
+        "Conversion of metal into colloidal sol by passage of electric\ncurrent",
+        "Conversion of colloidal sol into macromolecules"
+      ],
+      "correctIndex": 1,
+      "explanation": "वह प्रक्रम जिसके द्वारा अवक्षेप को कोलॉइड में परिवर्तित किया जाता है, पेप्टीकरण कहलाता है।",
+      "explanationEn": "Process by which precipitate is converted into colloid is known\nas peptisation.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10924
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "chemistry-5-t2",
+          "title": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+          "titleEn": "Colloids, Classification, Properties & Emulsions"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "chemistry-5-t2-s1",
+          "title": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ",
+          "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11018",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन दर्शाए गए गुणधर्म के सही क्रम को निरूपित नहीं करता है",
+      "questionEn": "Which of the following does not represent the correct order of\nthe property indicated",
+      "options": [
+        "$Sc^{3 +} > Cr^{3 +} > Fe^{3 +} > Mn^{3 +}$ आयनिक त्रिज्या",
+        "$Sc < Ti < C < Mn$ घनत्व",
+        "$Mn^{2 +} > Ni^{2 +} < CO^{2 +} < Fe^{2 +}$ आयनिक त्रिज्या",
+        "$FeO < CaO > MnO > CuO$ क्षारीय प्रकृति"
+      ],
+      "optionsEn": [
+        "$Sc^{3 +} > Cr^{3 +} > Fe^{3 +} > Mn^{3 +}$ionic radii",
+        "$Sc < Ti < C < Mn$ Density",
+        "$Mn^{2 +} > Ni^{2 +} < CO^{2 +} < Fe^{2 +}$ionic radii",
+        "$FeO < CaO > MnO > CuO$Basic nature"
+      ],
+      "correctIndex": 0,
+      "explanation": "$Sc^{3 +} > Cr^{3 +} > Fe^{3 +} > Mn^{3 +}$ सही क्रम है ${Cr}^{+ 3} > {Mn}^{+ 3} > {Fe}^{+ 3} > {Sc}^{+ 3}$",
+      "explanationEn": "$Sc^{3 +} > Cr^{3 +} > Fe^{3 +} > Mn^{3 +}$the correct order\nis${Cr}^{+ 3} > {Mn}^{+ 3} > {Fe}^{+ 3} > {Sc}^{+ 3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11018
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "chemistry-5-t2",
+          "title": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+          "titleEn": "Colloids, Classification, Properties & Emulsions"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "chemistry-5-t2-s1",
+          "title": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ",
+          "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11049",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित के लिए द्वितीय आयनन ऊर्जा का सही क्रम क्या है?",
+      "questionEn": "What is the correct order of second ionisation energy for the\nfollowing ?",
+      "options": [
+        "F < N < C < O",
+        "N < C < F < O",
+        "C < N < F < O",
+        "O < C < F < N"
+      ],
+      "optionsEn": [
+        "F < N < C < O",
+        "N < C < F < O",
+        "C < N < F < O",
+        "O < C < F < N"
+      ],
+      "correctIndex": 2,
+      "explanation": "एक इलेक्ट्रॉन निकलने के बाद:\nC^+: 1S^2 2S^2 2p^1; N^+: 1S^2 2S^2 2p^2\nO^+: 1S^2 2S^2 2p^3; F^+: 1S^2 2S^2 2p^4",
+      "explanationEn": "After removal of one electron:\nC^+: 1S^2 2S^2 2p^1; N^+: 1S^2 2S^2 2p^2\nO^+: 1S^2 2S^2 2p^3; F^+: 1S^2 2S^2 2p^4",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11049
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "chemistry-5-t2",
+          "title": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+          "titleEn": "Colloids, Classification, Properties & Emulsions"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "chemistry-5-t2-s1",
+          "title": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ",
+          "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11063",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन अपने सामने दर्शाए गए गुणधर्म के सही क्रम को निरूपित नहीं करता है?",
+      "questionEn": "Which of the following does not represent the correct order of\nthe property indicated against it?",
+      "options": [
+        "F > Cl > Br > I (विद्युत ऋणात्मकता)",
+        "Li > B > Be > C (द्वितीय आयनन एन्थैल्पी)",
+        "O < S > Se > Te (इलेक्ट्रॉन बंधुता)",
+        "Ti < Zr[IMAGE] Hf (परमाण्विक आकार)"
+      ],
+      "optionsEn": [
+        "F > Cl > Br > I (Electro negativity)",
+        "Li > B > Be > C (Second ionisation enthalpy)",
+        "O < S > Se > Te (Electron affinity)",
+        "Ti < Zr[IMAGE] Hf (Atomic size)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Li > B > C > Be (द्वितीय आयनन एन्थैल्पी)",
+      "explanationEn": "Li > B > C > Be (Second ionisation enthalpy)",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11063
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "chemistry-5-t2",
+          "title": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+          "titleEn": "Colloids, Classification, Properties & Emulsions"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "chemistry-5-t2-s1",
+          "title": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ",
+          "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11069",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "रसोवशोषण (chemisorption) की दर",
+      "questionEn": "The rate of chemisorption",
+      "options": [
+        "दाब बढ़ने के साथ घटती है",
+        "दाब बढ़ने के साथ बढ़ती है",
+        "दाब से स्वतंत्र होती है",
+        "ताप से स्वतंत्र होती है"
+      ],
+      "optionsEn": [
+        "decreases with increase of pressure",
+        "increases with increase of pressure",
+        "is independent of pressure",
+        "is independent of temperature"
+      ],
+      "correctIndex": 1,
+      "explanation": "दाब बढ़ाने पर अधिक अणु ठोस अधिशोषक की सतह के संपर्क में आएंगे।",
+      "explanationEn": "On increasing pressure more molecule will into contact with the\nsurface of solid adsorbent.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11069
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "chemistry-5-t1",
+          "title": "अधिशोषण एवं उत्प्रेरण",
+          "titleEn": "Adsorption & Catalysis"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "chemistry-5-t1-s1",
+          "title": "भौतिक बनाम रासायनिक अधिशोषण एवं फ्रॉयंडलिक समतापी",
+          "titleEn": "Adsorption (5.1): Physisorption vs Chemisorption & Freundlich Adsorption Isotherm"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11076",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कठोर जल का मृदुकरण सोडियम ऐलुमिनियम सिलिकेट (ज़ियोलाइट) का उपयोग करके किया जाता है। इसके कारण होता है",
+      "questionEn": "Softening of hard water is done using sodium aluminium silicate\n(zeolite). This causes",
+      "options": [
+        "Na+ आयनों को प्रतिस्थापित करते हुए कठोर जल के Ca2+ और Mg2+ आयनों का अधिशोषण।",
+        "Al3+ आयनों को प्रतिस्थापित करते हुए कठोर जल के Ca2+ और Mg2+ आयनों का अधिशोषण",
+        "(A) और (B) दोनों",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "adsorption of Ca2+ and Mg2+ ions of hard water replacing Na+ ions.",
+        "adsorption of Ca2+ and Mg2+ ions of hard water replacing Al3+ ions",
+        "both (A) and (B)",
+        "none of these"
+      ],
+      "correctIndex": 0,
+      "explanation": "कठोर जल का मृदुकरण: कठोर जल के मृदुकरण के लिए प्रयुक्त आयन विनिमय रेज़िन, रेज़िन पर आयनों के चयनात्मक और प्रतिस्पर्धी अधिशोषण पर आधारित होता है।\n${Na}_{2}Z + {Ca}^{+ 2} \\longrightarrow CaZ + 2{Na}^{+}$\n-COOH, -SO3H और -NH2 आदि समूह युक्त कार्बनिक बहुलकों में विलयन से आयनों के चयनात्मक अधिशोषण का गुण होता है। ये जल के मृदुकरण में काफी उपयोगी होते हैं।",
+      "explanationEn": "Softening of hard water: Ion exchange resins used for\nsoftening of hard water is based upon selective and competitive\nadsorption of ions on resins.\n${Na}_{2}Z + {Ca}^{+ 2} \\longrightarrow CaZ + 2{Na}^{+}$\nThe organic polymers containing groups like -COOH, -SO3H and -NH2\netc. possess the property of selective adsorption of ions from\nsolution. These are quite useful in the softening of water.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11076
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "chemistry-5-t1",
+          "title": "अधिशोषण एवं उत्प्रेरण",
+          "titleEn": "Adsorption & Catalysis"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "chemistry-5-t1-s1",
+          "title": "भौतिक बनाम रासायनिक अधिशोषण एवं फ्रॉयंडलिक समतापी",
+          "titleEn": "Adsorption (5.1): Physisorption vs Chemisorption & Freundlich Adsorption Isotherm"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11081",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "CMC पर, पृष्ठसक्रियकारक अणु",
+      "questionEn": "At CMC, the surfactant molecules",
+      "options": [
+        "अपघटित होते हैं",
+        "पूर्णतः विलेय हो जाते हैं",
+        "संगुणित होते हैं",
+        "वियोजित होते हैं"
+      ],
+      "optionsEn": [
+        "Decomposes",
+        "Become completely soluble",
+        "Associate",
+        "Dissociate"
+      ],
+      "correctIndex": 2,
+      "explanation": "CMC पर संगुणन होता है जिससे कोलॉइड बनता है।",
+      "explanationEn": "Association occurs at CMC so colloid is formed.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11081
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "chemistry-5-t2",
+          "title": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+          "titleEn": "Colloids, Classification, Properties & Emulsions"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "chemistry-5-t2-s1",
+          "title": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ",
+          "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11103",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "संहत ठोस की तुलना में बारीक विभाजित उत्प्रेरक का पृष्ठीय क्षेत्रफल अधिक होता है और उत्प्रेरकीय सक्रियता अधिक होती है। यदि किसी उत्प्रेरित गैसीय अभिक्रिया में अधिशोषण के लिए कुल 6291456 cm2 पृष्ठीय क्षेत्रफल की आवश्यकता है, तो आवश्यक पृष्ठीय क्षेत्रफल प्राप्त करने के लिए ठीक 1 cm लंबाई वाले एक घन में कितने विभाजन (splits) किए जाने चाहिए।\n(दिया गया है: एक घन का एक विभाजन समान आकार के आठ घन देता है)",
+      "questionEn": "Finely divided catalyst has greater surface area and has greater\ncatalytic activity than the compact solid. If a total surface area of\n6291456 cm2 is required for adsorption in a catalyzed gaseous reaction,\nthen how many splits should be made to a cube of exactly 1 cm in length\nto achieve required surface area.\n(Given: One split of a cube gives eight cubes of same size)",
+      "options": [
+        "60",
+        "80",
+        "20",
+        "22"
+      ],
+      "optionsEn": [
+        "60",
+        "80",
+        "20",
+        "22"
+      ],
+      "correctIndex": 2,
+      "explanation": "आठ घनों का कुल पृष्ठीय क्षेत्रफल।",
+      "explanationEn": "Total surface area of eight cubes.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.1.1",
+        "subtype:concept",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11103
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "chemistry-5-t1",
+          "title": "अधिशोषण एवं उत्प्रेरण",
+          "titleEn": "Adsorption & Catalysis"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "chemistry-5-t1-s1",
+          "title": "भौतिक बनाम रासायनिक अधिशोषण एवं फ्रॉयंडलिक समतापी",
+          "titleEn": "Adsorption (5.1): Physisorption vs Chemisorption & Freundlich Adsorption Isotherm"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11129",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किस व्यवस्था में क्रम उसके सामने दर्शाए गए गुणधर्म के अनुसार नहीं है?",
+      "questionEn": "In which of the following arrangements the order is NOT\naccording to the property indicated against it",
+      "options": [
+        "$Al^{3 +} < Mg^{2 +} < Na^{+} < F^{-}$: बढ़ता हुआ आयनिक आकार",
+        "$B < C < N < O$: बढ़ती हुई प्रथम आयनन एन्थैल्पी",
+        "$I < Br < F < Cl$: बढ़ती हुई इलेक्ट्रॉन लब्धि एन्थैल्पी (ऋणात्मक चिह्न के साथ)",
+        "$Li < Na < K < Rb$: बढ़ती हुई धात्विक त्रिज्या"
+      ],
+      "optionsEn": [
+        "$Al^{3 +} < Mg^{2 +} < Na^{+} < F^{-}$: Increasing ionic size",
+        "$B < C < N < O$: Increasing first ionizationenthalpy",
+        "$I < Br < F < Cl$: Increasing electron gainenthalpy (with negative\nsign)",
+        "$Li < Na < K < Rb$: Increasing metallic radius"
+      ],
+      "correctIndex": 1,
+      "explanation": "$B < C < N < O$; जब हम आवर्त सारणी में B से O की ओर जाते हैं, तो बाह्यतम इलेक्ट्रॉन के प्रति नाभिक के आकर्षण के कारण प्रथम आयनन एन्थैल्पी बढ़ती है।",
+      "explanationEn": "$B < C < N < O$; When we move from B to O in a periodic table\nthe first ionisation enthalpy increase due to the attraction of nucleus\ntowards the outer most of electron.",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11129
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "chemistry-5-t2",
+          "title": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+          "titleEn": "Colloids, Classification, Properties & Emulsions"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "chemistry-5-t2-s1",
+          "title": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ",
+          "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-11146",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t2",
+      "subTopicId": "chemistry-5-t2-s1",
+      "topicCode": "5.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समन्यूक्लियर/समइलेक्ट्रॉनिक आयनों K^+, S^2-, Cl^- और Ca^2+ पर विचार कीजिए। इन आयनिक स्पीशीज की त्रिज्याओं का क्रम है:",
+      "questionEn": "Consider the isoelectronic ions, K^+, S^2-, Cl^- and Ca^2+.\nThe radii of these ionic species follow the order",
+      "options": [
+        "Ca^2+> K^+> Cl^-> S^2",
+        "Cl^-> S^2-> K^+> Ca^2+",
+        "S^2-> Cl^-> K^+> Ca^2+",
+        "K^+> Ca^2+> S^2-> Cl^"
+      ],
+      "optionsEn": [
+        "Ca^2+> K^+> Cl^-> S^2",
+        "Cl^-> S^2-> K^+> Ca^2+",
+        "S^2-> Cl^-> K^+> Ca^2+",
+        "K^+> Ca^2+> S^2-> Cl^"
+      ],
+      "correctIndex": 2,
+      "explanation": "समइलेक्ट्रॉनिक के लिए $Z \\uparrow r \\downarrow$",
+      "explanationEn": "For isoelectronic $Z \\uparrow r \\downarrow$",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.2.1",
+        "subtype:concept",
+        "topic:5.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11146
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.2",
+          "id": "chemistry-5-t2",
+          "title": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+          "titleEn": "Colloids, Classification, Properties & Emulsions"
+        },
+        "subTopic": {
+          "code": "5.2.1",
+          "id": "chemistry-5-t2-s1",
+          "title": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ",
+          "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-11151",
+      "chapterId": 5,
+      "chapterTitle": "पृष्ठ रसायन",
+      "chapterTitleEn": "Surface Chemistry",
+      "topicId": "chemistry-5-t1",
+      "subTopicId": "chemistry-5-t1-s1",
+      "topicCode": "5.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक फ्लास्क में ऐसीटिक अम्ल विलयन (0.06N) के 50 mL में 3 ग्राम सक्रियित चारकोल मिलाया गया। एक घंटे बाद इसे छाना गया और छनित की सांद्रता 0.042 N पाई गई। अधिशोषित ऐसीटिक अम्ल की मात्रा (प्रति ग्राम चारकोल) है:",
+      "questionEn": "3 gram of activated charcoal was added to 50 mL of acetic acid\nsolution (0.06N) in a flask. After an hour it was filtered and the\nstrength of the filtrate was found to be 0.042 N. The amount of acetic\nacid adsorbed (per gram of charcoal) is",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "21"
+      ],
+      "optionsEn": [
+        "17",
+        "18",
+        "19",
+        "21"
+      ],
+      "correctIndex": 1,
+      "explanation": "CH3COOH के प्रारंभिक मिलीमोल = 0.06 × 50\nCH3COOH के अंतिम मिलीमोल = 0.042 × 50\nअतः, प्रति ग्राम चारकोल पर अधिशोषित CH3COOH का द्रव्यमान\n$= \\frac{(0.06 - 0.042) \\times 50 \\times 10^{- 3} \\times 60 \\times 10^{3}}{3} = 18mg$",
+      "explanationEn": "Initial mmoles of CH3COOH = 0.06 × 50\nFinal mmoles of CH3COOH = 0.042 × 50\nHence, mass of CH3COOH adsorbed per gram of charcoal\n$= \\frac{(0.06 - 0.042) \\times 50 \\times 10^{- 3} \\times 60 \\times 10^{3}}{3} = 18mg$",
+      "tags": [
+        "board:all",
+        "chapter:ch05",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:5.1.1",
+        "subtype:numerical",
+        "topic:5.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11151
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 5,
+          "code": "CH05",
+          "title": "पृष्ठ रसायन",
+          "titleEn": "Surface Chemistry"
+        },
+        "topic": {
+          "code": "5.1",
+          "id": "chemistry-5-t1",
+          "title": "अधिशोषण एवं उत्प्रेरण",
+          "titleEn": "Adsorption & Catalysis"
+        },
+        "subTopic": {
+          "code": "5.1.1",
+          "id": "chemistry-5-t1-s1",
+          "title": "भौतिक बनाम रासायनिक अधिशोषण एवं फ्रॉयंडलिक समतापी",
+          "titleEn": "Adsorption (5.1): Physisorption vs Chemisorption & Freundlich Adsorption Isotherm"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -3,7 +3,7 @@
   "chapterId": 1,
   "chapterTitle": "अध्याय 1",
   "chapterTitleEn": "Chapter 1",
-  "totalMcqs": 710,
+  "totalMcqs": 711,
   "mcqs": [
     {
       "id": "11-CH-M-EX-L3-0091",
@@ -69,6 +69,10 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -328,10 +344,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -409,6 +433,10 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -497,10 +525,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -578,6 +614,10 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -666,10 +706,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -93085,6 +93133,128 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11648",
+      "chapterId": 1,
+      "chapterTitle": "रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+      "chapterTitleEn": "Some Basic Concepts of Chemistry",
+      "topicId": "chemistrycb11-1-t1",
+      "subTopicId": "chemistrycb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "नीचे दो कथन दिए गए हैं :",
+      "questionEn": "Given below are two statements:",
+      "options": [
+        "दोनों कथन I एवं कथन II सही हैं।",
+        "दोनों कथन I एवं कथन II गलत हैं।",
+        "कथन I सही है लेकिन कथन II गलत है।",
+        "कथन I गलत है लेकिन कथन II सही है।"
+      ],
+      "optionsEn": [
+        "Both Statement I and Statement II are correct.",
+        "Both Statement I and Statement II are incorrect.",
+        "Statement I is correct but Statement II is incorrect.",
+        "Statement I is incorrect but Statement II is correct."
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) दोनों कथन I एवं कथन II गलत हैं।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Both Statement I and Statement II are incorrect.",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11648
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+          "titleEn": "Some Basic Concepts of Chemistry"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "chemistry-1-t1",
+          "title": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+          "titleEn": "General Characteristics, Amorphous & Crystalline Solids"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "chemistry-1-t1-s1",
+          "title": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस",
+          "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

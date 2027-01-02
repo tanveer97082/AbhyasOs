@@ -3,7 +3,7 @@
   "chapterId": 8,
   "chapterTitle": "अध्याय 8",
   "chapterTitleEn": "Chapter 8",
-  "totalMcqs": 163,
+  "totalMcqs": 164,
   "mcqs": [
     {
       "id": "11-BI-M-EX-L3-2962",
@@ -67,6 +67,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -153,9 +158,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -228,6 +241,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -314,9 +332,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -389,6 +415,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -473,9 +504,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -548,6 +587,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -632,9 +676,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -19979,6 +20031,128 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11553",
+      "chapterId": 8,
+      "chapterTitle": "कोशिका: जीवन की इकाई",
+      "chapterTitleEn": "Cell: The Unit of Life",
+      "topicId": "biologycb11-8-t1",
+      "subTopicId": "biologycb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समसूत्री कोशिका विभाजन के दौरान निम्नलिखित में से क्या कभी नहीं होता है?",
+      "questionEn": "Which one of the following never occurs during mitotic cell division?",
+      "options": [
+        "समजात गुणसूत्रों का युग्मन",
+        "अर्धगुणसूत्रों (क्रोमैटिड्स) का कुंडलन एवं संघनन",
+        "तर्कु तंतुओं का गुणसूत्रों के काइनेटोकोर से जुड़ना",
+        "तारककेंद्रों (सेंट्रिओल्स) की विपरीत ध्रुवों की ओर गति"
+      ],
+      "optionsEn": [
+        "Pairing of homologous chromosomes",
+        "Coiling and condensation of the chromatids",
+        "Spindle fibres attach to kinetochores of chromosomes",
+        "Movement of centrioles towards opposite poles"
+      ],
+      "correctIndex": 0,
+      "explanation": "समजात गुणसूत्रों का युग्मन (सूत्रयुग्मन/सिनैप्सिस) अर्धसूत्री विभाजन के दौरान होता है।",
+      "explanationEn": "Pairing of homologous chromosomes (Synapsis) occurs during meiosis.",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11553
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "कोशिका: जीवन की इकाई",
+          "titleEn": "Cell: The Unit of Life"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "biology-8-t1",
+          "title": "मानव में सामान्य रोग",
+          "titleEn": "Common Diseases in Humans"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "biology-8-t1-s1",
+          "title": "जीवाणु व विषाणु रोग: टाइफाइड (विडाल), निमोनिया एवं सामान्य जुकाम",
+          "titleEn": "Bacterial & Viral: Typhoid (Widal Test), Pneumonia & Common Cold"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

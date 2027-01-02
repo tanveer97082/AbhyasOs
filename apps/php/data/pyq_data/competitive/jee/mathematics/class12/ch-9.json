@@ -3,7 +3,7 @@
   "chapterId": 9,
   "chapterTitle": "अवकल समीकरण",
   "chapterTitleEn": "Differential Equations",
-  "totalMcqs": 236,
+  "totalMcqs": 269,
   "mcqs": [
     {
       "id": "12-MA-M-CN-L2-4261",
@@ -67,8 +67,13 @@
         "ncert",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -154,9 +159,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ]
@@ -217,6 +230,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -227,9 +241,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -310,18 +332,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -386,8 +418,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -472,9 +509,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -545,8 +590,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -631,9 +681,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -704,8 +762,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -790,9 +853,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -863,8 +934,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -949,9 +1025,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1022,8 +1106,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1108,9 +1197,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1181,8 +1278,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1267,9 +1369,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1340,8 +1450,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1426,9 +1541,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1499,8 +1622,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1585,9 +1713,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1658,8 +1794,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1744,9 +1885,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1817,8 +1966,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1903,9 +2057,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1976,8 +2138,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2062,9 +2229,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2135,8 +2310,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2221,9 +2401,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2294,8 +2482,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2380,9 +2573,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2453,8 +2654,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2539,9 +2745,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2612,8 +2826,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2698,9 +2917,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2771,8 +2998,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2857,9 +3089,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2930,8 +3170,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3016,9 +3261,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3089,8 +3342,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3175,9 +3433,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3248,8 +3514,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3334,9 +3605,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3407,8 +3686,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3493,9 +3777,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3566,8 +3858,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3652,9 +3949,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3725,8 +4030,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3811,9 +4121,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3884,8 +4202,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3970,9 +4293,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4043,8 +4374,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4129,9 +4465,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4202,8 +4546,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4288,9 +4637,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4361,8 +4718,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4447,9 +4809,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4520,8 +4890,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4606,9 +4981,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4679,8 +5062,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4765,9 +5153,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4838,8 +5234,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4924,9 +5325,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4997,8 +5406,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5083,9 +5497,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5156,8 +5578,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5242,9 +5669,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5314,8 +5749,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5403,9 +5843,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5476,8 +5924,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5562,9 +6015,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5634,8 +6095,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5723,9 +6189,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5796,8 +6270,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5882,9 +6361,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5954,8 +6441,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6043,9 +6535,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6116,8 +6616,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6202,9 +6707,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6274,8 +6787,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6363,9 +6881,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6436,8 +6962,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6522,9 +7053,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6594,8 +7133,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6683,9 +7227,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6756,8 +7308,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6842,9 +7399,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6914,8 +7479,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7003,9 +7573,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7076,8 +7654,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7162,9 +7745,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7234,8 +7825,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7323,9 +7919,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7396,8 +8000,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7482,9 +8091,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7554,8 +8171,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7643,9 +8265,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7716,8 +8346,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7802,9 +8437,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7874,8 +8517,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7963,9 +8611,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8036,8 +8692,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8122,9 +8783,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8194,8 +8863,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8283,9 +8957,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8356,8 +9038,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8442,9 +9129,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8514,8 +9209,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8603,9 +9303,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8676,8 +9384,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8762,9 +9475,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8834,8 +9555,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8923,9 +9649,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8996,8 +9730,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9082,9 +9821,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9154,8 +9901,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9243,9 +9995,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9316,8 +10076,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9402,9 +10167,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9474,8 +10247,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9563,9 +10341,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9636,8 +10422,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9722,9 +10513,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9794,8 +10593,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9883,9 +10687,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9956,8 +10768,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10042,9 +10859,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10114,8 +10939,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10203,9 +11033,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10276,8 +11114,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10362,9 +11205,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10434,8 +11285,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10523,9 +11379,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10596,8 +11460,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10682,9 +11551,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10754,8 +11631,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10843,9 +11725,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10916,8 +11806,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11002,9 +11897,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11074,8 +11977,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11163,9 +12071,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11236,8 +12152,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11322,9 +12243,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11394,8 +12323,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11483,9 +12417,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11556,8 +12498,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11642,9 +12589,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -31736,6 +32691,4164 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10031",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $i=1,2, \\ldots, 101$ के लिए $b_{i}>1$ है। मान लें कि $\\log _{e} b_{1}, \\log _{e} b_{2}, \\ldots, \\log _{e} b_{101}$ समांतर श्रेढ़ी (A.P.) में हैं जिनका सार्व अंतर $\\log _{e} 2$ है। मान लें कि $a_{1}, a_{2}, \\ldots, a_{101}$ एक A.P. में इस प्रकार हैं कि $a_{1}=b_{1}$ और $a_{51}=b_{51}$ है। यदि $t=b_{1}+b_{2}+\\cdots+b_{51}$ और $s=a_{1}+a_{2}+\\cdots+a_{51}$ है, तो",
+      "questionEn": "Let $b_{i}>1$ for $i=1,2, \\ldots, 101$. Suppose $\\log _{e} b_{1}, \\log _{e} b_{2}, \\ldots, \\log _{e} b_{101}$ are in Arithmetic Progression (A.P.) with the common difference $\\log _{e} 2$. Suppose $a_{1}, a_{2}, \\ldots, a_{101}$ are in A.P. such that $a_{1}=b_{1}$ and $a_{51}=b_{51}$. If $t=b_{1}+b_{2}+\\cdots+b_{51}$ and $s=a_{1}+a_{2}+\\cdots+a_{51}$, then",
+      "options": [
+        "$s>t$ और $a_{101}>b_{101}$",
+        "$s>t$ और $a_{101}<b_{101}$",
+        "$s<t$ और $a_{101}>b_{101}$",
+        "$s<t$ और $a_{101}<b_{101}$"
+      ],
+      "optionsEn": [
+        "$s>t$ and $a_{101}>b_{101}$",
+        "$s>t$ and $a_{101}<b_{101}$",
+        "$s<t$ and $a_{101}>b_{101}$",
+        "$s<t$ and $a_{101}<b_{101}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 2 — सही विकल्प: (B) $s>t$ और $a_{101}<b_{101}$",
+      "explanationEn": "JEE Adv 2016 Paper 2 — Correct Option: (B) $s>t$ and $a_{101}<b_{101}$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10031
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10055",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2017,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $y=y(x)$ अवकल समीकरण\n\\[\n8 \\sqrt{x}(\\sqrt{9+\\sqrt{x}}) d y=(\\sqrt{4+\\sqrt{9+\\sqrt{x}}})^{-1} d x, \\quad x>0\n\\]\n\nको संतुष्ट करता है और $y(0)=\\sqrt{7}$ है, तो $y(256)=$",
+      "questionEn": "If $y=y(x)$ satisfies the differential equation\n\\[\n8 \\sqrt{x}(\\sqrt{9+\\sqrt{x}}) d y=(\\sqrt{4+\\sqrt{9+\\sqrt{x}}})^{-1} d x, \\quad x>0\n\\]\n\nand $y(0)=\\sqrt{7}$, then $y(256)=$",
+      "options": [
+        "3",
+        "9",
+        "16",
+        "80"
+      ],
+      "optionsEn": [
+        "3",
+        "9",
+        "16",
+        "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2017 पेपर 2 — सही विकल्प: (A) 3",
+      "explanationEn": "JEE Adv 2017 Paper 2 — Correct Option: (A) 3",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2017",
+        "pyq:jee",
+        "pyq:jee:2017",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10055
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2017
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2017
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10091",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ एक अवकलनीय फलन है जहाँ $f(0)=0$ है। यदि $y=f(x)$ अवकल समीकरण\n\n\\[\n\\frac{d y}{d x}=(2+5 y)(5 y-2)\n\\]\n\nको संतुष्ट करता है, तो $\\lim _{x \\rightarrow-\\infty} f(x)$ का मान क्या है?",
+      "questionEn": "Let $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ be a differentiable function with $f(0)=0$. If $y=f(x)$ satisfies the differential equation\n\n\\[\n\\frac{d y}{d x}=(2+5 y)(5 y-2)\n\\]\n\nthen what is the value of $\\lim _{x \\rightarrow-\\infty} f(x)$?",
+      "options": [
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.7"
+      ],
+      "optionsEn": [
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.7"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 0.4",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 0.4",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:numerical",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10091
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10094",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "प्रथम अष्टांश में क्रमशः $x$-अक्ष, $y$-अक्ष और $z$-अक्ष के अनुदिश 1 लंबाई की भुजाओं $O P, O Q$ और $O R$ वाले घन पर विचार करें, जहाँ $O(0,0,0)$ मूल बिंदु है। मान लीजिए $S\\left(\\frac{1}{2}, \\frac{1}{2}, \\frac{1}{2}\\right)$ घन का केंद्र है और $T$ मूल बिंदु $O$ के सम्मुख घन का शीर्ष इस प्रकार है कि $S$ विकर्ण $O T$ पर स्थित है। यदि $\\vec{p}=\\overrightarrow{S P}, \\vec{q}=\\overrightarrow{S Q}, \\vec{r}=\\overrightarrow{S R}$ और $\\vec{t}=\\overrightarrow{S T}$ हैं, तो $|(\\vec{p} \\times \\vec{q}) \\times(\\vec{r} \\times \\vec{t})|$ का मान क्या है?",
+      "questionEn": "Consider the cube in the first octant with sides $O P, O Q$ and $O R$ of length 1 , along the $x$-axis, $y$-axis and $z$-axis, respectively, where $O(0,0,0)$ is the origin. Let $S\\left(\\frac{1}{2}, \\frac{1}{2}, \\frac{1}{2}\\right)$ be the centre of the cube and $T$ be the vertex of the cube opposite to the origin $O$ such that $S$ lies on the diagonal $O T$. If $\\vec{p}=\\overrightarrow{S P}, \\vec{q}=\\overrightarrow{S Q}, \\vec{r}=\\overrightarrow{S R}$ and $\\vec{t}=\\overrightarrow{S T}$, then what is the value of $|(\\vec{p} \\times \\vec{q}) \\times(\\vec{r} \\times \\vec{t})|$?",
+      "options": [
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.8"
+      ],
+      "optionsEn": [
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.8"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 0.5",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 0.5",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:numerical",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10094
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10112",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $A P(a ; d)$ प्रथम पद $a$ और सार्व अंतर $d>0$ वाली एक अनंत समांतर श्रेढ़ी के सभी पदों के समुच्चय को दर्शाता है। यदि\n\n\\[\nA P(1 ; 3) \\cap A P(2 ; 5) \\cap A P(3 ; 7)=A P(a ; d)\n\\]\n\nहै, तो $a+d$ किसके बराबर है?",
+      "questionEn": "Let $A P(a ; d)$ denote the set of all the terms of an infinite arithmetic progression with first term $a$ and common difference $d>0$. If\n\n\\[\nA P(1 ; 3) \\cap A P(2 ; 5) \\cap A P(3 ; 7)=A P(a ; d)\n\\]\n\nthen what does $a+d$ equal?",
+      "options": [
+        "156",
+        "157",
+        "158",
+        "160"
+      ],
+      "optionsEn": [
+        "156",
+        "157",
+        "158",
+        "160"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 1 (संख्यात्मक) — सही उत्तर: 157",
+      "explanationEn": "JEE Adv 2019 Paper 1 (Numeric) — Correct Answer: 157",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:application",
+        "skill:comparison",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:numerical",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10112
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10306",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कक्षा 12 के सभी विद्यार्थियों द्वारा प्राप्त अंकों को समान चौड़ाई के वर्गों वाले एक बारंबारता बंटन में प्रस्तुत किया गया है। मान लीजिए इस वर्गीकृत आँकड़े का माध्यक 14 है, जिसका माध्यक वर्ग अंतराल 12-18 और माध्यक वर्ग बारंबारता 12 है। यदि उन विद्यार्थियों की संख्या जिनके अंक 12 से कम हैं, 18 है, तो विद्यार्थियों की कुल संख्या है",
+      "questionEn": "Marks obtained by all the students of class 12 are presented in a frequency distribution with classes of equal width. Let the median of this grouped data be 14 with median class interval 12-18 and median class frequency 12. If the number of students whose marks are less than 12 is 18, then the total number of students is",
+      "options": [
+        "52",
+        "48",
+        "44",
+        "40"
+      ],
+      "optionsEn": [
+        "52",
+        "48",
+        "44",
+        "40"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 44",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 44",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10306
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10341",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $x=f(y)$ अवकल समीकरण $\\left(1+y^2\\right) + \\left(x - 2e^{\\tan^{-1} y}\\right) \\frac{dy}{dx} = 0, y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ का $f(0)=1$ के साथ हल है, तो $f\\left(\\frac{1}{\\sqrt{3}}\\right)$ बराबर है:",
+      "questionEn": "If $x=f(y)$ is the solution of the differential equation $\\left(1+y^2\\right) + \\left(x - 2e^{\\tan^{-1} y}\\right) \\frac{dy}{dx} = 0, y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ with $f(0)=1$, then $f\\left(\\frac{1}{\\sqrt{3}}\\right)$ is equal to:",
+      "options": [
+        "e^{\\pi / 12}",
+        "e^{\\pi / 4}",
+        "e^{\\pi / 3}",
+        "e^{\\pi / 6}"
+      ],
+      "optionsEn": [
+        "e^{\\pi / 12}",
+        "e^{\\pi / 4}",
+        "e^{\\pi / 3}",
+        "e^{\\pi / 6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: e^{\\pi / 6}",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: e^{\\pi / 6}",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:concept",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10341
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10397",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$n$ भुजाओं वाले एक बहुभुज के अंतःकोण सार्व अंतर $6^\\circ$ वाली एक समांतर श्रेणी (A.P.) में हैं। यदि बहुभुज का सबसे बड़ा अंतःकोण $219^\\circ$ है, तो $n$ बराबर है:",
+      "questionEn": "The interior angles of a polygon with $n$ sides are in an A.P. with common difference $6^\\circ$. If the largest interior angle of the polygon is $219^\\circ$, then $n$ is equal to:",
+      "options": [
+        "19",
+        "20",
+        "21",
+        "23"
+      ],
+      "optionsEn": [
+        "19",
+        "20",
+        "21",
+        "23"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) Numerical — सही उत्तर: 20",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 20",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:comparison",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:numerical",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10397
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10401",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समीकरण $\\left(\\frac{9}{x}-\\frac{9}{\\sqrt{x}}+2\\right)\\left(\\frac{2}{x}-\\frac{7}{\\sqrt{x}}+3\\right)=0$ के हलों की संख्या है:",
+      "questionEn": "The number of solutions of the equation $\\left(\\frac{9}{x}-\\frac{9}{\\sqrt{x}}+2\\right)\\left(\\frac{2}{x}-\\frac{7}{\\sqrt{x}}+3\\right)=0$ is:",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 4",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 4",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10401
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10441",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\alpha, \\beta (\\alpha \\neq \\beta)$, $m$ के वे मान हैं जिनके लिए समीकरणों $x+y+z=1$, $x+2y+4z=m$, तथा $x+4y+10z=m^2$ के अनंततः अनेक हल हैं। तब $\\sum_{n=1}^{10} (n^\\alpha + n^\\beta)$ का मान बराबर है:",
+      "questionEn": "Let $\\alpha, \\beta (\\alpha \\neq \\beta)$ be the values of $m$, for which the equations $x+y+z=1$, $x+2y+4z=m$, and $x+4y+10z=m^2$ have infinitely many solutions. Then the value of $\\sum_{n=1}^{10} (n^\\alpha + n^\\beta)$ is equal to:",
+      "options": [
+        "3080",
+        "560",
+        "3410",
+        "440"
+      ],
+      "optionsEn": [
+        "3080",
+        "560",
+        "3410",
+        "440"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 440",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 440",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10441
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10488",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि शीर्ष $\\mathbf{V}\\left(\\frac{3}{2}, 3\\right)$ तथा नियता $x + 2y = 0$ वाले परवलय का समीकरण $\\alpha x^2 + \\beta y^2 - \\gamma xy - 30x - 60y + 225 = 0$ है, तो $\\alpha + \\beta + \\gamma$ बराबर है:",
+      "questionEn": "If the equation of the parabola with vertex $\\mathbf{V}\\left(\\frac{3}{2}, 3\\right)$ and the directrix $x + 2y = 0$ is $\\alpha x^2 + \\beta y^2 - \\gamma xy - 30x - 60y + 225 = 0$, then $\\alpha + \\beta + \\gamma$ is equal to:",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "optionsEn": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 9",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 9",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10488
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10498",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समीकरण $e^{5(\\log_e x)^2 + 3} = x^8$, $x > 0$ के सभी हलों का गुणनफल है:",
+      "questionEn": "The product of all solutions of the equation $e^{5(\\log_e x)^2 + 3} = x^8$, $x > 0$, is:",
+      "options": [
+        "$e^{8/5}$",
+        "$e^{5/5}$",
+        "$e^2$",
+        "$e$"
+      ],
+      "optionsEn": [
+        "$e^{8/5}$",
+        "$e^{5/5}$",
+        "$e^2$",
+        "$e$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $e^{8/5}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $e^{8/5}$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10498
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10539",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "द्विघात समीकरण $3x^2 - px + q = 0$ के मूल सार्व अंतर $\\frac{3}{2}$ वाली एक समांतर श्रेणी के $10^{\\text{th}}$ तथा $11^{\\text{th}}$ पद हैं। यदि इस समांतर श्रेणी के प्रथम 11 पदों का योग 88 है, तो $q - 2p$ बराबर है:",
+      "questionEn": "The roots of the quadratic equation $3x^2 - px + q = 0$ are $10^{\\text{th}}$ and $11^{\\text{th}}$ terms of an arithmetic progression with common difference $\\frac{3}{2}$. If the sum of the first 11 terms of this arithmetic progression is 88, then $q - 2p$ is equal to:",
+      "options": [
+        "473",
+        "474",
+        "475",
+        "477"
+      ],
+      "optionsEn": [
+        "473",
+        "474",
+        "475",
+        "477"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 474",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 474",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:comparison",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:numerical",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10539
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10542",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\alpha, \\beta$ समीकरण $x^2 - ax - b = 0$ के मूल हैं जहाँ $\\operatorname{Im}(\\alpha) < \\operatorname{Im}(\\beta)$ है। मान लीजिए $P_n = \\alpha^n - \\beta^n$ है। यदि $\\mathbf{P}_3 = -5\\sqrt{7}i$, $\\mathbf{P}_4 = -3\\sqrt{7}i$, $\\mathbf{P}_5 = 11\\sqrt{7}i$ तथा $\\mathbf{P}_6 = 45\\sqrt{7}i$ है, तो $|\\alpha^4 + \\beta^4|$ बराबर है:",
+      "questionEn": "Let $\\alpha, \\beta$ be the roots of the equation $x^2 - ax - b = 0$ with $\\operatorname{Im}(\\alpha) < \\operatorname{Im}(\\beta)$. Let $P_n = \\alpha^n - \\beta^n$. If $\\mathbf{P}_3 = -5\\sqrt{7}i$, $\\mathbf{P}_4 = -3\\sqrt{7}i$, $\\mathbf{P}_5 = 11\\sqrt{7}i$ and $\\mathbf{P}_6 = 45\\sqrt{7}i$, then $|\\alpha^4 + \\beta^4|$ is equal to:",
+      "options": [
+        "30",
+        "31",
+        "32",
+        "34"
+      ],
+      "optionsEn": [
+        "30",
+        "31",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 31",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 31",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:numerical",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10542
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10551",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\theta \\in \\left[-\\frac{7\\pi}{6}, \\frac{4\\pi}{3}\\right]$ है, तो \\\\ \n$\\sqrt{3}\\csc^2\\theta - 2(\\sqrt{3} - 1)\\csc\\theta - 4 = 0$ के हलों की संख्या बराबर है:",
+      "questionEn": "If $\\theta \\in \\left[-\\frac{7\\pi}{6}, \\frac{4\\pi}{3}\\right]$, then the number of solutions of \\\\ \n$\\sqrt{3}\\csc^2\\theta - 2(\\sqrt{3} - 1)\\csc\\theta - 4 = 0$, is equal to:",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "7"
+      ],
+      "optionsEn": [
+        "6",
+        "8",
+        "10",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 6",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 6",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10551
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10616",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि नाभियों $(4,2)$ और $(8,2)$ वाले अतिपरवलय का समीकरण $$3x^2 - y^2 - ax + by + \\gamma = 0$$ है, तो $a + b + \\gamma$ किसके बराबर है:",
+      "questionEn": "If the equation of the hyperbola with foci $(4,2)$ and $(8,2)$ is $$3x^2 - y^2 - ax + by + \\gamma = 0,$$ then $a + b + \\gamma$ is equal to:",
+      "options": [
+        "140",
+        "141",
+        "142",
+        "144"
+      ],
+      "optionsEn": [
+        "140",
+        "141",
+        "142",
+        "144"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 141",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 141",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:numerical",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10616
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10704",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\(y = y(x)\\) अवकल समीकरण \\((x^2 + 1)y' - 2xy = (x^4 + 2x^2 + 1)\\cos x\\) का हल है, जहाँ \\(y(0) = 1\\) है। तब \\(\\displaystyle \\int_{-3}^{3} y(x)\\,dx\\) है:",
+      "questionEn": "Let \\(y = y(x)\\) be the solution of the differential equation \\((x^2 + 1)y' - 2xy = (x^4 + 2x^2 + 1)\\cos x\\), with \\(y(0) = 1\\). Then \\(\\displaystyle \\int_{-3}^{3} y(x)\\,dx\\) is:",
+      "options": [
+        "24",
+        "36",
+        "30",
+        "18"
+      ],
+      "optionsEn": [
+        "24",
+        "36",
+        "30",
+        "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 24",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 24",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:concept",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10704
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10710",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए समीकरण निकाय \\(x + 5y - z = 1\\), \\(4x + 3y - 3z = 7\\), और \\(24x + y + \\lambda z = \\mu\\), जहाँ \\(\\lambda,\\mu \\in \\mathbb{R}\\), के अनंत अनेक हल हैं। तब इस निकाय के हलों की संख्या, यदि \\(x,y,z\\) पूर्णांक हैं और \\(7 \\le x+y+z \\le 77\\) को संतुष्ट करते हैं, है:",
+      "questionEn": "Let the system of equations \\(x + 5y - z = 1\\), \\(4x + 3y - 3z = 7\\), and \\(24x + y + \\lambda z = \\mu\\), with \\(\\lambda,\\mu \\in \\mathbb{R}\\), have infinitely many solutions. Then the number of solutions of this system, if \\(x,y,z\\) are integers and satisfy \\(7 \\le x+y+z \\le 77\\), is:",
+      "options": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "optionsEn": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 3",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 3",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10710
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10748",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\( a \\) एक वर्ग OABC की भुजा की लंबाई है, जहाँ O मूलबिंदु है। इसकी भुजा OA धनात्मक x-अक्ष के साथ एक न्यून कोण \\( \\alpha \\) बनाती है और इसके विकर्णों के समीकरण \\( (\\sqrt{3} + 1)x + (\\sqrt{3} - 1)y = 0 \\) तथा \\( (\\sqrt{3} - 1)x - (\\sqrt{3} + 1)y + 8\\sqrt{3} = 0 \\) हैं। तब \\( a^2 \\) किसके बराबर है:",
+      "questionEn": "Let \\( a \\) be the length of a side of a square OABC with O being the origin. Its side OA makes an acute angle \\( \\alpha \\) with the positive x-axis and the equations of its diagonals are \\( (\\sqrt{3} + 1)x + (\\sqrt{3} - 1)y = 0 \\) and \\( (\\sqrt{3} - 1)x - (\\sqrt{3} + 1)y + 8\\sqrt{3} = 0 \\). Then \\( a^2 \\) is equal to:",
+      "options": [
+        "48",
+        "32",
+        "16",
+        "24"
+      ],
+      "optionsEn": [
+        "48",
+        "32",
+        "16",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 48",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 48",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10748
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11273",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सामान्य संकेतन के साथ $\\Delta$ABC में, मान लीजिए $\\angle A = 36^{\\circ},\\angle B = 54^{\\circ}$ और $\\angle C = 90^{\\circ}$। यदि r, $\\Delta$ की अंतःत्रिज्या है और R परित्रिज्या है; तो $\\left( \\frac{a + b}{r + R} \\right)$ किसके बराबर है।",
+      "questionEn": "In $\\Delta$ABC with usual notation, let\n$\\angle A = 36^{\\circ},\\angle B = 54^{\\circ}\\ $and $\\angle C = 90^{\\circ}$.\nIf r is the inradius and R is the circumradius of $\\Delta$; then\n$\\left( \\frac{a + b}{r + R} \\right)$ is equal to.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रयोग करें r = (s - c) $tan\\frac{C}{2}$ = s - c\n$R = \\frac{c}{2}$ ($\\because$ समकोण त्रिभुज)\n$\\frac{a + b}{r + R} = \\frac{a + b}{s - c + \\frac{c}{2}} = \\frac{a + b}{\\left( \\frac{a + b}{2} \\right)} = 2$",
+      "explanationEn": "Use r = (s - c) $tan\\frac{C}{2}$ = s - c\n$R = \\frac{c}{2}$ ($\\because$ right angle triangle)\n$\\frac{a + b}{r + R} = \\frac{a + b}{s - c + \\frac{c}{2}} = \\frac{a + b}{\\left( \\frac{a + b}{2} \\right)} = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11273
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11304",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि अवकल समीकरण\n$\\left\\lbrack 1 + \\left( \\frac{dy}{dx} \\right)^{2} \\right\\rbrack^{5/2} = x\\frac{d^{3}y}{dx^{3}}$\nकी कोटि और घात क्रमशः a और b हैं, तो 2a^2b का मान है।",
+      "questionEn": "If the order and degree of differential equation\n$\\left\\lbrack 1 + \\left( \\frac{dy}{dx} \\right)^{2} \\right\\rbrack^{5/2} = x\\frac{d^{3}y}{dx^{3}}$\nrespectively are a & b then value of 2a^2b.",
+      "options": [
+        "27.0",
+        "36.0",
+        "45.0",
+        "63.0"
+      ],
+      "optionsEn": [
+        "27.0",
+        "36.0",
+        "45.0",
+        "63.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "यहाँ\n$\\left\\lbrack 1 + \\left( \\frac{dy}{dx} \\right)^{2} \\right\\rbrack^{5} = x^{2}\\left( \\frac{d^{3}y}{dx^{3}} \\right)^{2}$\n$\\therefore$ कोटि = 3, घात = 2",
+      "explanationEn": "Here\n$\\left\\lbrack 1 + \\left( \\frac{dy}{dx} \\right)^{2} \\right\\rbrack^{5} = x^{2}\\left( \\frac{d^{3}y}{dx^{3}} \\right)^{2}$\n$\\therefore$ Order = 3, degree = 2",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:numerical",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11304
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11328",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अवकल समीकरण (e^x + 1) y dy = (y + 1) e^x dx का हल है।",
+      "questionEn": "The solution of differential equation (ex + 1) y dy = (y + 1)\ne^x dx is.",
+      "options": [
+        "(e^x + 1) (y + 1) = ce^y",
+        "(e^x + 1) (y + 1) = ce^-y",
+        "(e^x + 1) (y + 1) = ce^2y",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "(e^x + 1) (y + 1) = ce^y",
+        "(e^x + 1) (y + 1) = ce^-y",
+        "(e^x + 1) (y + 1) = ce^2y",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिया गया अवकल समीकरण (e^x + 1) y dy = (y + 1) e^x dx है\n$\\Rightarrow \\ \\frac{ydy}{(y + 1)} = \\frac{e^{x}}{\\left( e^{x} + 1 \\right)}$ dx; दोनों पक्षों का समाकलन करने पर\n$\\Rightarrow$ y - log |y + 1| = log (e^x + 1) + log k\n$\\Rightarrow$ y = log |(y + 1)(e^x + 1)| + log k\n$\\Rightarrow$ (y + 1)(e^x + 1) = e^yc",
+      "explanationEn": "The given differential equation is (e^x + 1) y dy = (y + 1)\ne^x dx\n$\\Rightarrow \\ \\frac{ydy}{(y + 1)} = \\frac{e^{x}}{\\left( e^{x} + 1 \\right)}$\ndx; Integrating both sides\n$\\Rightarrow$ y - log |y + 1| = log (e^x + 1) + log k\n$\\Rightarrow$ y = log |(y + 1)(e^x + 1)| + log k\n$\\Rightarrow$ (y + 1)(e^x + 1) = e^yc",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:concept",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11328
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11342",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सामान्य संकेतन के साथ ∆ ABC में, मान लीजिए $\\angle A\\ = \\ 36{^\\circ},\\ \\ B\\ = \\ 54{^\\circ}$ और $\\angle\\ C\\ = \\ 90{^\\circ}$। यदि r, $\\mathrm{\\Delta}$ की अंतःत्रिज्या है और R परित्रिज्या है; तो $\\left( \\frac{a + b}{r + R} \\right)$ किसके बराबर है।",
+      "questionEn": "In ∆ ABC with usual notation, let\n$\\angle A\\ = \\ 36{^\\circ},\\ \\ B\\ = \\ 54{^\\circ}$ and\n$\\angle\\ C\\ = \\ 90{^\\circ}$. If r is the inradius and R is the\ncircumradius of $\\mathrm{\\Delta}$; then\n$\\left( \\frac{a + b}{r + R} \\right)$ is equal to.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रयोग करें $r = (s - c)tan\\frac{C}{2} = s - c$\n$R = \\frac{c}{2}$ ($\\because$ समकोण त्रिभुज)\n$\\frac{a + b}{r + R} = \\frac{a + b}{s - c + \\frac{c}{2}} = \\frac{a + b}{\\left( \\frac{a + b}{2} \\right)} = 2$",
+      "explanationEn": "User $r = (s - c)tan\\frac{C}{2} = s - c$\n$R = \\frac{c}{2}$ ($\\text{ }\\therefore$ right angle triangle)\n$\\frac{a + b}{r + R} = \\frac{a + b}{s - c + \\frac{c}{2}} = \\frac{a + b}{\\left( \\frac{a + b}{2} \\right)} = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11342
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11380",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s1",
+      "topicCode": "9.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक $\\Delta$ABC में (सामान्य संकेतन के साथ) यदि बाह्य-त्रिज्याएँ r_1, r_2, r_3 हरात्मक श्रेढ़ी (H.P.) में हैं, तो $\\frac{a + c}{b}$ है",
+      "questionEn": "In a $\\Delta$ABC (with usual notations) if ex-radii r_1, r_2,\nr_3 are in H.P then $\\frac{a + c}{b}$ is",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{1}{r_{1}},\\frac{1}{r_{2}},\\frac{1}{r_{3}}$ समांतर श्रेढ़ी (A.P.) में हैं।\n$\\frac{s - a}{\\Delta},\\frac{s - b}{\\Delta},\\frac{s - c}{\\Delta}$ A.P. में हैं।\na, b, c, A.P. में हैं।\n$\\boxed{2b = a + c}$",
+      "explanationEn": "$\\frac{1}{r_{1}},\\frac{1}{r_{2}},\\frac{1}{r_{3}}$ are in A.P.\n$\\frac{s - a}{\\Delta},\\frac{s - b}{\\Delta},\\frac{s - c}{\\Delta}$ are\nin A.P.\na, b, c are in A.P.\n$\\boxed{2b = a + c}$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.1",
+        "subtype:concept",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11380
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.1",
+          "id": "mathematics-9-t2-s1",
+          "title": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण",
+          "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11390",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि वक्र जो x(x + 1) $\\frac{dy}{dx}$ - y = x(x + 1) को संतुष्ट करता है, (1, 0) से होकर गुजरता है, तो x = 4 पर $\\frac{5}{2}\\left( \\frac{5y}{4} - \\log_{e}4 \\right)$ का मान है।",
+      "questionEn": "If the curve satisfying x(x + 1) $\\frac{dy}{dx}$ - y = x(x +\n1), passes through (1, 0), then the value of\n$\\frac{5}{2}\\left( \\frac{5y}{4} - \\log_{e}4 \\right)$ at x = 4, is.",
+      "options": [
+        "5.6",
+        "7.5",
+        "9.4",
+        "13.2"
+      ],
+      "optionsEn": [
+        "5.6",
+        "7.5",
+        "9.4",
+        "13.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "x(x+1) $\\frac{dy}{dx}$ - y = x (x + 1)\n$\\Rightarrow \\frac{dy}{dx} + \\left( \\frac{- 1}{x(x + 1} \\right)$ y = 1\nयहाँ, $P(x) = \\frac{- 1}{x(x + 1)},Q(x) = 1$\nऔर समाकलन गुणक $= e^{\\int\\frac{- 1}{x(x + 1)}dx}$\n$= e^{- \\int\\left( \\frac{1}{x} - \\frac{1}{x + 1} \\right)dx}$\n$= e^{- (lnx - ln(x + 1)} = \\frac{x + 1}{x}$\nअतः हल है\n$y.(\\frac{x + 1}{x}) = \\int 1.\\frac{x + 1}{x}dx + c$\n$y \\cdot (\\frac{x + 1}{x}) = x + \\log_{e}x + C$\n$(x = 1,y = 0 \\Rightarrow C = - 1)$\n$\\Rightarrow y(\\frac{x + 1}{x}) = (x - 1) + \\log_{e}x$\n$y(4)(\\frac{5}{4}) = 3 + \\log_{e}4$\n$\\frac{5}{4}y(4) - \\log_{e}4 = 3$",
+      "explanationEn": "x(x+1) $\\frac{dy}{dx}$ - y = x (x + 1)\n$\\Rightarrow \\frac{dy}{dx} + \\left( \\frac{- 1}{x(x + 1} \\right)$ y = 1\nHere, $P(x) = \\frac{- 1}{x(x + 1)},Q(x) = 1$\nAnd integrating factor $= e^{\\int\\frac{- 1}{x(x + 1)}dx}$\n$= e^{- \\int\\left( \\frac{1}{x} - \\frac{1}{x + 1} \\right)dx}$\n$= e^{- (lnx - ln(x + 1)} = \\frac{x + 1}{x}$\nSo the solution is\n$y.(\\frac{x + 1}{x}) = \\int 1.\\frac{x + 1}{x}dx + c$\n$y \\cdot (\\frac{x + 1}{x}) = x + \\log_{e}x + C$\n$(x = 1,y = 0 \\Rightarrow C = - 1)$\n$\\Rightarrow y(\\frac{x + 1}{x}) = (x - 1) + \\log_{e}x$\n$y(4)(\\frac{5}{4}) = 3 + \\log_{e}4$\n$\\frac{5}{4}y(4) - \\log_{e}4 = 3$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:numerical",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11390
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11416",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उन सभी परवलयों के कुल के अवकल समीकरण की घात और कोटि क्रमशः क्या हैं जिनका अक्ष x-अक्ष है।",
+      "questionEn": "The degree and order of differential equation of the family of all parabolas whose axis is x-axis are respectively.",
+      "options": [
+        "2, 1",
+        "1, 2",
+        "1, 1",
+        "2, 3"
+      ],
+      "optionsEn": [
+        "2, 1",
+        "1, 2",
+        "1, 1",
+        "2, 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "(y - 0)^2 = 4a (x - h) $\\Rightarrow$ y^2 = ax + b\n$\\Rightarrow$ = 0 $\\Rightarrow$\nकोटि 2 और घात 1",
+      "explanationEn": "(y - 0)^2 = 4a (x - h) $\\Rightarrow$ y^2 = ax + b\n$\\Rightarrow$ = 0 $\\Rightarrow$\norder 2 and degree 1",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11416
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11432",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s2",
+      "topicCode": "9.5.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "प्रतिबंध y को संतुष्ट करने वाले अवकल समीकरण $\\frac{dy}{dx} = \\frac{x + y}{x}$ का हल",
+      "questionEn": "The solution of the differential equation\n$\\frac{dy}{dx} = \\frac{x + y}{x}$ satisfying the condition y",
+      "options": [
+        "= 1 है",
+        "y = x$\\mathcal{l}$nx + x^2",
+        "y = xe^(x - 1)^",
+        "y = x$\\mathcal{l}$nx + x"
+      ],
+      "optionsEn": [
+        "= 1 is",
+        "y = x$\\mathcal{l}$nx + x^2",
+        "y = xe^(x - 1)^",
+        "y = x$\\mathcal{l}$nx + x"
+      ],
+      "correctIndex": 3,
+      "explanation": "दिए गए समीकरण को इस प्रकार पुनः लिखा जा सकता है\n$\\frac{dy}{dx} - \\frac{1}{x} \\cdot y = 1$\nअब, समाकलन गुणक (I.F.)\n$= e^{- \\int\\frac{1}{x}dx} = e^{\\mathcal{- l}nx} = \\frac{1}{x}$\nअभीष्ट हल है\n$y(\\frac{1}{x}) = \\int\\frac{1}{x}dx\\mathcal{= l}nx + c$\nचूँकि, y(1) = 1 $\\Rightarrow 1 = \\mathcal{l}n1 + c \\Rightarrow c = 1$\n$\\therefore$ $y = x\\ \\mathcal{l}xnx + x$",
+      "explanationEn": "Given equation can be rewritten as\n$\\frac{dy}{dx} - \\frac{1}{x} \\cdot y = 1$\nNow, I.F.\n$= e^{- \\int\\frac{1}{x}dx} = e^{\\mathcal{- l}nx} = \\frac{1}{x}$\nRequired solution is\n$y(\\frac{1}{x}) = \\int\\frac{1}{x}dx\\mathcal{= l}nx + c$\nSince, y(1) = 1 $\\Rightarrow 1 = \\mathcal{l}n1 + c \\Rightarrow c = 1$\n$\\therefore$ $y = x\\ \\mathcal{l}xnx + x$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.2",
+        "subtype:concept",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11432
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.2",
+          "id": "mathematics-9-t2-s2",
+          "title": "रैखिक अवकल समीकरण एवं समाकलन गुणांक",
+          "titleEn": "Linear Differential Equations (dy/dx + Py = Q, Integrating Factor e^∫Pdx)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11436",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अवकल समीकरण $x^{2}(x + y\\frac{dy}{dx}) + (x\\frac{dy}{dx} - y)\\sqrt{x^{2} + y^{2}} = 0$ का व्यापक हल है",
+      "questionEn": "General solution of differential equation\n$x^{2}(x + y\\frac{dy}{dx}) + (x\\frac{dy}{dx} - y)\\sqrt{x^{2} + y^{2}} = 0$\nis",
+      "options": [
+        "$\\frac{1}{\\sqrt{x^{2} + y^{2}}} + \\frac{y}{x} = c$",
+        "$\\sqrt{x^{2} + y^{2}} - \\frac{y}{x} = c$",
+        "$\\sqrt{x^{2} + y^{2}} + \\frac{y}{x} = c$",
+        "$2\\sqrt{x^{2} + y^{2}} + \\frac{y}{x} = c$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{\\sqrt{x^{2} + y^{2}}} + \\frac{y}{x} = c$",
+        "$\\sqrt{x^{2} + y^{2}} - \\frac{y}{x} = c$",
+        "$\\sqrt{x^{2} + y^{2}} + \\frac{y}{x} = c$",
+        "$2\\sqrt{x^{2} + y^{2}} + \\frac{y}{x} = c$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{xdx + ydy}{\\sqrt{x^{2} + y^{2}}} + \\frac{xdy - ydy}{x^{2}} = 0$\n$\\frac{1}{2}\\frac{d(x^{2} + y^{2})}{\\sqrt{x^{2} + y^{2}}} + d(\\frac{y}{x}) = 0$\n$\\Rightarrow \\frac{1}{2}\\frac{\\sqrt{x^{2} + y^{2}}}{\\frac{1}{2}} + \\frac{y}{x} = c$",
+      "explanationEn": "$\\frac{xdx + ydy}{\\sqrt{x^{2} + y^{2}}} + \\frac{xdy - ydy}{x^{2}} = 0$\n$\\frac{1}{2}\\frac{d(x^{2} + y^{2})}{\\sqrt{x^{2} + y^{2}}} + d(\\frac{y}{x}) = 0$\n$\\Rightarrow \\frac{1}{2}\\frac{\\sqrt{x^{2} + y^{2}}}{\\frac{1}{2}} + \\frac{y}{x} = c$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11436
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11457",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अवकल समीकरण $\\frac{dy}{dx} = \\frac{y}{2y\\left( siny^{2} + cosy^{2} \\right) - x}\\ $ का हल है।",
+      "questionEn": "The solution of differential equation $\\frac{dy}{dx} = \\frac{y}{2y\\left( siny^{2} + cosy^{2} \\right) - x}\\ $ is.",
+      "options": [
+        "xy + cos y^2 - sin y^2 = C",
+        "xy + cos2y = C",
+        "xy - y^2 = C",
+        "xy = C"
+      ],
+      "optionsEn": [
+        "xy + cos y^2 - sin y^2 = C",
+        "xy + cos2y = C",
+        "xy - y^2 = C",
+        "xy = C"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\frac{dx}{dy} + \\frac{x}{y} = 2\\left( siny^{2} + cosy^{2} \\right)$\nI.F. $= \\ e^{\\int\\frac{1}{y}dy} = y$\nहल\n$xy = \\int 2y\\left( siny^{2} + \\cos^{2}y^{2} \\right)dy = - cosy^{2} + siny^{2} + C$",
+      "explanationEn": "$\\frac{dx}{dy} + \\frac{x}{y} = 2\\left( siny^{2} + cosy^{2} \\right)$\nI.F. $= \\ e^{\\int\\frac{1}{y}dy} = y$\nSolution\n$xy = \\int 2y\\left( siny^{2} + \\cos^{2}y^{2} \\right)dy = - cosy^{2} + siny^{2} + C$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11457
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11491",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उन दीर्घवृत्तों के कुल को निरूपित करने वाला अवकल समीकरण जिनकी नाभियाँ या तो x-अक्ष पर या y-अक्ष पर हैं, केंद्र मूल बिंदु पर है और जो बिंदु (0, 3) से होकर जाते हैं, है:",
+      "questionEn": "The differential equation representing the family of ellipses having foci either on the x-axis or on the y-axis, centre at the origin and passing through the point (0, 3) is:",
+      "options": [
+        "xy y'- y^2 + 9 = 0",
+        "xy y\" + x = 0",
+        "xy y' + y^2 - 9 = 0",
+        "x + y y\" = 0"
+      ],
+      "optionsEn": [
+        "xy y'- y^2 + 9 = 0",
+        "xy y\" + x = 0",
+        "xy y' + y^2 - 9 = 0",
+        "x + y y\" = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "दीर्घवृत्त का समीकरण\n$\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\n(0, 3) से होकर जाता है\n$\\Rightarrow$ $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{9} = 1$......(1)\n$\\frac{x}{a^{2}} = - \\frac{y}{9}\\frac{dy}{dx}$\n$\\frac{2x}{a^{2}} + \\frac{2y}{9}\\frac{dy}{dx} = 0$......(2)\n$\\frac{1}{a^{2}} = - \\frac{y}{9x}y^{'}$\nसमीकरण (1) और (2) से समीकरण है\n$- \\frac{xy}{9}y^{'} + \\frac{y^{2}}{9} = 1$\n$\\Rightarrow$ xy y' - y^2 + 9 = 0",
+      "explanationEn": "Equation of ellipse\n$\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\nPasses (0, 3)\n$\\Rightarrow$ $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{9} = 1$......(1)\n$\\frac{x}{a^{2}} = - \\frac{y}{9}\\frac{dy}{dx}$\n$\\frac{2x}{a^{2}} + \\frac{2y}{9}\\frac{dy}{dx} = 0$......(2)\n$\\frac{1}{a^{2}} = - \\frac{y}{9x}y^{'}$\nBy (1) & (2) equation is\n$- \\frac{xy}{9}y^{'} + \\frac{y^{2}}{9} = 1$\n$\\Rightarrow$ xy y' - y^2 + 9 = 0",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11491
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11499",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि y=y(x) अवकल समीकरण $x\\frac{dy}{dx} + 2y = x^{2}$ का हल है जो y को संतुष्ट करता है",
+      "questionEn": "If y=y(x) is the solution of the differential equation,\n$x\\frac{dy}{dx} + 2y = x^{2}$ satisfying y",
+      "options": [
+        "=1, तो\n$y\\left( \\frac{1}{2} \\right)$ बराबर है",
+        "$\\frac{7}{64}$",
+        "$\\frac{49}{16}$",
+        "$\\frac{13}{16}$"
+      ],
+      "optionsEn": [
+        "=1, then\n$y\\left( \\frac{1}{2} \\right)$ is equal to",
+        "$\\frac{7}{64}$",
+        "$\\frac{49}{16}$",
+        "$\\frac{13}{16}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$x\\frac{dy}{dx} + 2y = x^{2}$\n$\\frac{dy}{dx} + \\frac{2}{x}y = x$\nयह रैखिक अवकल समीकरण है\n$\\ I.\\ F_{.} = e^{\\int\\frac{2}{x}dx} = e^{2lnx} = x^{2}$\nअवकल समीकरण का हल है\n$y \\cdot x^{2} = \\int x \\cdot x^{2}dx + C$\n$yx^{2} = \\frac{x^{4}}{4} + C$\n$y = \\frac{x^{4}}{4} + \\frac{C}{x^{2}}$\nदिया गया है y (1) = 1\n$1 = \\frac{1}{4} + C \\Rightarrow C = \\frac{3}{4}$\nअतः $\\ y(x) = \\frac{x^{2}}{4} + \\frac{3}{4x^{2}}$\n$\\begin{matrix}\ny\\left( \\frac{1}{2} \\right) = \\frac{1}{16} + \\frac{3}{4 \\times \\frac{1}{4}} \\\\\ny\\left( \\frac{1}{2} \\right) = \\frac{49}{16}\n\\end{matrix}$",
+      "explanationEn": "$x\\frac{dy}{dx} + 2y = x^{2}$\n$\\frac{dy}{dx} + \\frac{2}{x}y = x$\nThis is linear differential equation\n$\\ I.\\ F_{.} = e^{\\int\\frac{2}{x}dx} = e^{2lnx} = x^{2}$\n$\\ Solution\\ of\\ differential\\ equation\\ is\\ $\n$y \\cdot x^{2} = \\int x \\cdot x^{2}dx + C$\n$yx^{2} = \\frac{x^{4}}{4} + C$\n$y = \\frac{x^{4}}{4} + \\frac{C}{x^{2}}$\ngiven y (1) = 1\n$1 = \\frac{1}{4} + C \\Rightarrow C = \\frac{3}{4}$\nHence $\\ y(x) = \\frac{x^{2}}{4} + \\frac{3}{4x^{2}}$\n$\\begin{matrix}\ny\\left( \\frac{1}{2} \\right) = \\frac{1}{16} + \\frac{3}{4 \\times \\frac{1}{4}} \\\\\ny\\left( \\frac{1}{2} \\right) = \\frac{49}{16}\n\\end{matrix}$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11499
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11507",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t2",
+      "subTopicId": "mathematics-9-t2-s2",
+      "topicCode": "9.5.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि y(x) अवकल समीकरण $\\frac{dt}{dx}$ = - 2 (y - 1) का हल है, तो $\\lim_{x \\rightarrow \\infty}\\mspace{2mu} y(x)$ बराबर है।",
+      "questionEn": "If y(x) is the solution of the differential equation\n$\\frac{dt}{dx}$ = - 2 (y - 1), then\n$\\lim_{x \\rightarrow \\infty}\\mspace{2mu} y(x)$ equal.",
+      "options": [
+        "0",
+        "1",
+        "e",
+        "अपरिभाषित"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "e",
+        "Not defined"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{dy}{dx}$ = - 2 x (y - 1)\n$\\frac{dy}{dx}$ + 2 xy = 2x\nI.F. = $e^{\\int 2xdx} = e^{x^{2}}$\nहल $\\Rightarrow$ $y \\cdot e^{x^{2}} = \\int 2xe^{x^{2}}dx + c$\n$y \\cdot e^{x^{2}} = e^{x^{2}} + c$........(1)\nदिया गया है y(0) = 1 $\\Rightarrow$ 1. 1 = 1 + c $\\Rightarrow$ c = 0\n$\\therefore$ $y \\cdot e^{x^{2}} = e^{x^{2}}$\n$\\therefore$\n$\\lim_{x \\rightarrow \\infty}\\mspace{2mu} y(x) = \\lim_{x \\rightarrow \\infty}\\mspace{2mu}(1) = 1$",
+      "explanationEn": "$\\frac{dy}{dx}$ = - 2 x (y - 1)\n$\\frac{dy}{dx}$ + 2 xy = 2x\nI.F. = $e^{\\int 2xdx} = e^{x^{2}}$\nSolution $\\Rightarrow$ $y \\cdot e^{x^{2}} = \\int 2xe^{x^{2}}dx + c$\n$y \\cdot e^{x^{2}} = e^{x^{2}} + c$........(1)\nGiven y(0) = 1 $\\Rightarrow$ 1. 1 = 1 + c $\\Rightarrow$ c = 0\n$\\therefore$ $y \\cdot e^{x^{2}} = e^{x^{2}}$\n$\\therefore$\n$\\lim_{x \\rightarrow \\infty}\\mspace{2mu} y(x) = \\lim_{x \\rightarrow \\infty}\\mspace{2mu}(1) = 1$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.5.2",
+        "subtype:concept",
+        "topic:9.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11507
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.5",
+          "id": "mathematics-9-t2",
+          "title": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+          "titleEn": "Methods of Solving First Order, First Degree Differential Equations"
+        },
+        "subTopic": {
+          "code": "9.5.2",
+          "id": "mathematics-9-t2-s2",
+          "title": "रैखिक अवकल समीकरण एवं समाकलन गुणांक",
+          "titleEn": "Linear Differential Equations (dy/dx + Py = Q, Integrating Factor e^∫Pdx)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11512",
+      "chapterId": 9,
+      "chapterTitle": "अवकल समीकरण",
+      "chapterTitleEn": "Differential Equations",
+      "topicId": "mathematics-9-t1",
+      "subTopicId": "mathematics-9-t1-s1",
+      "topicCode": "9.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अवकल समीकरण $\\left( y^{2} - x^{3} \\right)dx - xydy = 0(x \\neq 0)$ का व्यापक हल है: (जहाँ c समाकलन अचर है)",
+      "questionEn": "The general solution of the differential equation\n$\\left( y^{2} - x^{3} \\right)dx - xydy = 0(x \\neq 0)$ is:(where c is a\nconstant of integration)",
+      "options": [
+        "$y^{2} + 2x^{2} + cx^{3} = 0$",
+        "$y^{2} - 2x^{2} + cx^{3} = 0$",
+        "$y^{2} - 2x^{3} + cx^{2} = 0$",
+        "$y^{2} + 2x^{3} + cx^{2} = 0$"
+      ],
+      "optionsEn": [
+        "$y^{2} + 2x^{2} + cx^{3} = 0$",
+        "$y^{2} - 2x^{2} + cx^{3} = 0$",
+        "$y^{2} - 2x^{3} + cx^{2} = 0$",
+        "$y^{2} + 2x^{3} + cx^{2} = 0$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\left( y^{2} - x^{3} \\right)dx - xydy = 0 \\Rightarrow y(ydx - xdy) = x^{3}dx \\Rightarrow \\frac{y}{x}\\left( \\frac{ydx - xdy}{x^{2}} \\right) = dx$\n$\\Rightarrow - \\frac{y}{x}d\\left( \\frac{y}{x} \\right) = dx \\Rightarrow - \\frac{1}{2}\\left( \\frac{y}{x} \\right)^{2} = x + k \\Rightarrow - y^{2} = 2x^{3} + 2x^{2}k \\Rightarrow y^{2} + 2x^{3} + cx^{2} = 0$",
+      "explanationEn": "$\\left( y^{2} - x^{3} \\right)dx - xydy = 0 \\Rightarrow y(ydx - xdy) = x^{3}dx \\Rightarrow \\frac{y}{x}\\left( \\frac{ydx - xdy}{x^{2}} \\right) = dx$\n$\\Rightarrow - \\frac{y}{x}d\\left( \\frac{y}{x} \\right) = dx \\Rightarrow - \\frac{1}{2}\\left( \\frac{y}{x} \\right)^{2} = x + k \\Rightarrow - y^{2} = 2x^{3} + 2x^{2}k \\Rightarrow y^{2} + 2x^{3} + cx^{2} = 0$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.2.1",
+        "subtype:concept",
+        "topic:9.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11512
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "अवकल समीकरण",
+          "titleEn": "Differential Equations"
+        },
+        "topic": {
+          "code": "9.2",
+          "id": "mathematics-9-t1",
+          "title": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+          "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)"
+        },
+        "subTopic": {
+          "code": "9.2.1",
+          "id": "mathematics-9-t1-s1",
+          "title": "अवकल समीकरण की कोटि, घात एवं निर्माण",
+          "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -1,6 +1,6 @@
 {
   "subjectId": "neet-biology11",
-  "totalMcqs": 3097,
+  "totalMcqs": 3107,
   "totalShort": 19,
   "totalLong": 0,
   "chapters": [
@@ -8,11 +8,11 @@
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "mcqCount": 163,
+      "mcqCount": 167,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-1.json",
-      "bytes": 377217
+      "bytes": 732465
     },
     {
       "chapterId": 2,
@@ -22,7 +22,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-2.json",
-      "bytes": 411922
+      "bytes": 761028
     },
     {
       "chapterId": 3,
@@ -32,7 +32,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-3.json",
-      "bytes": 375001
+      "bytes": 721272
     },
     {
       "chapterId": 4,
@@ -42,7 +42,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-4.json",
-      "bytes": 397486
+      "bytes": 745921
     },
     {
       "chapterId": 5,
@@ -52,7 +52,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-5.json",
-      "bytes": 380513
+      "bytes": 734930
     },
     {
       "chapterId": 6,
@@ -62,27 +62,27 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-6.json",
-      "bytes": 384031
+      "bytes": 740542
     },
     {
       "chapterId": 7,
       "chapterTitle": "अध्याय 7",
       "chapterTitleEn": "Chapter 7",
-      "mcqCount": 163,
+      "mcqCount": 165,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-7.json",
-      "bytes": 386044
+      "bytes": 747359
     },
     {
       "chapterId": 8,
       "chapterTitle": "अध्याय 8",
       "chapterTitleEn": "Chapter 8",
-      "mcqCount": 163,
+      "mcqCount": 164,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-8.json",
-      "bytes": 390556
+      "bytes": 744638
     },
     {
       "chapterId": 9,
@@ -92,7 +92,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-9.json",
-      "bytes": 379351
+      "bytes": 725350
     },
     {
       "chapterId": 10,
@@ -102,17 +102,17 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-10.json",
-      "bytes": 391030
+      "bytes": 750905
     },
     {
       "chapterId": 11,
       "chapterTitle": "अध्याय 11",
       "chapterTitleEn": "Chapter 11",
-      "mcqCount": 163,
+      "mcqCount": 165,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-11.json",
-      "bytes": 410666
+      "bytes": 774154
     },
     {
       "chapterId": 12,
@@ -122,17 +122,17 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-12.json",
-      "bytes": 402081
+      "bytes": 754140
     },
     {
       "chapterId": 13,
       "chapterTitle": "अध्याय 13",
       "chapterTitleEn": "Chapter 13",
-      "mcqCount": 163,
+      "mcqCount": 164,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-13.json",
-      "bytes": 368574
+      "bytes": 724996
     },
     {
       "chapterId": 14,
@@ -142,7 +142,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-14.json",
-      "bytes": 386536
+      "bytes": 742478
     },
     {
       "chapterId": 15,
@@ -152,7 +152,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-15.json",
-      "bytes": 375717
+      "bytes": 730725
     },
     {
       "chapterId": 16,
@@ -162,7 +162,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-16.json",
-      "bytes": 382786
+      "bytes": 745166
     },
     {
       "chapterId": 17,
@@ -172,7 +172,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-17.json",
-      "bytes": 373943
+      "bytes": 721983
     },
     {
       "chapterId": 18,
@@ -182,7 +182,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-18.json",
-      "bytes": 383660
+      "bytes": 740007
     },
     {
       "chapterId": 19,
@@ -192,7 +192,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-19.json",
-      "bytes": 395098
+      "bytes": 752482
     }
   ],
   "unassignedFile": "general.json"

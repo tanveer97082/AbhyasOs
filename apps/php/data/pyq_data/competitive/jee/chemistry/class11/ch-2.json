@@ -3,7 +3,7 @@
   "chapterId": 2,
   "chapterTitle": "अध्याय 2",
   "chapterTitleEn": "Chapter 2",
-  "totalMcqs": 401,
+  "totalMcqs": 406,
   "mcqs": [
     {
       "id": "11-CH-M-EX-L3-0801",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -499,10 +527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -580,6 +616,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -668,10 +708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -50439,6 +50487,633 @@
           ],
           "NEET": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-NU-L3-10872",
+      "chapterId": 2,
+      "chapterTitle": "परमाणु संरचना",
+      "chapterTitleEn": "Structure of Atom",
+      "topicId": "chemistrycb11-2-t1",
+      "subTopicId": "chemistrycb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "हाइड्रोजन परमाणु के लिए बोर सिद्धांत पर विचार कीजिए। हाइड्रोजन परमाणु की nवीं ऊर्जा अवस्था में इलेक्ट्रॉन के कोणीय संवेग, कक्षा त्रिज्या और वेग के परिमाण क्रमशः l, r और v हैं। यदि v, r और l (vrl) का गुणनफल nx के अनुक्रमानुपाती है, तो x का मान ज्ञात कीजिए।",
+      "questionEn": "Consider Bohr's theory for hydrogen atom. The magnitude of\nangular momentum, orbit radius and velocity of the electron in\nn^thenergy state in a hydrogen atom are, r & v respectively. Find out\nthe value of if product of v, r and l (vrl) is directly\nproportional to nx.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "कोणीय संवेग, $\\mathcal{l} = mvr = \\frac{nh}{2\\pi}$\n$\\therefore\\mathcal{l}\\infty\\ n$\nत्रिज्या, $r = 0.529\\frac{n^{2}}{z}A^{0}$ $\\therefore r\\ \\infty n^{2}$ समान Z के लिए\nवेग, $v = 2.18 \\times 10^{6}\\frac{z}{n}m/s$\n$\\therefore v\\infty\\frac{1}{n}$\n$\\therefore vr\\mathcal{l}\\infty n \\times n^{2} \\times \\frac{1}{n}$\nपरंतु, v r l µ nx (दिया गया है)\n$\\therefore n^{2} = n^{x}$\n$\\therefore x = 2$",
+      "explanationEn": "Angular momentum, $\\mathcal{l} = mvr = \\frac{nh}{2\\pi}$\n$\\therefore\\mathcal{l}\\infty\\ n$\nRadius, $r = 0.529\\frac{n^{2}}{z}A^{0}$ $\\therefore r\\ \\infty n^{2}$ For\nsame Z\nVelocity, $v = 2.18 \\times 10^{6}\\frac{z}{n}m/s$\n$\\therefore v\\infty\\frac{1}{n}$\n$\\therefore vr\\mathcal{l}\\infty n \\times n^{2} \\times \\frac{1}{n}$\nBut, v r l µ nx (given)\n$\\therefore n^{2} = n^{x}$\n$\\therefore x = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:2.1.1",
+        "subtype:numerical",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10872
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "परमाणु संरचना",
+          "titleEn": "Structure of Atom"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "chemistry-2-t1",
+          "title": "विलयनों के प्रकार, सांद्रता व्यक्त करना एवं विलेयता",
+          "titleEn": "Types of Solutions, Concentration & Solubility"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "chemistry-2-t1-s1",
+          "title": "विलयनों के प्रकार एवं सांद्रता पद (मोलरता, मोललता, मोल अंश)",
+          "titleEn": "Types of Solutions (2.1) & Expressing Concentration of Solutions (2.2: M, m, x, ppm)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10879",
+      "chapterId": 2,
+      "chapterTitle": "परमाणु संरचना",
+      "chapterTitleEn": "Structure of Atom",
+      "topicId": "chemistrycb11-2-t1",
+      "subTopicId": "chemistrycb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा संबंध सही है?",
+      "questionEn": "Which is the correct relationship?",
+      "options": [
+        "E1 of H = E3 of Li2+ = 1/4 E4 of Be3+",
+        "E1(H) = E2(He+) = E3 (Li2+) = E4(Be3+)",
+        "E1(H) = 2E2(He+) = 3E3 (Li2+) = 4E4(Be3+)",
+        "कोई संबंध नहीं"
+      ],
+      "optionsEn": [
+        "E1 of H = E3 of Li2+ = 1/4 E4 of Be3+",
+        "E1(H) = E2(He+) = E3 (Li2+) = E4(Be3+)",
+        "E1(H) = 2E2(He+) = 3E3 (Li2+) = 4E4(Be3+)",
+        "No relation"
+      ],
+      "correctIndex": 1,
+      "explanation": "$E_{1}(H) = - 13.6 \\times \\frac{1^{2}}{1^{2}} = - 13.6eV$\n$E_{2}({He}^{+}) = - 13.6 \\times \\frac{2^{2}}{2^{2}} = - 13.6eV$\n$E_{3}({Li}^{2 +}) = - 13.6 \\times \\frac{3^{2}}{3^{2}} = - 13.6eV$\n$E_{4}({Be}^{3 +}) = - 13.6 \\times \\frac{4^{2}}{4^{2}} = - 13.6eV$\n$\\therefore E_{1}(H) = E_{2}({He}^{+}) = E_{3}({Li}^{2 +}) = E_{4}({Be}^{3 +})$",
+      "explanationEn": "$E_{1}(H) = - 13.6 \\times \\frac{1^{2}}{1^{2}} = - 13.6eV$\n$E_{2}({He}^{+}) = - 13.6 \\times \\frac{2^{2}}{2^{2}} = - 13.6eV$\n$E_{3}({Li}^{2 +}) = - 13.6 \\times \\frac{3^{2}}{3^{2}} = - 13.6eV$\n$E_{4}({Be}^{3 +}) = - 13.6 \\times \\frac{4^{2}}{4^{2}} = - 13.6eV$\n$\\therefore E_{1}(H) = E_{2}({He}^{+}) = E_{3}({Li}^{2 +}) = E_{4}({Be}^{3 +})$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10879
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "परमाणु संरचना",
+          "titleEn": "Structure of Atom"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "chemistry-2-t1",
+          "title": "विलयनों के प्रकार, सांद्रता व्यक्त करना एवं विलेयता",
+          "titleEn": "Types of Solutions, Concentration & Solubility"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "chemistry-2-t1-s1",
+          "title": "विलयनों के प्रकार एवं सांद्रता पद (मोलरता, मोललता, मोल अंश)",
+          "titleEn": "Types of Solutions (2.1) & Expressing Concentration of Solutions (2.2: M, m, x, ppm)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10920",
+      "chapterId": 2,
+      "chapterTitle": "परमाणु संरचना",
+      "chapterTitleEn": "Structure of Atom",
+      "topicId": "chemistrycb11-2-t1",
+      "subTopicId": "chemistrycb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक हाइड्रोजन नमूने को एक विशेष उत्तेजित अवस्था में तैयार किया जाता है। कुछ इलेक्ट्रॉनों को एक और उत्तेजित अवस्था B में ले जाने के लिए 2.55 eV ऊर्जा के फोटॉन नमूने में अवशोषित हो जाते हैं। अवस्थाओं A और B की कक्षा संख्याएँ ज्ञात कीजिए। हाइड्रोजन परमाणु की अनुमत ऊर्जाएँ दी गई हैं:\n$E_{1} = - 13.6eV,E_{2} = - 3.4eV,E_{3} = - 1.5eV,E_{4} = - 0.85eV,E_{5} = - 0.54eV$",
+      "questionEn": "A hydrogen sample is prepared in a particular excited state.\nPhotons of energy 2.55 eV get absorbed into the sample to take some of\nthe electrons to a further excited state B. Find orbit numbers of the\nstates A and B. Given the allowed energies of hydrogen atom:\n$E_{1} = - 13.6eV,E_{2} = - 3.4eV,E_{3} = - 1.5eV,E_{4} = - 0.85eV,E_{5} = - 0.54eV$",
+      "options": [
+        "A =2, B = 4",
+        "A =4, B = 2",
+        "A =2, B = 2",
+        "A =4, B = 4"
+      ],
+      "optionsEn": [
+        "A =2, B = 4",
+        "A =4, B = 2",
+        "A =2, B = 2",
+        "A =4, B = 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्पष्टतः,\n$E_{4} - E_{2} = ( - 0.85) - ( - 3.4) = 2.55eV \\Rightarrow A = 2,B = 4$",
+      "explanationEn": "Clearly,\n$E_{4} - E_{2} = ( - 0.85) - ( - 3.4) = 2.55eV \\Rightarrow A = 2,B = 4$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10920
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "परमाणु संरचना",
+          "titleEn": "Structure of Atom"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "chemistry-2-t1",
+          "title": "विलयनों के प्रकार, सांद्रता व्यक्त करना एवं विलेयता",
+          "titleEn": "Types of Solutions, Concentration & Solubility"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "chemistry-2-t1-s1",
+          "title": "विलयनों के प्रकार एवं सांद्रता पद (मोलरता, मोललता, मोल अंश)",
+          "titleEn": "Types of Solutions (2.1) & Expressing Concentration of Solutions (2.2: M, m, x, ppm)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10934",
+      "chapterId": 2,
+      "chapterTitle": "परमाणु संरचना",
+      "chapterTitleEn": "Structure of Atom",
+      "topicId": "chemistrycb11-2-t1",
+      "subTopicId": "chemistrycb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित कथनों पर विचार कीजिए:\n(a) कक्षक में XY तल में इलेक्ट्रॉन घनत्व शून्य है\n(b) कक्षक में XY तल में इलेक्ट्रॉन घनत्व शून्य है।\n(c) 2s कक्षक में एक नोडीय पृष्ठ होता है\n(d) 2pz कक्षक के लिए, XY नोडीय तल है।\nइनमें से कौन-से कथन गलत हैं",
+      "questionEn": "Consider the following statements:\n(a) Electron density in the XY plane in orbital is zero\n(b) Electron density in the XY plane in orbital is zero.\n(c) 2s orbital has one nodal surface\n(d) for 2pz orbital, XY is the nodal plane.\nWhich of these are incorrect statements",
+      "options": [
+        "a & c",
+        "b & c",
+        "केवल b",
+        "a, b"
+      ],
+      "optionsEn": [
+        "a & c",
+        "b & c",
+        "Only b",
+        "a, b"
+      ],
+      "correctIndex": 3,
+      "explanation": "(a) कक्षक में XY तल में इलेक्ट्रॉन घनत्व शून्य नहीं है\n(b) कक्षक में XY तल में इलेक्ट्रॉन घनत्व शून्य नहीं है।\n(c) 2s कक्षक में एक नोडीय पृष्ठ होता है\n(d) 2pz कक्षक के लिए, XY नोडीय तल है।",
+      "explanationEn": "(a) Electron density in the XY plane in orbital is not zero\n(b) Electron density in the XY plane in orbital is not zero.\n(c) 2s orbital has one nodal surface\n(d) For 2pz orbital, XY is the nodal plane.",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10934
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "परमाणु संरचना",
+          "titleEn": "Structure of Atom"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "chemistry-2-t1",
+          "title": "विलयनों के प्रकार, सांद्रता व्यक्त करना एवं विलेयता",
+          "titleEn": "Types of Solutions, Concentration & Solubility"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "chemistry-2-t1-s1",
+          "title": "विलयनों के प्रकार एवं सांद्रता पद (मोलरता, मोललता, मोल अंश)",
+          "titleEn": "Types of Solutions (2.1) & Expressing Concentration of Solutions (2.2: M, m, x, ppm)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10952",
+      "chapterId": 2,
+      "chapterTitle": "परमाणु संरचना",
+      "chapterTitleEn": "Structure of Atom",
+      "topicId": "chemistrycb11-2-t1",
+      "subTopicId": "chemistrycb11-2-t1-s1",
+      "topicCode": "2.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "तत्व X का इलेक्ट्रॉनिक विन्यास दिया गया है:\nK L M N\n2 8 11 2\nतत्व X के एक परमाणु में $l = 2$ वाले उपस्थित इलेक्ट्रॉनों की संख्या है:",
+      "questionEn": "Given is the electronic configuration of element X:\nK L M N\n2 8 11 2\nThe number of electrons present with $l = 2$ in an atom of element X is:",
+      "options": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "optionsEn": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "$X_{23}:1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}3d^{3}4s^{2}$\n$\\mathcal{l =}2$ वाले इलेक्ट्रॉनों की संख्या $3\\left( 3d^{3} \\right)$ है",
+      "explanationEn": "$X_{23}:1s^{2}2s^{2}2p^{6}3s^{2}3p^{6}3d^{3}4s^{2}$\nNo. of electron with$\\mathcal{l =}2$are$3\\left( 3d^{3} \\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch02",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:2.1.1",
+        "subtype:concept",
+        "topic:2.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10952
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 2,
+          "code": "CH02",
+          "title": "परमाणु संरचना",
+          "titleEn": "Structure of Atom"
+        },
+        "topic": {
+          "code": "2.1",
+          "id": "chemistry-2-t1",
+          "title": "विलयनों के प्रकार, सांद्रता व्यक्त करना एवं विलेयता",
+          "titleEn": "Types of Solutions, Concentration & Solubility"
+        },
+        "subTopic": {
+          "code": "2.1.1",
+          "id": "chemistry-2-t1-s1",
+          "title": "विलयनों के प्रकार एवं सांद्रता पद (मोलरता, मोललता, मोल अंश)",
+          "titleEn": "Types of Solutions (2.1) & Expressing Concentration of Solutions (2.2: M, m, x, ppm)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

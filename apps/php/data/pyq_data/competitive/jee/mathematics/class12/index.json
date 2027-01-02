@@ -1,6 +1,6 @@
 {
   "subjectId": "jee-mathematics12",
-  "totalMcqs": 3068,
+  "totalMcqs": 3834,
   "totalShort": 14,
   "totalLong": 7,
   "chapters": [
@@ -8,131 +8,131 @@
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "mcqCount": 236,
+      "mcqCount": 331,
       "shortCount": 5,
       "longCount": 3,
       "file": "ch-1.json",
-      "bytes": 380733
+      "bytes": 1219465
     },
     {
       "chapterId": 2,
       "chapterTitle": "प्रतिलोम त्रिकोणमितीय फलन",
       "chapterTitleEn": "Inverse Trigonometric Functions",
-      "mcqCount": 236,
+      "mcqCount": 352,
       "shortCount": 5,
       "longCount": 3,
       "file": "ch-2.json",
-      "bytes": 438068
+      "bytes": 1259931
     },
     {
       "chapterId": 3,
       "chapterTitle": "आव्यूह",
       "chapterTitleEn": "Matrices",
-      "mcqCount": 236,
+      "mcqCount": 269,
       "shortCount": 2,
       "longCount": 0,
       "file": "ch-3.json",
-      "bytes": 376997
+      "bytes": 1015777
     },
     {
       "chapterId": 4,
       "chapterTitle": "अध्याय 4",
       "chapterTitleEn": "Chapter 4",
-      "mcqCount": 236,
+      "mcqCount": 338,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-4.json",
-      "bytes": 343367
+      "bytes": 1191176
     },
     {
       "chapterId": 5,
       "chapterTitle": "सांतत्य तथा अवकलनीयता",
       "chapterTitleEn": "Continuity and Differentiability",
-      "mcqCount": 236,
+      "mcqCount": 295,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-5.json",
-      "bytes": 367623
+      "bytes": 1131055
     },
     {
       "chapterId": 6,
       "chapterTitle": "अध्याय 6",
       "chapterTitleEn": "Chapter 6",
-      "mcqCount": 236,
+      "mcqCount": 273,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-6.json",
-      "bytes": 400976
+      "bytes": 1067221
     },
     {
       "chapterId": 7,
       "chapterTitle": "समाकलन",
       "chapterTitleEn": "Integrals",
-      "mcqCount": 236,
+      "mcqCount": 266,
       "shortCount": 1,
       "longCount": 0,
       "file": "ch-7.json",
-      "bytes": 363486
+      "bytes": 1064533
     },
     {
       "chapterId": 8,
       "chapterTitle": "समाकलनों के अनुप्रयोग (Application of Integrals)",
       "chapterTitleEn": "Application of Integrals",
-      "mcqCount": 236,
+      "mcqCount": 289,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-8.json",
-      "bytes": 410460
+      "bytes": 1102196
     },
     {
       "chapterId": 9,
       "chapterTitle": "अवकल समीकरण",
       "chapterTitleEn": "Differential Equations",
-      "mcqCount": 236,
+      "mcqCount": 269,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-9.json",
-      "bytes": 385459
+      "bytes": 1059670
     },
     {
       "chapterId": 10,
       "chapterTitle": "सदिश बीजगणित",
       "chapterTitleEn": "Vector Algebra",
-      "mcqCount": 236,
+      "mcqCount": 251,
       "shortCount": 1,
       "longCount": 0,
       "file": "ch-10.json",
-      "bytes": 381547
+      "bytes": 1049659
     },
     {
       "chapterId": 11,
       "chapterTitle": "त्रिविमीय ज्यामिति (Three Dimensional Geometry)",
       "chapterTitleEn": "Three Dimensional Geometry",
-      "mcqCount": 236,
+      "mcqCount": 398,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-11.json",
-      "bytes": 397061
+      "bytes": 1408284
     },
     {
       "chapterId": 12,
       "chapterTitle": "रैखिक प्रोग्रामन (Linear Programming)",
       "chapterTitleEn": "Linear Programming",
-      "mcqCount": 236,
+      "mcqCount": 251,
       "shortCount": 0,
       "longCount": 1,
       "file": "ch-12.json",
-      "bytes": 419061
+      "bytes": 1001714
     },
     {
       "chapterId": 13,
       "chapterTitle": "प्रायिकता",
       "chapterTitleEn": "Probability",
-      "mcqCount": 236,
+      "mcqCount": 252,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-13.json",
-      "bytes": 343624
+      "bytes": 1020030
     }
   ]
 }

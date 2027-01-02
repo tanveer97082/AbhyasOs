@@ -142,7 +142,7 @@ Also verify `.env` and `database/` are not already tracked; if they are, remove 
 
 **File:** `apps/php/.env` (line 28)
 
-`FIREBASE_API_KEY=AIzaSyClZdQO7JXfIDbznGgt_p7W5kh0Mh8sZs0` is a real, committed Firebase Web API key. `.env` is not in `.gitignore` (F-07), so this key is effectively published with the repository. While Firebase Web API keys are not designed to be secret, embedding a live key in a tracked config file is poor practice and mixes it with genuine secrets (`JWT_SECRET`, future DB passwords).
+`FIREBASE_API_KEY=<REDACTED_GOOGLE_API_KEY>` was a real, committed Firebase Web API key (since removed from `.env` and `.gitignore` added). While Firebase Web API keys are not designed to be secret, embedding a live key in a tracked config file is poor practice and mixes it with genuine secrets (`JWT_SECRET`, future DB passwords).
 
 **Recommendation:** Remove the real value from `.env` (leave it empty like `.env.example` line 47), add `.env` to `.gitignore`, and inject the Firebase key through the deployment environment instead of the repo.
 

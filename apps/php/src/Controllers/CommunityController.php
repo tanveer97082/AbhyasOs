@@ -10,6 +10,7 @@ use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\AuditLogger;
 use App\Support\Http;
+use App\Support\SessionService;
 use App\Support\TelegramMediaStorage;
 use App\Support\UploadSecurity;
 

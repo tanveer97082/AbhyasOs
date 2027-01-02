@@ -3,7 +3,7 @@
   "chapterId": 1,
   "chapterTitle": "अध्याय 1",
   "chapterTitleEn": "Chapter 1",
-  "totalMcqs": 220,
+  "totalMcqs": 248,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-0141",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -26956,6 +27008,3383 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10204",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अंकों $0,2,3,4,6,7$ का उपयोग करके बनाए गए बंद अंतराल [2022, 4482] में 4-अंकीय पूर्णांकों की संख्या क्या है?",
+      "questionEn": "What is the number of 4-digit integers in the closed interval [2022, 4482] formed by using the digits $0,2,3,4,6,7$?",
+      "options": [
+        "568",
+        "569",
+        "570",
+        "572"
+      ],
+      "optionsEn": [
+        "568",
+        "569",
+        "570",
+        "572"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2022 पेपर 1 (संख्यात्मक) — सही उत्तर: 569",
+      "explanationEn": "JEE Adv 2022 Paper 1 (Numeric) — Correct Answer: 569",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:application",
+        "skill:comparison",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:numerical",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10204
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10226",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "\\[\n\\int_{1}^{2} \\log _{2}\\left(x^{3}+1\\right) d x+\\int_{1}^{\\log _{2} 9}\\left(2^{x}-1\\right)^{\\frac{1}{3}} d x\n\\]\n\nसे कम या उसके बराबर महत्तम पूर्णांक क्या है?",
+      "questionEn": "What is the greatest integer less than or equal to\n\n\\[\n\\int_{1}^{2} \\log _{2}\\left(x^{3}+1\\right) d x+\\int_{1}^{\\log _{2} 9}\\left(2^{x}-1\\right)^{\\frac{1}{3}} d x\n\\]?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2022 पेपर 2 (संख्यात्मक) — सही उत्तर: 5",
+      "explanationEn": "JEE Adv 2022 Paper 2 (Numeric) — Correct Answer: 5",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:numerical",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10226
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10320",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\(I(x) = \\int \\frac{dx}{(x - 11)^{\\frac{a}{13}} (x + 15)^{\\frac{c}{13}}}\\) है। यदि \\(I(37) - I(24) = \\frac{1}{4} \\left( \\frac{1}{5^{\\frac{1}{3}}} - \\frac{1}{6^{\\frac{1}{13}}} \\right)\\), \\(b, c \\in \\mathbb{N}\\) है, तो \\(3(b + c)\\) बराबर है",
+      "questionEn": "Let \\(I(x) = \\int \\frac{dx}{(x - 11)^{\\frac{a}{13}} (x + 15)^{\\frac{c}{13}}}\\). If \\(I(37) - I(24) = \\frac{1}{4} \\left( \\frac{1}{5^{\\frac{1}{3}}} - \\frac{1}{6^{\\frac{1}{13}}} \\right)\\), \\(b, c \\in \\mathbb{N}\\), then \\(3(b + c)\\) is equal to",
+      "options": [
+        "22",
+        "39",
+        "40",
+        "26"
+      ],
+      "optionsEn": [
+        "22",
+        "39",
+        "40",
+        "26"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 39",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 39",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10320
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10364",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $I(m, n) = \\int_0^1 x^{m-1} (1 - x)^{n-1} dx$, $m, n > 0$ है, तो $I(9, 14) + I(10, 13)$ है",
+      "questionEn": "If $I(m, n) = \\int_0^1 x^{m-1} (1 - x)^{n-1} dx$, $m, n > 0$, then $I(9, 14) + I(10, 13)$ is",
+      "options": [
+        "$I(19, 27)$",
+        "$I(9, 1)$",
+        "$I(1, 13)$",
+        "$I(9, 13)$"
+      ],
+      "optionsEn": [
+        "$I(19, 27)$",
+        "$I(9, 1)$",
+        "$I(1, 13)$",
+        "$I(9, 13)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: $I(9, 13)$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $I(9, 13)$",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10364
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10389",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $f(x) = \\int \\frac{1}{x^{1/4} (1 + x^{1/4})} \\, dx$, $f(0) = -6$ है, तो $f(1)$ बराबर है:",
+      "questionEn": "If $f(x) = \\int \\frac{1}{x^{1/4} (1 + x^{1/4})} \\, dx$, $f(0) = -6$, then $f(1)$ is equal to:",
+      "options": [
+        "$4(\\log_e 2 - 2)$",
+        "$2 - \\log_e 2$",
+        "$\\log_e 2 + 2$",
+        "$4(\\log_e 2 + 2)$"
+      ],
+      "optionsEn": [
+        "$4(\\log_e 2 - 2)$",
+        "$2 - \\log_e 2$",
+        "$\\log_e 2 + 2$",
+        "$4(\\log_e 2 + 2)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: $4(\\log_e 2 - 2)$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $4(\\log_e 2 - 2)$",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10389
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10422",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\mathbf{S} = \\{m \\in \\mathbf{Z}: \\mathbf{A}^{m^2} + \\mathbf{A}^m = 3 \\mathbf{I} - \\mathbf{A}^{-6}\\}$ है, जहाँ $\\mathbf{A} = \\left[\\begin{array}{cc} 2 & -1 \\\\ 1 & 0 \\end{array}\\right]$ है। तब $n(\\mathbf{S})$ का मान बराबर है",
+      "questionEn": "Let $\\mathbf{S} = \\{m \\in \\mathbf{Z}: \\mathbf{A}^{m^2} + \\mathbf{A}^m = 3 \\mathbf{I} - \\mathbf{A}^{-6}\\}$, where $\\mathbf{A} = \\left[\\begin{array}{cc} 2 & -1 \\\\ 1 & 0 \\end{array}\\right]$. Then $n(\\mathbf{S})$ is equal to",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 2",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 2",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:numerical",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10422
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10435",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब $7^{103}$ को 23 से विभाजित किया जाता है, तो शेषफल बराबर है:",
+      "questionEn": "The remainder, when $7^{103}$ is divided by 23, is equal to:",
+      "options": [
+        "6",
+        "17",
+        "9",
+        "14"
+      ],
+      "optionsEn": [
+        "6",
+        "17",
+        "9",
+        "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 14",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 14",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10435
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10445",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $a_1, a_2, \\ldots, a_{2024}$ एक समांतर श्रेणी (A.P.) इस प्रकार है कि $a_1 + \\left(a_5 + a_{10} + a_{15} + \\ldots + a_{2020}\\right) + a_{2024} = 2233$ है। तब $a_1 + a_2 + a_3 + \\ldots + a_{2024}$ बराबर है:",
+      "questionEn": "Let $a_1, a_2, \\ldots, a_{2024}$ be an Arithmetic Progression such that $a_1 + \\left(a_5 + a_{10} + a_{15} + \\ldots + a_{2020}\\right) + a_{2024} = 2233$. Then $a_1 + a_2 + a_3 + \\ldots + a_{2024}$ is equal to:",
+      "options": [
+        "11131",
+        "11132",
+        "11133",
+        "11135"
+      ],
+      "optionsEn": [
+        "11131",
+        "11132",
+        "11133",
+        "11135"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 11132",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 11132",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:numerical",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10445
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10446",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\lim_{t \\to 0} \\left(\\int_0^1 (3x + 5)^t dx\\right)^{\\frac{1}{t}} = \\frac{2}{56} \\left(\\frac{8}{5}\\right)^{\\frac{2}{\\alpha}}$ है, तो $\\alpha$ बराबर है:",
+      "questionEn": "If $\\lim_{t \\to 0} \\left(\\int_0^1 (3x + 5)^t dx\\right)^{\\frac{1}{t}} = \\frac{2}{56} \\left(\\frac{8}{5}\\right)^{\\frac{2}{\\alpha}}$, then $\\alpha$ is equal to:",
+      "options": [
+        "63",
+        "64",
+        "65",
+        "67"
+      ],
+      "optionsEn": [
+        "63",
+        "64",
+        "65",
+        "67"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 64",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 64",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:numerical",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10446
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10525",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{x \\to \\infty} \\frac{(2x^2 - 3x + 5)(3x - 1)^{\\frac{2}{x}}}{(3x^2 + 5x + 4) \\sqrt{(3x + 2)^2}}$ बराबर है:",
+      "questionEn": "$\\lim_{x \\to \\infty} \\frac{(2x^2 - 3x + 5)(3x - 1)^{\\frac{2}{x}}}{(3x^2 + 5x + 4) \\sqrt{(3x + 2)^2}}$ is equal to:",
+      "options": [
+        "$\\frac{2}{\\sqrt{3x}}$",
+        "$\\frac{2e}{\\sqrt{3}}$",
+        "$\\frac{2}{3\\sqrt{e}}$",
+        "$\\frac{2e}{3}$"
+      ],
+      "optionsEn": [
+        "$\\frac{2}{\\sqrt{3x}}$",
+        "$\\frac{2e}{\\sqrt{3}}$",
+        "$\\frac{2}{3\\sqrt{e}}$",
+        "$\\frac{2e}{3}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $\\frac{2}{3\\sqrt{e}}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $\\frac{2}{3\\sqrt{e}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10525
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10555",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$4\\int_0^1 \\left(\\frac{1}{\\sqrt{3 + x^2} + \\sqrt{1 + x^2}}\\right) dx - 3 \\log_e(\\sqrt{3})$ किसके बराबर है:",
+      "questionEn": "$4\\int_0^1 \\left(\\frac{1}{\\sqrt{3 + x^2} + \\sqrt{1 + x^2}}\\right) dx - 3 \\log_e(\\sqrt{3})$ is equal to:",
+      "options": [
+        "$2 + \\sqrt{2} + \\log_e(1 + \\sqrt{2})$",
+        "$2 - \\sqrt{2} - \\log_e(1 + \\sqrt{2})$",
+        "$2 + \\sqrt{2} - \\log_e(1 + \\sqrt{2})$",
+        "$2 - \\sqrt{2} + \\log_e(1 + \\sqrt{2})$"
+      ],
+      "optionsEn": [
+        "$2 + \\sqrt{2} + \\log_e(1 + \\sqrt{2})$",
+        "$2 - \\sqrt{2} - \\log_e(1 + \\sqrt{2})$",
+        "$2 + \\sqrt{2} - \\log_e(1 + \\sqrt{2})$",
+        "$2 - \\sqrt{2} + \\log_e(1 + \\sqrt{2})$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: $2 - \\sqrt{2} - \\log_e(1 + \\sqrt{2})$",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: $2 - \\sqrt{2} - \\log_e(1 + \\sqrt{2})$",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10555
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10567",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सबसे बड़ा $n\\in\\mathbb{N}$ जिसके लिए $3^n$, $50!$ को विभाजित करता है, है:",
+      "questionEn": "The largest $n\\in\\mathbb{N}$ such that $3^n$ divides $50!$ is:",
+      "options": [
+        "21",
+        "22",
+        "20",
+        "23"
+      ],
+      "optionsEn": [
+        "21",
+        "22",
+        "20",
+        "23"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 22",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 22",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10567
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10613",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\((1+x+x^2)^{10} = a_0 + a_1 x + a_2 x^2 + \\dots + a_{20} x^{20}\\) है। यदि \\((a_1 + a_3 + a_5 + \\dots + a_{19}) - 11a_2 = 121k\\) है, तो \\(k\\) किसके बराबर है:",
+      "questionEn": "Let \\((1+x+x^2)^{10} = a_0 + a_1 x + a_2 x^2 + \\dots + a_{20} x^{20}\\). If \\((a_1 + a_3 + a_5 + \\dots + a_{19}) - 11a_2 = 121k\\), then \\(k\\) is equal to:",
+      "options": [
+        "238",
+        "239",
+        "240",
+        "242"
+      ],
+      "optionsEn": [
+        "238",
+        "239",
+        "240",
+        "242"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 239",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 239",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:numerical",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10613
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10631",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए f(x)=\\int x^3\\sqrt{3 - x^2}\\,dx है। यदि 5f(\\sqrt{2}) = -4 है, तो f(1) किसके बराबर है:",
+      "questionEn": "Let f(x)=\\int x^3\\sqrt{3 - x^2}\\,dx. If 5f(\\sqrt{2}) = -4, then f(1) is equal to:",
+      "options": [
+        "-2\\sqrt{2}/5",
+        "-8\\sqrt{2}/5",
+        "-4\\sqrt{2}/5",
+        "-6\\sqrt{2}/5"
+      ],
+      "optionsEn": [
+        "-2\\sqrt{2}/5",
+        "-8\\sqrt{2}/5",
+        "-4\\sqrt{2}/5",
+        "-6\\sqrt{2}/5"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: -6\\sqrt{2}/5",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: -6\\sqrt{2}/5",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10631
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10654",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि \\(1^2\\binom{15}{1}^2 + 2^2\\binom{15}{2}^2 + 3^2\\binom{15}{3}^2 + \\dots + 15^2\\binom{15}{15}^2 = 2^m\\,3^n\\,5^k\\), जहाँ \\(m,n,k\\) धनात्मक पूर्णांक हैं, तो \\(m + n + k\\) किसके बराबर है:",
+      "questionEn": "If \\(1^2\\binom{15}{1}^2 + 2^2\\binom{15}{2}^2 + 3^2\\binom{15}{3}^2 + \\dots + 15^2\\binom{15}{15}^2 = 2^m\\,3^n\\,5^k\\), where \\(m,n,k\\) are positive integers, then \\(m + n + k\\) is equal to:",
+      "options": [
+        "19",
+        "21",
+        "18",
+        "20"
+      ],
+      "optionsEn": [
+        "19",
+        "21",
+        "18",
+        "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 19",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 19",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10654
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10677",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "40 पदों तक 1 + 3 + 5^2 + 7 + 9^2 + \\dots किसके बराबर है:",
+      "questionEn": "1 + 3 + 5^2 + 7 + 9^2 + \\dots up to 40 terms is equal to:",
+      "options": [
+        "43890",
+        "41880",
+        "33980",
+        "40870"
+      ],
+      "optionsEn": [
+        "43890",
+        "41880",
+        "33980",
+        "40870"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 41880",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 41880",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10677
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10720",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब \\( (64^{64})^{64} \\) को 7 से विभाजित किया जाता है, तो शेषफल किसके बराबर होता है:",
+      "questionEn": "The remainder when \\( (64^{64})^{64} \\) is divided by 7 is equal to:",
+      "options": [
+        "4",
+        "1",
+        "3",
+        "6"
+      ],
+      "optionsEn": [
+        "4",
+        "1",
+        "3",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 1",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 1",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10720
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10745",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि \\( \\frac{1}{1^4} + \\frac{1}{2^4} + \\frac{1}{3^4} + \\ldots = \\frac{\\pi^4}{90} \\),\n\n\\( \\frac{1}{1^4} + \\frac{1}{3^4} + \\frac{1}{5^4} + \\ldots = \\alpha \\),\n\n\\( \\frac{1}{2^4} + \\frac{1}{4^4} + \\frac{1}{6^4} + \\ldots = \\beta \\),\n\nतो \\( \\frac{\\alpha}{\\beta} \\) किसके बराबर है",
+      "questionEn": "If \\( \\frac{1}{1^4} + \\frac{1}{2^4} + \\frac{1}{3^4} + \\ldots = \\frac{\\pi^4}{90} \\),\n\n\\( \\frac{1}{1^4} + \\frac{1}{3^4} + \\frac{1}{5^4} + \\ldots = \\alpha \\),\n\n\\( \\frac{1}{2^4} + \\frac{1}{4^4} + \\frac{1}{6^4} + \\ldots = \\beta \\),\n\nthen \\( \\frac{\\alpha}{\\beta} \\) is equal to",
+      "options": [
+        "23",
+        "18",
+        "15",
+        "14"
+      ],
+      "optionsEn": [
+        "23",
+        "18",
+        "15",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 15",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 15",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10745
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11173",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\frac{logx}{2} = \\frac{logy}{3} = \\frac{logz}{5},$ तो $x^{2} =$",
+      "questionEn": "If $\\frac{logx}{2} = \\frac{logy}{3} = \\frac{logz}{5},$ then\n$x^{2} =$",
+      "options": [
+        "$\\sqrt{xy}$",
+        "$\\sqrt{yz}$",
+        "$\\sqrt{3x}$",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "$\\sqrt{xy}$",
+        "$\\sqrt{yz}$",
+        "$\\sqrt{3x}$",
+        "none of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{logx}{2} = \\frac{logy}{3} = \\frac{logz}{5}$ तब\n$x^{1/2} = K$\n$y^{1/3} = K,z^{1/5} = K$\n$\\Rightarrow x = K^{2},y = K^{3},z = K^{5} \\Rightarrow x^{2} = K^{4}$\n$\\sqrt{yz} = \\sqrt{K^{8}} = K^{4} \\Rightarrow x^{2} = \\sqrt{yz}$",
+      "explanationEn": "$\\frac{logx}{2} = \\frac{logy}{3} = \\frac{logz}{5}$ then\n$x^{1/2} = K$\n$y^{1/3} = K,z^{1/5} = K$\n$\\Rightarrow x = K^{2},y = K^{3},z = K^{5} \\Rightarrow x^{2} = K^{4}$\n$\\sqrt{yz} = \\sqrt{K^{8}} = K^{4} \\Rightarrow x^{2} = \\sqrt{yz}$",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11173
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11232",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि किसी समुच्चय में 2 अवयव हैं, तो इसके घात समुच्चय के उपसमुच्चयों और इसके उपसमुच्चयों की संख्या के बीच का अंतर है:",
+      "questionEn": "If a set has 2 elements then the difference between the subsets\nof its powers set and number of its subset is",
+      "options": [
+        "2",
+        "8",
+        "10",
+        "12"
+      ],
+      "optionsEn": [
+        "2",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "उपसमुच्चयों की संख्या $= 2^{2} = 4$\nघात समुच्चय के उपसमुच्चयों की संख्या $= 2^{4} = 16$",
+      "explanationEn": "Number of subsets $= 2^{2} = 4$\nNumber of subsets of power $= 2^{4} = 16$",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11232
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11251",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "केवल 1 या 2 अंकों का उपयोग करके 2 × 10^8 से कम प्राकृतिक संख्याओं की संख्या है, तो 3 × 2^8 - n किसके बराबर है?",
+      "questionEn": "The number of natural number less than 2 × 10^8 using only the\ndigits 1 or 2 is then\n3 × 2^8 - n is equal to",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main PYQ — सही उत्तर: 2",
+      "explanationEn": "JEE Main PYQ — Correct Answer: 2",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:numerical",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11251
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11299",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "49^n + 16n - 1 किससे विभाज्य है?",
+      "questionEn": "49^n + 16n - 1 is divisible by",
+      "options": [
+        "3",
+        "64",
+        "19",
+        "29"
+      ],
+      "optionsEn": [
+        "3",
+        "64",
+        "19",
+        "29"
+      ],
+      "correctIndex": 1,
+      "explanation": "P(n): 49n + 16n - 1\nP(1): 49 + 16 - 1 = 64, जो 64 से विभाज्य है\nमाना P(k): 49k + 16k - 1 = 64 m\n∴ P(k + 1): 49k + 1 + 16(k + 1) - 1 = 64λ\nP(k + 1) का बायाँ पक्ष = 49k + 1 + 16(k + 1) - 1\n= 49 (64m - 16k + 1) + 16k + 16 - 1 \n= 64(49m) - 48(16k) + 64\n= 64(49 m - 12k + 1) = 64λ\nइस प्रकार, जब भी P(k) 64 से विभाज्य है, तब P(k + 1) भी 64 से विभाज्य है।\nअतः, P(n) विभाज्य है",
+      "explanationEn": "P(n): 49n + 16n - 1\nP(1): 49 + 16 - 1 = 64, which is divisible by 64\nLet P(k): 49k + 16k - 1 = 64 m\n∴ P(k + 1): 49k + 1 + 16(k + 1) - 1 = 64λ\nL.H.S. of P(k + 1) = 49k + 1 + 16(k + 1) - 1\n= 49 (64m - 16k + 1) + 16k + 16 - 1 \n= 64(49m) - 48(16k) + 64\n= 64(49 m - 12k + 1) = 64λ\nThus, P(k + 1) is divisible by 64 whenever P(k) is divisible by 64.\nHence, P(n) is divisible by",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11299
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11309",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक समबाहु $\\Delta$ABC में, r, R, r_1, बनाते हैं (जहाँ प्रतीकों के सामान्य अर्थ हैं)",
+      "questionEn": "In an equilateral $\\Delta$ABC, r, R, r_1, form (where symbols\nhave usual meanings)",
+      "options": [
+        "एक A⋅P.",
+        "H.P.",
+        "एक G.P.",
+        "एक A⋅G⋅P."
+      ],
+      "optionsEn": [
+        "an A⋅P.",
+        "H.P.",
+        "a G.P.",
+        "an A⋅G⋅P."
+      ],
+      "correctIndex": 0,
+      "explanation": "$a = b = c \\Rightarrow s = \\frac{3a}{2}$\n$r = (s - a)tan\\frac{A}{2} = \\frac{a}{2\\sqrt{3}}$\n$R = \\frac{abc}{4\\Delta} = \\frac{a^{3}}{\\sqrt{3}a^{2}} = \\frac{a}{\\sqrt{3}} = \\frac{2a}{2\\sqrt{3}}$\n$r_{1} =$ Stan⁡$\\frac{A}{2} = \\frac{3a}{2\\sqrt{3}}$\n$\\therefore r,R,r_{1}$, एक A⋅P. बनाते हैं",
+      "explanationEn": "$a = b = c \\Rightarrow s = \\frac{3a}{2}$\n$r = (s - a)tan\\frac{A}{2} = \\frac{a}{2\\sqrt{3}}$\n$R = \\frac{abc}{4\\Delta} = \\frac{a^{3}}{\\sqrt{3}a^{2}} = \\frac{a}{\\sqrt{3}} = \\frac{2a}{2\\sqrt{3}}$\n$r_{1} =$ Stan⁡$\\frac{A}{2} = \\frac{3a}{2\\sqrt{3}}$\n$\\therefore r,R,r_{1}$, form an A⋅P.",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11309
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11382",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $B = \\{ x:x = \\frac{2n - 1}{n + 2},n \\in W$ और $n < 4\\}$ तो B को इस प्रकार लिखा जा सकता है",
+      "questionEn": "If $B = \\{ x:x = \\frac{2n - 1}{n + 2},n \\in W$ and $n < 4\\}$\nthen B can be written as",
+      "options": [
+        "$\\{ 6,\\frac{1}{3},\\frac{2}{4},\\frac{- 1}{2}\\}$",
+        "$\\{\\frac{- 1}{2},\\frac{1}{3},\\frac{3}{4},1\\}$",
+        "$\\{ 3,\\frac{- 1}{2},\\frac{3}{4},\\frac{6}{5}\\}$",
+        "$\\{\\frac{1}{5},\\frac{1}{3},\\frac{- 1}{2},1\\}$"
+      ],
+      "optionsEn": [
+        "$\\{ 6,\\frac{1}{3},\\frac{2}{4},\\frac{- 1}{2}\\}$",
+        "$\\{\\frac{- 1}{2},\\frac{1}{3},\\frac{3}{4},1\\}$",
+        "$\\{ 3,\\frac{- 1}{2},\\frac{3}{4},\\frac{6}{5}\\}$",
+        "$\\{\\frac{1}{5},\\frac{1}{3},\\frac{- 1}{2},1\\}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "B के अवयव $\\frac{2n - 1}{n + 2}$ में n = 0, 1, 2, 3 रखकर प्राप्त किए जा सकते हैं",
+      "explanationEn": "Elements of B can be found by putting n = 0, 1, 2, 3 in\n$\\frac{2n - 1}{n + 2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11382
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11407",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा कथन सही है?",
+      "questionEn": "Which of the following statement is correct?",
+      "options": [
+        "$\\Delta$ABC में, शीर्ष A से होकर जाने वाली माध्यिका की लंबाई $\\sqrt{2(AB)^{2} + 2(AC)^{2} - (BC)^{2}}$ के बराबर होती है।",
+        "$\\Delta$ABC में, शीर्ष A से होकर जाने वाले कोण समद्विभाजक की लंबाई $\\frac{2bc}{b + c}sin\\frac{A}{2}$ के बराबर होती है।",
+        "$\\Delta$ABC के शीर्ष A और $\\Delta$ABC के अंतःवृत्त के भुजा AB के साथ स्पर्श बिंदु के बीच की दूरी $\\frac{BA\\ + \\ AC\\ - \\ BC}{2}$ के बराबर होती है।",
+        "$\\Delta$ABC में, BC = AB cosC + AC cosB"
+      ],
+      "optionsEn": [
+        "In $\\Delta$ABC, length of median through vertex A is equal to\n$\\sqrt{2(AB)^{2} + 2(AC)^{2} - (BC)^{2}}$.",
+        "In $\\Delta$ABC, length of angle bisector through vertex A is equal\nto $\\frac{2bc}{b + c}sin\\frac{A}{2}$.",
+        "Distance between vertex A of $\\Delta$ABC and points of contact\nof incircle of $\\Delta$ABC with side AB is equal to\n$\\frac{BA\\ + \\ AC\\ - \\ BC}{2}$.",
+        "In $\\Delta$ABC, BC = AB cosC + AC cosB"
+      ],
+      "correctIndex": 2,
+      "explanation": "स्पष्ट है (प्रत्यक्ष सूत्र)",
+      "explanationEn": "Obvious (direct formulae's)",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11407
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11467",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कथन $(p \\Rightarrow q) \\Leftrightarrow ( \\sim p \\land q)$ तुल्य है",
+      "questionEn": "The statement\n$(p \\Rightarrow q) \\Leftrightarrow ( \\sim p \\land q)$ is equivalent",
+      "options": [
+        "पुनरुक्ति (Tautology)",
+        "व्याघात (Fallacy)",
+        "$\\sim (p \\Leftrightarrow q)$",
+        "$(p \\Leftrightarrow q)$"
+      ],
+      "optionsEn": [
+        "Tautology",
+        "Fallacy",
+        "$\\sim (p \\Leftrightarrow q)$",
+        "$(p \\Leftrightarrow q)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "सत्यता सारणी द्वारा\n -----------------------------------------------------------\n P q ∼p $$p \\Rightarrow q$$ $$\\sim p \\land q$$ $$(p \\Rightarrow q) \\Leftrightarrow ( \\sim p \\land q)$$\n -- -- --- ----------- ---------- -----------------------------\n T T F T F F\n T F F F F T\n F T T T T T\n F F T T F F\n -----------------------------------------------------------\nअतः, दिया गया कथन न तो पुनरुक्ति है और न ही व्याघात",
+      "explanationEn": "By truth table\n -----------------------------------------------------------\n P q ∼p $$p \\Rightarrow q$$ $$\\sim p \\land q$$ $$(p \\Rightarrow q) \\Leftrightarrow ( \\sim p \\land q)$$\n -- -- --- ----------- ---------- -----------------------------\n T T F T F F\n T F F F F T\n F T T T T T\n F F T T F F\n -----------------------------------------------------------\nHence, given statement is neither a tautology nor a fallacy",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11467
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11518",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि x > - 1, तो कथन (1 + x)^n > 1 + nx सत्य है",
+      "questionEn": "If x > - 1, then the statement (1 + x)^n > 1 + nx is true\nfor",
+      "options": [
+        "सभी n ∈ N के लिए",
+        "सभी n > 1 के लिए",
+        "सभी n > 1 के लिए बशर्ते n ∈ N",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "all n ∈ N",
+        "all n > 1",
+        "all n > 1 provided n ∈ N",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "n = 1 के लिए, (1 + x)^n = 1 + x और 1 + nx = 1 + x\n∴ P(1) सत्य नहीं है।\nn = 2 के लिए, (1 + x)^n = (1 + x)^2 = 1 + 2x + x^2 > 1 + 2x [x^2 ≥ 0] (n = 2 के लिए)\n∴ P(n), n = 2 के लिए सत्य है\nमाना P(m) सत्य है जहाँ m कोई धनात्मक पूर्णांक ≥2 है।\n∴ (1 + x)^m > 1 + mx\n⇒ (1 + x)^m + 1 > (1 + mx) (1 + x)\n= 1 + (m + 1)x + mx^2 > 1 + (m + 1)x\n∴ यदि P(m) सत्य है तो P(m + 1) सत्य है।\n∴ आगमन द्वारा, P(n) सभी n > 1 और x ≠ के लिए सत्य है",
+      "explanationEn": "For n = 1, (1 + x)^n = 1 + x and 1 + nx = 1 + x\n∴ P(1) is not true.\nFor n = 2, (1 + x)^n = (1 + x)^2 = 1 + 2x + x^2 > 1 + 2x [x^2\n≥ 0] (for n = 2)\n∴ P(n) is true for n = 2\nLet P(m) be true where m is a some positive integer ≥2.\n∴ (1 + x)^m > 1 + mx\n⇒ (1 + x)^m + 1 > (1 + mx) (1 + x)\n= 1 + (m + 1)x + mx^2 > 1 + (m + 1)x\n∴ P(m + 1) is true if P (m) is true.\n∴ By induction, P(n) is true for all n > 1 and x ≠",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11518
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11535",
+      "chapterId": 1,
+      "chapterTitle": "समुच्चय",
+      "chapterTitleEn": "Sets",
+      "topicId": "mathematicscb11-1-t1",
+      "subTopicId": "mathematicscb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि a^2, b^2, c^2 समांतर श्रेढ़ी (A.P.) में हैं, तो b + c, c + a, a + b किसमें हैं?",
+      "questionEn": "If a^2, b^2, c^2 are in A.P., then b + c, c + a, a + b are in",
+      "options": [
+        "A.P.",
+        "G.P.",
+        "H.P.",
+        "A.G.P."
+      ],
+      "optionsEn": [
+        "A.P.",
+        "G.P.",
+        "H.P.",
+        "A.G.P."
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main PYQ — सही उत्तर: H.P.",
+      "explanationEn": "JEE Main PYQ — Correct Answer: H.P.",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11535
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "समुच्चय",
+          "titleEn": "Sets"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "mathematicscb11-1-t1"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "mathematicscb11-1-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

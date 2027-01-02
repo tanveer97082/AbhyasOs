@@ -3,7 +3,7 @@
   "chapterId": 11,
   "chapterTitle": "अध्याय 11",
   "chapterTitleEn": "Chapter 11",
-  "totalMcqs": 220,
+  "totalMcqs": 229,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-0581",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -499,10 +527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -580,6 +616,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -668,10 +708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27429,6 +27477,1132 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10796",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक आदर्श गैस के लिए सही विकल्प चुनिए",
+      "questionEn": "Select the correct alternative for an ideal gas",
+      "options": [
+        "नियत दाब प्रक्रम में तापमान $T_{1}$ से $T_{2}$ तक आंतरिक ऊर्जा में परिवर्तन $nC_{v}\\left( T_{2} - T_{1} \\right)$ के बराबर होता है, जहाँ $C_{v}$ नियत आयतन पर मोलर विशिष्ट ऊष्मा है और n गैस के मोलों की संख्या है।",
+        "एक रुद्धोष्म प्रक्रम (adiabatic process) में गैस की आंतरिक ऊर्जा में परिवर्तन और गैस द्वारा किया गया कार्य परिमाण में बराबर होते हैं।",
+        "एक समतापी प्रक्रम में आंतरिक ऊर्जा नहीं बदलती है और एक रुद्धोष्म प्रक्रम में न तो ऊष्मा दी जाती है और न ही निकाली जाती है।",
+        "उपरोक्त सभी"
+      ],
+      "optionsEn": [
+        "The change in internal energy in a constant pressure process from\ntemperature $T_{1}\\ to\\ T_{2}\\ $is\nequal to$\\ nC_{v}\\left( T_{2} - T_{1} \\right)$ where $C_{v}\\ $is the\nmolar specific heat at constant volume and n the number of moles of\nthe gas.",
+        "The change in internal energy of the gas and the work done by the\ngas are equal in magnitude in an adiabatic process.",
+        "The internal energy does not change in an isothermal process and No\nheat is added or removed in an adiabatic process.",
+        "All of the above"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\Delta U = n\\frac{f}{2}R\\left( T_{2} - T_{1} \\right) = nC_{v}\\left( T_{2} - T_{1} \\right)$\nरुद्धोष्म प्रक्रम के लिए $Q_{12} = 0$\n$Q_{12} = \\Delta U + W_{12}$\n$W_{12} = - \\Delta U$\nसमतापी प्रक्रम के लिए तापमान नियत रहता है।\nइसलिए, आंतरिक ऊर्जा में परिवर्तन शून्य होता है।",
+      "explanationEn": "$\\Delta U = n\\frac{f}{2}R\\left( T_{2} - T_{1} \\right) = nC_{v}\\left( T_{2} - T_{1} \\right)$\n For adiabatic process $Q_{12} = 0$\n$Q_{12} = \\Delta U + W_{12}$\n$W_{12} = - \\Delta U$\nFor Isothermal process Temperature is constant.\nSo, change internal energy is zero.",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10796
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10798",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "रुद्धोष्म प्रसार (adiabatic expansion) में एक निकाय की आंतरिक ऊर्जा",
+      "questionEn": "The internal energy of a system in adiabatic expansion",
+      "options": [
+        "घटती है",
+        "बढ़ती है",
+        "अपरिवर्तित रहती है",
+        "कुछ कहा नहीं जा सकता"
+      ],
+      "optionsEn": [
+        "Decreases",
+        "Increases",
+        "Remains unchanged",
+        "Nothing can be said"
+      ],
+      "correctIndex": 1,
+      "explanation": "रुद्धोष्म प्रसार एक रुद्धोष्म शीतलन है।\n$\\because$ ताप घटता है $\\Rightarrow$ आंतरिक ऊर्जा घटती है",
+      "explanationEn": "Adiabatic expansion is adiabatic cooling.\n$\\because\\ $temp. Decreases $\\Rightarrow$ internal energy decreases",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10798
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-NU-L3-10802",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक इंजन की दक्षता 0.25 है जब सिंक का तापमान 58ºC कम किया जाता है, तो इसकी दक्षता दोगुनी हो जाती है, तब °C में स्रोत का तापमान 29n है। n ज्ञात कीजिए।",
+      "questionEn": "An engine has an efficiency of 0.25 when temperature of sink is\nreduced by58ºC, if ts efficiency is doubled, then the temperature of the\nsource in °C is 29n. Find n.",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "optionsEn": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "यहाँ, $\\eta_{1} = 1 - \\frac{T_{2}}{T_{1}}$\nया $\\ 0.25 = 1 - \\frac{T_{2}}{T_{1}} \\Rightarrow \\frac{1}{4} = 1 - \\frac{T_{2}}{T_{1}}$\n$\\Rightarrow \\frac{T_{2}}{T_{1}} = 1 - \\frac{1}{4} = \\frac{3}{4}$.....(i)\nप्रश्नानुसार,\n$\\eta_{2} = 2\\eta_{1},$ और $T_{2} = T_{2} - 58^{\\circ}C$\n$\\therefore 2 \\times \\frac{1}{4} = 1 - \\frac{\\left( T_{2} - 58^{\\circ}C \\right)}{T_{1}}$\n$\\Rightarrow 1 - \\frac{1}{2} = \\frac{T_{2} - 58^{\\circ}C}{T_{1}}$\n$\\frac{1}{2} = \\frac{T_{2}}{T_{1}} - \\frac{58^{\\circ}}{T_{1}} \\Rightarrow \\frac{3}{4} - \\frac{1}{2} = \\frac{58}{T_{1}}$\n$\\Rightarrow T_{1} = 232^{\\circ}C$",
+      "explanationEn": "Here,$\\eta_{1} = 1 - \\frac{T_{2}}{T_{1}}$\nor $\\ 0.25 = 1 - \\frac{T_{2}}{T_{1}} \\Rightarrow \\frac{1}{4} = 1 - \\frac{T_{2}}{T_{1}}$\n$\\Rightarrow \\frac{T_{2}}{T_{1}} = 1 - \\frac{1}{4} = \\frac{3}{4}$.....(i)\nAccording to question,\n$\\eta_{2} = 2\\eta_{1},$ and $T_{2} = T_{2} - 58^{\\circ}C$\n$\\therefore 2 \\times \\frac{1}{4} = 1 - \\frac{\\left( T_{2} - 58^{\\circ}C \\right)}{T_{1}}$\n$\\Rightarrow 1 - \\frac{1}{2} = \\frac{T_{2} - 58^{\\circ}C}{T_{1}}$\n$\\frac{1}{2} = \\frac{T_{2}}{T_{1}} - \\frac{58^{\\circ}}{T_{1}} \\Rightarrow \\frac{3}{4} - \\frac{1}{2} = \\frac{58}{T_{1}}$\n$\\Rightarrow T_{1} = 232^{\\circ}C$",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:numerical",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10802
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10813",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक आदर्श गैस, जिसकी आंतरिक ऊर्जा U परम शून्य तापमान पर शून्य के बराबर है, एक उत्क्रमणीय रुद्धोष्म संपीडन (reversible adiabatic compression) से गुजरती है। यदि आदर्श गैस के लिए U, P, V, T क्रमशः आंतरिक ऊर्जा, दाब, आयतन और परम तापमान को दर्शाते हैं, तो $\\left( \\gamma = \\frac{C_{P}}{C_{v}} \\right)$।",
+      "questionEn": "An ideal gas whose internal energy U is at absolute zero\ntemperature is equal to zero undergoes areversible adiabatic\ncompression. If U, P, V, T represents the internal energy, pressure,\nvolume and absolute temperature respectively for ideal gas\nthen $\\left( \\gamma = \\frac{C_{P}}{C_{v}} \\right)$.",
+      "options": [
+        "$UV^{\\gamma} =$ नियत",
+        "${UP}^{\\gamma} =$ नियत",
+        "${TU}^{\\gamma - 1} =$ नियत",
+        "${VU}^{\\frac{1}{\\gamma - 1}} =$ नियत"
+      ],
+      "optionsEn": [
+        "$UV^{\\gamma} =$constant",
+        "${UP}^{\\gamma} =$constant",
+        "${TU}^{\\gamma - 1} =$constant",
+        "${VU}^{\\frac{1}{\\gamma - 1}} =$constant"
+      ],
+      "correctIndex": 3,
+      "explanation": "$U\\ \\alpha\\ T$\nरुद्धोष्म प्रक्रम के लिए ${TV}^{\\gamma - 1} =$ नियत\n$\\therefore{UV}^{\\gamma - 1} =$ नियत\n$\\Rightarrow {VU}^{\\frac{1}{\\gamma - 1}} =$ नियत",
+      "explanationEn": "$U\\ \\alpha\\ T$\nFor adiabatic process ${TV}^{\\gamma - 1} =$ constant\n$\\therefore{UV}^{\\gamma - 1} =$constant\n$\\Rightarrow {VU}^{\\frac{1}{\\gamma - 1}} =$constant",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10813
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10818",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक एकपरमाणुक आदर्श गैस प्रक्रम का अनुसरण करती है:\nTV^3/2 = नियत\nइस प्रक्रम के लिए मोलर विशिष्ट ऊष्मा है: (R = गैस नियतांक)।",
+      "questionEn": "A monoatomic ideal gas follows the process:\nTV^3/2 = constant\nThe molar specific heat for this process is: (R = gas constant).",
+      "options": [
+        "$\\frac{5R}{2}$",
+        "$\\frac{5R}{6}$",
+        "$\\frac{3R}{2}$",
+        "R"
+      ],
+      "optionsEn": [
+        "$\\frac{5R}{2}$",
+        "$\\frac{5R}{6}$",
+        "$\\frac{3R}{2}$",
+        "R"
+      ],
+      "correctIndex": 1,
+      "explanation": "TV^3/2 = नियत\n$\\frac{(P \\vee )V^{3/2}}{nR} =$ नियत\n${PV}^{\\frac{5}{2}} =$ नियत\n${PV}^{x} =$ नियत\n$x = \\frac{5}{2}$\n$C = C_{v} + \\frac{R}{1 - x}$\nपॉलीट्रॉपिक प्रक्रम के लिए,\n$C = \\frac{3}{2}R + \\frac{R}{1 - \\frac{5}{2}} = \\frac{5R}{6}$",
+      "explanationEn": "TV^3/2 = constant\n$\\frac{(P \\vee )V^{3/2}}{nR} =$constant\n${PV}^{\\frac{5}{2}} =$constant \n${PV}^{x} =$constant\n$x = \\frac{5}{2}$\n$C = C_{v} + \\frac{R}{1 - x}$\nFor polytropic process,\n$C = \\frac{3}{2}R + \\frac{R}{1 - \\frac{5}{2}} = \\frac{5R}{6}$",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10818
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-NU-L3-10826",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\frac{1}{10}$ दक्षता वाले एक कार्नोट इंजन (Carnot engine) का उपयोग एक प्रशीतित्र (refrigerator) के रूप में किया जा रहा है। यदि प्रशीतित्र पर किया गया कार्य 10J है, तो निम्न तापमान वाले ऊष्मा भंडार से अवशोषित ऊष्मा की मात्रा 10x है। x ज्ञात कीजिए।",
+      "questionEn": "A Carnot engine having an efficiency of$\\frac{1}{10}$is being\nused as a refrigerator. If the work done on the refrigerator is 10J, the\namount of heat absorbed from the reservoir at lower temperature is 10x.\nFind x.",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "optionsEn": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रशीतित्र के रूप में उपयोग किए जाने वाले कार्नोट इंजन के लिए\n$W = Q_{2}\\left( \\frac{T_{1}}{T_{2}} - 1 \\right)$\n$\\eta = 1 - \\frac{T_{2}}{T_{1}}$ $\\Rightarrow$\n$\\frac{T_{2}}{T_{1}} = \\frac{9}{10}$\nअतः, $Q_2 = 90$ J (चूँकि $W = 10$ J)",
+      "explanationEn": "For Carnot engine using as refrigerator\n$W = Q_{2}\\left( \\frac{T_{1}}{T_{2}} - 1 \\right)$\n$\\eta = 1 - \\frac{T_{2}}{T_{1}}$ $\\Rightarrow$\n$\\frac{T_{2}}{T_{1}} = \\frac{9}{10}$\nSo, $Q_2 = 90$ J (as $W = 10$ J)",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:numerical",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10826
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10844",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब किसी पात्र में भरी गैस का प्रसार होता है, तो इसकी आंतरिक ऊर्जा घटती है। इसमें शामिल प्रक्रम है",
+      "questionEn": "When a gas in a vessel expands, its internal energy decreases.\nThe process involved is",
+      "options": [
+        "समतापी",
+        "रुद्धोष्म",
+        "समदाबी",
+        "समआयतनी"
+      ],
+      "optionsEn": [
+        "Isothermal",
+        "Adiabatic",
+        "Isobaric",
+        "Isochoric"
+      ],
+      "correctIndex": 1,
+      "explanation": "आंतरिक ऊर्जा घटती है $\\Rightarrow$ तापमान गिरता है।\nप्रसार $\\Rightarrow$ समायतनी (समआयतनी) नहीं\nशीतलन $\\Rightarrow$ समतापी नहीं\nसमदाबी प्रक्रम में, $V \\propto T \\Rightarrow$ प्रसार तापमान बढ़ाता है।",
+      "explanationEn": "Internal energy decreases $\\Rightarrow$ temperature drops.\nExpansion $\\Rightarrow$ not isochoric\n Cooling $\\Rightarrow$ not isothermal\nIn isobaric process, $V \\propto T \\Rightarrow \\ $expansion raisestemp.",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10844
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-NU-L3-10845",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक आदर्श गैस नियम $PV^{x} =$ नियतांक का पालन करती है। x वह मान है जिसके लिए सामान्य तापमान पर इसकी मोलर विशिष्ट ऊष्मा शून्य होती है। तो 5 x ज्ञात कीजिए। (गैस के लिए Cv = 2.5 R है)",
+      "questionEn": "An ideal gas obeys the law $PV^{x} =$ constant. x is value for\nwhich it has zero molar specific heat at normal temperature. Then find 5\nx. (Cv for the gas is 2.5 R)",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "optionsEn": [
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "सामान्य तापमान पर गैस के लिए, $c_{v} = \\frac{5}{2}R$\nबहुदैशिक (पॉलिट्रॉपिक) प्रक्रम के लिए विशिष्ट ऊष्मा\n$C = C_{v} + \\frac{R}{1 - x} = \\frac{5}{2}R + \\frac{R}{1 - x}$\nप्रश्नानुसार C = 0\n$\\frac{5(1 - x) + 2}{2(1 - x)} = 0$ या $\\frac{7 - 5x}{1 - x} = 0 \\Rightarrow x = 1.4$",
+      "explanationEn": "For a gas at normal temperature,$\\ c_{v} = \\frac{5}{2}R$\nSpecific heat for a polytropicprocess\n$C = C_{v} + \\frac{R}{1 - x} = \\frac{5}{2}R + \\frac{R}{1 - x}$\nAccording to question C = 0\n$\\frac{5(1 - x) + 2}{2(1 - x)} = 0\\ or\\ \\frac{7 - 5x}{1 - x} = 0 \\Rightarrow x = 1.4$",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:numerical",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10845
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10859",
+      "chapterId": 11,
+      "chapterTitle": "ऊष्मागतिकी",
+      "chapterTitleEn": "Thermodynamics",
+      "topicId": "physicscb11-11-t1",
+      "subTopicId": "physicscb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "विद्युत उत्पादन करने वाला एक कोयला आधारित तापीय ऊर्जा संयंत्र 27ºC और 227ºC तापमान के बीच कार्य करता है। संयंत्र अपनी अधिकतम सैद्धांतिक दक्षता के 80% पर कार्य करता है। 1 kg कोयले के पूर्ण दहन से 3600 KJ ऊष्मा प्राप्त होती है। एक घर को प्रतिदिन 10 यूनिट बिजली की आवश्यकता होती है। एक वर्ष में घर के लिए ऊर्जा की इस मात्रा की आपूर्ति करने हेतु प्रयुक्त कोयला है",
+      "questionEn": "A coal based thermal power plant producing electricity operates\nbetween the temperatures 27ºC and227ºC. The plant works at 80 of its\nmaximum theoretical efficiency. Complete burring of 1 kg of coalyields\n3600 KJ of heat. A house needs 10 units of electricity each day. Coal\nused for supplying theamount of energy for the house in one year is",
+      "options": [
+        "1141 kg",
+        "580 kg",
+        "605 kg",
+        "765 kg"
+      ],
+      "optionsEn": [
+        "1141 kg",
+        "580 kg",
+        "605 kg",
+        "765 kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "इंजन की अधिकतम दक्षता\n$= \\left( 1 - \\frac{T_{2}}{T_{1}} \\right) \\times 100 = 40\\%$\n$\\therefore$ कुल दक्षता = 0.4 x 0.8 = 0.32\nएक वर्ष में घर की आवश्यकता\n= 10 × 365 यूनिट = 3650 kwh = 3650 × 3600 kJ\n$\\therefore$ निवेश (इनपुट) $= \\frac{3650 \\times 3600}{0.32}$ kJ\n$\\therefore$ आवश्यक कोयला $= \\frac{\\ In\\ put\\ }{36000} = 1141kg$",
+      "explanationEn": "Maximum efficiency of engine\n$= \\left( 1 - \\frac{T_{2}}{T_{1}} \\right) \\times 100 = 40\\%$\n$\\therefore$overall efficiency = 0.4 x 0.8 = 0.32\nRequirement of house in one year\n= 10 × 365 units = 3650 kwh = 3650 × 3600 kJ\n$\\therefore$ in put =$\\frac{3650 \\times 3600}{0.32}$kJ\n$\\therefore$ coalrequired =$\\frac{\\ In\\ put\\ }{36000}$=1141kg",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10859
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऊष्मागतिकी",
+          "titleEn": "Thermodynamics"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "physics-11-t1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+          "titleEn": "Electron Emission & Photoelectric Effect"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "physics-11-t1-s1",
+          "title": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन",
+          "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

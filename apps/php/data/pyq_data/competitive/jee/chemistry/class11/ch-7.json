@@ -3,7 +3,7 @@
   "chapterId": 7,
   "chapterTitle": "अध्याय 7",
   "chapterTitleEn": "Chapter 7",
-  "totalMcqs": 352,
+  "totalMcqs": 353,
   "mcqs": [
     {
       "id": "11-CH-M-EX-L3-2707",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -499,10 +527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -580,6 +616,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -668,10 +708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -43958,6 +44006,131 @@
           ],
           "NEET": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11148",
+      "chapterId": 7,
+      "chapterTitle": "रेडॉक्स अभिक्रियाएँ",
+      "chapterTitleEn": "Redox Reactions",
+      "topicId": "chemistrycb11-7-t1",
+      "subTopicId": "chemistrycb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा विलयन 0.1 M आयरन (II) ऑक्सैलेट के 25 mL अम्लीय विलयन को पूर्णतः ऑक्सीकृत करेगा?",
+      "questionEn": "Which of the following solutions will exactly oxidize 25 mL of\nan acid solution of 0.1 M iron (II) oxalate",
+      "options": [
+        "0.1 M KMnO4 का 25 mL",
+        "0.2 M KMnO4 का 25 mL",
+        "0.6 M KMnO4 का 25 mL",
+        "0.1 M KMnO4 का 15 mL"
+      ],
+      "optionsEn": [
+        "25 mL of 0.1 M KMnO4",
+        "25 mL of 0.2 M KMnO4",
+        "25 mL of 0.6 M KMnO4",
+        "15 mL of 0.1 M KMnO4"
+      ],
+      "correctIndex": 3,
+      "explanation": "${FeC}_{2}O_{4}$ के मिली तुल्यांक $= 0.1 \\times 3 \\times 25 = 7.5$\nविकल्प (D) से, ${KMnO}_{4}$ के मिली तुल्यांक $= 0.1 \\times 5 \\times 15 = 7.5$\n$$\\therefore\\ {FeC}_{2}O_{4}\\text{ के मिली तुल्यांक} = {KMnO}_{4}\\text{ के मिली तुल्यांक}$$",
+      "explanationEn": "Milli equivalents\nof${FeC}_{2}O_{4} = 0.1 \\times 3 \\times 25 = 7.5$\nFrom choice (D), milli equivalents of\n${KMnO}_{4} = 0.1 \\times 5 \\times 15 = 7.5$\n$$\\therefore m.eq.\\ of{FeC}_{2}O_{4} = m.eq.\\ of{KMnO}_{4}$$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11148
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "रेडॉक्स अभिक्रियाएँ",
+          "titleEn": "Redox Reactions"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "chemistry-7-t1",
+          "title": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+          "titleEn": "Group 15 Elements (Nitrogen Family)"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "chemistry-7-t1-s1",
+          "title": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)",
+          "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

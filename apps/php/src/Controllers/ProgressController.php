@@ -6,6 +6,7 @@ namespace App\Controllers;
 use App\Config\Database;
 use App\Middleware\AuthMiddleware;
 use App\Support\Http;
+use App\Support\SessionService;
 
 /**
  * Syncs and reads student topic mastery, bookmarks, and CBT test history.

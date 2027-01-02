@@ -3,7 +3,7 @@
   "chapterId": 13,
   "chapterTitle": "प्रायिकता",
   "chapterTitleEn": "Probability",
-  "totalMcqs": 236,
+  "totalMcqs": 252,
   "mcqs": [
     {
       "id": "12-MA-M-CN-L2-2375",
@@ -67,8 +67,13 @@
         "ncert",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -154,9 +159,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ]
@@ -218,6 +231,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l1",
         "marks:1",
@@ -228,9 +242,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:recall",
@@ -311,18 +333,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -377,6 +409,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -387,9 +420,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -470,18 +511,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -535,6 +586,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l4",
         "marks:1",
@@ -544,9 +596,17 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:assertion-reason",
         "skill:formula",
@@ -630,18 +690,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -706,8 +776,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -792,9 +867,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -865,8 +948,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -951,9 +1039,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1024,8 +1120,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1110,9 +1211,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1183,8 +1292,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1269,9 +1383,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1342,8 +1464,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1428,9 +1555,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1501,8 +1636,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1587,9 +1727,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1660,8 +1808,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1746,9 +1899,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1819,8 +1980,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1905,9 +2071,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1978,8 +2152,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2064,9 +2243,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2137,8 +2324,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2223,9 +2415,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2296,8 +2496,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2382,9 +2587,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2455,8 +2668,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2541,9 +2759,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2614,8 +2840,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2700,9 +2931,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2773,8 +3012,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2859,9 +3103,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2932,8 +3184,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3018,9 +3275,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3091,8 +3356,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3177,9 +3447,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3250,8 +3528,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3336,9 +3619,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3409,8 +3700,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3495,9 +3791,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3568,8 +3872,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3654,9 +3963,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3727,8 +4044,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3813,9 +4135,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3885,8 +4215,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3974,9 +4309,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4046,8 +4389,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4135,9 +4483,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4207,8 +4563,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4296,9 +4657,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4368,8 +4737,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4457,9 +4831,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4529,8 +4911,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4618,9 +5005,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4690,8 +5085,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4779,9 +5179,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4851,8 +5259,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4940,9 +5353,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5012,8 +5433,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5101,9 +5527,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5173,8 +5607,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5262,9 +5701,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5334,8 +5781,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5423,9 +5875,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5495,8 +5955,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5584,9 +6049,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5656,8 +6129,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5745,9 +6223,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5817,8 +6303,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5906,9 +6397,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5978,8 +6477,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6067,9 +6571,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6139,8 +6651,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6228,9 +6745,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6300,8 +6825,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6389,9 +6919,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6461,8 +6999,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6550,9 +7093,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6622,8 +7173,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6711,9 +7267,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6783,8 +7347,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6872,9 +7441,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6944,8 +7521,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7033,9 +7615,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7106,8 +7696,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7192,9 +7787,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7265,8 +7868,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7351,9 +7959,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7424,8 +8040,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7510,9 +8131,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7583,8 +8212,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7669,9 +8303,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7742,8 +8384,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7828,9 +8475,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7901,8 +8556,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7987,9 +8647,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8060,8 +8728,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8146,9 +8819,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8219,8 +8900,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8305,9 +8991,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8378,8 +9072,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8464,9 +9163,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8537,8 +9244,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8623,9 +9335,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8696,8 +9416,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8782,9 +9507,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8855,8 +9588,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8941,9 +9679,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9014,8 +9760,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9100,9 +9851,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9173,8 +9932,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9259,9 +10023,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9332,8 +10104,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9418,9 +10195,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9491,8 +10276,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9577,9 +10367,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9650,8 +10448,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9736,9 +10539,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9809,8 +10620,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9895,9 +10711,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9968,8 +10792,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10054,9 +10883,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10127,8 +10964,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10213,9 +11055,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10285,8 +11135,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10373,9 +11228,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10444,8 +11307,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10531,9 +11399,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10603,8 +11479,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10691,9 +11572,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10762,8 +11651,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10849,9 +11743,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10921,8 +11823,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11009,9 +11916,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11080,8 +11995,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11167,9 +12087,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11239,8 +12167,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11327,9 +12260,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11398,8 +12339,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11485,9 +12431,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11557,8 +12511,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11645,9 +12604,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11716,8 +12683,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11803,9 +12775,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11875,8 +12855,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11963,9 +12948,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12034,8 +13027,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12121,9 +13119,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12193,8 +13199,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12281,9 +13292,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12352,8 +13371,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12439,9 +13463,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12511,8 +13543,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12599,9 +13636,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12670,8 +13715,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12757,9 +13807,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12829,8 +13887,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12917,9 +13980,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12988,8 +14059,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13075,9 +14151,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13147,8 +14231,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13235,9 +14324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13306,8 +14403,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13393,9 +14495,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13465,8 +14575,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13553,9 +14668,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13624,8 +14747,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13711,9 +14839,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13783,8 +14919,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13871,9 +15012,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13942,8 +15091,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14029,9 +15183,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14101,8 +15263,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14189,9 +15356,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14260,8 +15435,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14347,9 +15527,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14419,8 +15607,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14507,9 +15700,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14578,8 +15779,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14665,9 +15871,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14737,8 +15951,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14825,9 +16044,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14896,8 +16123,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14983,9 +16215,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15055,8 +16295,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15143,9 +16388,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15214,8 +16467,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15301,9 +16559,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15373,8 +16639,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15461,9 +16732,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15532,8 +16811,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15619,9 +16903,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15691,8 +16983,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15779,9 +17076,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15850,8 +17155,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15937,9 +17247,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16009,8 +17327,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16097,9 +17420,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16168,8 +17499,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16255,9 +17591,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16327,8 +17671,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16415,9 +17764,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16486,8 +17843,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16573,9 +17935,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -32845,6 +34215,2034 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10019",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t2",
+      "subTopicId": "mathematics-13-t2-s1",
+      "topicCode": "13.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उन भिन्न $x \\in \\mathbb{R}$ की कुल संख्या क्या है जिनके लिए $\\left|\\begin{array}{ccc}x & x^{2} & 1+x^{3} \\\\ 2 x & 4 x^{2} & 1+8 x^{3} \\\\ 3 x & 9 x^{2} & 1+27 x^{3}\\end{array}\\right|=10$ है?",
+      "questionEn": "What is the total number of distinct $x \\in \\mathbb{R}$ for which $\\left|\\begin{array}{ccc}x & x^{2} & 1+x^{3} \\\\ 2 x & 4 x^{2} & 1+8 x^{3} \\\\ 3 x & 9 x^{2} & 1+27 x^{3}\\end{array}\\right|=10$?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 1 (पूर्णांक) — सही उत्तर: 2",
+      "explanationEn": "JEE Adv 2016 Paper 1 (Integer) — Correct Answer: 2",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.5.1",
+        "subtype:numerical",
+        "topic:13.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10019
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.5",
+          "id": "mathematics-13-t2",
+          "title": "बेज़ प्रमेय एवं संपूर्ण प्रायिकता",
+          "titleEn": "Bayes' Theorem & Total Probability"
+        },
+        "subTopic": {
+          "code": "13.5.1",
+          "id": "mathematics-13-t2-s1",
+          "title": "संपूर्ण प्रायिकता प्रमेय एवं बेज़ प्रमेय",
+          "titleEn": "Partition of Sample Space, Theorem of Total Probability & Bayes' Theorem"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10021",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t2",
+      "subTopicId": "mathematics-13-t2-s1",
+      "topicCode": "13.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उन भिन्न $x \\in[0,1]$ की कुल संख्या क्या है जिनके लिए $\\int_{0}^{x} \\frac{t^{2}}{1+t^{4}} d t=2 x-1$ है?",
+      "questionEn": "What is the total number of distinct $x \\in[0,1]$ for which $\\int_{0}^{x} \\frac{t^{2}}{1+t^{4}} d t=2 x-1$?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 1 (पूर्णांक) — सही उत्तर: 1",
+      "explanationEn": "JEE Adv 2016 Paper 1 (Integer) — Correct Answer: 1",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.5.1",
+        "subtype:numerical",
+        "topic:13.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10021
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.5",
+          "id": "mathematics-13-t2",
+          "title": "बेज़ प्रमेय एवं संपूर्ण प्रायिकता",
+          "titleEn": "Bayes' Theorem & Total Probability"
+        },
+        "subTopic": {
+          "code": "13.5.1",
+          "id": "mathematics-13-t2-s1",
+          "title": "संपूर्ण प्रायिकता प्रमेय एवं बेज़ प्रमेय",
+          "titleEn": "Partition of Sample Space, Theorem of Total Probability & Bayes' Theorem"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10113",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t1",
+      "subTopicId": "mathematics-13-t1-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $S$ समुच्चय $\\{0,1\\}$ से प्रविष्टियों वाले सभी $3 \\times 3$ आव्यूहों का प्रतिदर्श समष्टि है। मान लीजिए घटनाएँ $E_{1}$ और $E_{2}$ निम्न द्वारा दी जाती हैं\n\n\\[\n\\begin{aligned}\n\n& E_{1}=\\{A \\in S: \\operatorname{det} A=0\\} \\text { और } \\\\\n\n& E_{2}=\\{A \\in S: A \\text { की प्रविष्टियों का योग } 7 \\text { है }\\} ।\n\n\\end{aligned}\n\\]\n\nयदि $S$ में से एक आव्यूह यादृच्छिक रूप से चुना जाता है, तो सप्रतिबंध प्रायिकता $P\\left(E_{1} \\mid E_{2}\\right)$ क्या है?",
+      "questionEn": "Let $S$ be the sample space of all $3 \\times 3$ matrices with entries from the set $\\{0,1\\}$. Let the events $E_{1}$ and $E_{2}$ be given by\n\n\\[\n\\begin{aligned}\n\n& E_{1}=\\{A \\in S: \\operatorname{det} A=0\\} \\text { and } \\\\\n\n& E_{2}=\\{A \\in S: \\text { sum of entries of } A \\text { is } 7\\} .\n\n\\end{aligned}\n\\]\n\nIf a matrix is chosen at random from $S$, then what is the conditional probability $P\\left(E_{1} \\mid E_{2}\\right)$?",
+      "options": [
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.8"
+      ],
+      "optionsEn": [
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.8"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 1 (संख्यात्मक) — सही उत्तर: 0.5",
+      "explanationEn": "JEE Adv 2019 Paper 1 (Numeric) — Correct Answer: 0.5",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.1",
+        "subtype:numerical",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10113
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics-13-t1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन नियम एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability, Multiplication Theorem & Independence (13.3–13.4)"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "mathematics-13-t1-s1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन प्रमेय एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability P(E|F) (13.2), Multiplication Theorem (13.3) & Independent Events (13.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10125",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t1",
+      "subTopicId": "mathematics-13-t1-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $|X|$ किसी समुच्चय $X$ में अवयवों की संख्या को दर्शाता है। मान लीजिए $S=\\{1,2,3,4,5,6\\}$ एक प्रतिदर्श समष्टि है, जहाँ प्रत्येक अवयव के घटित होने की संभावना समान है। यदि $A$ और $B$, $S$ से संबद्ध स्वतंत्र घटनाएँ हैं, तो ऐसे क्रमित युग्मों $(A, B)$ की संख्या क्या है जिनके लिए $1 \\leq|B|<|A|$ है?",
+      "questionEn": "Let $|X|$ denote the number of elements in a set $X$. Let $S=\\{1,2,3,4,5,6\\}$ be a sample space, where each element is equally likely to occur. If $A$ and $B$ are independent events associated with $S$, then what is the number of ordered pairs $(A, B)$ such that $1 \\leq|B|<|A|$?",
+      "options": [
+        "421",
+        "422",
+        "423",
+        "425"
+      ],
+      "optionsEn": [
+        "421",
+        "422",
+        "423",
+        "425"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 2 (संख्यात्मक) — सही उत्तर: 422",
+      "explanationEn": "JEE Adv 2019 Paper 2 (Numeric) — Correct Answer: 422",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.1",
+        "subtype:numerical",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10125
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics-13-t1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन नियम एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability, Multiplication Theorem & Independence (13.3–13.4)"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "mathematics-13-t1-s1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन प्रमेय एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability P(E|F) (13.2), Multiplication Theorem (13.3) & Independent Events (13.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10260",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t3",
+      "subTopicId": "mathematics-13-t3-s1",
+      "topicCode": "13.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "बारंबारता बंटन के साथ दिए गए आँकड़ों पर विचार कीजिए\n\n\n\n$$\n\n\\begin{array}{ccccccc}\n\nx_{i} & 3 & 8 & 11 & 10 & 5 & 4 \\\\\n\nf_{i} & 5 & 2 & 3 & 2 & 4 & 4\n\n\\end{array}\n\n$$\n\n\n\nसूची-I की प्रत्येक प्रविष्टि का सूची-II की सही प्रविष्टियों से मिलान कीजिए।\n\n\n\n\\textbf{सूची-I}\n\n\n\n(P) उपरोक्त आँकड़ों का माध्य है\n\n\n\n(Q) उपरोक्त आँकड़ों की माध्यिका है\n\n\n\n(R) उपरोक्त आँकड़ों का माध्य के सापेक्ष माध्य विचलन है\n\n\n\n(S) उपरोक्त आँकड़ों का माध्यिका के सापेक्ष माध्य विचलन है\n\n\n\n\\textbf{सूची-II}\n\n\n\n(1) 2.5\n\n\n\n(2) 5\n\n\n\n(3) 6\n\n\n\n(4) 2.7\n\n\n\n(5) 2.4\n\n\n\nसही विकल्प है:",
+      "questionEn": "Consider the given data with frequency distribution\n\n\n\n$$\n\n\\begin{array}{ccccccc}\n\nx_{i} & 3 & 8 & 11 & 10 & 5 & 4 \\\\\n\nf_{i} & 5 & 2 & 3 & 2 & 4 & 4\n\n\\end{array}\n\n$$\n\n\n\nMatch each entry in List-I to the correct entries in List-II.\n\n\n\n\\textbf{List-I}\n\n\n\n(P) The mean of the above data is\n\n\n\n(Q) The median of the above data is\n\n\n\n(R) The mean deviation about the mean of the above data is\n\n\n\n(S) The mean deviation about the median of the above data is\n\n\n\n\\textbf{List-II}\n\n\n\n(1) 2.5\n\n\n\n(2) 5\n\n\n\n(3) 6\n\n\n\n(4) 2.7\n\n\n\n(5) 2.4\n\n\n\nThe correct option is:",
+      "options": [
+        "$(P) \\rightarrow(3) \\quad$ (Q) $\\rightarrow$ (2) $\\quad$ (R) $\\rightarrow$ (4) $\\quad$ (S) $\\rightarrow$ (5)",
+        "$(P) \\rightarrow(3) \\quad(Q) \\rightarrow(2) \\quad(R) \\rightarrow(1) \\quad(S) \\rightarrow(5)$",
+        "$(P) \\rightarrow(2) \\quad(Q) \\rightarrow(3) \\quad(R) \\rightarrow(4) \\quad(S) \\rightarrow(1)$",
+        "$(P) \\rightarrow$ (3) $\\quad$ (Q) $\\rightarrow$ (3) $\\quad$ (R) $\\rightarrow$ (5) $\\quad$ (S) $\\rightarrow$ (5)"
+      ],
+      "optionsEn": [
+        "$(P) \\rightarrow(3) \\quad$ (Q) $\\rightarrow$ (2) $\\quad$ (R) $\\rightarrow$ (4) $\\quad$ (S) $\\rightarrow$ (5)",
+        "$(P) \\rightarrow(3) \\quad(Q) \\rightarrow(2) \\quad(R) \\rightarrow(1) \\quad(S) \\rightarrow(5)$",
+        "$(P) \\rightarrow(2) \\quad(Q) \\rightarrow(3) \\quad(R) \\rightarrow(4) \\quad(S) \\rightarrow(1)$",
+        "$(P) \\rightarrow$ (3) $\\quad$ (Q) $\\rightarrow$ (3) $\\quad$ (R) $\\rightarrow$ (5) $\\quad$ (S) $\\rightarrow$ (5)"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2023 पेपर 1 — सही विकल्प: (A) $(P) \\rightarrow(3) \\quad$ (Q) $\\rightarrow$ (2) $\\quad$ (R) $\\rightarrow$ (4) $\\quad$ (S) $\\rightarrow$ (5)",
+      "explanationEn": "JEE Adv 2023 Paper 1 — Correct Option: (A) $(P) \\rightarrow(3) \\quad$ (Q) $\\rightarrow$ (2) $\\quad$ (R) $\\rightarrow$ (4) $\\quad$ (S) $\\rightarrow$ (5)",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.6.1",
+        "subtype:concept",
+        "topic:13.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10260
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.6",
+          "id": "mathematics-13-t3",
+          "title": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+          "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)"
+        },
+        "subTopic": {
+          "code": "13.6.1",
+          "id": "mathematics-13-t3-s1",
+          "title": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन",
+          "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10281",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t3",
+      "subTopicId": "mathematics-13-t3-s1",
+      "topicCode": "13.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक सिक्के को बार-बार तब तक उछालने के प्रयोग पर विचार कीजिए जब तक कि दो क्रमागत उछालों के परिणाम समान न आ जाएँ। यदि किसी यादृच्छिक उछाल में चित आने की प्रायिकता $\\frac{1}{3}$ है, तो इस प्रयोग के चित पर समाप्त होने की प्रायिकता है",
+      "questionEn": "Consider an experiment of tossing a coin repeatedly until the outcomes of two consecutive tosses are same. If the probability of a random toss resulting in head is $\\frac{1}{3}$, then the probability that the experiment stops with head is",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{5}{21}$",
+        "$\\frac{4}{21}$",
+        "$\\frac{2}{7}$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{3}$",
+        "$\\frac{5}{21}$",
+        "$\\frac{4}{21}$",
+        "$\\frac{2}{7}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 Paper 2 — सही विकल्प: (B) $\\frac{5}{21}$",
+      "explanationEn": "JEE Adv 2023 Paper 2 — Correct Option: (B) $\\frac{5}{21}$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.6.1",
+        "subtype:concept",
+        "topic:13.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10281
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.6",
+          "id": "mathematics-13-t3",
+          "title": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+          "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)"
+        },
+        "subTopic": {
+          "code": "13.6.1",
+          "id": "mathematics-13-t3-s1",
+          "title": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन",
+          "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10286",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t1",
+      "subTopicId": "mathematics-13-t1-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $X$, अंकों 1,2,2,2,4,4,0 का उपयोग करके बनाई गई सभी पाँच अंकों की संख्याओं का समुच्चय है। उदाहरण के लिए, 22240 समुच्चय $X$ में है जबकि 02244 और 44422 समुच्चय $X$ में नहीं हैं। मान लीजिए कि $X$ के प्रत्येक अवयव के चुने जाने की संभावना समान है। मान लीजिए $p$ यह सप्रतिबंध प्रायिकता है कि यादृच्छिक रूप से चुना गया एक अवयव 20 का गुणज है, यह दिया गया है कि वह 5 का गुणज है। तब $38 p$ का मान किसके बराबर है?",
+      "questionEn": "Let $X$ be the set of all five digit numbers formed using 1,2,2,2,4,4,0. For example, 22240 is in $X$ while 02244 and 44422 are not in $X$. Suppose that each element of $X$ has an equal chance of being chosen. Let $p$ be the conditional probability that an element chosen at random is a multiple of 20 given that it is a multiple of 5 . Then what is the value of $38 p$ equal to?",
+      "options": [
+        "30",
+        "31",
+        "32",
+        "34"
+      ],
+      "optionsEn": [
+        "30",
+        "31",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 Paper 2 (Integer) — सही उत्तर: 31",
+      "explanationEn": "JEE Adv 2023 Paper 2 (Integer) — Correct Answer: 31",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.1",
+        "subtype:numerical",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10286
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics-13-t1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन नियम एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability, Multiplication Theorem & Independence (13.3–13.4)"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "mathematics-13-t1-s1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन प्रमेय एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability P(E|F) (13.2), Multiplication Theorem (13.3) & Independent Events (13.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10381",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t3",
+      "subTopicId": "mathematics-13-t3-s1",
+      "topicCode": "13.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $S$, शब्द GARDEN के सभी अक्षरों को व्यवस्थित करके बनाए जा सकने वाले सभी शब्दों का समुच्चय है। समुच्चय $S$ से एक शब्द यादृच्छिक रूप से चुना जाता है। इस बात की प्रायिकता कि चुने गए शब्द में स्वर वर्णमाला क्रम में नहीं होंगे, है:",
+      "questionEn": "Let $S$ be the set of all the words that can be formed by arranging all the letters of the word GARDEN. From the set $S$, one word is selected at random. The probability that the selected word will NOT have vowels in alphabetical order is:",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{3}$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{1}{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: $\\frac{1}{2}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $\\frac{1}{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.6.1",
+        "subtype:concept",
+        "topic:13.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10381
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.6",
+          "id": "mathematics-13-t3",
+          "title": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+          "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)"
+        },
+        "subTopic": {
+          "code": "13.6.1",
+          "id": "mathematics-13-t3-s1",
+          "title": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन",
+          "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10572",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t1",
+      "subTopicId": "mathematics-13-t1-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$x>1$ के लिए,\n$\\displaystyle\\bigl(\\tfrac{x+1}{x^{2/3}+1-x^{1/3}} - \\tfrac{x+1}{x-x^{1/2}}\\bigr)^{10}$\nके प्रसार में $x$ से स्वतंत्र पद है:",
+      "questionEn": "The term independent of $x$ in the expansion of\n$\\displaystyle\\bigl(\\tfrac{x+1}{x^{2/3}+1-x^{1/3}} - \\tfrac{x+1}{x-x^{1/2}}\\bigr)^{10}$,\nfor $x>1$, is:",
+      "options": [
+        "210",
+        "150",
+        "240",
+        "120"
+      ],
+      "optionsEn": [
+        "210",
+        "150",
+        "240",
+        "120"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 210",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 210",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10572
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics-13-t1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन नियम एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability, Multiplication Theorem & Independence (13.3–13.4)"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "mathematics-13-t1-s1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन प्रमेय एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability P(E|F) (13.2), Multiplication Theorem (13.3) & Independent Events (13.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10603",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t3",
+      "subTopicId": "mathematics-13-t3-s1",
+      "topicCode": "13.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि यादृच्छिक चर $X$ द्वारा मान $x$ लेने की प्रायिकता\n$$P(X=x)=k\\,(x+1)3^{-x},\\quad x=0,1,2,\\dots,$$\nद्वारा दी जाती है, जहाँ $k$ एक अचर है, तो $P(X\\ge3)$ किसके बराबर है:",
+      "questionEn": "If the probability that the random variable $X$ takes the value $x$ is given by\n$$P(X=x)=k\\,(x+1)3^{-x},\\quad x=0,1,2,\\dots,$$\nwhere $k$ is a constant, then $P(X\\ge3)$ is equal to:",
+      "options": [
+        "7/27",
+        "4/9",
+        "8/27",
+        "1/9"
+      ],
+      "optionsEn": [
+        "7/27",
+        "4/9",
+        "8/27",
+        "1/9"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 1/9",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 1/9",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.6.1",
+        "subtype:concept",
+        "topic:13.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10603
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.6",
+          "id": "mathematics-13-t3",
+          "title": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+          "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)"
+        },
+        "subTopic": {
+          "code": "13.6.1",
+          "id": "mathematics-13-t3-s1",
+          "title": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन",
+          "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10685",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t3",
+      "subTopicId": "mathematics-13-t3-s1",
+      "topicCode": "13.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक डिब्बे में 10 पेन हैं जिनमें से 3 खराब हैं। यादृच्छिक रूप से 2 पेनों का एक प्रतिदर्श निकाला जाता है और मान लीजिए X खराब पेनों की संख्या को दर्शाता है। तब X का प्रसरण है:",
+      "questionEn": "A box contains 10 pens of which 3 are defective. A sample of 2 pens is drawn at random and let X denote the number of defective pens. Then the variance of X is:",
+      "options": [
+        "\\tfrac{11}{15}",
+        "\\tfrac{28}{75}",
+        "\\tfrac{2}{15}",
+        "\\tfrac{3}{5}"
+      ],
+      "optionsEn": [
+        "\\tfrac{11}{15}",
+        "\\tfrac{28}{75}",
+        "\\tfrac{2}{15}",
+        "\\tfrac{3}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: \\tfrac{28}{75}",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: \\tfrac{28}{75}",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.6.1",
+        "subtype:concept",
+        "topic:13.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10685
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.6",
+          "id": "mathematics-13-t3",
+          "title": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+          "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)"
+        },
+        "subTopic": {
+          "code": "13.6.1",
+          "id": "mathematics-13-t3-s1",
+          "title": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन",
+          "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11341",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t1",
+      "subTopicId": "mathematics-13-t1-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक लक्ष्य पर स्वतंत्र रूप से क्रमशः तीन निशाने दागे जाते हैं। पहले निशाने में लक्ष्य भेदने की प्रायिकता $\\frac{1}{2}$, दूसरे में $\\frac{2}{3}$ तथा तीसरे निशाने में $\\frac{3}{4}$ है। एक बार निशाना लगने पर लक्ष्य के नष्ट होने की प्रायिकता $\\frac{2}{3}$ है, दो बार निशाना लगने की स्थिति में $\\frac{7}{11}$ और तीन बार निशाना लगने की स्थिति में 1.0 है। तीन निशानों में लक्ष्य को नष्ट करने की प्रायिकता ज्ञात कीजिए।",
+      "questionEn": "Three shots are fired independently at a target in succession.\nThe probabilities of a hit in the first shot is $\\frac{1}{2}$, in the\nsecond $\\frac{2}{3}$ and in the third shot is $\\frac{3}{4}$. In case of\none hit, the probability of destroying the target is $\\frac{2}{3}$ and\nin the case of two hits $\\frac{7}{11}$ and in the case of three hits\n1.0. Find the probability of destroying the target in three shots.",
+      "options": [
+        "$\\frac{17}{24}$",
+        "$\\frac{23}{24}$",
+        "$\\frac{19}{24}$",
+        "$\\frac{18}{24}$"
+      ],
+      "optionsEn": [
+        "$\\frac{17}{24}$",
+        "$\\frac{23}{24}$",
+        "$\\frac{19}{24}$",
+        "$\\frac{18}{24}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "I^st, II^nd, III^rd में निशाना लगना: $\\frac{1}{2}$, $\\frac{2}{3}$, $\\frac{3}{4}$\n(1 बार लगना → नष्ट) + (2 बार लगना → नष्ट) + (3 बार लगना → नष्ट)\n$\\left( \\frac{1}{2} \\cdot \\frac{1}{3} \\cdot \\frac{1}{4} + \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{1}{4} + \\frac{1}{2} \\cdot \\frac{1}{3} \\cdot \\frac{3}{4} \\right) \\cdot \\frac{2}{3} + \\left( \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{1}{4} + \\frac{1}{2} \\cdot \\frac{1}{3} \\cdot \\frac{3}{4} + \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{3}{4} \\right) \\cdot \\frac{7}{11} + \\left( \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{3}{4} \\right) \\cdot 1$\n$= \\frac{6}{24} \\cdot \\frac{2}{3} + \\frac{7}{24} + \\frac{6}{24} = \\frac{12}{72} + \\frac{39}{72} = \\frac{51}{72} = \\frac{17}{24}$",
+      "explanationEn": "Hit in I^st, II^nd, III^rd: $\\frac{1}{2}$, $\\frac{2}{3}$, $\\frac{3}{4}$\n(1H → Destroy) + (2H → Destroy) + (3H → Destroy)\n$\\left( \\frac{1}{2} \\cdot \\frac{1}{3} \\cdot \\frac{1}{4} + \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{1}{4} + \\frac{1}{2} \\cdot \\frac{1}{3} \\cdot \\frac{3}{4} \\right) \\cdot \\frac{2}{3} + \\left( \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{1}{4} + \\frac{1}{2} \\cdot \\frac{1}{3} \\cdot \\frac{3}{4} + \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{3}{4} \\right) \\cdot \\frac{7}{11} + \\left( \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{3}{4} \\right) \\cdot 1$\n$= \\frac{6}{24} \\cdot \\frac{2}{3} + \\frac{7}{24} + \\frac{6}{24} = \\frac{12}{72} + \\frac{39}{72} = \\frac{51}{72} = \\frac{17}{24}$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11341
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics-13-t1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन नियम एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability, Multiplication Theorem & Independence (13.3–13.4)"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "mathematics-13-t1-s1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन प्रमेय एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability P(E|F) (13.2), Multiplication Theorem (13.3) & Independent Events (13.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11359",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t3",
+      "subTopicId": "mathematics-13-t3-s1",
+      "topicCode": "13.6.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक थैले में 6 लाल गेंदें और 6 हरी गेंदें हैं। यादृच्छिक रूप से पाँच गेंदें निकाली जाती हैं और एक लाल डिब्बे में रखी जाती हैं। शेष सात गेंदों को एक हरे डिब्बे में रखा जाता है। यदि हरे डिब्बे में लाल गेंदों की संख्या और लाल डिब्बे में हरी गेंदों की संख्या का योग एक अभाज्य संख्या न होने की प्रायिकता $\\frac{p}{q}$ है जहाँ p और q सह-अभाज्य हैं, तो (p + q) का मान ज्ञात कीजिए",
+      "questionEn": "There are 6 red balls and 6 green balls in a bag. Five balls are\ndrawn out at random and placed in a red box. The remaining seven balls\nare put in a green box. If the probability that the number of red balls\nin the green box plus the number of green balls in the red box is not a\nprime number, is $\\frac{p}{q}$ where p and q are relatively prime, then\nfind the value of (p + q)",
+      "options": [
+        "43",
+        "37",
+        "39",
+        "45"
+      ],
+      "optionsEn": [
+        "43",
+        "37",
+        "39",
+        "45"
+      ],
+      "correctIndex": 1,
+      "explanation": "6R और 6G\nलाल डिब्बे में 5 गेंदें\nहरे डिब्बे में 7 गेंदें\nलाल डिब्बा | हरा डिब्बा | लाल डिब्बे से G और हरे डिब्बे से R का योग\n1G, 4R | 5G, 2R | 3 ×\n2G, 3R | 4G, 3R | 5 ×\n3G, 2R | 3G, 4R | 7 ×\n4G, 1R | 2G, 5R | 9 √\n5G, 0R | 1G, 6R | 11 ×\n5R, 0G | 6G, 1R | 1 √\nकुल = ^12C_5\nअनुकूल = ^6C_4. ^6C_1 + ^6C_5. ^6C_0\nप्रायिकता\n$= \\frac{16 \\times 6}{12_{C_{5}}} = \\frac{4}{33} = \\frac{p}{q}$\np + q = 37",
+      "explanationEn": "6R and 6G\n5 Ball in Red box\n7 Ball in Green box\nRed box Green box sum of G from red box and R from Green box\n1G, 4R 5G, 2R 3 ×\n2G, 3R 4G, 3R 5 ×\n3G, 2R 3G, 4R 7 ×\n4G, 1R 2G, 5R 9 √\n5G, 0R 1G, 6R 11 ×\n5R, 0R 6G, 1R 1 √\nTotal = ^12C_5\nFavourable = ^6C_4. ^6C_1 + ^6C_5. ^6C_0\nProbability\n$= \\frac{16 \\times 6}{12_{C_{5}}} = \\frac{4}{33} = \\frac{p}{q}$\np + q = 37",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.6.1",
+        "subtype:concept",
+        "topic:13.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11359
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.6",
+          "id": "mathematics-13-t3",
+          "title": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+          "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)"
+        },
+        "subTopic": {
+          "code": "13.6.1",
+          "id": "mathematics-13-t3-s1",
+          "title": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन",
+          "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11430",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t3",
+      "subTopicId": "mathematics-13-t3-s1",
+      "topicCode": "13.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समुच्चय $A\\ = \\ \\{ 1,\\ 2,\\ 3,\\ 4,\\ 5\\}$ पर परिभाषित सभी प्रतिचित्रणों में से यादृच्छया एक प्रतिचित्रण चुना जाता है। यदि चुना गया प्रतिचित्रण एक एकैकी (injective) प्रतिचित्रण है, तो क्या प्रायिकता है कि ठीक एक अवयव स्वयं पर प्रतिचित्रित होता है?",
+      "questionEn": "A mapping is selected at random from all the mappings defined on set $A\\ = \\ \\{ 1,\\ 2,\\ 3,\\ 4,\\ 5\\}$. If the selected mapping is an injective mapping, then what is the probability that exactly one element maps to itself ?",
+      "options": [
+        "0.2",
+        "0.3",
+        "0.4",
+        "0.6"
+      ],
+      "optionsEn": [
+        "0.2",
+        "0.3",
+        "0.4",
+        "0.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "एकैकी प्रतिचित्रणों की कुल संख्या\nअनुकूल स्थितियाँ\n$=^{5}C_{1}.4!\\left( 1 - \\frac{1}{1!} + \\frac{1}{2!} - \\frac{1}{3!} + \\frac{1}{4!} \\right) = 5(9) = 45$",
+      "explanationEn": "Total number of injective mappings\nFavorable cases\n$=^{5}C_{1}.4!\\left( 1 - \\frac{1}{1!} + \\frac{1}{2!} - \\frac{1}{3!} + \\frac{1}{4!} \\right) = 5(9) = 45$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.6.1",
+        "subtype:numerical",
+        "topic:13.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11430
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.6",
+          "id": "mathematics-13-t3",
+          "title": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+          "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)"
+        },
+        "subTopic": {
+          "code": "13.6.1",
+          "id": "mathematics-13-t3-s1",
+          "title": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन",
+          "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11502",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t1",
+      "subTopicId": "mathematics-13-t1-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक कंपनी द्वारा निर्मित एक विद्युत घटक की त्रुटिपूर्णता का परीक्षण एक परिष्कृत उपकरण द्वारा किया जाता है। माना घटना \"उपकरण त्रुटिपूर्ण है\" को दर्शाता है और B घटना \"परीक्षण उपकरण घटक को त्रुटिपूर्ण प्रकट करता है\" को दर्शाता है। मान लीजिए $P",
+      "questionEn": "An electric component manufactured by a company is tested for\nits defectiveness by a sophisticated device. Let denote the event\n\"the device is defective\" and B denote event \"The testing device\nreveals the component to be defective\". Suppose\n$P",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "optionsEn": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P(\\overset{¯}{A}/B) = \\frac{P(\\overset{¯}{A})P(B/\\overset{¯}{A})}{P(A)P(B/A) + P(\\overset{¯}{A})P(B/\\overset{¯}{A})} = \\frac{(1 - \\alpha)\\alpha}{\\alpha(1 - \\alpha) + (1 - \\alpha)\\alpha} = \\frac{1}{2}$\n$p = \\frac{1}{2}$\n$\\Rightarrow 16p = 8$",
+      "explanationEn": "$P(\\overset{¯}{A}/B) = \\frac{P(\\overset{¯}{A})P(B/\\overset{¯}{A})}{P(A)P(B/A) + P(\\overset{¯}{A})P(B/\\overset{¯}{A})} = \\frac{(1 - \\alpha)\\alpha}{\\alpha(1 - \\alpha) + (1 - \\alpha)\\alpha} = \\frac{1}{2}$\n$p = \\frac{1}{2}$\n$\\Rightarrow 16p = 8$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.2.1",
+        "subtype:numerical",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11502
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "mathematics-13-t1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन नियम एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability, Multiplication Theorem & Independence (13.3–13.4)"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "mathematics-13-t1-s1",
+          "title": "सप्रतिबंध प्रायिकता, गुणन प्रमेय एवं स्वतंत्र घटनाएँ",
+          "titleEn": "Conditional Probability P(E|F) (13.2), Multiplication Theorem (13.3) & Independent Events (13.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11514",
+      "chapterId": 13,
+      "chapterTitle": "प्रायिकता",
+      "chapterTitleEn": "Probability",
+      "topicId": "mathematics-13-t3",
+      "subTopicId": "mathematics-13-t3-s1",
+      "topicCode": "13.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $x$ प्राचल n = 8 और p = $\\frac{1}{2}$ के साथ द्विपद बंटन का अनुसरण करता है, तो P $(|x - 4| \\leq 2)$ बराबर है",
+      "questionEn": "If$\\ x\\ $follows binomial distribution with parameter n =\n8 and p = $\\frac{1}{2}$ then P $(|x - 4| \\leq 2)$ is equal to$\\ $",
+      "options": [
+        "$\\frac{121}{128}$",
+        "$\\frac{119}{128}$",
+        "$\\frac{117}{128}$",
+        "$\\frac{115}{128}$"
+      ],
+      "optionsEn": [
+        "$\\frac{121}{128}$",
+        "$\\frac{119}{128}$",
+        "$\\frac{117}{128}$",
+        "$\\frac{115}{128}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\Rightarrow \\ \\ \\ \\ - 2 \\leq x - 4 \\leq 2$\n$\\Rightarrow \\ \\ \\ \\ 2 \\leq x \\leq 6$\n$\\therefore P(|x - 4| \\leq 2) = p(x = 2) + p(x = 3) + p(x = 4) + p(x = 5) + p(x = 6$\n$= \\ ^{8}C_{2}\\left( \\frac{1}{2} \\right)^{6}\\left( \\frac{1}{2} \\right)^{2} + \\ ^{8}C_{2}\\left( \\frac{1}{2} \\right)^{5}\\left( \\frac{1}{2} \\right)^{3} + \\ ^{8}C_{6}\\left( \\frac{1}{2} \\right)^{2}\\left( \\frac{1}{2} \\right)^{6}$",
+      "explanationEn": "$\\Rightarrow \\ \\ \\ \\ - 2 \\leq x - 4 \\leq 2$\n$\\Rightarrow \\ \\ \\ \\ 2 \\leq x \\leq 6$\n$\\therefore P(|x - 4| \\leq 2) = p(x = 2) + p(x = 3) + p(x = 4) + p(x = 5) + p(x = 6$\n$= \\ ^{8}C_{2}\\left( \\frac{1}{2} \\right)^{6}\\left( \\frac{1}{2} \\right)^{2} + \\ ^{8}C_{2}\\left( \\frac{1}{2} \\right)^{5}\\left( \\frac{1}{2} \\right)^{3} + \\ ^{8}C_{6}\\left( \\frac{1}{2} \\right)^{2}\\left( \\frac{1}{2} \\right)^{6}$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:13.6.1",
+        "subtype:concept",
+        "topic:13.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11514
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "प्रायिकता",
+          "titleEn": "Probability"
+        },
+        "topic": {
+          "code": "13.6",
+          "id": "mathematics-13-t3",
+          "title": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+          "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)"
+        },
+        "subTopic": {
+          "code": "13.6.1",
+          "id": "mathematics-13-t3-s1",
+          "title": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन",
+          "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

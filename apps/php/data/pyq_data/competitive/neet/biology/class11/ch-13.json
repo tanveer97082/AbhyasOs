@@ -3,7 +3,7 @@
   "chapterId": 13,
   "chapterTitle": "अध्याय 13",
   "chapterTitleEn": "Chapter 13",
-  "totalMcqs": 163,
+  "totalMcqs": 164,
   "mcqs": [
     {
       "id": "11-BI-M-EX-L3-0843",
@@ -67,6 +67,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -153,9 +158,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -228,6 +241,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -314,9 +332,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -389,6 +415,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -473,9 +504,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -548,6 +587,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -632,9 +676,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -19965,6 +20017,128 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11554",
+      "chapterId": 13,
+      "chapterTitle": "पादप वृद्धि एवं विकास",
+      "chapterTitleEn": "Plant Growth and Development",
+      "topicId": "biologycb11-13-t1",
+      "subTopicId": "biologycb11-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "गैसीय पादप वृद्धि नियामक का उपयोग पादपों में किस लिए किया जाता है?",
+      "questionEn": "The gaseous plant growth regulator is used in plants to:",
+      "options": [
+        "शिखर प्रभाविता को दूर करने में सहायता के लिए",
+        "खेतों में द्विबीजपत्री खरपतवारों को नष्ट करने के लिए",
+        "माल्टिंग प्रक्रिया को तीव्र करने के लिए",
+        "अवशोषण सतह को बढ़ाने के लिए मूल वृद्धि और मूल रोम निर्माण को बढ़ावा देने के लिए"
+      ],
+      "optionsEn": [
+        "help overcome apical dominance",
+        "kill dicotyledonous weeds in the fields",
+        "speed up the malting process",
+        "promote root growth and root hair formation to increase the absorption surface"
+      ],
+      "correctIndex": 3,
+      "explanation": "गैसीय पादप वृद्धि नियामक एथिलीन है, जो मूल वृद्धि और मूल रोम अवशोषण में सहायता करता है, जिससे अवशोषण का सतही क्षेत्रफल बढ़ जाता है।",
+      "explanationEn": "The gaseous plant growth regulator is ethylene, which helps in root growth and root hair absorption, therefore increasing the surface area for absorption.",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11554
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "पादप वृद्धि एवं विकास",
+          "titleEn": "Plant Growth and Development"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "biology-13-t1",
+          "title": "जीव और इसका पर्यावरण",
+          "titleEn": "Organism and Its Environment"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "biology-13-t1-s1",
+          "title": "प्रमुख अजैविक कारक एवं उनके प्रति अनुक्रियाएँ",
+          "titleEn": "Major Abiotic Factors (Temperature, Water, Light, Soil) & Responses (Regulate, Conform, Migrate, Suspend)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

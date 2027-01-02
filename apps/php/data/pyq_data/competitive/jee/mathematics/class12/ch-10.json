@@ -3,7 +3,7 @@
   "chapterId": 10,
   "chapterTitle": "सदिश बीजगणित",
   "chapterTitleEn": "Vector Algebra",
-  "totalMcqs": 236,
+  "totalMcqs": 251,
   "mcqs": [
     {
       "id": "12-MA-M-CN-L2-1667",
@@ -67,8 +67,13 @@
         "ncert",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -153,9 +158,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ]
@@ -217,6 +230,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l1",
         "marks:1",
@@ -227,9 +241,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -311,18 +333,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -378,6 +410,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l1",
         "marks:1",
@@ -388,9 +421,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -472,18 +513,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -538,6 +589,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -548,9 +600,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -631,18 +691,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -696,6 +766,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l4",
         "marks:1",
@@ -705,9 +776,17 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:assertion-reason",
         "skill:formula",
@@ -791,18 +870,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -868,8 +957,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -956,9 +1050,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1030,8 +1132,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1118,9 +1225,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1192,8 +1307,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1280,9 +1400,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1354,8 +1482,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1442,9 +1575,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1516,8 +1657,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1604,9 +1750,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1678,8 +1832,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1766,9 +1925,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1840,8 +2007,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1928,9 +2100,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2002,8 +2182,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2090,9 +2275,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2164,8 +2357,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2252,9 +2450,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2326,8 +2532,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2414,9 +2625,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2488,8 +2707,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2576,9 +2800,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2650,8 +2882,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2738,9 +2975,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2812,8 +3057,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2900,9 +3150,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2974,8 +3232,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3062,9 +3325,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3136,8 +3407,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3224,9 +3500,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3298,8 +3582,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3386,9 +3675,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3460,8 +3757,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3548,9 +3850,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3622,8 +3932,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3710,9 +4025,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3784,8 +4107,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3872,9 +4200,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3946,8 +4282,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -4034,9 +4375,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4107,8 +4456,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4193,9 +4547,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4266,8 +4628,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4352,9 +4719,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4425,8 +4800,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4511,9 +4891,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4584,8 +4972,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4670,9 +5063,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4743,8 +5144,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4829,9 +5235,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4902,8 +5316,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4988,9 +5407,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5061,8 +5488,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5147,9 +5579,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5220,8 +5660,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5306,9 +5751,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5379,8 +5832,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5465,9 +5923,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5538,8 +6004,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5624,9 +6095,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5697,8 +6176,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5783,9 +6267,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5856,8 +6348,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5942,9 +6439,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6015,8 +6520,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6101,9 +6611,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6174,8 +6692,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6260,9 +6783,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6333,8 +6864,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6419,9 +6955,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6492,8 +7036,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6578,9 +7127,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6651,8 +7208,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6737,9 +7299,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6810,8 +7380,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6896,9 +7471,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6969,8 +7552,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7055,9 +7643,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7128,8 +7724,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7214,9 +7815,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7286,8 +7895,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7375,9 +7989,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7447,8 +8069,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7536,9 +8163,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7608,8 +8243,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7697,9 +8337,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7769,8 +8417,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7858,9 +8511,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7930,8 +8591,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8019,9 +8685,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8091,8 +8765,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8180,9 +8859,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8252,8 +8939,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8341,9 +9033,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8413,8 +9113,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8502,9 +9207,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8574,8 +9287,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8663,9 +9381,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8735,8 +9461,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8824,9 +9555,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8896,8 +9635,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8985,9 +9729,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9057,8 +9809,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9146,9 +9903,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9218,8 +9983,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9307,9 +10077,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9379,8 +10157,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9468,9 +10251,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9540,8 +10331,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9629,9 +10425,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9701,8 +10505,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9790,9 +10599,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9862,8 +10679,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9951,9 +10773,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10023,8 +10853,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10112,9 +10947,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10184,8 +11027,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10273,9 +11121,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10345,8 +11201,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10434,9 +11295,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10506,8 +11375,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10595,9 +11469,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10667,8 +11549,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10756,9 +11643,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10828,8 +11723,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10917,9 +11817,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10989,8 +11897,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11078,9 +11991,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11150,8 +12071,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11239,9 +12165,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11311,8 +12245,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11400,9 +12339,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11472,8 +12419,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11561,9 +12513,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11633,8 +12593,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11722,9 +12687,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11794,8 +12767,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11883,9 +12861,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11955,8 +12941,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12044,9 +13035,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12116,8 +13115,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12205,9 +13209,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12277,8 +13289,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12366,9 +13383,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12438,8 +13463,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12527,9 +13557,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12599,8 +13637,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12688,9 +13731,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12760,8 +13811,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12849,9 +13905,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12921,8 +13985,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13010,9 +14079,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13082,8 +14159,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13171,9 +14253,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13243,8 +14333,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13332,9 +14427,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13404,8 +14507,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13493,9 +14601,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13565,8 +14681,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13654,9 +14775,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13727,8 +14856,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13813,9 +14947,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13886,8 +15028,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13972,9 +15119,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14045,8 +15200,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14131,9 +15291,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14204,8 +15372,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14290,9 +15463,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14363,8 +15544,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14449,9 +15635,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14522,8 +15716,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14608,9 +15807,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14681,8 +15888,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14767,9 +15979,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14840,8 +16060,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14926,9 +16151,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14999,8 +16232,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15085,9 +16323,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15158,8 +16404,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15244,9 +16495,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15317,8 +16576,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15403,9 +16667,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15476,8 +16748,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15562,9 +16839,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15635,8 +16920,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15721,9 +17011,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15794,8 +17092,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15880,9 +17183,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15953,8 +17264,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16039,9 +17355,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16112,8 +17436,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16198,9 +17527,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16271,8 +17608,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16357,9 +17699,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16430,8 +17780,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16516,9 +17871,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16589,8 +17952,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16675,9 +18043,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16748,8 +18124,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16834,9 +18215,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -32985,6 +34374,1899 @@
         "recent": true
       },
       "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10073",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s1",
+      "topicCode": "10.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\vec{a}$ और $\\vec{b}$ दो इकाई सदिश इस प्रकार हैं कि $\\vec{a} \\cdot \\vec{b}=0$ है। कुछ $x, y \\in \\mathbb{R}$ के लिए, मान लीजिए $\\vec{c}=x \\vec{a}+y \\vec{b}+(\\vec{a} \\times \\vec{b})$ है। यदि $|\\vec{c}|=2$ है और सदिश $\\vec{c}$, $\\vec{a}$ तथा $\\vec{b}$ दोनों से समान कोण $\\alpha$ पर झुका हुआ है, तो $8 \\cos ^{2} \\alpha$ का मान क्या है?",
+      "questionEn": "Let $\\vec{a}$ and $\\vec{b}$ be two unit vectors such that $\\vec{a} \\cdot \\vec{b}=0$. For some $x, y \\in \\mathbb{R}$, let $\\vec{c}=x \\vec{a}+y \\vec{b}+(\\vec{a} \\times \\vec{b})$. If $|\\vec{c}|=2$ and the vector $\\vec{c}$ is inclined the same angle $\\alpha$ to both $\\vec{a}$ and $\\vec{b}$, then what is the value of $8 \\cos ^{2} \\alpha$?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 1 (संख्यात्मक) — सही उत्तर: 3",
+      "explanationEn": "JEE Adv 2018 Paper 1 (Numeric) — Correct Answer: 3",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.1",
+        "subtype:numerical",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10073
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.1",
+          "id": "mathematics-10-t2-s1",
+          "title": "अदिश (डॉट) गुणनफल एवं प्रक्षेप",
+          "titleEn": "Scalar (Dot) Product (a·b = |a||b|cosθ), Projection & Angle"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10227",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s1",
+      "topicCode": "10.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समीकरण\n\n\\[\nx^{\\left(16\\left(\\log _{5} x\\right)^{3}-68 \\log _{5} x\\right)}=5^{-16}\n\\]\n\nको संतुष्ट करने वाले $x$ के सभी धनात्मक वास्तविक मानों का गुणनफल क्या है?",
+      "questionEn": "What is the product of all positive real values of $x$ satisfying the equation\n\n\\[\nx^{\\left(16\\left(\\log _{5} x\\right)^{3}-68 \\log _{5} x\\right)}=5^{-16}\n\\]?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2022 पेपर 2 (पूर्णांक) — सही उत्तर: 1",
+      "explanationEn": "JEE Adv 2022 Paper 2 (Integer) — Correct Answer: 1",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.1",
+        "subtype:numerical",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10227
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.1",
+          "id": "mathematics-10-t2-s1",
+          "title": "अदिश (डॉट) गुणनफल एवं प्रक्षेप",
+          "titleEn": "Scalar (Dot) Product (a·b = |a||b|cosθ), Projection & Angle"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10283",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t1",
+      "subTopicId": "mathematics-10-t1-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए बिंदुओं $P, Q, R$ और $S$ के स्थिति सदिश क्रमशः $\\vec{a}=\\hat{i}+2 \\hat{j}-5 \\hat{k}, \\vec{b}=3 \\hat{i}+6 \\hat{j}+3 \\hat{k}$, $\\vec{c}=\\frac{17}{5} \\hat{i}+\\frac{16}{5} \\hat{j}+7 \\hat{k}$ और $\\vec{d}=2 \\hat{i}+\\hat{j}+\\hat{k}$ हैं। तब निम्नलिखित में से कौन-सा कथन सत्य है?",
+      "questionEn": "Let the position vectors of the points $P, Q, R$ and $S$ be $\\vec{a}=\\hat{i}+2 \\hat{j}-5 \\hat{k}, \\vec{b}=3 \\hat{i}+6 \\hat{j}+3 \\hat{k}$, $\\vec{c}=\\frac{17}{5} \\hat{i}+\\frac{16}{5} \\hat{j}+7 \\hat{k}$ and $\\vec{d}=2 \\hat{i}+\\hat{j}+\\hat{k}$, respectively. Then which of the following statements is true?",
+      "options": [
+        "बिंदु $P, Q, R$ और $S$ समतलीय नहीं हैं",
+        "$\\frac{\\vec{b}+2 \\vec{d}}{3}$ उस बिंदु का स्थिति सदिश है जो $P R$ को $5: 4$ के अनुपात में अंतः विभाजित करता है",
+        "$\\frac{\\vec{b}+2 \\vec{d}}{3}$ उस बिंदु का स्थिति सदिश है जो $P R$ को $5: 4$ के अनुपात में बाह्य विभाजित करता है",
+        "सदिश $\\vec{b} \\times \\vec{d}$ के परिमाण का वर्ग 95 है"
+      ],
+      "optionsEn": [
+        "The points $P, Q, R$ and $S$ are NOT coplanar",
+        "$\\frac{\\vec{b}+2 \\vec{d}}{3}$ is the position vector of a point which divides $P R$ internally in the ratio $5: 4$",
+        "$\\frac{\\vec{b}+2 \\vec{d}}{3}$ is the position vector of a point which divides $P R$ externally in the ratio $5: 4$",
+        "The square of the magnitude of the vector $\\vec{b} \\times \\vec{d}$ is 95"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 Paper 2 — सही विकल्प: (B) $\\frac{\\vec{b}+2 \\vec{d}}{3}$ उस बिंदु का स्थिति सदिश है जो $P R$ को $5: 4$ के अनुपात में अंतः विभाजित करता है",
+      "explanationEn": "JEE Adv 2023 Paper 2 — Correct Option: (B) $\\frac{\\vec{b}+2 \\vec{d}}{3}$ is the position vector of a point which divides $P R$ internally in the ratio $5: 4$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10283
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics-10-t1",
+          "title": "आधारभूत संकल्पनाएँ, प्रकार एवं सदिशों का योगफल",
+          "titleEn": "Basic Concepts, Types & Addition of Vectors (10.3–10.5)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics-10-t1-s1",
+          "title": "दिक-कोसाइन, मात्रक सदिश एवं विभाजन सूत्र",
+          "titleEn": "Position Vector, Direction Cosines (l²+m²+n²=1), Types (10.3), Addition (10.4) & Multiplication by Scalar / Section Formula (10.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10304",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t1",
+      "subTopicId": "mathematics-10-t1-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए किसी चतुष्फलक \\(ABCD\\) के शीर्षों \\(A\\), \\(B\\) और \\(C\\) के स्थिति सदिश क्रमशः \\(\\hat{\\mathbf{i}} + 2 \\hat{\\mathbf{j}} + \\hat{\\mathbf{k}}\\), \\(\\hat{\\mathbf{i}} + 3 \\hat{\\mathbf{j}} - 2 \\hat{\\mathbf{k}}\\) और \\(2 \\hat{\\mathbf{i}} + \\hat{\\mathbf{j}} - \\hat{\\mathbf{k}}\\) हैं। शीर्ष \\(D\\) से सम्मुख फलक \\(ABC\\) पर डाला गया शीर्षलंब, त्रिभुज \\(ABC\\) के \\(A\\) से होकर जाने वाले माध्यिका रेखाखंड को बिंदु \\(E\\) पर मिलता है। यदि \\(AD\\) की लंबाई \\(\\frac{\\sqrt{110}}{3}\\) है और चतुष्फलक का आयतन \\(\\frac{\\sqrt{805}}{6 \\sqrt{2}}\\) है, तो \\(E\\) का स्थिति सदिश है",
+      "questionEn": "Let the position vectors of the vertices \\(A\\), \\(B\\) and \\(C\\) of a tetrahedron \\(ABCD\\) be \\(\\hat{\\mathbf{i}} + 2 \\hat{\\mathbf{j}} + \\hat{\\mathbf{k}}\\), \\(\\hat{\\mathbf{i}} + 3 \\hat{\\mathbf{j}} - 2 \\hat{\\mathbf{k}}\\) and \\(2 \\hat{\\mathbf{i}} + \\hat{\\mathbf{j}} - \\hat{\\mathbf{k}}\\) respectively. The altitude from the vertex \\(D\\) to the opposite face \\(ABC\\) meets the median line segment through \\(A\\) of the triangle \\(ABC\\) at the point \\(E\\). If the length of \\(AD\\) is \\(\\frac{\\sqrt{110}}{3}\\) and the volume of the tetrahedron is \\(\\frac{\\sqrt{805}}{6 \\sqrt{2}}\\), then the position vector of \\(E\\) is",
+      "options": [
+        "\\(\\frac{1}{12}(7 \\hat{\\mathbf{i}} + 4 \\hat{\\mathbf{j}} + 3 \\hat{\\mathbf{k}})\\)",
+        "\\(\\frac{1}{2}(\\hat{\\mathbf{i}} + 4 \\hat{\\mathbf{j}} + 7 \\hat{\\mathbf{k}})\\)",
+        "\\(\\frac{1}{6}(12 \\hat{\\mathbf{i}} + 12 \\hat{\\mathbf{j}} + \\hat{\\mathbf{k}})\\)",
+        "\\(\\frac{1}{6}(7 \\hat{\\mathbf{i}} + 12 \\hat{\\mathbf{j}} + \\hat{\\mathbf{k}})\\)"
+      ],
+      "optionsEn": [
+        "\\(\\frac{1}{12}(7 \\hat{\\mathbf{i}} + 4 \\hat{\\mathbf{j}} + 3 \\hat{\\mathbf{k}})\\)",
+        "\\(\\frac{1}{2}(\\hat{\\mathbf{i}} + 4 \\hat{\\mathbf{j}} + 7 \\hat{\\mathbf{k}})\\)",
+        "\\(\\frac{1}{6}(12 \\hat{\\mathbf{i}} + 12 \\hat{\\mathbf{j}} + \\hat{\\mathbf{k}})\\)",
+        "\\(\\frac{1}{6}(7 \\hat{\\mathbf{i}} + 12 \\hat{\\mathbf{j}} + \\hat{\\mathbf{k}})\\)"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: \\(\\frac{1}{6}(7 \\hat{\\mathbf{i}} + 12 \\hat{\\mathbf{j}} + \\hat{\\mathbf{k}})\\)",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: \\(\\frac{1}{6}(7 \\hat{\\mathbf{i}} + 12 \\hat{\\mathbf{j}} + \\hat{\\mathbf{k}})\\)",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10304
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics-10-t1",
+          "title": "आधारभूत संकल्पनाएँ, प्रकार एवं सदिशों का योगफल",
+          "titleEn": "Basic Concepts, Types & Addition of Vectors (10.3–10.5)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics-10-t1-s1",
+          "title": "दिक-कोसाइन, मात्रक सदिश एवं विभाजन सूत्र",
+          "titleEn": "Position Vector, Direction Cosines (l²+m²+n²=1), Types (10.3), Addition (10.4) & Multiplication by Scalar / Section Formula (10.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10356",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s1",
+      "topicCode": "10.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समीकरण $\\left(x^2 - 9x + 11\\right)^2 - (x - 4)(x - 5) = 3$ के सभी परिमेय मूलों का गुणनफल बराबर है",
+      "questionEn": "The product of all the rational roots of the equation $\\left(x^2 - 9x + 11\\right)^2 - (x - 4)(x - 5) = 3$, is equal to",
+      "options": [
+        "14",
+        "21",
+        "28",
+        "7"
+      ],
+      "optionsEn": [
+        "14",
+        "21",
+        "28",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 14",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 14",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.1",
+        "subtype:concept",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10356
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.1",
+          "id": "mathematics-10-t2-s1",
+          "title": "अदिश (डॉट) गुणनफल एवं प्रक्षेप",
+          "titleEn": "Scalar (Dot) Product (a·b = |a||b|cosθ), Projection & Angle"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10425",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s1",
+      "topicCode": "10.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\hat{a}$ एक मात्रक सदिश है जो सदिशों $\\vec{b}=\\hat{i}-2\\hat{j}+3\\hat{k}$ तथा $\\vec{c}=2\\hat{i}+3\\hat{j}-\\hat{k}$ के लंबवत है, और सदिश $\\hat{i}+\\hat{j}+\\hat{k}$ के साथ $\\cos^{-1}\\left(-\\frac{1}{3}\\right)$ का कोण बनाता है। यदि $\\hat{a}$ सदिश $\\hat{i}+\\alpha\\hat{j}+\\hat{k}$ के साथ $\\frac{\\pi}{3}$ का कोण बनाता है, तो $\\alpha$ का मान है:",
+      "questionEn": "Let $\\hat{a}$ be a unit vector perpendicular to the vectors $\\vec{b}=\\hat{i}-2\\hat{j}+3\\hat{k}$ and $\\vec{c}=2\\hat{i}+3\\hat{j}-\\hat{k}$, and makes an angle of $\\cos^{-1}\\left(-\\frac{1}{3}\\right)$ with the vector $\\hat{i}+\\hat{j}+\\hat{k}$. If $\\hat{a}$ makes an angle of $\\frac{\\pi}{3}$ with the vector $\\hat{i}+\\alpha\\hat{j}+\\hat{k}$, then the value of $\\alpha$ is:",
+      "options": [
+        "$\\sqrt{6}$",
+        "$-\\sqrt{6}$",
+        "$-\\sqrt{3}$",
+        "$\\sqrt{3}$"
+      ],
+      "optionsEn": [
+        "$\\sqrt{6}$",
+        "$-\\sqrt{6}$",
+        "$-\\sqrt{3}$",
+        "$\\sqrt{3}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $-\\sqrt{6}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $-\\sqrt{6}$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.1",
+        "subtype:concept",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10425
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.1",
+          "id": "mathematics-10-t2-s1",
+          "title": "अदिश (डॉट) गुणनफल एवं प्रक्षेप",
+          "titleEn": "Scalar (Dot) Product (a·b = |a||b|cosθ), Projection & Angle"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10481",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t1",
+      "subTopicId": "mathematics-10-t1-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए एक त्रिभुज के तीन शीर्षों के स्थिति सदिश $4 \\vec{p} + \\vec{q} - 3 \\vec{r}$, $-5 \\vec{p} + \\vec{q} + 2 \\vec{r}$, तथा $2 \\vec{p} - \\vec{q} + 2 \\vec{r}$ हैं। यदि त्रिभुज के लंबकेंद्र और परिकेंद्र के स्थिति सदिश क्रमशः $\\frac{\\vec{p} + \\vec{q} + \\vec{r}}{2}$ तथा $\\alpha \\vec{p} + \\beta \\vec{q} + \\gamma \\vec{r}$ हैं, तो $\\alpha + 2 \\beta + 5 \\gamma$ बराबर है:",
+      "questionEn": "Let the position vectors of three vertices of a triangle be $4 \\vec{p} + \\vec{q} - 3 \\vec{r}$, $-5 \\vec{p} + \\vec{q} + 2 \\vec{r}$, and $2 \\vec{p} - \\vec{q} + 2 \\vec{r}$. If the position vectors of the orthocenter and the circumcenter of the triangle are $\\frac{\\vec{p} + \\vec{q} + \\vec{r}}{2}$ and $\\alpha \\vec{p} + \\beta \\vec{q} + \\gamma \\vec{r}$ respectively, then $\\alpha + 2 \\beta + 5 \\gamma$ is equal to:",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "6"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "1",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 3",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 3",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10481
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics-10-t1",
+          "title": "आधारभूत संकल्पनाएँ, प्रकार एवं सदिशों का योगफल",
+          "titleEn": "Basic Concepts, Types & Addition of Vectors (10.3–10.5)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics-10-t1-s1",
+          "title": "दिक-कोसाइन, मात्रक सदिश एवं विभाजन सूत्र",
+          "titleEn": "Position Vector, Direction Cosines (l²+m²+n²=1), Types (10.3), Addition (10.4) & Multiplication by Scalar / Section Formula (10.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10517",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s2",
+      "topicCode": "10.6.2",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\vec{c}$, सदिश $\\vec{b} = \\lambda \\hat{i} + 4 \\hat{k}$, $\\lambda > 0$ का सदिश $\\vec{a} = \\hat{i} + 2 \\hat{j} + 2 \\hat{k}$ पर प्रक्षेप सदिश है। यदि $|\\vec{a} + \\vec{c}| = 7$ है, तो सदिशों $\\vec{b}$ और $\\vec{c}$ द्वारा निर्मित समांतर चतुर्भुज का क्षेत्रफल है:",
+      "questionEn": "Let $\\vec{c}$ be the projection vector of $\\vec{b} = \\lambda \\hat{i} + 4 \\hat{k}$, $\\lambda > 0$, on the vector $\\vec{a} = \\hat{i} + 2 \\hat{j} + 2 \\hat{k}$. If $|\\vec{a} + \\vec{c}| = 7$, then the area of the parallelogram formed by the vectors $\\vec{b}$ and $\\vec{c}$ is:",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "19"
+      ],
+      "optionsEn": [
+        "15",
+        "16",
+        "17",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 16",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 16",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.2",
+        "subtype:numerical",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10517
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.2",
+          "id": "mathematics-10-t2-s2",
+          "title": "सदिश (क्रॉस) गुणनफल एवं क्षेत्रफल",
+          "titleEn": "Vector (Cross) Product (a×b), Area of Parallelogram/Triangle & Scalar Triple Product"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10577",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t1",
+      "subTopicId": "mathematics-10-t1-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\vec{a}$ एक शून्येतर सदिश इस प्रकार है कि सदिशों $2\\hat{i}-\\hat{j}+2\\hat{k}$, $\\hat{i}+2\\hat{j}-2\\hat{k}$ और $\\hat{k}$ पर इसके प्रक्षेप बराबर हैं, तो $\\vec{a}$ के अनुदिश एक मात्रक सदिश है:",
+      "questionEn": "If $\\vec{a}$ is a nonzero vector such that its projections on the vectors $2\\hat{i}-\\hat{j}+2\\hat{k}$, $\\hat{i}+2\\hat{j}-2\\hat{k}$, and $\\hat{k}$ are equal, then a unit vector along $\\vec{a}$ is:",
+      "options": [
+        "\\frac{1}{\\sqrt{155}}(-7\\hat{i} + 9\\hat{j} + 5\\hat{k})",
+        "\\frac{1}{\\sqrt{155}}(-7\\hat{i} + 9\\hat{j} - 5\\hat{k})",
+        "\\frac{1}{\\sqrt{155}}(7\\hat{i} + 9\\hat{j} + 5\\hat{k})",
+        "\\frac{1}{\\sqrt{155}}(7\\hat{i} + 9\\hat{j} - 5\\hat{k})"
+      ],
+      "optionsEn": [
+        "\\frac{1}{\\sqrt{155}}(-7\\hat{i} + 9\\hat{j} + 5\\hat{k})",
+        "\\frac{1}{\\sqrt{155}}(-7\\hat{i} + 9\\hat{j} - 5\\hat{k})",
+        "\\frac{1}{\\sqrt{155}}(7\\hat{i} + 9\\hat{j} + 5\\hat{k})",
+        "\\frac{1}{\\sqrt{155}}(7\\hat{i} + 9\\hat{j} - 5\\hat{k})"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: \\frac{1}{\\sqrt{155}}(7\\hat{i} + 9\\hat{j} + 5\\hat{k})",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: \\frac{1}{\\sqrt{155}}(7\\hat{i} + 9\\hat{j} + 5\\hat{k})",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10577
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics-10-t1",
+          "title": "आधारभूत संकल्पनाएँ, प्रकार एवं सदिशों का योगफल",
+          "titleEn": "Basic Concepts, Types & Addition of Vectors (10.3–10.5)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics-10-t1-s1",
+          "title": "दिक-कोसाइन, मात्रक सदिश एवं विभाजन सूत्र",
+          "titleEn": "Position Vector, Direction Cosines (l²+m²+n²=1), Types (10.3), Addition (10.4) & Multiplication by Scalar / Section Formula (10.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10764",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s1",
+      "topicCode": "10.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "\\( (1919)^{1919} \\) के अंतिम दो अंकों का गुणनफल है _____",
+      "questionEn": "The product of the last two digits of \\( (1919)^{1919} \\) is _____",
+      "options": [
+        "62",
+        "63",
+        "64",
+        "66"
+      ],
+      "optionsEn": [
+        "62",
+        "63",
+        "64",
+        "66"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 63",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 63",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.1",
+        "subtype:numerical",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10764
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.1",
+          "id": "mathematics-10-t2-s1",
+          "title": "अदिश (डॉट) गुणनफल एवं प्रक्षेप",
+          "titleEn": "Scalar (Dot) Product (a·b = |a||b|cosθ), Projection & Angle"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11425",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t1",
+      "subTopicId": "mathematics-10-t1-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक त्रिभुज PQR में, S और T क्रमशः QR और PR पर इस प्रकार बिंदु हैं कि QS = 3SR और PT = 4TR है। माना M, PS और QT का प्रतिच्छेदन बिंदु है। अनुपात $\\frac{QM}{MT}$ ज्ञात कीजिए",
+      "questionEn": "In a triangle PQR, S and T are points on QR and PR respectively, such that QS = 3SR and PT = 4TR. Let M be the point of intersection of PS and QT. Find the ratio $\\frac{QM}{MT}$",
+      "options": [
+        "374",
+        "375",
+        "376",
+        "378"
+      ],
+      "optionsEn": [
+        "374",
+        "375",
+        "376",
+        "378"
+      ],
+      "correctIndex": 1,
+      "explanation": "माना\n$\\overset{\\rightarrow}{QP} = \\overset{\\rightarrow}{a},\\overset{\\rightarrow}{QR} = \\overset{\\rightarrow}{b},QM:MT = \\lambda:1,PM:MS = \\mu:1$\n$\\Rightarrow \\overset{\\rightarrow}{QT} = \\frac{4\\overset{\\rightarrow}{b} + \\overset{\\rightarrow}{a}}{5},\\overset{\\rightarrow}{QM} = \\frac{\\lambda}{\\lambda + 1}\\left( \\frac{4\\overset{\\rightarrow}{b} + \\overset{\\rightarrow}{a}}{5} \\right)$\nसाथ ही\n$\\overset{\\rightarrow}{QS} = \\frac{3}{4}\\overset{\\rightarrow}{b},\\overset{\\rightarrow}{QM} = \\frac{\\frac{3\\mu}{4}\\overset{\\rightarrow}{b} + \\overset{\\rightarrow}{a}}{\\mu + 1}$\n$\\Rightarrow \\frac{1}{\\mu + 1} = \\frac{\\lambda}{5(\\lambda + 1)}\\ and\\ \\frac{4\\lambda}{5(\\lambda + 1)} = \\frac{3\\mu}{4(\\mu + 1)} \\Rightarrow \\mu = \\frac{16}{3},\\lambda = \\frac{15}{4}$",
+      "explanationEn": "Let\n$\\overset{\\rightarrow}{QP} = \\overset{\\rightarrow}{a},\\overset{\\rightarrow}{QR} = \\overset{\\rightarrow}{b},QM:MT = \\lambda:1,PM:MS = \\mu:1$\n$\\Rightarrow \\overset{\\rightarrow}{QT} = \\frac{4\\overset{\\rightarrow}{b} + \\overset{\\rightarrow}{a}}{5},\\overset{\\rightarrow}{QM} = \\frac{\\lambda}{\\lambda + 1}\\left( \\frac{4\\overset{\\rightarrow}{b} + \\overset{\\rightarrow}{a}}{5} \\right)$\nAlso\n$\\overset{\\rightarrow}{QS} = \\frac{3}{4}\\overset{\\rightarrow}{b},\\overset{\\rightarrow}{QM} = \\frac{\\frac{3\\mu}{4}\\overset{\\rightarrow}{b} + \\overset{\\rightarrow}{a}}{\\mu + 1}$\n$\\Rightarrow \\frac{1}{\\mu + 1} = \\frac{\\lambda}{5(\\lambda + 1)}\\ and\\ \\frac{4\\lambda}{5(\\lambda + 1)} = \\frac{3\\mu}{4(\\mu + 1)} \\Rightarrow \\mu = \\frac{16}{3},\\lambda = \\frac{15}{4}$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:numerical",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11425
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics-10-t1",
+          "title": "आधारभूत संकल्पनाएँ, प्रकार एवं सदिशों का योगफल",
+          "titleEn": "Basic Concepts, Types & Addition of Vectors (10.3–10.5)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics-10-t1-s1",
+          "title": "दिक-कोसाइन, मात्रक सदिश एवं विभाजन सूत्र",
+          "titleEn": "Position Vector, Direction Cosines (l²+m²+n²=1), Types (10.3), Addition (10.4) & Multiplication by Scalar / Section Formula (10.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11429",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s2",
+      "topicCode": "10.6.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "माना $\\overset{\\rightarrow}{a} - \\overset{\\hat{}}{i} - \\overset{\\hat{}}{j},\\overset{\\rightarrow}{b} = \\overset{\\hat{}}{i} + \\overset{\\hat{}}{j} + \\overset{\\hat{}}{k}$ और $\\overset{\\rightarrow}{c}$ एक सदिश इस प्रकार है कि $\\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{c} + \\overset{\\rightarrow}{b} = \\overset{\\rightarrow}{0}\\ and\\ \\overset{\\rightarrow}{a} \\cdot \\overset{\\rightarrow}{c} = 4$ तो $|\\overset{\\rightarrow}{c}|^{2}$ बराबर है",
+      "questionEn": "Let\n$\\overset{\\rightarrow}{a} - \\overset{\\hat{}}{i} - \\overset{\\hat{}}{j},\\overset{\\rightarrow}{b} = \\overset{\\hat{}}{i} + \\overset{\\hat{}}{j} + \\overset{\\hat{}}{k}$\nand $\\overset{\\rightarrow}{c}$ be vector such that\n$\\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{c} + \\overset{\\rightarrow}{b} = \\overset{\\rightarrow}{0}\\ and\\ \\overset{\\rightarrow}{a} \\cdot \\overset{\\rightarrow}{c} = 4$\nthen\n$|\\overset{\\rightarrow}{c}|^{2}$ is equal to",
+      "options": [
+        "$\\frac{17}{2}$",
+        "$\\frac{19}{2}$",
+        "8",
+        "9"
+      ],
+      "optionsEn": [
+        "$\\frac{17}{2}$",
+        "$\\frac{19}{2}$",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\overset{\\rightarrow}{a} \\times \\left( \\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{c} \\right) + \\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{b} = 0$\n$(\\overset{\\rightarrow}{a} \\cdot \\overset{\\rightarrow}{c})\\overset{\\rightarrow}{a} - (\\overset{\\rightarrow}{a} \\cdot \\overset{\\rightarrow}{a})\\overset{\\rightarrow}{c} + \\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{b} = 0$\n$4\\overset{\\rightarrow}{a} - 2\\overset{\\rightarrow}{c} + \\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{b} = 0$\n$\\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{b} = \\left| \\begin{matrix}\n\\overset{\\hat{}}{i} & \\overset{\\hat{}}{j} & \\overset{\\hat{}}{k} \\\\\n1 & - 1 & 0 \\\\\n1 & 1 & 1\n\\end{matrix} \\right|$\n$= \\overset{\\hat{}}{i}( - 1) - \\overset{\\hat{}}{j}(1) + k(2)ww$\n$= - \\overset{\\hat{}}{}$",
+      "explanationEn": "$\\overset{\\rightarrow}{a} \\times \\left( \\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{c} \\right) + \\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{b} = 0$\n$(\\overset{\\rightarrow}{a} \\cdot \\overset{\\rightarrow}{c})\\overset{\\rightarrow}{a} - (\\overset{\\rightarrow}{a} \\cdot \\overset{\\rightarrow}{a})\\overset{\\rightarrow}{c} + \\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{b} = 0$\n$4\\overset{\\rightarrow}{a} - 2\\overset{\\rightarrow}{c} + \\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{b} = 0$\n$\\overset{\\rightarrow}{a} \\times \\overset{\\rightarrow}{b} = \\left| \\begin{matrix}\n\\overset{\\hat{}}{i} & \\overset{\\hat{}}{j} & \\overset{\\hat{}}{k} \\\\\n1 & - 1 & 0 \\\\\n1 & 1 & 1\n\\end{matrix} \\right|$\n$= \\overset{\\hat{}}{i}( - 1) - \\overset{\\hat{}}{j}(1) + k(2)ww$\n$= - \\overset{\\hat{}}",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.2",
+        "subtype:concept",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11429
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.2",
+          "id": "mathematics-10-t2-s2",
+          "title": "सदिश (क्रॉस) गुणनफल एवं क्षेत्रफल",
+          "titleEn": "Vector (Cross) Product (a×b), Area of Parallelogram/Triangle & Scalar Triple Product"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11450",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t1",
+      "subTopicId": "mathematics-10-t1-s1",
+      "topicCode": "10.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक $\\Delta$ABC में, यदि 2a^2 + 4b^2 + c^2 = 4ab + 2ac, तो त्रिभुज है",
+      "questionEn": "In a $\\Delta$ABC, if 2a^2 + 4b^2 + c^2 = 4ab + 2ac, then the\ntriangle is",
+      "options": [
+        "समकोण",
+        "अधिककोण",
+        "समबाहु",
+        "न्यूनकोण"
+      ],
+      "optionsEn": [
+        "Right angled",
+        "Obtuse angled",
+        "Equilateral",
+        "Acute angled"
+      ],
+      "correctIndex": 3,
+      "explanation": "a^2 - 4ab + (2b)^2 + a^2 - 2ac + c^2 = 0 $\\Rightarrow$ (a - 2b)^2 + (a - c)^2 = 0 $\\Rightarrow$ a = 2b और a = c",
+      "explanationEn": "a^2 - 4ab + (2b)^2 + a^2 - 2ac + c^2 = 0 $\\Rightarrow$ (a\n- 2b)^2 + (a - c)^2 = 0 $\\Rightarrow$ a = 2b & a = c",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.2.1",
+        "subtype:concept",
+        "topic:10.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11450
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.2",
+          "id": "mathematics-10-t1",
+          "title": "आधारभूत संकल्पनाएँ, प्रकार एवं सदिशों का योगफल",
+          "titleEn": "Basic Concepts, Types & Addition of Vectors (10.3–10.5)"
+        },
+        "subTopic": {
+          "code": "10.2.1",
+          "id": "mathematics-10-t1-s1",
+          "title": "दिक-कोसाइन, मात्रक सदिश एवं विभाजन सूत्र",
+          "titleEn": "Position Vector, Direction Cosines (l²+m²+n²=1), Types (10.3), Addition (10.4) & Multiplication by Scalar / Section Formula (10.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11464",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s1",
+      "topicCode": "10.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक त्रिभुज की दो भुजाओं की लंबाई 2 और $\\sqrt{3}$ है तथा भुजाओं के बीच का कोण $\\frac{\\pi}{6}$ है, तो त्रिभुज की परित्रिज्या है",
+      "questionEn": "Length of two sides of a triangle are 2 and $\\sqrt{3}$ and angle\nbetween the sides is $\\frac{\\pi}{6}$, then circumradius of the triangle\nis",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "$cos\\frac{\\pi}{6} = \\frac{4 + 3 - a^{2}}{2 \\cdot (2)(\\sqrt{3})} \\Rightarrow \\frac{\\sqrt{3}}{2} = \\frac{7 - a^{2}}{4\\sqrt{3}}$\n$\\Rightarrow$ a = 1\n$R = \\frac{a}{2sinA} = \\frac{1}{2sin\\frac{\\pi}{6}} = 1$",
+      "explanationEn": "$cos\\frac{\\pi}{6} = \\frac{4 + 3 - a^{2}}{2 \\cdot (2)(\\sqrt{3})} \\Rightarrow \\frac{\\sqrt{3}}{2} = \\frac{7 - a^{2}}{4\\sqrt{3}}$\n$\\Rightarrow$ a = 1\n$R = \\frac{a}{2sinA} = \\frac{1}{2sin\\frac{\\pi}{6}} = 1$",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.1",
+        "subtype:numerical",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11464
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.1",
+          "id": "mathematics-10-t2-s1",
+          "title": "अदिश (डॉट) गुणनफल एवं प्रक्षेप",
+          "titleEn": "Scalar (Dot) Product (a·b = |a||b|cosθ), Projection & Angle"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11485",
+      "chapterId": 10,
+      "chapterTitle": "सदिश बीजगणित",
+      "chapterTitleEn": "Vector Algebra",
+      "topicId": "mathematics-10-t2",
+      "subTopicId": "mathematics-10-t2-s1",
+      "topicCode": "10.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\Delta$ABC में, यदि $\\angle$B = 90° तो",
+      "questionEn": "In $\\Delta$ABC, If $\\angle$B = 90° then",
+      "options": [
+        "$r = \\frac{AB + BC - AC}{2}$",
+        "$r = \\frac{AB + AC - BC}{2}$",
+        "$R = \\frac{r - s}{4}$",
+        "$R = \\frac{s - r}{3}$"
+      ],
+      "optionsEn": [
+        "$r = \\frac{AB + BC - AC}{2}$",
+        "$r = \\frac{AB + AC - BC}{2}$",
+        "$R = \\frac{r - s}{4}$",
+        "$R = \\frac{s - r}{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\because$ r = (s - b)\n$tan\\frac{B}{2} = \\frac{2(s - b)}{2} = \\frac{c + a - b}{2}$\n$\\therefore$ $R = \\frac{b}{2}$\n$\\because$ $r = (s - b)tan\\frac{B}{2} =$ $\\Rightarrow$ r = s - b\n$\\Rightarrow$ r = s - 2R",
+      "explanationEn": "$\\because$ r = (s - b)\n$tan\\frac{B}{2} = \\frac{2(s - b)}{2} = \\frac{c + a - b}{2}$\n$\\therefore$ $R = \\frac{b}{2}$\n$\\because$ $r = (s - b)tan\\frac{B}{2} =$ $\\Rightarrow$ r = s - b\n$\\Rightarrow$ r = s - 2R",
+      "tags": [
+        "board:all",
+        "chapter:ch10",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:10.6.1",
+        "subtype:concept",
+        "topic:10.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11485
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 10,
+          "code": "CH10",
+          "title": "सदिश बीजगणित",
+          "titleEn": "Vector Algebra"
+        },
+        "topic": {
+          "code": "10.6",
+          "id": "mathematics-10-t2",
+          "title": "दो सदिशों का गुणनफल",
+          "titleEn": "Product of Two Vectors"
+        },
+        "subTopic": {
+          "code": "10.6.1",
+          "id": "mathematics-10-t2-s1",
+          "title": "अदिश (डॉट) गुणनफल एवं प्रक्षेप",
+          "titleEn": "Scalar (Dot) Product (a·b = |a||b|cosθ), Projection & Angle"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
     }
   ],
   "shortQuestions": [
@@ -33037,8 +36319,13 @@
         "multi-exam",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:subjective",
         "skill:concept",
@@ -33118,9 +36405,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ]

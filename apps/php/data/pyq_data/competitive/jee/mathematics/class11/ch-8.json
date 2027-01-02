@@ -3,7 +3,7 @@
   "chapterId": 8,
   "chapterTitle": "अध्याय 8",
   "chapterTitleEn": "Chapter 8",
-  "totalMcqs": 220,
+  "totalMcqs": 247,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-2780",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -27074,6 +27126,3254 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10563",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि श्रेणी \n\\( \\frac{4 \\cdot 1}{1 + 4 \\cdot 1^4} + \\frac{4 \\cdot 2}{1 + 4 \\cdot 2^4} + \\frac{4 \\cdot 3}{1 + 4 \\cdot 3^4} + \\ldots \\) के प्रथम 10 पदों का योगफल \\( \\frac{m}{n} \\) है, जहाँ gcd(m, n) = 1 है, तो m + n किसके बराबर है:",
+      "questionEn": "If the sum of the first 10 terms of the series \n\\( \\frac{4 \\cdot 1}{1 + 4 \\cdot 1^4} + \\frac{4 \\cdot 2}{1 + 4 \\cdot 2^4} + \\frac{4 \\cdot 3}{1 + 4 \\cdot 3^4} + \\ldots \\) is \\( \\frac{m}{n} \\), where gcd(m, n) = 1, then m + n is equal to:",
+      "options": [
+        "440",
+        "441",
+        "442",
+        "444"
+      ],
+      "optionsEn": [
+        "440",
+        "441",
+        "442",
+        "444"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 441",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 441",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10563
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10568",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दस पदों वाले ऐसे अनुक्रमों की संख्या, जिनके पद या तो $0$, $1$, या $2$ हैं, और जिनमें ठीक पाँच $1$ तथा ठीक तीन $2$ शामिल हैं, किसके बराबर है:",
+      "questionEn": "The number of sequences of ten terms, whose terms are either $0$, $1$, or $2$, that contain exactly five $1$’s and exactly three $2$’s is equal to:",
+      "options": [
+        "360",
+        "45",
+        "2520",
+        "1820"
+      ],
+      "optionsEn": [
+        "360",
+        "45",
+        "2520",
+        "1820"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 2520",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 2520",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10568
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10643",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अनंत श्रेणी $\\cot^{-1}\\left(\\tfrac{7}{4}\\right)+\\cot^{-1}\\left(\\tfrac{19}{4}\\right)+\\cot^{-1}\\left(\\tfrac{39}{4}\\right)+\\cot^{-1}\\left(\\tfrac{67}{4}\\right)+\\ldots$ का योगफल है:",
+      "questionEn": "The sum of the infinite series $\\cot^{-1}\\left(\\tfrac{7}{4}\\right)+\\cot^{-1}\\left(\\tfrac{19}{4}\\right)+\\cot^{-1}\\left(\\tfrac{39}{4}\\right)+\\cot^{-1}\\left(\\tfrac{67}{4}\\right)+\\ldots$ is:",
+      "options": [
+        "\\frac{\\pi}{2}+\\tan^{-1}\\left(\\frac{1}{2}\\right)",
+        "\\frac{\\pi}{2}-\\cot^{-1}\\left(\\frac{1}{2}\\right)",
+        "\\frac{\\pi}{2}+\\cot^{-1}\\left(\\frac{1}{2}\\right)",
+        "\\frac{\\pi}{2}-\\tan^{-1}\\left(\\frac{1}{2}\\right)"
+      ],
+      "optionsEn": [
+        "\\frac{\\pi}{2}+\\tan^{-1}\\left(\\frac{1}{2}\\right)",
+        "\\frac{\\pi}{2}-\\cot^{-1}\\left(\\frac{1}{2}\\right)",
+        "\\frac{\\pi}{2}+\\cot^{-1}\\left(\\frac{1}{2}\\right)",
+        "\\frac{\\pi}{2}-\\tan^{-1}\\left(\\frac{1}{2}\\right)"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: \\frac{\\pi}{2}-\\tan^{-1}\\left(\\frac{1}{2}\\right)",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: \\frac{\\pi}{2}-\\tan^{-1}\\left(\\frac{1}{2}\\right)",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10643
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10653",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि श्रेणी \\(\\displaystyle\\frac{4\\cdot1}{4+3\\cdot1^2+1^4}+\\frac{4\\cdot2}{4+3\\cdot2^2+2^4}+\\frac{4\\cdot3}{4+3\\cdot3^2+3^4}+\\dots\\) के प्रथम 20 पदों का योगफल \\(\\tfrac{m}{n}\\) है, जहाँ \\(m\\) और \\(n\\) सह-अभाज्य हैं, तो \\(m+n\\) किसके बराबर है:",
+      "questionEn": "If the sum of the first 20 terms of the series \\(\\displaystyle\\frac{4\\cdot1}{4+3\\cdot1^2+1^4}+\\frac{4\\cdot2}{4+3\\cdot2^2+2^4}+\\frac{4\\cdot3}{4+3\\cdot3^2+3^4}+\\dots\\) is \\(\\tfrac{m}{n}\\), where \\(m\\) and \\(n\\) are coprime, then \\(m+n\\) is equal to:",
+      "options": [
+        "423",
+        "420",
+        "421",
+        "422"
+      ],
+      "optionsEn": [
+        "423",
+        "420",
+        "421",
+        "422"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 421",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 421",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10653
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-10716",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "श्रेणी\n\\[ 2 \\times 1 \\times \\binom{20}{4} - 3 \\times 2 \\times \\binom{20}{5} + 4 \\times 3 \\times \\binom{20}{6} - 5 \\times 4 \\times \\binom{20}{7} + \\ldots + 18 \\times 17 \\times \\binom{20}{20} \\]\nका योग किसके बराबर है:",
+      "questionEn": "The sum of the series \n\\[ 2 \\times 1 \\times \\binom{20}{4} - 3 \\times 2 \\times \\binom{20}{5} + 4 \\times 3 \\times \\binom{20}{6} - 5 \\times 4 \\times \\binom{20}{7} + \\ldots + 18 \\times 17 \\times \\binom{20}{20} \\] \nis equal to:",
+      "options": [
+        "33",
+        "34",
+        "35",
+        "37"
+      ],
+      "optionsEn": [
+        "33",
+        "34",
+        "35",
+        "37"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 34",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 34",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10716
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11169",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि 28 और 10 के बीच 11 समांतर माध्य (A.M.) रखे जाते हैं, तो पूर्णांक समांतर माध्यों की संख्या ज्ञात कीजिए।",
+      "questionEn": "If 11 A.M.s are inserted between 28 and 10, then find the number\nof integral A.M's.",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "चूंकि $A_{1},A_{2},A_{3},\\ldots\\ldots,A_{11}$, 28 और 10 के बीच 11 समांतर माध्य हैं।\n∴ $28,A_{1},A_{2},\\ldots\\ldots\\ldots,A_{11},10$ समांतर श्रेढ़ी (A.P.) में हैं।\nमान लीजिए A.P. का सार्व अंतर d है।\nसाथ ही पदों की संख्या = 13\n$10 = T_{13} = T_{1} + 12d = 28 + 12d$\n$\\therefore d = \\frac{10 - 28}{12} = - \\frac{18}{12} = - \\frac{3}{2}$\nपूर्णांक समांतर माध्यों की संख्या है",
+      "explanationEn": "Since $A_{1},A_{2},A_{3},\\ldots\\ldots,A_{11}\\ be\\ 11$ A.M.s\nbetween 28 and 10.\n∴ $28,A_{1},A_{2},\\ldots\\ldots\\ldots,A_{11},10\\ are\\ in\\ A.P.\\ $ \n be the common difference of A.P.\nAlso the number of terms =13\n$10 = T_{13} = T_{1} + 12d = 28 + 12d$\n$\\therefore d = \\frac{10 - 28}{12} = - \\frac{18}{12} = - \\frac{3}{2}$\nNumber of integral A.M's is",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11169
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11188",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\sum_{r = 1}^{n}{\\frac{1}{\\sqrt{a + r}x + \\sqrt{a + (r - 1)x}}\\ }$ का मान है:",
+      "questionEn": "The value of\n$\\sum_{r = 1}^{n}{\\frac{1}{\\sqrt{a + r}x + \\sqrt{a + (r - 1)x}}\\ }$is",
+      "options": [
+        "$\\frac{n}{\\sqrt{a} + \\sqrt{a + nx}}$",
+        "$\\frac{n}{\\sqrt{a} - \\sqrt{a + nx}}$",
+        "$\\frac{\\sqrt{a + nx} - \\sqrt{a}}{2x}$",
+        "$\\frac{\\sqrt{a} + \\sqrt{a + nx}}{x}$"
+      ],
+      "optionsEn": [
+        "$\\frac{n}{\\sqrt{a} + \\sqrt{a + nx}}$",
+        "$\\frac{n}{\\sqrt{a} - \\sqrt{a + nx}}$",
+        "$\\frac{\\sqrt{a + nx} - \\sqrt{a}}{2x}$",
+        "$\\frac{\\sqrt{a} + \\sqrt{a + nx}}{x}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$S = \\sum_{r = 1}^{n}\\mspace{2mu}\\frac{1}{\\sqrt{a + rx} + \\sqrt{a + (r - 1)x}}$\nहर का परिमेयीकरण करें।\n$S = \\sum_{r = 1}^{n}\\mspace{2mu}\\frac{\\sqrt{a + rx} - \\sqrt{a + (r - 1)x}}{x}$\n$$\\Rightarrow S = + + (r - $$\n$\\Rightarrow x\\ S = \\left( \\sqrt{a + r} - \\sqrt{a} \\right)\\left( \\sqrt{a + 2x} - \\sqrt{a + x} \\right)$\n$+ \\left( \\sqrt{a + 3} - \\sqrt{a + 2x} \\right) +$.................+$\\left( \\sqrt{a + (n - 1)x} - \\sqrt{a + (n - 2)}x \\right)$\n$+ \\left( \\sqrt{a + nx} - \\sqrt{a + (n - 1)}x \\right)$\n$\\Rightarrow \\times S = \\sqrt{a + nx} - \\sqrt{a}$\n$\\Rightarrow \\overset{˙}{\\alpha} = \\frac{\\sqrt{a + nx} - \\sqrt{a}}{x}$\nअंश का परिमेयीकरण करें\n$\\Rightarrow S = \\frac{n}{\\sqrt{a + nx} + \\sqrt{a}}$",
+      "explanationEn": "$S = \\sum_{r = 1}^{n}\\mspace{2mu}\\frac{1}{\\sqrt{a + rx} + \\sqrt{a + (r - 1)x}}$\nRationalize the denominator.\n$S = \\sum_{r = 1}^{n}\\mspace{2mu}\\frac{\\sqrt{a + rx} - \\sqrt{a + (r - 1)x}}{x}$\n$$\\Rightarrow S = + + (r - $$\n$\\Rightarrow x\\ S = \\left( \\sqrt{a + r} - \\sqrt{a} \\right)\\left( \\sqrt{a + 2x} - \\sqrt{a + x} \\right)$\n$+ \\left( \\sqrt{a + 3} - \\sqrt{a + 2x} \\right) +$.................+$\\left( \\sqrt{a + (n - 1)x} - \\sqrt{a + (n - 2)}x \\right)$\n$+ \\left( \\sqrt{a + nx} - \\sqrt{a + (n - 1)}x \\right)$\n$\\Rightarrow \\times S = \\sqrt{a + nx} - \\sqrt{a}$\n$\\Rightarrow \\overset{˙}{\\alpha} = \\frac{\\sqrt{a + nx} - \\sqrt{a}}{x}$\nRationalize the numerator\n$\\Rightarrow S = \\frac{n}{\\sqrt{a + nx} + \\sqrt{a}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11188
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11196",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि S एक गुणोत्तर श्रेढ़ी (G.P.) का अनंत तक योग है जिसका प्रथम पद a है, तो प्रथम n पदों का योग है:",
+      "questionEn": "If S is the sum to infinity of a G.P. whose first term is \nthen the sum of the first n terms is",
+      "options": [
+        "$S\\left( 1 - \\frac{a}{S} \\right)^{n}$",
+        "$S\\left\\lbrack 1 - \\left( 1 - \\frac{a}{S} \\right)^{n} \\right\\rbrack$",
+        "$\\ a\\ \\left\\lbrack 1 - \\left( 1 - \\frac{a}{S} \\right)^{n} \\right\\rbrack$",
+        "$S\\left\\lbrack 1 - \\left( 1 - \\frac{S}{a} \\right)^{n} \\right\\rbrack$"
+      ],
+      "optionsEn": [
+        "$S\\left( 1 - \\frac{a}{S} \\right)^{n}$",
+        "$S\\left\\lbrack 1 - \\left( 1 - \\frac{a}{S} \\right)^{n} \\right\\rbrack$",
+        "$\\ a\\ \\left\\lbrack 1 - \\left( 1 - \\frac{a}{S} \\right)^{n} \\right\\rbrack$",
+        "$S\\left\\lbrack 1 - \\left( 1 - \\frac{S}{a} \\right)^{n} \\right\\rbrack$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$S = \\frac{9}{1 - \\gamma}$\n$\\Rightarrow r = 1 - a/3$\n$S_{n} = \\frac{a\\left( 1 - r^{n} \\right)}{(1 - r)} = \\frac{a\\left( 1 - (1 - a/s)^{n} \\right)}{1 - (1 - 9/s)}$\n$= s\\left( 1 - (1 - a/s)^{n} \\right)$.",
+      "explanationEn": "$S = \\frac{9}{1 - \\gamma}$\n$\\Rightarrow r = 1 - a/3$\n$S_{n} = \\frac{a\\left( 1 - r^{n} \\right)}{(1 - r)} = \\frac{a\\left( 1 - (1 - a/s)^{n} \\right)}{1 - (1 - 9/s)}$\n$= s\\left( 1 - (1 - a/s)^{n} \\right)$.",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11196
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11211",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "किसी समांतर श्रेढ़ी (AP) का 7वाँ पद 40 है, तो प्रथम 13 पदों का योग है:",
+      "questionEn": "7^th term of an AP is 40, then the sum of first 13 terms is",
+      "options": [
+        "53",
+        "520",
+        "1040",
+        "2080"
+      ],
+      "optionsEn": [
+        "53",
+        "520",
+        "1040",
+        "2080"
+      ],
+      "correctIndex": 1,
+      "explanation": "$S_{13} = \\frac{13}{2}\\lbrack 2a + 12d\\rbrack$\n$= 13 \\times T_{7}$\n= 520",
+      "explanationEn": "$S_{13} = \\frac{13}{2}\\lbrack 2a + 12d\\rbrack$\n$= 13 \\times T_{7}$\n= 520",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11211
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11254",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अनंत श्रेणी\n$\\frac{1.3}{2} + \\frac{3.5}{2^{2}} + \\frac{5.7}{2^{3}} + \\frac{7.9}{2^{4}} + \\ldots...\\infty$ का योग है",
+      "questionEn": "The sum of infinite series\n$\\frac{1.3}{2} + \\frac{3.5}{2^{2}} + \\frac{5.7}{2^{3}} + \\frac{7.9}{2^{4}} + \\ldots...\\infty$",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "optionsEn": [
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "correctIndex": 2,
+      "explanation": "$S = \\frac{1 \\cdot 3}{2} + \\frac{3 \\cdot 5}{2^{2}} + \\frac{5 \\cdot 7}{2^{3}} + \\frac{7 \\cdot 9}{2^{4}} + \\cdots\\infty$\n$\\frac{3}{2} = \\frac{1 \\cdot 3}{2^{2}} + \\frac{3 \\cdot 5}{2^{3}} + \\frac{5 \\cdot 7}{24} + \\cdots\\infty$\n$S - \\frac{5}{2} = \\frac{3}{2} + \\frac{12}{2^{2}} + \\frac{20}{2^{3}} + \\cdots\\infty$\n$\\Rightarrow \\frac{5}{2} = \\frac{3}{2} + 3 + \\frac{5}{2} + \\frac{7}{2^{2}} + \\frac{9}{2^{3}} + \\cdots \\cdot \\infty$\n$\\Rightarrow \\frac{5}{4} = \\frac{3}{4} + \\frac{3}{2} + \\frac{5}{2^{2}} + \\frac{7}{2^{3}} + \\frac{9}{2^{4}} + \\cdots\\infty$\n$\\frac{5}{2} - \\frac{5}{4} = \\frac{15}{4} + \\left( \\frac{2}{2} + \\frac{2}{2^{2}} + \\frac{2}{2^{3}} + \\cdots\\infty \\right)$\n$\\Rightarrow \\frac{3}{4} = \\frac{15}{4} + \\frac{1}{1 - 1/2}$\n$\\Rightarrow S = 23$",
+      "explanationEn": "$S = \\frac{1 \\cdot 3}{2} + \\frac{3 \\cdot 5}{2^{2}} + \\frac{5 \\cdot 7}{2^{3}} + \\frac{7 \\cdot 9}{2^{4}} + \\cdots\\infty$\n$\\frac{3}{2} = \\frac{1 \\cdot 3}{2^{2}} + \\frac{3 \\cdot 5}{2^{3}} + \\frac{5 \\cdot 7}{24} + \\cdots\\infty$\n$S - \\frac{5}{2} = \\frac{3}{2} + \\frac{12}{2^{2}} + \\frac{20}{2^{3}} + \\cdots\\infty$\n$\\Rightarrow \\frac{5}{2} = \\frac{3}{2} + 3 + \\frac{5}{2} + \\frac{7}{2^{2}} + \\frac{9}{2^{3}} + \\cdots \\cdot \\infty$\n$\\Rightarrow \\frac{5}{4} = \\frac{3}{4} + \\frac{3}{2} + \\frac{5}{2^{2}} + \\frac{7}{2^{3}} + \\frac{9}{2^{4}} + \\cdots\\infty$\n$\\frac{5}{2} - \\frac{5}{4} = \\frac{15}{4} + \\left( \\frac{2}{2} + \\frac{2}{2^{2}} + \\frac{2}{2^{3}} + \\cdots\\infty \\right)$\n$\\Rightarrow \\frac{3}{4} = \\frac{15}{4} + \\frac{1}{1 - 1/2}$\n$\\Rightarrow S = 23$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11254
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11262",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए दो क्रमागत प्राकृत संख्याओं a और b (a > b) के बीच 6 समांतर माध्य $A_{1},A_{2},A_{3},A_{4},A_{5},A_{6}$ डाले गए हैं। यदि $A_{1}^{2} - A_{2}^{2} + A_{3}^{2} - A_{4}^{2} + A_{5}^{2} - A_{6}^{2}$ एक अभाज्य संख्या के बराबर है, तो इसका मान बराबर है",
+      "questionEn": "Let 6 Arithmetic means $A_{1},A_{2},A_{3},A_{4},A_{5},A_{6}$ are\ninserted between two consecutive natural number a and (a > b). If\n$A_{1}^{2} - A_{2}^{2} + A_{3}^{2} - A_{4}^{2} + A_{5}^{2} - A_{6}^{2}$\nis equal to prime number then is equal to",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "$b_{1}\\ A_{1},\\ \\ A_{2},\\ \\ A_{3}\\ \\cdots\\cdots\\cdots,a$\n$A_{1} = b + d$\n$A_{2} = b + 2d$\n$\\begin{matrix}\n\\because & a = b + 1\n\\end{matrix}$\n$\\Rightarrow a - b = 1$\n$\\Rightarrow d = \\frac{a - b}{7} = \\frac{1}{7}$\n$\\Rightarrow A_{1} = b + \\frac{1}{7}$\n$A_{2} = b + \\frac{2}{7}$\n$\\Rightarrow \\ A_{1}^{2} - A_{2}^{2} + A_{3}^{2} - A_{4}^{2} + A_{5}^{2} - A_{6}^{2}$\n$= \\left( A_{1} + A_{2} \\right)\\left( A_{1} - A_{2} \\right) + \\left( A_{3} - A_{4} \\right)\\left( A_{3} + A_{4} \\right) + \\left( A_{5} - A_{6} \\right)\\left( A_{5} + A_{6} \\right)$\n$= \\left( 2b + \\frac{3}{7} \\right)\\frac{1}{7} + \\left( 2b + \\frac{7}{7} \\right)\\left( \\frac{1}{7} \\right) + \\left( 2b + \\frac{11}{7} \\right)\\frac{1}{7}$\n$= \\frac{1}{7}\\left( 6b + \\frac{3 + 7 + 11}{7} \\right)$\n$= \\frac{1}{7}(6b + 3) = \\frac{3}{7}(2b + 1) \\Rig$",
+      "explanationEn": "$b_{1}\\ A_{1},\\ \\ A_{2},\\ \\ A_{3}\\ \\cdots\\cdots\\cdots,a$\n$A_{1} = b + d$\n$A_{2} = b + 2d$\n$\\begin{matrix}\n\\because & a = b + 1\n\\end{matrix}$\n$\\Rightarrow a - b = 1$\n$\\Rightarrow d = \\frac{a - b}{7} = \\frac{1}{7}$\n$\\Rightarrow A_{1} = b + \\frac{1}{7}$\n$A_{2} = b + \\frac{2}{7}$\n$\\Rightarrow \\ A_{1}^{2} - A_{2}^{2} + A_{3}^{2} - A_{4}^{2} + A_{5}^{2} - A_{6}^{2}$\n$= \\left( A_{1} + A_{2} \\right)\\left( A_{1} - A_{2} \\right) + \\left( A_{3} - A_{4} \\right)\\left( A_{3} + A_{4} \\right) + \\left( A_{5} - A_{6} \\right)\\left( A_{5} + A_{6} \\right)$\n$= \\left( 2b + \\frac{3}{7} \\right)\\frac{1}{7} + \\left( 2b + \\frac{7}{7} \\right)\\left( \\frac{1}{7} \\right) + \\left( 2b + \\frac{11}{7} \\right)\\frac{1}{7}$\n$= \\frac{1}{7}\\left( 6b + \\frac{3 + 7 + 11}{7} \\right)$\n$= \\frac{1}{7}(6b + 3) = \\frac{3}{7}(2b + 1) \\Rig",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11262
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11272",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए S = $\\sum_{n = 1}^{9999}\\mspace{2mu}\\frac{1}{(\\sqrt{n} + \\sqrt{n + 1})(\\sqrt[4]{n} + \\sqrt[4]{n + 1})}$, तो 2S बराबर है",
+      "questionEn": "Let S =\n$\\sum_{n = 1}^{9999}\\mspace{2mu}\\frac{1}{(\\sqrt{n} + \\sqrt{n + 1})(\\sqrt[4]{n} + \\sqrt[4]{n + 1})}$, then 2S equals",
+      "options": [
+        "13.5",
+        "18.0",
+        "22.5",
+        "31.5"
+      ],
+      "optionsEn": [
+        "13.5",
+        "18.0",
+        "22.5",
+        "31.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "दिया गया है,\n$S = \\sum_{n = 1}^{9999}\\mspace{2mu}\\frac{1}{(\\sqrt{n} + \\sqrt{n + 1})(\\sqrt[4]{n} + \\sqrt[4]{n + 1})}$\n$S = \\sum_{n = 1}^{9999}\\mspace{2mu}\\frac{1}{(\\sqrt{n} + \\sqrt{n + 1})(\\sqrt[4]{n} + \\sqrt[4]{n + 1})}\\left( \\frac{\\sqrt[4]{n} - \\sqrt[4]{n + 1}}{\\sqrt[4]{n} - \\sqrt[4]{n + 1}} \\right)$\n$= \\sum_{n = 1}^{9999}\\mspace{2mu}\\left( (n + 1)^{1/4} - n^{1/4} \\right)$\n$= \\left( \\left( 2^{\\frac{1}{4}} - 1 \\right) + \\left( 3^{\\frac{1}{4}} - 2^{\\frac{1}{4}} \\right) + \\left( 4^{\\frac{1}{4}} - 3^{\\frac{1}{4}} \\right) + \\ldots + \\left( (9999 + 1)^{\\frac{1}{4}} - (9999)^{\\frac{1}{4}} \\right) \\right)$\n$= \\left( 10^{4} \\right)^{\\frac{1}{4}} - 1 = 9$",
+      "explanationEn": "Given,\n$S = \\sum_{n = 1}^{9999}\\mspace{2mu}\\frac{1}{(\\sqrt{n} + \\sqrt{n + 1})(\\sqrt[4]{n} + \\sqrt[4]{n + 1})}$\n$S = \\sum_{n = 1}^{9999}\\mspace{2mu}\\frac{1}{(\\sqrt{n} + \\sqrt{n + 1})(\\sqrt[4]{n} + \\sqrt[4]{n + 1})}\\left( \\frac{\\sqrt[4]{n} - \\sqrt[4]{n + 1}}{\\sqrt[4]{n} - \\sqrt[4]{n + 1}} \\right)$\n$= \\sum_{n = 1}^{9999}\\mspace{2mu}\\left( (n + 1)^{1/4} - n^{1/4} \\right)$\n$= \\left( \\left( 2^{\\frac{1}{4}} - 1 \\right) + \\left( 3^{\\frac{1}{4}} - 2^{\\frac{1}{4}} \\right) + \\left( 4^{\\frac{1}{4}} - 3^{\\frac{1}{4}} \\right) + \\ldots + \\left( (9999 + 1)^{\\frac{1}{4}} - (9999)^{\\frac{1}{4}} \\right) \\right)$\n$= \\left( 10^{4} \\right)^{\\frac{1}{4}} - 1 = 9$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11272
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11289",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\frac{1}{6}sin\\theta,cos\\theta,tan\\theta$ गुणोत्तर श्रेढ़ी (G.P.) में हैं, तो $\\theta$ किसके बराबर है $(n \\in Z)$?",
+      "questionEn": "If $\\frac{1}{6}sin\\theta,cos\\theta,tan\\theta$ are in G.P. then\n$\\theta$ is equal to $(n \\in Z)$",
+      "options": [
+        "$2n\\pi \\pm \\frac{\\pi}{3}$",
+        "$2n\\pi \\pm \\frac{\\pi}{6}$",
+        "$\\ n\\pi + ( - 1)^{n}\\frac{\\pi}{3}$",
+        "$n\\pi \\pm \\frac{\\pi}{3}$"
+      ],
+      "optionsEn": [
+        "$2n\\pi \\pm \\frac{\\pi}{3}$",
+        "$2n\\pi \\pm \\frac{\\pi}{6}$",
+        "$\\ n\\pi + ( - 1)^{n}\\frac{\\pi}{3}$",
+        "$n\\pi \\pm \\frac{\\pi}{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\cos^{2}\\theta = \\frac{1}{6}sin\\theta.tan\\theta$\n$6\\cos^{3}\\theta = 1 - \\cos^{2}\\theta$\n$6\\cos^{3}\\theta + \\cos^{2}\\theta - 1 = 0$\n$(2cos\\theta - 1)(3\\cos^{2}\\theta + 2cos\\theta + 1) = 0$\n$cos\\theta = \\frac{1}{2} \\Rightarrow \\theta = 2n\\pi \\pm \\frac{\\pi}{3},n \\in Z$",
+      "explanationEn": "$\\cos^{2}\\theta = \\frac{1}{6}sin\\theta.tan\\theta$\n$6\\cos^{3}\\theta = 1 - \\cos^{2}\\theta$\n$6\\cos^{3}\\theta + \\cos^{2}\\theta - 1 = 0$\n$(2cos\\theta - 1)(3\\cos^{2}\\theta + 2cos\\theta + 1) = 0$\n$cos\\theta = \\frac{1}{2} \\Rightarrow \\theta = 2n\\pi \\pm \\frac{\\pi}{3},n \\in Z$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11289
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11298",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक ह्रासमान गुणोत्तर श्रेढ़ी (G.P.) में जिसका सार्वअनुपात इस प्रकार है कि $|x| < 1,x \\neq 0$, चौथे पद का दूसरे पद से अनुपात $1/16$ है और 3^rd पद का 2^nd पद के वर्ग से अनुपात 1/9 है। इस गुणोत्तर श्रेढ़ी के अनंत पदों तक का योग $\\lambda$ है, तो $\\frac{\\lambda}{4}$ ज्ञात कीजिए।",
+      "questionEn": "In a decreasing G.P. with common ratio such that\n$|x| < 1,x \\neq 0$, the ratio of fourth term to second term is $1/16$ &\nratio of 3^rd term to the square of 2^nd term is 1/9 The sum up to\ninfinite terms of this G.P. is $\\lambda$ find $\\ \\frac{\\lambda}{4}$.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{T_{4}}{T_{2}} = \\frac{ax^{3}}{ax} = \\frac{1}{16},x = \\pm \\frac{1}{4}$\nह्रासमान G.P. अतः $x = \\frac{1}{4}$\n$\\frac{T_{3}}{T_{2}} = \\frac{1}{9} \\Rightarrow a = 9$\nअतः $\\frac{a}{1 - x} = 12$",
+      "explanationEn": "$\\frac{T_{4}}{T_{2}} = \\frac{ax^{3}}{ax} = \\frac{1}{16},x = \\pm \\frac{1}{4}$\ndecreasing G.P. So$\\ x = \\frac{1}{4}$\n$\\frac{T_{3}}{T_{2}} = \\frac{1}{9} \\Rightarrow a = 9$\nSo $\\frac{a}{1 - x} = 12$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11298
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11305",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दो धनात्मक संख्याओं का हरात्मक माध्य (H.M.) 4 है। यदि उनका समांतर माध्य A और गुणोत्तर माध्य G संबंध 2A + G^2 = 27 को संतुष्ट करते हैं, तो संख्याएँ हैं।",
+      "questionEn": "The H. M. of two positive numbers is 4. If their AM, A and GM, G\nsatisfy the relation 2A + G^2 = 27 then the numbers are.",
+      "options": [
+        "2, 4",
+        "3, 2",
+        "2, 6",
+        "3, 6"
+      ],
+      "optionsEn": [
+        "2, 4",
+        "3, 2",
+        "2, 6",
+        "3, 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "$H = 4,2A + G^{2} = 27$\n$\\Rightarrow 2A + AH = 27 \\Rightarrow A = \\frac{9}{2}$\n$\\frac{a + b}{2} = \\frac{9}{2} \\Rightarrow a + b = 9$\n$H = \\frac{2ab}{a + b} = 4$\n$\\Rightarrow ab = 18$\n$\\therefore a = 6,b = 3$ या $a = 3,b = 6$",
+      "explanationEn": "$H = 4,2A + G^{2} = 27$\n$$\\Rightarrow 2A + AH = 27 \\Rightarrow A = \n$\\frac{a + b}{2} = \\frac{9}{2} \\Rightarrow a + b = 9$\n$H = \\frac{2ab}{a + b} = 4$\n$\\Rightarrow ab = 18$\n$$\\therefore a = 6,b = 3\\ or\\ a = 3,b = 6$$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11305
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11340",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$10^{2} + 13^{2} + 16^{2} + \\ldots$ 10 पदों तक",
+      "questionEn": "$10^{2} + 13^{2} + 16^{2} + \\ldots$ upto 10 terms",
+      "options": [
+        "6264",
+        "6265",
+        "6266",
+        "6268"
+      ],
+      "optionsEn": [
+        "6264",
+        "6265",
+        "6266",
+        "6268"
+      ],
+      "correctIndex": 1,
+      "explanation": "$S = 10^{2} + 13^{2} + 16^{2} + \\ldots + 37^{2}$\n$T_{r} = (10 + (r - 1)3)^{2}$\n$= (3r + 7)^{2}$\n$\\Rightarrow S = \\sum_{r = 1}^{10}\\mspace{2mu}(3r + 7)^{2} = \\sum_{r = 1}^{10}\\mspace{2mu}\\left( 9r^{2} + 49 + 42r \\right)$\n$\\Rightarrow S = 9\\sum_{r = 1}^{10}\\mspace{2mu} r^{2} + 42\\sum_{r = 1}^{10}\\mspace{2mu} r + 49\\sum_{r = 1}^{10}\\mspace{2mu} 1$\n$\\Rightarrow S = 9 \\times \\left( \\frac{10 \\times 11 \\times 21}{6} \\right) + 42 \\times \\left( \\frac{10 \\times 11}{2} \\right) + (49 \\times 10)$\n$\\Rightarrow S = 6265$",
+      "explanationEn": "$S = 10^{2} + 13^{2} + 16^{2} + \\ldots + 37^{2}$\n$T_{r} = (10 + (r - 1)3)^{2}$\n$= (3r + 7)^{2}$\n$\\Rightarrow S = \\sum_{r = 1}^{10}\\mspace{2mu}(3r + 7)^{2} = \\sum_{r = 1}^{10}\\mspace{2mu}\\left( 9r^{2} + 49 + 42r \\right)$\n$\\Rightarrow S = 9\\sum_{r = 1}^{10}\\mspace{2mu} r^{2} + 42\\sum_{r = 1}^{10}\\mspace{2mu} r + 49\\sum_{r = 1}^{10}\\mspace{2mu} 1$\n$\\Rightarrow S = 9 \\times \\left( \\frac{10 \\times 11 \\times 21}{6} \\right) + 42 \\times \\left( \\frac{10 \\times 11}{2} \\right) + (49 \\times 10)$\n$\\Rightarrow S = 6265$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11340
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11348",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $S_{n} = 1 + \\frac{1}{2} + \\frac{1}{4} + \\ldots\\frac{1}{2^{n - 1}}$ और $2 - S_{n} < \\frac{1}{100}$ तो n का न्यूनतम मान है",
+      "questionEn": "If\n$S_{n} = 1 + \\frac{1}{2} + \\frac{1}{4} + \\ldots\\frac{1}{2^{n - 1}}\\& 2 - S_{n} < \\frac{1}{100}$\nthen the least value of n is",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "optionsEn": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "$S_{n} = 2 - \\frac{1}{2^{n - 1}}$\n$2 - S_{n} = \\frac{2}{2^{n - 1}} < \\frac{1}{100}$\n$n > 7$ $n_{least} = 8$",
+      "explanationEn": "$S_{n} = 2 - \\frac{1}{2^{n - 1}}$\n$2 - S_{n} = \\frac{2}{2^{n - 1}} < \\frac{1}{100}$\n$n > 7$ $n_{least} = 8$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11348
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11378",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि तीन धनात्मक संख्याओं a, b, और c के समांतर माध्य, गुणोत्तर माध्य और हरात्मक माध्य क्रमशः A, G, H हैं, तो वह समीकरण जिसके मूल a, b, और c हैं, दिया जाता है",
+      "questionEn": "If A, G, H are respectively the A.M., G.M. & H.M. of three\npositive numbers a, b, & c then the equation whose roots are a, b, & c\nis given by",
+      "options": [
+        "$x^{3} - 3Ax^{2} + 3G^{3}x - G^{3} = 0$",
+        "$x^{3} - 3Ax^{2} + 3(G^{3}/H)x - G^{3} = 0$",
+        "$x^{3} + 3Ax^{2} + 3(G^{3}/H)x - G^{3} = 0$",
+        "$x^{3} - 3Ax^{2} - 3(G^{3}/H)x + G^{3} = 0$"
+      ],
+      "optionsEn": [
+        "$x^{3} - 3Ax^{2} + 3G^{3}x - G^{3} = 0$",
+        "$x^{3} - 3Ax^{2} + 3(G^{3}/H)x - G^{3} = 0$",
+        "$x^{3} + 3Ax^{2} + 3(G^{3}/H)x - G^{3} = 0$",
+        "$x^{3} - 3Ax^{2} - 3(G^{3}/H)x + G^{3} = 0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$A = \\frac{a + b + c}{3} \\Rightarrow (a + b + c) = 3A$\n$G = (abc)^{\\frac{1}{3}} \\Rightarrow abc = G^{3}$\n$\\frac{1}{H} = \\frac{\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c}}{3} \\Rightarrow \\frac{ab + bc + ac}{3abc}$\n$\\Rightarrow \\frac{1}{H} = \\frac{ab + bc + ac}{3G^{3}}$\n$\\Rightarrow ab + bc + ac = \\frac{3G^{3}}{H}$\na, b, c मूलों वाला समीकरण।\n$x^{3} - (a + b + c)x^{2} + (ab + bc + ac)x - abc = 0$\n$\\Rightarrow x^{3} - 3Ax^{2} + \\left( \\frac{{3G}^{3}}{H} \\right)x - G^{3} = 0$।",
+      "explanationEn": "$A = \\frac{a + b + c}{3} \\Rightarrow (a + b + c) = 3A$\n$G = (abc)^{\\frac{1}{3}} \\Rightarrow abc = G^{3}$\n$\\frac{1}{H} = \\frac{\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c}}{3} \\Rightarrow \\frac{ab + bc + ac}{3abc}$\n$\\Rightarrow \\frac{1}{H} = \\frac{ab + bc + ac}{3G^{3}}$\n$\\Rightarrow ab + bc + ac = \\frac{3G^{3}}{H}$\nEquation with roots a, b, c.\n$x^{3} - (a + b + c)x^{2} + (ab + bc + ac)x - abc = 0$\n$\\Rightarrow x^{3} - 3Ax^{2} + \\left( \\frac{{3G}^{3}}{H} \\right)x - G^{3} = 0$.",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11378
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11389",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अनुक्रम 8A + 2B, 6A + B, 4A, 2A - B,....... पर विचार कीजिए, इस अनुक्रम के किस पद में A का गुणांक, B के गुणांक का दोगुना होगा?",
+      "questionEn": "Consider the sequence 8A + 2B, 6A + B, 4A, 2A - B,.......,\nwhich term of this sequence will have a coefficient of A which is twice\nthe coefficient of B?",
+      "options": [
+        "10वाँ",
+        "14वाँ",
+        "17वाँ",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "10^th",
+        "14^th",
+        "17^th",
+        "None of these"
+      ],
+      "correctIndex": 3,
+      "explanation": "8 + (n -1) (-2) = 2(2 + (n - 1) (-1))\n$\\Rightarrow$ 10 = 6\nजो संभव नहीं है",
+      "explanationEn": "8 + (n -1) (-2) = 2(2 + (n - 1) (-1))\n$\\Rightarrow$ 10 = 6\nWhich is not possible",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11389
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11403",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "योगफल $\\left( 1^{2} \\right) + \\left( 1^{2} + 2^{2} \\right) + \\left( 1^{2} + 2^{2} + 3^{2} \\right)$... 10वें कोष्ठक तक है",
+      "questionEn": "The sum\n$\\left( 1^{2} \\right) + \\left( 1^{2} + 2^{2} \\right) + \\left( 1^{2} + 2^{2} + 3^{2} \\right)$.\nUp to 10^th bracket is",
+      "options": [
+        "110",
+        "1210",
+        "1100",
+        "2200"
+      ],
+      "optionsEn": [
+        "110",
+        "1210",
+        "1100",
+        "2200"
+      ],
+      "correctIndex": 1,
+      "explanation": "$T_{n} = 1^{2} + 2^{2} + 3^{2} + \\ldots\\ldots.. + n^{2}$\n$T_{n} = \\frac{n(n + 1)(2n + 1)}{6} = \\frac{2n^{3} + 3n^{2} + n}{6}$\n$S_{n} = \\sum T_{n} = \\frac{1}{6}\\lbrack 2\\Sigma n^{3} + 3\\Sigma n^{2} + \\Sigma n\\rbrack$\n$= \\frac{1}{6}\\{ 2{\\lbrack\\frac{n(n + 1)}{2}\\rbrack}^{2} + \\frac{3n(n + 1)(2n + 1)}{6} + \\frac{n(n + 1)}{2}\\}$\n$S_{n} = \\frac{n(n + 1)^{2}(n + 2)}{12}$",
+      "explanationEn": "$T_{n} = 1^{2} + 2^{2} + 3^{2} + \\ldots\\ldots.. + n^{2}$\n$T_{n} = \\frac{n(n + 1)(2n + 1)}{6} = \\frac{2n^{3} + 3n^{2} + n}{6}$\n$S_{n} = \\sum T_{n} = \\frac{1}{6}\\lbrack 2\\Sigma n^{3} + 3\\Sigma n^{2} + \\Sigma n\\rbrack$\n$= \\frac{1}{6}\\{ 2{\\lbrack\\frac{n(n + 1)}{2}\\rbrack}^{2} + \\frac{3n(n + 1)(2n + 1)}{6} + \\frac{n(n + 1)}{2}\\}$\n$S_{n} = \\frac{n(n + 1)^{2}(n + 2)}{12}$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11403
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11406",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि H_1, H_2, H_3........H_2n+1 हरात्मक श्रेणी (H.P.) में हैं, तो $\\sum_{i = 1}^{2n}\\mspace{2mu}( - 1)^{i}\\left( \\frac{H_{i} + H_{i + 1}}{H_{i} - H_{i + 1}} \\right)$ बराबर है",
+      "questionEn": "If H_1, H_2, H_3........H_2n+1 are in H.P. then\n$\\sum_{i = 1}^{2n}\\mspace{2mu}( - 1)^{i}\\left( \\frac{H_{i} + H_{i + 1}}{H_{i} - H_{i + 1}} \\right)$\nis equal",
+      "options": [
+        "2n - 1",
+        "2n + 1",
+        "2n",
+        "2n + 2"
+      ],
+      "optionsEn": [
+        "2n - 1",
+        "2n + 1",
+        "2n",
+        "2n + 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "माना $\\frac{1}{H_{i + 1}} - \\frac{1}{H_{i}} = k$\n$\\therefore\\sum_{i = 1}^{2n}\\mspace{2mu}( - 1)^{i}\\left( \\frac{H_{i} + H_{i + 1}}{H_{i} - H_{i + 1}} \\right)$\n$= \\sum_{i = 1}^{2n}\\mspace{2mu}\\frac{( - 1)^{i}}{k}\\left( \\frac{1}{H_{i + 1}} + \\frac{1}{H_{i}} \\right) = 2n$",
+      "explanationEn": "Let $\\frac{1}{H_{i + 1}} - \\frac{1}{H_{i}} = k$\n$\\therefore\\sum_{i = 1}^{2n}\\mspace{2mu}( - 1)^{i}\\left( \\frac{H_{i} + H_{i + 1}}{H_{i} - H_{i + 1}} \\right)$\n$= \\sum_{i = 1}^{2n}\\mspace{2mu}\\frac{( - 1)^{i}}{k}\\left( \\frac{1}{H_{i + 1}} + \\frac{1}{H_{i}} \\right) = 2n$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11406
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11409",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक गुणोत्तर श्रेणी (G.P.) में, यदि $(2p)^{th}$ पद $q^{2}$ है और $(2q)^{th}$ पद $p^{2}$ है जहाँ $p\\ and\\ q \\in N$, तो इसका $(p + q)^{th}$ पद है",
+      "questionEn": "In a G.P., if $(2p)^{th}$ term is $q^{2}$ and $(2q)^{th}$ term\nis $p^{2}$ where $p\\ and\\ q \\in N$, then its $(p + q)^{th}$ term is",
+      "options": [
+        "pq",
+        "$p^{2}q^{2}$",
+        "$\\frac{1}{2}p^{2}q^{2}$",
+        "$\\frac{1}{4}p^{3}q^{3}$"
+      ],
+      "optionsEn": [
+        "pq",
+        "$p^{2}q^{2}$",
+        "$\\frac{1}{2}p^{2}q^{2}$",
+        "$\\frac{1}{4}p^{3}q^{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$q^{2} = {AR}^{2p - 1}andp^{2} = QR^{2q - 1}$\n$T_{p + q} = AR^{p + q - 1} = {(AR^{2p - 1} \\cdot AR^{2q - 1})}^{1/2}$\n$= {(p^{2}q^{2})}^{1/2} = pq$",
+      "explanationEn": "$q^{2} = {AR}^{2p - 1}andp^{2} = QR^{2q - 1}$\n$T_{p + q} = AR^{p + q - 1} = {(AR^{2p - 1} \\cdot AR^{2q - 1})}^{1/2}$\n$= {(p^{2}q^{2})}^{1/2} = pq$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11409
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11412",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि एक अनंत गुणोत्तर श्रेणी (GP) के सभी पदों का योगफल विषम पदों के योगफल का $\\frac{1}{5}$ गुना है। तो, सार्व अनुपात है",
+      "questionEn": "If sum of all terms of an infinite GP is $\\frac{1}{5}$ times the\nsum of odd terms. Then, common ratio is",
+      "options": [
+        "2",
+        "3",
+        "$- \\frac{4}{5}$",
+        "5"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "$- \\frac{4}{5}$",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "माना S सभी पदों के योगफल को दर्शाता है और S_1 विषम पदों के योगफल को दर्शाता है।\n$S_{1} = \\frac{a}{1 - r^{2}}$ (अर्थात् विषम पदों का योगफल)\nदिया गया है,\n$S = \\frac{1}{5}S_{1} \\Rightarrow \\frac{a}{1 - r} = \\frac{1}{5} \\times \\frac{a}{1 - r^{2}}$\n$\\Rightarrow 1 + r = \\frac{1}{5} \\Rightarrow r = - \\frac{4}{5}$",
+      "explanationEn": "Let S denotes the sum of all terms and S_1 denotes the sum of\nodd terms.\n$S_{1} = \\frac{a}{1 - r^{2}}$ (i.e. sum of odd terms)\nGiven,\n$S = \\frac{1}{5}S_{1} \\Rightarrow \\frac{a}{1 - r} = \\frac{1}{5} \\times \\frac{a}{1 - r^{2}}$\n$\\Rightarrow 1 + r = \\frac{1}{5} \\Rightarrow r = - \\frac{4}{5}$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11412
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11421",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "(x, y) के धनात्मक पूर्णांक क्रमित युग्मों की संख्या ज्ञात कीजिए ताकि 8, x, y हरात्मक श्रेणी (harmonic progression) में हों।",
+      "questionEn": "Find the number of positive integral ordered pairs of (x, y) so\nthat 8, x, y are in harmonic progression.",
+      "options": [
+        "2",
+        "8",
+        "6",
+        "4"
+      ],
+      "optionsEn": [
+        "2",
+        "8",
+        "6",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "8, x, y H.P में हैं\nअतः $x = \\frac{16y}{8 + y},x = 16\\left( 1 - \\frac{8}{y + 8} \\right)$\n$x = 16 - \\frac{128}{y + 8}$ जहाँ $\\frac{128}{y + 8} < 16$\n$\\Rightarrow$ y+8 > 8 और 128, (y + 8) से विभाज्य है\n$\\therefore$ y + 8 = 16, 32, 64, 128\ny के 4 मान\nअतः, 4 क्रमित युग्म",
+      "explanationEn": "8, x, y are in H.P\n Hence $x = \\frac{16y}{8 + y},x = 16\\left( 1 - \\frac{8}{y + 8} \\right)$\n$x = 16 - \\frac{128}{y + 8}$ Where $\\frac{128}{y + 8} < 16$\n$\\Rightarrow$y+8 > 8 and 128 is divisible by (y + 8)\n$\\therefore$y + 8 = 16, 32, 64, 128\n4 values of y\nSo, 4 ordered pairs",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11421
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11428",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि a, b, c हरात्मक श्रेणी (H.P.) में हैं, तो $\\frac{b + a}{b - a} + \\frac{b + c}{b - c}$ का मान है",
+      "questionEn": "If a, b, c are in H.P. then the value of\n$\\frac{b + a}{b - a} + \\frac{b + c}{b - c}$ is",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "optionsEn": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "a, b, c H.P में हैं\n$\\Rightarrow \\frac{1}{a},\\frac{1}{b},\\frac{1}{c}$ A.P में हैं\nमाना $\\frac{1}{a} - a, - d$\n$\\frac{1}{b} = a,$ $\\frac{1}{c} = a, + d$.\nअब,\n$\\frac{b + a}{b - a} + \\frac{b + c}{b - c} = \\frac{\\frac{1}{a_{1}} + \\frac{1}{a_{1} - d}}{\\frac{1}{a_{1}} - \\frac{1}{a_{1} - d}} + \\frac{\\frac{1}{a_{1}} + \\frac{1}{a_{1} + d}}{\\frac{1}{a_{1}} - \\frac{1}{a_{1} + d}}$\n$= \\frac{2a_{1} - d}{- d} + \\frac{2a_{1} + d}{d}$\n$= \\frac{2d}{d} = 2$",
+      "explanationEn": "a, b, c in H.P\n$\\Rightarrow \\frac{1}{a},\\frac{1}{b},\\frac{1}{c}$ in A.P\nLet $\\frac{1}{a} - a, - d$\n$\\frac{1}{b} = a,$ $\\frac{1}{c} = a, + d$.\nNow,\n$\\frac{b + a}{b - a} + \\frac{b + c}{b - c} = \\frac{\\frac{1}{a_{1}} + \\frac{1}{a_{1} - d}}{\\frac{1}{a_{1}} - \\frac{1}{a_{1} - d}} + \\frac{\\frac{1}{a_{1}} + \\frac{1}{a_{1} + d}}{\\frac{1}{a_{1}} - \\frac{1}{a_{1} + d}}$\n$= \\frac{2a_{1} - d}{- d} + \\frac{2a_{1} + d}{d}$\n$= \\frac{2d}{d} = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11428
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11486",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दो संख्याओं 2 और 162 के बीच n गुणोत्तर माध्य (G.M.) निविष्ट किए गए हैं। यदि n गुणोत्तर माध्यों का गुणनफल 5832 है, तो n है",
+      "questionEn": "n, G.M.'s are inserted between two numbers 2 and 162. If the\nproduct of the n G.M.'s is 5832 then n is",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "optionsEn": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "n गुणोत्तर माध्यों का गुणनफल $n = (2.162)^{\\frac{n}{2}}$\n$(324)^{\\frac{n}{2}} = 5832$\n18^n = 5832\n18^n = 18^3\nn = 3",
+      "explanationEn": "Product of n, G.M.'s $n = (2.162)^{\\frac{n}{2}}$\n$(324)^{\\frac{n}{2}} = 5832$\n18^n = 5832\n18^n = 18^3\nn = 3",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11486
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11489",
+      "chapterId": 8,
+      "chapterTitle": "अनुक्रम एवं श्रेणी",
+      "chapterTitleEn": "Sequences and Series",
+      "topicId": "mathematicscb11-8-t1",
+      "subTopicId": "mathematicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक गुणोत्तर श्रेणी (G.P.) में पदों की संख्या सम है। यदि सभी पदों का योगफल विषम स्थानों पर आने वाले पदों के योगफल का गुना है। तो सार्व अनुपात है",
+      "questionEn": "A geometric progression (G.P.) consists of even number of terms.\nIf the sum of all terms is times the sum of terms occupying odd\nplaces. Then common ratio is",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "$a + ar + ar^{2} + \\_\\_\\_\\ ar^{2n - 1} = 5\\lbrack a + ar^{2} + ar^{4} + \\_\\_\\_\\_ ar^{2n - 2})$\n$\\frac{r^{2n} - 1}{r - 1} = \\frac{5(r^{2n} - 1)}{(r - 1)(r + 1)} \\Rightarrow r = 4$",
+      "explanationEn": "$a + ar + ar^{2} + \\_\\_\\_\\ ar^{2n - 1} = 5\\lbrack a + ar^{2} + ar^{4} + \\_\\_\\_\\_ ar^{2n - 2})$\n$\\frac{r^{2n} - 1}{r - 1} = \\frac{5(r^{2n} - 1)}{(r - 1)(r + 1)} \\Rightarrow r = 4$",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:8.1.1",
+        "subtype:numerical",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11489
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "अनुक्रम एवं श्रेणी",
+          "titleEn": "Sequences and Series"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "mathematicscb11-8-t1"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "mathematicscb11-8-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

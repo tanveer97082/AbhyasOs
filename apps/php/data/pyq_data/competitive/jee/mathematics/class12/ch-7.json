@@ -3,7 +3,7 @@
   "chapterId": 7,
   "chapterTitle": "समाकलन",
   "chapterTitleEn": "Integrals",
-  "totalMcqs": 236,
+  "totalMcqs": 266,
   "mcqs": [
     {
       "id": "12-MA-M-CN-L2-3790",
@@ -67,8 +67,13 @@
         "ncert",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -154,9 +159,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ]
@@ -218,6 +231,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l1",
         "marks:1",
@@ -228,9 +242,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -312,18 +334,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -378,6 +410,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -388,9 +421,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -471,18 +512,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -537,6 +588,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -547,9 +599,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -630,18 +690,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -696,6 +766,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -706,9 +777,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -789,18 +868,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -854,6 +943,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l4",
         "marks:1",
@@ -863,9 +953,17 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:assertion-reason",
         "skill:formula",
@@ -949,18 +1047,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -1026,8 +1134,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1113,9 +1226,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1187,8 +1308,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1274,9 +1400,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1348,8 +1482,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1435,9 +1574,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1509,8 +1656,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1596,9 +1748,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1670,8 +1830,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1757,9 +1922,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1831,8 +2004,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -1918,9 +2096,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1992,8 +2178,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2079,9 +2270,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2153,8 +2352,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2240,9 +2444,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2314,8 +2526,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2401,9 +2618,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2475,8 +2700,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2562,9 +2792,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2636,8 +2874,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2723,9 +2966,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2797,8 +3048,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -2884,9 +3140,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2958,8 +3222,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3045,9 +3314,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3119,8 +3396,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3206,9 +3488,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3280,8 +3570,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3367,9 +3662,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3441,8 +3744,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3528,9 +3836,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3602,8 +3918,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3689,9 +4010,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3763,8 +4092,13 @@
         "numerical",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:application",
@@ -3850,9 +4184,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7974,8 +8316,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8061,9 +8408,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8135,8 +8490,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8222,9 +8582,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8296,8 +8664,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8383,9 +8756,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8457,8 +8838,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8544,9 +8930,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8618,8 +9012,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8705,9 +9104,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8779,8 +9186,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8866,9 +9278,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8940,8 +9360,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9027,9 +9452,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9101,8 +9534,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9188,9 +9626,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9262,8 +9708,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9349,9 +9800,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9423,8 +9882,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9510,9 +9974,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9584,8 +10056,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9671,9 +10148,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9745,8 +10230,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9832,9 +10322,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9906,8 +10404,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9993,9 +10496,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10067,8 +10578,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10154,9 +10670,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10228,8 +10752,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10315,9 +10844,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10389,8 +10926,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10476,9 +11018,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10550,8 +11100,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10637,9 +11192,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10711,8 +11274,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10798,9 +11366,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -10872,8 +11448,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10959,9 +11540,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11033,8 +11622,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11120,9 +11714,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11192,8 +11794,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11281,9 +11888,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11353,8 +11968,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11442,9 +12062,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11514,8 +12142,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11603,9 +12236,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11675,8 +12316,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11764,9 +12410,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11836,8 +12490,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -11925,9 +12584,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -11997,8 +12664,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12086,9 +12758,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12158,8 +12838,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12247,9 +12932,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12319,8 +13012,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12408,9 +13106,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12480,8 +13186,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12569,9 +13280,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12641,8 +13360,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12730,9 +13454,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12802,8 +13534,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -12891,9 +13628,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -12963,8 +13708,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13054,9 +13804,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13126,8 +13884,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13215,9 +13978,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13287,8 +14058,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13376,9 +14152,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13448,8 +14232,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13537,9 +14326,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13609,8 +14406,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13698,9 +14500,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13770,8 +14580,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -13859,9 +14674,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -13931,8 +14754,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14020,9 +14848,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14092,8 +14928,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14183,9 +15024,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14255,8 +15104,13 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14344,9 +15198,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14417,8 +15279,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14503,9 +15370,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14576,8 +15451,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14662,9 +15542,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14735,8 +15623,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14821,9 +15714,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -14894,8 +15795,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -14980,9 +15886,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15053,8 +15967,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15139,9 +16058,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15212,8 +16139,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15298,9 +16230,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15371,8 +16311,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15457,9 +16402,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15530,8 +16483,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15616,9 +16574,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15689,8 +16655,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15775,9 +16746,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -15848,8 +16827,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -15934,9 +16918,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16007,8 +16999,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16093,9 +17090,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16166,8 +17171,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16252,9 +17262,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16325,8 +17343,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16411,9 +17434,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16484,8 +17515,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16570,9 +17606,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -16643,8 +17687,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -16729,9 +17778,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -32424,6 +33481,3766 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10491",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\int \\frac{2x^2 + 5x + 9}{\\sqrt{x^2 + x + 1}} \\, dx = x \\sqrt{x^2 + x + 1} + \\alpha \\sqrt{x^2 + x + 1} + \\beta \\log_e \\left| x + \\frac{1}{2} + \\sqrt{x^2 + x + 1} \\right| + C$, जहाँ $C$ समाकलन स्थिरांक है, तो $\\alpha + 2 \\beta$ बराबर है:",
+      "questionEn": "If $\\int \\frac{2x^2 + 5x + 9}{\\sqrt{x^2 + x + 1}} \\, dx = x \\sqrt{x^2 + x + 1} + \\alpha \\sqrt{x^2 + x + 1} + \\beta \\log_e \\left| x + \\frac{1}{2} + \\sqrt{x^2 + x + 1} \\right| + C$, where $C$ is the constant of integration, then $\\alpha + 2 \\beta$ is equal to:",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "19"
+      ],
+      "optionsEn": [
+        "15",
+        "16",
+        "17",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 16",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 16",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:numerical",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10491
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10684",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समीकरण x^2 + 4x - n = 0 पर विचार कीजिए, जहाँ n \\in [20,100] एक प्राकृत संख्या है। तब n के उन सभी भिन्न मानों की संख्या, जिनके लिए दिए गए समीकरण के पूर्णांक मूल हैं, किसके बराबर है:",
+      "questionEn": "Consider the equation x^2 + 4x - n = 0, where n \\in [20,100] is a natural number. Then the number of all distinct values of n, for which the given equation has integral roots, is equal to:",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "5"
+      ],
+      "optionsEn": [
+        "7",
+        "8",
+        "6",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 6",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 6",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10684
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10756",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "\\( \\left( \\frac{1}{5^2} + \\frac{1}{7^8} \\right)^{1016} \\) के प्रसार में पूर्णांक पदों की संख्या है:",
+      "questionEn": "The number of integral terms in the expansion of \\( \\left( \\frac{1}{5^2} + \\frac{1}{7^8} \\right)^{1016} \\) is:",
+      "options": [
+        "127",
+        "130",
+        "129",
+        "128"
+      ],
+      "optionsEn": [
+        "127",
+        "130",
+        "129",
+        "128"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 128",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 128",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10756
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11164",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि tan⁡$(\\alpha + \\beta) = \\frac{1}{2}\\ $ और $tan(\\alpha = \\beta) = \\frac{1}{3}$, तो tan⁡$2\\alpha\\ $ है (जहाँ $\\alpha + \\beta$ और $\\alpha = \\beta\\ $ दोनों न्यून कोण हैं):",
+      "questionEn": "If tan⁡$(\\alpha + \\beta) = \\frac{1}{2}\\ $and $tan(\\alpha = \\beta) = \\frac{1}{3}$ then tan⁡$2\\alpha\\ is\\ $(where $\\alpha + \\beta$ and $\\alpha$\n= $\\beta\\ $both are acute angles)",
+      "options": [
+        "1",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{5}$",
+        "2"
+      ],
+      "optionsEn": [
+        "1",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{5}$",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "$tan2\\alpha = tan\\lbrack(\\alpha + \\beta) + (\\alpha - \\beta)\\rbrack$\n$= \\frac{\\tan(\\alpha + \\beta) + \\tan(\\alpha - \\beta)}{1 - \\tan(\\alpha - \\beta)\\tan(\\alpha + \\beta)}$\n$= \\frac{\\frac{1}{2} + \\frac{1}{3}}{1 - \\frac{1}{2}\\ \\ \\frac{1}{3}\\ } = 1$.",
+      "explanationEn": "$tan2\\alpha = tan\\lbrack(\\alpha + \\beta) + (\\alpha - \\beta)\\rbrack$\n$= \\frac{\\tan(\\alpha + \\beta) + \\tan(\\alpha - \\beta)}{1 - \\tan(\\alpha - \\beta)\\tan(\\alpha + \\beta)}$\n$= \\frac{\\frac{1}{2} + \\frac{1}{3}}{1 - \\frac{1}{2}\\ \\ \\frac{1}{3}\\ } = 1$.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11164
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11187",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s2",
+      "topicCode": "7.2.2",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int\\frac{dx}{\\sqrt{(1 + x)} + \\sqrt{x}} =$",
+      "questionEn": "$\\int\\frac{dx}{\\sqrt{(1 + x)} + \\sqrt{x}} =$",
+      "options": [
+        "$\\frac{3}{2}(1 + x)^{3/2} - \\frac{3}{2}x^{3/2} + c$",
+        "$\\frac{2}{3}(1 + x)^{3/2} + \\frac{2}{3}x^{3/2} + cb$",
+        "$\\frac{2}{3}(1 + x)^{2/3} - \\frac{2}{3}x^{2/3} + c$",
+        "$\\frac{2}{3}(1 + x)^{3/2} - \\frac{2}{3}x^{3/2} + c$"
+      ],
+      "optionsEn": [
+        "$\\frac{3}{2}(1 + x)^{3/2} - \\frac{3}{2}x^{3/2} + c$",
+        "$\\frac{2}{3}(1 + x)^{3/2} + \\frac{2}{3}x^{3/2} + cb$",
+        "$\\frac{2}{3}(1 + x)^{2/3} - \\frac{2}{3}x^{2/3} + c$",
+        "$\\frac{2}{3}(1 + x)^{3/2} - \\frac{2}{3}x^{3/2} + c$"
+      ],
+      "correctIndex": 3,
+      "explanation": "हर का परिमेयीकरण करने पर, हमें प्राप्त होता है\n$\\int\\frac{dx}{\\sqrt{(1 + x)} + \\sqrt{x}} = \\int\\frac{\\{\\sqrt{(1 + x)} - \\sqrt{x}\\}}{\\{\\sqrt{(1 + x)} + \\sqrt{x}\\}\\{\\sqrt{(1 + x)} - \\sqrt{x}\\}}dx$\n$= \\int\\frac{\\{\\sqrt{(1 + x)} - \\sqrt{x}\\}}{(1 + x) - x}dx = \\int\\lbrack\\sqrt{(1 + x)} - \\sqrt{x}\\rbrack dx$\n$= \\frac{2}{3}(1 + x)^{\\frac{3}{2}} - \\frac{2}{3}x^{\\frac{3}{2}} + c$",
+      "explanationEn": "Rationalising the denominator, we have\n$\\int\\frac{dx}{\\sqrt{(1 + x)} + \\sqrt{x}} = \\int\\frac{\\{\\sqrt{(1 + x)} - \\sqrt{x}\\}}{\\{\\sqrt{(1 + x)} + \\sqrt{x}\\}\\{\\sqrt{(1 + x)} - \\sqrt{x}\\}}dx$\n$= \\int\\frac{\\{\\sqrt{(1 + x)} - \\sqrt{x}\\}}{(1 + x) - x}dx = \\int\\lbrack\\sqrt{(1 + x)} - \\sqrt{x}\\rbrack dx$\n$= \\frac{2}{3}(1 + x)^{\\frac{3}{2}} - \\frac{2}{3}x^{\\frac{3}{2}} + c$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:en",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.2",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11187
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.2",
+          "id": "mathematics-7-t1-s2",
+          "title": "विशिष्ट फलनों, आंशिक भिन्न एवं खंडशः समाकलन",
+          "titleEn": "Integrals of Some Particular Functions (7.4), Partial Fractions (7.5) & Integration by Parts (7.6)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11198",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int_{2 - log3}^{3 + log3}\\mspace{2mu}\\frac{log(4 + x)}{log(4 + x) + log(9 - x)}$ dx बराबर है:",
+      "questionEn": "$\\int_{2 - log3}^{3 + log3}\\mspace{2mu}\\frac{log(4 + x)}{log(4 + x) + log(9 - x)}$\ndx is equal to",
+      "options": [
+        "मूल्यांकन नहीं किया जा सकता",
+        "$\\frac{5}{2}$",
+        "1 + 2 log 3",
+        "$\\frac{1}{2}$ + log 3"
+      ],
+      "optionsEn": [
+        "Cannot be evaluated",
+        "$\\frac{5}{2}$",
+        "1 + 2 log 3",
+        "$\\frac{1}{2}$ + log 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "$I = \\int_{2 - log3}^{3 + log3}\\mspace{2mu}\\frac{log(4 + x)}{log(4 + x) + log(9 - x)}dx$.......(1)\n$\\int_{a}^{b}\\mspace{2mu} f(x)dx = \\int_{a}^{b}\\mspace{2mu} f(a + b - x)dx$ का उपयोग करने पर\n$I = \\int_{2 - log3}^{3 + log3}\\mspace{2mu}\\frac{log(9 - x)}{log(9 - x) + log(4 + x)}dx$........(2)\nसमीकरण (1) और (2) से\n$2I = \\int_{2 - \\log 3}^{3 + \\log 3}\\mspace{2mu} dx = 1 + 2\\log 3$\n$\\therefore$ I = $\\frac{1}{2}$+ log 3",
+      "explanationEn": "$I = \\int_{2 - log3}^{3 + log3}\\mspace{2mu}\\frac{log(4 + x)}{log(4 + x) + log(9 - x)}dx$.......(1)\nUsing\n$\\int_{a}^{b}\\mspace{2mu} f(x)dx = \\int_{a}^{b}\\mspace{2mu} f(a + b - x)dx$\n$I = \\int_{2 - log3}^{3 + log3}\\mspace{2mu}\\frac{log(9 - x)}{log(9 - x) + log(4 + x)}dx$........(2)\nFrom equation (1) and (2)\n$2I = \\int_{2 - \\log 3}^{3 + \\log 3}\\mspace{2mu} dx = 1 + 2\\log 3$\n$\\therefore$ I = $\\frac{1}{2}$+ log 3",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11198
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11206",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s2",
+      "topicCode": "7.7.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\int_{0}^{100}\\mspace{2mu} f(x)dx = a,$ तो $\\left. \\ \\sum_{r = 1}^{100}\\mspace{2mu}\\int_{0}^{1}\\mspace{2mu} f(r - 1 + x)dx \\right) =$",
+      "questionEn": "If\n$\\int_{0}^{100}\\mspace{2mu} f(x)dx = a,\\ then\\ \\left. \\ \\sum_{r = 1}^{100}\\mspace{2mu}\\int_{0}^{1}\\mspace{2mu} f(r - 1 + x)dx \\right) =$",
+      "options": [
+        "100 a",
+        "a",
+        "0",
+        "10 a"
+      ],
+      "optionsEn": [
+        "100 a",
+        "a",
+        "0",
+        "10 a"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\sum_{r = 1}^{100}\\mspace{2mu}\\left( \\int_{0}^{1}\\mspace{2mu} f(r - 1 + x)dx \\right) = \\int_{0}^{1}\\mspace{2mu} f(x)dx + \\int_{0}^{1}\\mspace{2mu} f(1 + x)dx + \\int_{0}^{1}\\mspace{2mu} f(2 + x)dx$\n+......+ $\\int_{0}^{1}\\mspace{2mu}$f (99 + x) dx\n$= \\int_{0}^{1}\\mspace{2mu} f(x)dx + \\int_{1}^{2}\\mspace{2mu} f(x)dx$+.....+$\\int_{99}^{100}\\mspace{2mu} f(x)dx$\n$= \\int_{0}^{100}\\mspace{2mu} f(x)dx = a$",
+      "explanationEn": "$\\sum_{r = 1}^{100}\\mspace{2mu}\\left( \\int_{0}^{1}\\mspace{2mu} f(r - 1 + x)dx \\right) = \\int_{0}^{1}\\mspace{2mu} f(x)dx + \\int_{0}^{1}\\mspace{2mu} f(1 + x)dx + \\int_{0}^{1}\\mspace{2mu} f(2 + x)dx$\n+......+ $\\int_{0}^{1}\\mspace{2mu}$f (99 + x) dx\n$= \\int_{0}^{1}\\mspace{2mu} f(x)dx + \\int_{1}^{2}\\mspace{2mu} f(x)dx$+.....+$\\int_{99}^{100}\\mspace{2mu} f(x)dx$\n $= \\int_{0}^{100}\\mspace{2mu} f(x)dx = a$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.2",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11206
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.2",
+          "id": "mathematics-7-t2-s2",
+          "title": "निश्चित समाकलन के गुणधर्म (P₀–P₇)",
+          "titleEn": "Some Properties of Definite Integrals (7.10: P₀ to P₇, King Property, Even/Odd)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11212",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int_{- \\pi/2}^{\\pi/2}\\mspace{2mu}\\sin^{10}x\\left( 6x^{9} - 25x^{7} + 4x^{3} - 2x \\right)$ dx बराबर है:",
+      "questionEn": "$\\int_{- \\pi/2}^{\\pi/2}\\mspace{2mu}\\sin^{10}x\\left( 6x^{9} - 25x^{7} + 4x^{3} - 2x \\right)$\ndx equals.",
+      "options": [
+        "$\\pi$",
+        "0",
+        "25",
+        "2"
+      ],
+      "optionsEn": [
+        "$\\pi$",
+        "0",
+        "25",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "माना f(x) = sin^10 x (6x^9 - 25x^7 + 4x^3 - 2x)\n$\\Rightarrow$ f(-x) = sin^10 x (- 6x^9 + 25x^7 - 4x^3 + 2x) = - f(x) $\\Rightarrow$ f(x) एक विषम फलन है\n$\\therefore$\n$\\int_{- \\pi/2}^{\\pi/2}\\mspace{2mu}\\sin^{10}x\\left( 6x^{9} - 25x^{7} + 4x^{3} - 2x \\right)dx = 0$\n$2\\mathcal{l}np = \\frac{2}{\\pi}\\int_{0}^{\\pi/2}\\mspace{2mu}\\mathcal{(l}n(tant) + \\mathcal{l}n(cott)dt$\n$= \\frac{2}{\\pi}\\int_{0}^{\\pi/2}\\mspace{2mu}\\mathcal{l}n(tantcott)dt = 0$\np = 1",
+      "explanationEn": "Let f(x) = sin^10 x (6x^9 - 25x^7 + 4x^3 - 2x)\n$\\Rightarrow$ f(-x) = sin^10 x (- 6x^9 + 25x^7 - 4x^3 + 2x) = -\nf(x) $\\Rightarrow$ f(x) is an odd function\n$\\therefore$\n$\\int_{- \\pi/2}^{\\pi/2}\\mspace{2mu}\\sin^{10}x\\left( 6x^{9} - 25x^{7} + 4x^{3} - 2x \\right)dx = 0$\n$2\\mathcal{l}np = \\frac{2}{\\pi}\\int_{0}^{\\pi/2}\\mspace{2mu}\\mathcal{(l}n(tant) + \\mathcal{l}n(cott)dt$\n$= \\frac{2}{\\pi}\\int_{0}^{\\pi/2}\\mspace{2mu}\\mathcal{l}n(tantcott)dt = 0$\np = 1",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11212
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11217",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समाकलन $\\int_{0}^{1}\\mspace{2mu}\\frac{\\tan^{- 1}x}{1 + x}$ dx बराबर है:",
+      "questionEn": "The integral $\\int_{0}^{1}\\mspace{2mu}\\frac{\\tan^{- 1}x}{1 + x}$\ndx equals",
+      "options": [
+        "$\\pi\\log_{e2}$",
+        "$\\frac{\\pi}{4}\\log_{e}2$",
+        "$\\frac{\\pi}{8}\\log_{e}2$",
+        "$\\frac{\\pi}{2}\\log_{e}2$"
+      ],
+      "optionsEn": [
+        "$\\pi\\log_{e2}$",
+        "$\\frac{\\pi}{4}\\log_{e}2$",
+        "$\\frac{\\pi}{8}\\log_{e}2$",
+        "$\\frac{\\pi}{2}\\log_{e}2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "माना x = $\\tan\\theta$\n$\\int_{0}^{\\pi/4}\\mspace{2mu}\\frac{\\theta}{1 + tan\\theta}\\sec^{2}\\theta d\\theta = \\theta\\log_{e}$\n$\\left. \\ (1 + tan\\theta) \\right|_{0}^{\\pi/4} - \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}(1 + tan\\theta)d\\theta = \\frac{\\pi}{4}\\log_{e}2 - I$\n$I = \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}(1 + tan\\theta)d\\theta$\n$I = \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}\\left( 1 + tan\\left( \\frac{\\pi}{4} - \\theta \\right) \\right)d\\theta = \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}\\left( \\frac{2}{1 + tan\\theta} \\right)d\\theta$\n$2I = \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}2d\\theta = \\frac{\\pi}{4}\\log_{e}2$\n$\\Rightarrow$ $I = \\frac{\\pi}{8}\\log_{e}2$",
+      "explanationEn": "Let x = $\\tan\\theta$\n$\\int_{0}^{\\pi/4}\\mspace{2mu}\\frac{\\theta}{1 + tan\\theta}\\sec^{2}\\theta d\\theta = \\theta\\log_{e}$\n$\\left. \\ (1 + tan\\theta) \\right|_{0}^{\\pi/4} - \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}(1 + tan\\theta)d\\theta = \\frac{\\pi}{4}\\log_{e}2 - I$\n$I = \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}(1 + tan\\theta)d\\theta$\n$I = \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}\\left( 1 + tan\\left( \\frac{\\pi}{4} - \\theta \\right) \\right)d\\theta = \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}\\left( \\frac{2}{1 + tan\\theta} \\right)d\\theta$\n$2I = \\int_{0}^{\\pi/4}\\mspace{2mu}\\log_{e}2d\\theta = \\frac{\\pi}{4}\\log_{e}2$\n$\\Rightarrow$ $I = \\frac{\\pi}{8}\\log_{e}2$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11217
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11233",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए n ≥ 2 एक प्राकृतिक संख्या है और $0 < \\theta < \\pi/2.$ तब $\\int\\frac{\\left( \\sin^{n}\\theta - sin\\theta \\right)^{\\frac{1}{n}}cos\\theta}{\\sin^{n + 1}\\theta}d\\theta$ बराबर है:",
+      "questionEn": "Let n ≥ 2 be a natural number and\n$0 < \\theta < \\pi/2.$ Then $\\int\\frac{\\left( \\sin^{n}\\theta - sin\\theta \\right)^{\\frac{1}{n}}cos\\theta}{\\sin^{n + 1}\\theta}d\\theta$ is\nequal to",
+      "options": [
+        "$\\frac{n}{n^{2} - 1}\\left( 1 - \\frac{1}{\\sin^{n + 1}\\theta} \\right)^{\\frac{n + 1}{n}} + C$",
+        "$\\frac{n}{n^{2} - 1}\\left( 1 - \\frac{1}{\\sin^{n - 1}\\theta} \\right)^{\\frac{n + 1}{n}} + C$",
+        "$\\frac{n}{n^{2} + 1}\\left( 1 - \\frac{1}{\\sin^{n - 1}\\theta} \\right)^{\\frac{n + 1}{n}} + C$",
+        "$\\frac{n}{n^{2} - 1}\\left( 1 + \\frac{1}{\\sin^{n - 1}\\theta} \\right)^{\\frac{n + 1}{n}} + C$"
+      ],
+      "optionsEn": [
+        "$\\frac{n}{n^{2} - 1}\\left( 1 - \\frac{1}{\\sin^{n + 1}\\theta} \\right)^{\\frac{n + 1}{n}} + C$",
+        "$\\frac{n}{n^{2} - 1}\\left( 1 - \\frac{1}{\\sin^{n - 1}\\theta} \\right)^{\\frac{n + 1}{n}} + C$",
+        "$\\frac{n}{n^{2} + 1}\\left( 1 - \\frac{1}{\\sin^{n - 1}\\theta} \\right)^{\\frac{n + 1}{n}} + C$",
+        "$\\frac{n}{n^{2} - 1}\\left( 1 + \\frac{1}{\\sin^{n - 1}\\theta} \\right)^{\\frac{n + 1}{n}} + C$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\int\\frac{\\left( \\sin^{n}\\theta - sin\\theta \\right)^{\\frac{1}{n}}cos\\theta}{\\sin^{n + 1}\\theta}d\\theta$\n$= \\int\\frac{\\left( t^{n} - t \\right)^{\\frac{1}{n}}dt}{t^{n + 1}}$ ($sin\\theta = t$ रखने पर)\n$= \\int\\frac{t\\left( 1 - \\frac{1}{t^{n - 1}} \\right)^{\\frac{1}{n}}}{t^{n + 1}}dt = \\int\\frac{\\left( 1 - \\frac{1}{t^{n - 1}} \\right)^{\\frac{1}{n}}}{t^{n}}dt$\n$1 - \\frac{1}{t^{n - 1}} = z \\Rightarrow \\frac{(n - 1)}{t^{n}}$ dt = dz रखने पर\n$\\Rightarrow I = \\frac{1}{n - 1}\\int z^{\\frac{1}{n}}dz = \\frac{z^{\\frac{1}{n} + 1}}{\\left( \\frac{1}{n} + 1 \\right)(n - 1)} + c = \\frac{n\\left( 1 - t^{1 - n} \\right)^{\\frac{1}{n} + 1}}{n^{2} - 1} + c$\n$= \\frac{n}{n^{2} - 1}\\left( 1 - \\frac{1}{\\sin^{n - 1}\\theta} \\right)^{\\frac{n + 1}{n}} + c$",
+      "explanationEn": "$\\int\\frac{\\left( \\sin^{n}\\theta - sin\\theta \\right)^{\\frac{1}{n}}cos\\theta}{\\sin^{n + 1}\\theta}d\\theta$\n$= \\int\\frac{\\left( t^{n} - t \\right)^{\\frac{1}{n}}dt}{t^{n + 1}}$ (Put\n$sin\\theta = t$)\n$= \\int\\frac{t\\left( 1 - \\frac{1}{t^{n - 1}} \\right)^{\\frac{1}{n}}}{t^{n + 1}}dt = \\int\\frac{\\left( 1 - \\frac{1}{t^{n - 1}} \\right)^{\\frac{1}{n}}}{t^{n}}dt$\nPut $1 - \\frac{1}{t^{n - 1}} = z \\Rightarrow \\frac{(n - 1)}{t^{n}}$ dt =\ndz\n$\\Rightarrow I = \\frac{1}{n - 1}\\int z^{\\frac{1}{n}}dz = \\frac{z^{\\frac{1}{n} + 1}}{\\left( \\frac{1}{n} + 1 \\right)(n - 1)} + c = \\frac{n\\left( 1 - t^{1 - n} \\right)^{\\frac{1}{n} + 1}}{n^{2} - 1} + c$\n$= \\frac{n}{n^{2} - 1}\\left( 1 - \\frac{1}{\\sin^{n - 1}\\theta} \\right)^{\\frac{n + 1}{n}} + c$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11233
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11242",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\ \\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{ln(1 + 2sin3x)}{sinx}$ का मान किसके बराबर है?",
+      "questionEn": "The value of\n$\\ \\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{ln(1 + 2sin3x)}{sinx}$ is\nequal to",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\mathcal{l}n(1 + 2sin3x)}{2sin3x} \\cdot \\frac{2sin3x}{sinx}$\n= 1(2×3) = 6",
+      "explanationEn": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\mathcal{l}n(1 + 2sin3x)}{2sin3x} \\cdot \\frac{2sin3x}{sinx}$\n= 1(2×3) = 6",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:numerical",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11242
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11244",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s2",
+      "topicCode": "7.2.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\int\\frac{x^{4} + 1}{x\\left( x^{2} + 1 \\right)^{2}}dx = A\\ In|x| + \\frac{B}{1 + x^{2}} + C$ तो:",
+      "questionEn": "If\n$\\int\\frac{x^{4} + 1}{x\\left( x^{2} + 1 \\right)^{2}}dx = A\\ In|x| + \\frac{B}{1 + x^{2}} + C$\nthen",
+      "options": [
+        "$A = 1,B = - 1$",
+        "$A = - 1,B = 1$",
+        "$A = B = 1$",
+        "$A = B = - 1$"
+      ],
+      "optionsEn": [
+        "$A = 1,B = - 1$",
+        "$A = - 1,B = 1$",
+        "$A = B = 1$",
+        "$A = B = - 1$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\int\\frac{x^{4} + 1}{x{(x^{2} + 1)}^{2}}dx = Alog|x| + \\frac{B}{1 + x^{2}} + C$\n$= \\int\\frac{(x^{4} + 1)x}{x^{2}{(x^{2} + 1)}^{2}}dx$ माना\n$x^{2} + 1 = y,2xdx = dy$\n$= \\frac{1}{2}\\int\\frac{(y - 1)^{2} + 1}{(y - 1)y^{2}}dy = \\frac{1}{2}\\int\\frac{y^{2} - 2y + 2}{(y - 1)y^{2}}dy$\n$= \\frac{y^{2} - 2y + 2}{(y - 1)y^{2}} = \\frac{A}{y} + \\frac{B}{y^{2}} + \\frac{C}{y - 1} = \\frac{- 2}{y^{2}} + \\frac{1}{y - 1}$\n$= \\frac{1}{2}\\int\\frac{y^{2} - 2y + 2}{(y - 1)y^{2}}dy = \\frac{1}{2}\\int(\\frac{- 2}{y^{2}} + \\frac{1}{y - 1})dy = \\frac{1}{2}(\\frac{2}{y} + log(y - 1)) + C$\n$= \\frac{1}{2}(\\frac{2}{x^{2} + 1}) + \\frac{1}{2}log|x^{2} + 1 - 1| + C$\n$= \\frac{1}{x^{2} + 1} + log|x| + C$\n$A = 1,B = 1$",
+      "explanationEn": "$\\int\\frac{x^{4} + 1}{x{(x^{2} + 1)}^{2}}dx = Alog|x| + \\frac{B}{1 + x^{2}} + C$\n$= \\int\\frac{(x^{4} + 1)x}{x^{2}{(x^{2} + 1)}^{2}}dx$ Let\n$x^{2} + 1 = y,2xdx = dy$\n$= \\frac{1}{2}\\int\\frac{(y - 1)^{2} + 1}{(y - 1)y^{2}}dy = \\frac{1}{2}\\int\\frac{y^{2} - 2y + 2}{(y - 1)y^{2}}dy$\n$= \\frac{y^{2} - 2y + 2}{(y - 1)y^{2}} = \\frac{A}{y} + \\frac{B}{y^{2}} + \\frac{C}{y - 1} = \\frac{- 2}{y^{2}} + \\frac{1}{y - 1}$\n$= \\frac{1}{2}\\int\\frac{y^{2} - 2y + 2}{(y - 1)y^{2}}dy = \\frac{1}{2}\\int(\\frac{- 2}{y^{2}} + \\frac{1}{y - 1})dy = \\frac{1}{2}(\\frac{2}{y} + log(y - 1)) + C$\n$= \\frac{1}{2}(\\frac{2}{x^{2} + 1}) + \\frac{1}{2}log|x^{2} + 1 - 1| + C$\n$= \\frac{1}{x^{2} + 1} + log|x| + C$\n$A = 1,B = 1$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.2",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11244
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.2",
+          "id": "mathematics-7-t1-s2",
+          "title": "विशिष्ट फलनों, आंशिक भिन्न एवं खंडशः समाकलन",
+          "titleEn": "Integrals of Some Particular Functions (7.4), Partial Fractions (7.5) & Integration by Parts (7.6)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11247",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{1 - cos2x}}{x} =$",
+      "questionEn": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{1 - cos2x}}{x} =$",
+      "options": [
+        "$\\sqrt{2}$",
+        "$- \\sqrt{2}$",
+        "0",
+        "अस्तित्व नहीं है"
+      ],
+      "optionsEn": [
+        "$\\sqrt{2}$",
+        "$- \\sqrt{2}$",
+        "0",
+        "Does not exis"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{2}|sinx|}{x}$\nL.H.L $= - \\sqrt{2}$\nR.H.L. $= \\sqrt{2}$\nदोनों बराबर नहीं हैं।",
+      "explanationEn": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{2}|sinx|}{x}$\nL.H.L $= - \\sqrt{2}$\nR.H.L. $= \\sqrt{2}$\nBoth are not equal.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:en",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11247
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "en"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11261",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s2",
+      "topicCode": "7.2.2",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि c स्वेच्छ अचर है, तो $\\int\\frac{\\left( x^{8} + 4 \\right)dx}{x^{4} - 2x^{2} + 2} =$",
+      "questionEn": "If c is arbitrary constant\nthen $\\int\\frac{\\left( x^{8} + 4 \\right)dx}{x^{4} - 2x^{2} + 2} =$",
+      "options": [
+        "$\\frac{x^{5}}{5} - \\frac{2x^{3}}{3} + 2x + c$",
+        "$\\frac{x^{5}}{5} - \\frac{2x^{3}}{3} - 2x + c$",
+        "$\\frac{x^{5}}{5} + \\frac{2x^{3}}{3} - 2x + c$",
+        "$\\frac{x^{5}}{5} + \\frac{2x^{3}}{3} + 2x + c$"
+      ],
+      "optionsEn": [
+        "$\\frac{x^{5}}{5} - \\frac{2x^{3}}{3} + 2x + c$",
+        "$\\frac{x^{5}}{5} - \\frac{2x^{3}}{3} - 2x + c$",
+        "$\\frac{x^{5}}{5} + \\frac{2x^{3}}{3} - 2x + c$",
+        "$\\frac{x^{5}}{5} + \\frac{2x^{3}}{3} + 2x + c$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\Rightarrow \\int\\frac{\\left( x^{8} + 4 + 4x^{4} \\right) - 4x^{4}}{x^{4} - 2x^{2} + 2}dx = \\int\\frac{\\left( x^{8} + 2x^{2} + 2 \\right)\\left( x^{4} - 2x + 2 \\right)}{\\left( x^{4} - 2x^{2} + 2 \\right)}dx = \\frac{x^{5}}{5} + \\frac{2x^{3}}{3} + 2x + c$",
+      "explanationEn": "$\\Rightarrow \\int\\frac{\\left( x^{8} + 4 + 4x^{4} \\right) - 4x^{4}}{x^{4} - 2x^{2} + 2}dx = \\int\\frac{\\left( x^{8} + 2x^{2} + 2 \\right)\\left( x^{4} - 2x + 2 \\right)}{\\left( x^{4} - 2x^{2} + 2 \\right)}dx = \\frac{x^{5}}{5} + \\frac{2x^{3}}{3} + 2x + c$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.2",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11261
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.2",
+          "id": "mathematics-7-t1-s2",
+          "title": "विशिष्ट फलनों, आंशिक भिन्न एवं खंडशः समाकलन",
+          "titleEn": "Integrals of Some Particular Functions (7.4), Partial Fractions (7.5) & Integration by Parts (7.6)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11267",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int_{0}^{\\infty}\\mspace{2mu}\\frac{\\mathcal{l}n2x}{1 + x^{2}}$ dx किसके बराबर है?",
+      "questionEn": "$\\int_{0}^{\\infty}\\mspace{2mu}\\frac{\\mathcal{l}n2x}{1 + x^{2}}$\ndx is equal to",
+      "options": [
+        "0",
+        "$\\frac{\\pi}{8}\\mathcal{l}n2$",
+        "$\\frac{\\pi}{4}\\mathcal{\\ l}n\\ 2$",
+        "$\\frac{\\pi}{2}\\mathcal{\\ l}n\\ 2$"
+      ],
+      "optionsEn": [
+        "0",
+        "$\\frac{\\pi}{8}\\mathcal{l}n2$",
+        "$\\frac{\\pi}{4}\\mathcal{\\ l}n\\ 2$",
+        "$\\frac{\\pi}{2}\\mathcal{\\ l}n\\ 2$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$I = \\int_{0}^{\\infty}\\mspace{2mu}\\frac{\\mathcal{l}n2x}{1 + x^{2}}dx$\n$x = \\tan\\theta$\n$dx = \\sec^{2}\\theta d\\theta$\n$I = \\int_{0}^{\\frac{\\pi}{2}}\\mspace{2mu}\\frac{\\mathcal{l}n2tan\\theta}{1 + \\tan^{2}\\theta}\\sec^{2}\\theta d\\theta$\n$I = \\int_{0}^{\\frac{\\pi}{2}}\\mspace{2mu}\\mathcal{l}n2tan\\theta d\\theta$.......(1)\n$I = \\int_{0}^{\\frac{\\pi}{2}}\\mspace{2mu}\\mathcal{l}n2\\cot\\theta d\\theta$.......(2)\n(1) + (2)\n$2I = \\int_{0}^{\\frac{\\pi}{2}}\\mspace{2mu}\\mathcal{l}n4d\\theta$\n$I = \\frac{\\pi}{4}\\mathcal{l}n4$\n$I = \\frac{\\pi}{2}\\mathcal{l}n2$",
+      "explanationEn": "$I = \\int_{0}^{\\infty}\\mspace{2mu}\\frac{\\mathcal{l}n2x}{1 + x^{2}}dx$\n$x = \\tan\\theta$\n$dx = \\sec^{2}\\theta d\\theta$\n$I = \\int_{0}^{\\frac{\\pi}{2}}\\mspace{2mu}\\frac{\\mathcal{l}n2tan\\theta}{1 + \\tan^{2}\\theta}\\sec^{2}\\theta d\\theta$\n$I = \\int_{0}^{\\frac{\\pi}{2}}\\mspace{2mu}\\mathcal{l}n2tan\\theta d\\theta$.......(1)\n$I = \\int_{0}^{\\frac{\\pi}{2}}\\mspace{2mu}\\mathcal{l}n2\\cot\\theta d\\theta$.......(2)\n(1) + (2)\n$2I = \\int_{0}^{\\frac{\\pi}{2}}\\mspace{2mu}\\mathcal{l}n4d\\theta$\n$I = \\frac{\\pi}{4}\\mathcal{l}n4$\n$I = \\frac{\\pi}{2}\\mathcal{l}n2$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11267
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11269",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $\\frac{d}{dx}(f(x)) = \\frac{e^{sinx}}{x},x > 0$, यदि $\\int_{1}^{4}\\mspace{2mu}\\frac{2e^{sinx^{2}}}{x}$ dx = f(k) - f(1), तो k का एक संभावित मान है।",
+      "questionEn": "Let\n$\\frac{d}{dx}(f(x)) = \\frac{e^{sinx}}{x},x > 0,\\ If\\ \\int_{1}^{4}\\mspace{2mu}\\frac{2e^{sinx^{2}}}{x}$\ndx = f(k) - f(1), then one of the possible value of k is.",
+      "options": [
+        "12.0",
+        "16.0",
+        "20.0",
+        "28.0"
+      ],
+      "optionsEn": [
+        "12.0",
+        "16.0",
+        "20.0",
+        "28.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "दिया गया है, $\\frac{d}{dx}(f(x)) = \\frac{e^{sinx}}{x},x > 0$\nअब, $I = \\int_{1}^{4}\\mspace{2mu}\\frac{2e^{sinx^{2}}}{x}dx$\nz = x^2, dz = 2x dx रखने पर\n$\\therefore$\n$I = \\int_{1}^{4}\\mspace{2mu}\\frac{2xe^{sinx^{2}}}{x^{2}}dx = \\int_{1}^{16}\\mspace{2mu}\\frac{e^{sinz}}{z}dz$\n$= \\lbrack f(z)\\rbrack_{1}^{16} = f(16) - f(1)$\n$\\therefore$ f(k) = f(16)\n$\\therefore$ k का एक संभावित मान = 16",
+      "explanationEn": "Given, $\\frac{d}{dx}(f(x)) = \\frac{e^{sinx}}{x},x > 0$\nNow, $I = \\int_{1}^{4}\\mspace{2mu}\\frac{2e^{sinx^{2}}}{x}dx$\nput z = x^2, dz =2 dx\n$\\therefore$\n$I = \\int_{1}^{4}\\mspace{2mu}\\frac{2xe^{sinx^{2}}}{x^{2}}dx = \\int_{1}^{16}\\mspace{2mu}\\frac{e^{sinz}}{z}dz$\n$= \\lbrack f(z)\\rbrack_{1}^{16} = f(16) - f(1)$\n$\\therefore$ f (K) = f(16)\n$\\therefore$ One possible value of k = 16",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:numerical",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11269
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11293",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s2",
+      "topicCode": "7.2.2",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए f: R $\\rightarrow$ R एक द्वि-अवकलनीय फलन है जो f(2) = - 1, f '(2) = 4 और $\\int_{2}^{3}\\mspace{2mu}(3 - x)f^{''}(x)dx = 7$ को संतुष्ट करता है, तो f(3) का मान किसके बराबर है",
+      "questionEn": "Let f: R $\\rightarrow$ R be a twice differentiable function\nsatisfying f(2) = - 1, f '(2) = 4 and\n$\\int_{2}^{3}\\mspace{2mu}(3 - x)f^{''}(x)dx = 7$ the value of f(3) is\nequal to",
+      "options": [
+        "5",
+        "= - 1, f '",
+        "बराबर\nहै",
+        "3"
+      ],
+      "optionsEn": [
+        "5",
+        "= - 1, f '",
+        "is\nequal to",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\because\\int_{2}^{3}\\mspace{2mu}(3 - x)f^{''}(x)dx = 7$\n$\\Rightarrow \\left\\lbrack (3 - x)f^{'}(x) \\right\\rbrack_{2}^{3} - \\int_{2}^{3}\\mspace{2mu}( - 1)f^{'}(x)dx = 7$\n$0 - f^{'}(2) + \\int_{2}^{3}\\mspace{2mu} f^{'}(x)dx = 7$\nf(3) = 10",
+      "explanationEn": "$\\because\\int_{2}^{3}\\mspace{2mu}(3 - x)f^{''}(x)dx = 7$\n$\\Rightarrow \\left\\lbrack (3 - x)f^{'}(x) \\right\\rbrack_{2}^{3} - \\int_{2}^{3}\\mspace{2mu}( - 1)f^{'}(x)dx = 7$\n$0 - f^{'}(2) + \\int_{2}^{3}\\mspace{2mu} f^{'}(x)dx = 7$\nf(3) = 10",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.2",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11293
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.2",
+          "id": "mathematics-7-t1-s2",
+          "title": "विशिष्ट फलनों, आंशिक भिन्न एवं खंडशः समाकलन",
+          "titleEn": "Integrals of Some Particular Functions (7.4), Partial Fractions (7.5) & Integration by Parts (7.6)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11318",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $f(x) = \\int\\frac{x^{2}dx}{\\left( 1 + x^{2} \\right)\\left( 1 + \\sqrt{1 + x^{2}} \\right)}$ और f (0) = 0, तो f का मान",
+      "questionEn": "Let\n$f(x) = \\int\\frac{x^{2}dx}{\\left( 1 + x^{2} \\right)\\left( 1 + \\sqrt{1 + x^{2}} \\right)}$\nand f (0) = 0, then the value of f",
+      "options": [
+        "हो",
+        "$log(1 + \\sqrt{2}) - \\frac{\\pi}{4}$",
+        "$log(1 + \\sqrt{2}) + \\frac{\\pi}{2}$",
+        "$log( - 1 + \\sqrt{2}) + \\frac{\\pi}{2}$"
+      ],
+      "optionsEn": [
+        "be",
+        "$log(1 + \\sqrt{2}) - \\frac{\\pi}{4}$",
+        "$log(1 + \\sqrt{2}) + \\frac{\\pi}{2}$",
+        "$log( - 1 + \\sqrt{2}) + \\frac{\\pi}{2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f(x) = \\int\\frac{x^{2}dx}{\\left( 1 + x^{2} \\right)\\left( 1 + \\sqrt{1 + x^{2}} \\right)}$\nमाना $x = tan\\theta \\Rightarrow dx = \\sec^{2}\\theta d\\theta$\n$\\Rightarrow f(x) = \\int\\frac{x^{2}dx}{\\left( 1 + x^{2} \\right)\\left( 1 + \\sqrt{1 + x^{2}} \\right)} = \\int\\frac{\\tan^{2}\\theta\\sec^{2}\\theta d\\theta}{\\sec^{2}\\theta(1 + sec\\theta)}$\n$= \\int\\frac{\\tan^{2}\\theta d\\theta}{1 + sec\\theta}\\theta = \\int\\frac{\\sin^{2}\\theta d\\theta}{cos\\theta(1 + cos\\theta)}$\n$= \\int\\frac{1 - \\cos^{2}\\theta d\\theta}{cos\\theta(1 + cos\\theta)} = \\int\\frac{(1 - cos\\theta)d\\theta}{cos\\theta} = \\int sec\\theta d\\theta - \\int d\\theta$\n$= log(x + \\sqrt{1 + x^{2}}) - \\tan^{- 1}x + c$\nदिया गया है f(0) = 0\n$\\Rightarrow$ 0 = log⁡1 - 0 + c\n$\\Rightarrow$ $c = 0$ $\\Rightarrow$\n$f(1) = log\\left( 1 + \\sqrt{1 + 1^{2}} \\right) - \\tan^{- $",
+      "explanationEn": "$f(x) = \\int\\frac{x^{2}dx}{\\left( 1 + x^{2} \\right)\\left( 1 + \\sqrt{1 + x^{2}} \\right)}$\n$\\ $Let $x = tan\\theta \\Rightarrow dx = \\sec^{2}\\theta d\\theta$\n$\\Rightarrow f(x) = \\int\\frac{x^{2}dx}{\\left( 1 + x^{2} \\right)\\left( 1 + \\sqrt{1 + x^{2}} \\right)} = \\int\\frac{\\tan^{2}\\theta\\sec^{2}\\theta d\\theta}{\\sec^{2}\\theta(1 + sec\\theta)}$\n$= \\int\\frac{\\tan^{2}\\theta d\\theta}{1 + sec\\theta}\\theta = \\int\\frac{\\sin^{2}\\theta d\\theta}{cos\\theta(1 + cos\\theta)}$\n$= \\int\\frac{1 - \\cos^{2}\\theta d\\theta}{cos\\theta(1 + cos\\theta)} = \\int\\frac{(1 - cos\\theta)d\\theta}{cos\\theta} = \\int sec\\theta d\\theta - \\int d\\theta$\n$= log(x + \\sqrt{1 + x^{2}}) - \\tan^{- 1}x + c$\nGiven f (0) = 0\n$\\Rightarrow$ 0 = log⁡1 - 0 + c\n$\\Rightarrow$ $c = 0$ $\\Rightarrow$\n$f(1) = log\\left( 1 + \\sqrt{1 + 1^{2}} \\right) - \\tan^{-",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11318
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11319",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s2",
+      "topicCode": "7.2.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int\\tan^{- 1}(\\sqrt{}\\frac{1 - x}{1 + x})dx$ किसके बराबर है?",
+      "questionEn": "$\\int\\tan^{- 1}(\\sqrt{}\\frac{1 - x}{1 + x})dx$ equals",
+      "options": [
+        "$\\frac{1}{2}(x\\cos^{- 1}x - \\sqrt{1 - x^{2}}) + C$",
+        "$\\frac{1}{2}(x\\cos^{- 1}x + \\sqrt{1 - x^{2}}) + C$",
+        "$\\frac{1}{2}(x\\sin^{- 1}x - \\sqrt{1 - x^{2}}) + C$",
+        "$\\frac{1}{2}(x\\sin^{- 1}x + \\sqrt{1 - x^{2}}) + C$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{2}(x\\cos^{- 1}x - \\sqrt{1 - x^{2}}) + C$",
+        "$\\frac{1}{2}(x\\cos^{- 1}x + \\sqrt{1 - x^{2}}) + C$",
+        "$\\frac{1}{2}(x\\sin^{- 1}x - \\sqrt{1 - x^{2}}) + C$",
+        "$\\frac{1}{2}(x\\sin^{- 1}x + \\sqrt{1 - x^{2}}) + C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\int\\tan^{- 1}(\\sqrt{}\\frac{1 - x}{1 + x})dx$\n$= \\frac{1}{2}\\int\\cos^{- 1}xdx$\n$= \\frac{1}{2}\\int 1 \\cdot \\cos^{- 1}xdx$\n$= \\frac{1}{2}\\{ x\\cos^{- 1}x - \\int x \\cdot \\frac{- 1}{\\sqrt{1 - x^{2}}}dx\\}$\n$= \\frac{1}{2}\\{ x\\cos^{- 1}x - \\sqrt{1 - x^{2}}\\} + C$",
+      "explanationEn": "$\\int\\tan^{- 1}(\\sqrt{}\\frac{1 - x}{1 + x})dx$\n$= \\frac{1}{2}\\int\\cos^{- 1}xdx$\n$= \\frac{1}{2}\\int 1 \\cdot \\cos^{- 1}xdx$\n$= \\frac{1}{2}\\{ x\\cos^{- 1}x - \\int x \\cdot \\frac{- 1}{\\sqrt{1 - x^{2}}}dx\\}$\n$= \\frac{1}{2}\\{ x\\cos^{- 1}x - \\sqrt{1 - x^{2}}\\} + C$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.2",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11319
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.2",
+          "id": "mathematics-7-t1-s2",
+          "title": "विशिष्ट फलनों, आंशिक भिन्न एवं खंडशः समाकलन",
+          "titleEn": "Integrals of Some Particular Functions (7.4), Partial Fractions (7.5) & Integration by Parts (7.6)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11325",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{1 - \\cos^{3}x}{xsinx \\cdot cosx}$ का मान $\\lambda$ के बराबर है, तो $4\\lambda$ का मान है",
+      "questionEn": "If\n$\\ \\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{1 - \\cos^{3}x}{xsinx \\cdot cosx}\\ $is\nequal to $\\lambda$ then the value of $4\\lambda$ is",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{1 - \\cos^{3}x}{xsinx \\cdot cosx} = \\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{(1 - cosx) \\cdot \\left( 1 + \\cos^{2}x + cosx \\right)}{x^{2} \\cdot \\left( \\frac{sinx}{x} \\right) \\cdot cosx}$\n$= \\lim_{x \\rightarrow 0}\\mspace{2mu}\\left( \\frac{1 - \\cos x}{x^{2}} \\right) \\cdot \\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{1}{\\left( \\frac{\\sin x}{x} \\right)} \\cdot \\lim_{x \\rightarrow 0}\\mspace{2mu}\\left( \\frac{1 + \\cos^{2}x + \\cos x}{\\cos x} \\right)$\n$= \\left( \\frac{1}{2} \\right) \\cdot (1) \\cdot \\left( \\frac{3}{1} \\right) = \\frac{3}{2}$",
+      "explanationEn": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{1 - \\cos^{3}x}{xsinx \\cdot cosx} = \\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{(1 - cosx) \\cdot \\left( 1 + \\cos^{2}x + cosx \\right)}{x^{2} \\cdot \\left( \\frac{sinx}{x} \\right) \\cdot cosx}$\n$= \\lim_{x \\rightarrow 0}\\mspace{2mu}\\left( \\frac{1 - \\cos x}{x^{2}} \\right) \\cdot \\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{1}{\\left( \\frac{\\sin x}{x} \\right)} \\cdot \\lim_{x \\rightarrow 0}\\mspace{2mu}\\left( \\frac{1 + \\cos^{2}x + \\cos x}{\\cos x} \\right)$\n$= \\left( \\frac{1}{2} \\right) \\cdot (1) \\cdot \\left( \\frac{3}{1} \\right) = \\frac{3}{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:numerical",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11325
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11332",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int\\frac{x^{2} - 1}{\\left( x^{2} + 1 \\right)\\sqrt{1 + x^{4}}}$ dx किसके बराबर है?",
+      "questionEn": "$\\int\\frac{x^{2} - 1}{\\left( x^{2} + 1 \\right)\\sqrt{1 + x^{4}}}$\ndx is equal to",
+      "options": [
+        "$2\\tan^{- 1}\\frac{\\sqrt{x^{2} + 1/x^{2}}}{\\sqrt{2}} + c$",
+        "$\\frac{1}{2}\\tan^{- 1}\\frac{\\sqrt{x^{2} + 1/x^{2}}}{2} + c$",
+        "$\\frac{1}{\\sqrt{2}}\\tan^{- 1}\\frac{\\sqrt{x^{2} + 1/x^{2}}}{\\sqrt{2}} + c$",
+        "$\\frac{\\sqrt{x^{2} + \\frac{1}{x^{2}}}}{2}\\ + c$"
+      ],
+      "optionsEn": [
+        "$2\\tan^{- 1}\\frac{\\sqrt{x^{2} + 1/x^{2}}}{\\sqrt{2}} + c$",
+        "$\\frac{1}{2}\\tan^{- 1}\\frac{\\sqrt{x^{2} + 1/x^{2}}}{2} + c$",
+        "$\\frac{1}{\\sqrt{2}}\\tan^{- 1}\\frac{\\sqrt{x^{2} + 1/x^{2}}}{\\sqrt{2}} + c$",
+        "$\\frac{\\sqrt{x^{2} + \\frac{1}{x^{2}}}}{2}\\ + c$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$I = \\int\\frac{x^{2} - 1}{\\left( x^{2} + 1 \\right)\\sqrt{x^{4} + 1}}dx = \\int\\frac{x^{2}\\left( 1 - \\frac{1}{x^{2}} \\right)}{x^{2}\\left( x + \\frac{1}{x} \\right)\\sqrt{x^{2} + \\frac{1}{x^{2}}}}dx$\n$= \\int\\frac{\\left( 1 - \\frac{1}{x^{2}} \\right)dx}{\\left( x + \\frac{1}{x} \\right)\\sqrt{(x + 1/x)^{2} - 2}}$\n$x + \\frac{1}{x} = t$ रखने पर, हमें प्राप्त होता है $I = \\int\\frac{dt}{t\\sqrt{t^{2} - 2}}$\nपुनः $t^{2} - 2 = y^{2},2tdt = 2ydy$ रखने पर\n$I = \\int\\frac{ydy}{\\left( y^{2} + 2 \\right)y} = \\frac{1}{\\sqrt{2}}\\tan^{- 1}\\frac{y}{\\sqrt{2}} = \\frac{1}{\\sqrt{2}}\\tan^{- 1}\\frac{\\sqrt{x^{2} + 1/x^{2}}}{\\sqrt{2}} + c$",
+      "explanationEn": "$I = \\int\\frac{x^{2} - 1}{\\left( x^{2} + 1 \\right)\\sqrt{x^{4} + 1}}dx = \\int\\frac{x^{2}\\left( 1 - \\frac{1}{x^{2}} \\right)}{x^{2}\\left( x + \\frac{1}{x} \\right)\\sqrt{x^{2} + \\frac{1}{x^{2}}}}dx$\n$= \\int\\frac{\\left( 1 - \\frac{1}{x^{2}} \\right)dx}{\\left( x + \\frac{1}{x} \\right)\\sqrt{(x + 1/x)^{2} - 2}}$\n Putting$\\ x + \\frac{1}{x} = t,$ we\nhave $I = \\int\\frac{dt}{t\\sqrt{t^{2} - 2}}$\n$\\ $Again putting $t^{2} - 2 = y^{2},2tdt = 2ydy$\n$I = \\int\\frac{ydy}{\\left( y^{2} + 2 \\right)y} = \\frac{1}{\\sqrt{2}}\\tan^{- 1}\\frac{y}{\\sqrt{2}} = \\frac{1}{\\sqrt{2}}\\tan^{- 1}\\frac{\\sqrt{x^{2} + 1/x^{2}}}{\\sqrt{2}} + c$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11332
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11354",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int\\frac{a^{\\sqrt{x}}}{\\sqrt{x}}dx$ किसके बराबर है?",
+      "questionEn": "$\\int\\frac{a^{\\sqrt{x}}}{\\sqrt{x}}dx$ equals",
+      "options": [
+        "$2a^{\\sqrt{x}}\\log_{e}a + C$",
+        "$2a^{\\sqrt{x}}\\log_{a}e + C$",
+        "$2a^{\\sqrt{x}}\\log_{10}a + C$",
+        "$2a^{\\sqrt{x}}\\log_{a}10 + C$"
+      ],
+      "optionsEn": [
+        "$2a^{\\sqrt{x}}\\log_{e}a + C$",
+        "$2a^{\\sqrt{x}}\\log_{a}e + C$",
+        "$2a^{\\sqrt{x}}\\log_{10}a + C$",
+        "$2a^{\\sqrt{x}}\\log_{a}10 + C$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\int\\frac{a^{\\sqrt{x}}}{\\sqrt{x}}dx$, $\\sqrt{x} = t$ प्रतिस्थापित करने पर\n$\\frac{1}{2} \\cdot \\frac{1}{\\sqrt{x}}dx = dt$\n$= 2\\int a^{\\sqrt{x}}(\\frac{1}{2\\sqrt{x}}dx)$\n$= 2\\int a^{t}dt = \\frac{2a^{t}}{\\log_{e}a} + C$\n$= 2a^{\\sqrt{x}}\\log_{a}e + C$",
+      "explanationEn": "$\\int\\frac{a^{\\sqrt{x}}}{\\sqrt{x}}dx$ Substituting\n$\\sqrt{x} = t$\n$\\frac{1}{2} \\cdot \\frac{1}{\\sqrt{x}}dx = dt$\n$= 2\\int a^{\\sqrt{x}}(\\frac{1}{2\\sqrt{x}}dx)$\n$= 2\\int a^{t}dt = \\frac{2a^{t}}{\\log_{e}a} + C$\n$= 2a^{\\sqrt{x}}\\log_{a}e + C$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11354
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11361",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $f(x) = \\int_{0}^{x}\\mspace{2mu} 2|t|dt$, तो f(x) की वे स्पर्श रेखाएँ जो प्रथम चतुर्थांश में अक्षों के कोण समद्विभाजक के समांतर हैं, हैं",
+      "questionEn": "If $f(x) = \\int_{0}^{x}\\mspace{2mu} 2|t|dt$, then the tangent to\nf(x) which are parallel to the angle bisector of the axes, in the first\nquadrant, are",
+      "options": [
+        "$y = \\pm x + \\frac{1}{2}$",
+        "$y = x \\pm \\frac{1}{2}b$",
+        "$y = x \\pm \\frac{1}{4}$",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "$y = \\pm x + \\frac{1}{2}$",
+        "$y = x \\pm \\frac{1}{2}b$",
+        "$y = x \\pm \\frac{1}{4}$",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रथम चतुर्थांश में कोण के समद्विभाजक के समांतर रेखा y = x + c है\n$f(x) = \\int_{0}^{x}\\mspace{2mu} 2|t|dt$\n$\\Rightarrow$ $f^{'}(x) = 2|x| = 1$\n$\\Rightarrow$ $x = \\pm \\frac{1}{2}$\nजब\n$x = \\frac{1}{2}f\\left( \\frac{1}{2} \\right) = \\int_{0}^{1/2}\\mspace{2mu}|t|dt = 2\\int_{0}^{1/2}\\mspace{2mu} tdt = \\frac{1}{4}$\nअतः, $\\frac{1}{4} = \\frac{1}{2} + C$ $\\Rightarrow C = - \\frac{1}{4}$\nजब\n$x = - \\frac{1}{2}f\\left( - \\frac{1}{2} \\right) = 2\\int_{0}^{- 1/2}\\mspace{2mu}|t|dt = - 2\\int_{0}^{- 1/2}\\mspace{2mu} tdt = - \\frac{1}{4}$\nअतः, $- \\frac{1}{4} = - \\frac{1}{2} + C$ $\\Rightarrow C = \\frac{1}{4}$\nइस प्रकार स्पर्श रेखाएँ y = x + $\\frac{1}{4}$ और y = x - $\\frac{1}{4}$ हैं।",
+      "explanationEn": "Line parallel to the bisector of the angle in the first\nquadrant is y = x + c\n$f(x) = \\int_{0}^{x}\\mspace{2mu} 2|t|dt$\n$\\Rightarrow$ $f^{'}(x) = 2|x| = 1$\n$\\Rightarrow$ $x = \\pm \\frac{1}{2}$\nWhen\n$x = \\frac{1}{2}f\\left( \\frac{1}{2} \\right) = \\int_{0}^{1/2}\\mspace{2mu}|t|dt = 2\\int_{0}^{1/2}\\mspace{2mu} tdt = \\frac{1}{4}$\nHence, $\\frac{1}{4} = \\frac{1}{2} + C$ $\\Rightarrow C = - \\frac{1}{4}$\nWhen\n$x = - \\frac{1}{2}f\\left( - \\frac{1}{2} \\right) = 2\\int_{0}^{- 1/2}\\mspace{2mu}|t|dt = - 2\\int_{0}^{- 1/2}\\mspace{2mu} tdt = - \\frac{1}{4}$\nHence, $- \\frac{1}{4} = - \\frac{1}{2} + C$ $\\Rightarrow C = \\frac{1}{4}$\nThus the tangent lines are y = x + $\\frac{1}{4}$ and y = x -\n$\\frac{1}{4}$.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11361
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11374",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int_{0}^{2\\pi}\\mspace{2mu} x\\sin^{6}x{\\ cos}^{4}$x dx का मान बराबर है।",
+      "questionEn": "The value\nof $\\int_{0}^{2\\pi}\\mspace{2mu} x\\sin^{6}x{\\ cos}^{4}$⁡x dx is equal to.",
+      "options": [
+        "$\\frac{3\\pi}{256}$",
+        "$\\frac{3\\pi^{2}}{256}$",
+        "$\\frac{3\\pi^{2}}{128}$",
+        "$\\frac{3\\pi^{2}}{64}$"
+      ],
+      "optionsEn": [
+        "$\\frac{3\\pi}{256}$",
+        "$\\frac{3\\pi^{2}}{256}$",
+        "$\\frac{3\\pi^{2}}{128}$",
+        "$\\frac{3\\pi^{2}}{64}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$I = \\int_{0}^{2\\pi}\\mspace{2mu} x\\sin^{6}x\\cos^{4}xdx$\n$I = \\int_{0}^{2\\pi}\\mspace{2mu}(2\\pi - x)\\sin^{6}x\\cos^{4}xdx$\nजोड़ने पर\n$2I = 2\\pi\\int_{0}^{2\\pi}\\mspace{2mu}\\sin^{6}x\\cos^{4}xdx$\n$2I = 4\\pi\\int_{0}^{\\pi}\\mspace{2mu}\\sin^{6}x\\cos^{4}xdx$\n$I = 4\\pi\\int_{0}^{\\pi/2}\\mspace{2mu}\\sin^{6}x\\cos^{4}xdx$\n$= 4\\pi\\left( \\frac{(5 \\times 3 \\times 1)(3 \\times 1)}{10 \\times 8 \\times 6 \\times 4 \\times 2} \\right) \\times \\frac{\\pi}{2} = \\frac{3\\pi^{2}}{128}$",
+      "explanationEn": "$I = \\int_{0}^{2\\pi}\\mspace{2mu} x\\sin^{6}x\\cos^{4}xdx$\n$I = \\int_{0}^{2\\pi}\\mspace{2mu}(2\\pi - x)\\sin^{6}x\\cos^{4}xdx$\nAdd\n$2I = 2\\pi\\int_{0}^{2\\pi}\\mspace{2mu}\\sin^{6}x\\cos^{4}xdx$\n$2I = 4\\pi\\int_{0}^{\\pi}\\mspace{2mu}\\sin^{6}x\\cos^{4}xdx$\n$I = 4\\pi\\int_{0}^{\\pi/2}\\mspace{2mu}\\sin^{6}x\\cos^{4}xdx$\n$= 4\\pi\\left( \\frac{(5 \\times 3 \\times 1)(3 \\times 1)}{10 \\times 8 \\times 6 \\times 4 \\times 2} \\right) \\times \\frac{\\pi}{2} = \\frac{3\\pi^{2}}{128}$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11374
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11385",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s2",
+      "topicCode": "7.2.2",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि C स्वेच्छ अचर है तो $\\int\\left\\lbrack f(x)g^{''}(x) - f^{''}(x)g(x) \\right\\rbrack$dx किसके बराबर है?",
+      "questionEn": "If C is arbitrary constant\nthen $\\int\\left\\lbrack f(x)g^{''}(x) - f^{''}(x)g(x) \\right\\rbrack$dx is\nequal to",
+      "options": [
+        "$\\frac{f(x)}{g^{'}(x)} + C$",
+        "$f^{'}(x)g(x) - f(x)g^{'}(x) + C$",
+        "$f(x)g^{'}(x) - f^{'}(x)g(x) + C$",
+        "$f(x)g^{'}(x) + f^{'}(x)g^{'}(x) + C$"
+      ],
+      "optionsEn": [
+        "$\\frac{f(x)}{g^{'}(x)} + C$",
+        "$f^{'}(x)g(x) - f(x)g^{'}(x) + C$",
+        "$f(x)g^{'}(x) - f^{'}(x)g(x) + C$",
+        "$f(x)g^{'}(x) + f^{'}(x)g^{'}(x) + C$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\int\\left( f(x)g^{''}(x) - f^{''}(x)g(x) \\right)dx$\n$= \\int\\ f(x)g^{''}(x)dx - \\int{\\ f}^{''}(x)g(x)dx$\n$= f(x)g^{'}(x) - \\int{\\ f}^{'}(x)g^{'}(x) - \\int{\\ f}^{''}(x)g(x)$\n$= f(x)g^{'}(x) - f^{'}(x)g(x) + \\int{\\ f}^{''}(x)g(x) - \\int{\\ f}^{''}(x)g(x)$\n$= f(x)g^{'}(x) - f^{'}(x)g(x) + C$",
+      "explanationEn": "$\\int\\left( f(x)g^{''}(x) - f^{''}(x)g(x) \\right)dx$\n$= \\int\\ f(x)g^{''}(x)dx - \\int{\\ f}^{''}(x)g(x)dx$\n$= f(x)g^{'}(x) - \\int{\\ f}^{'}(x)g^{'}(x) - \\int{\\ f}^{''}(x)g(x)$\n$= f(x)g^{'}(x) - f^{'}(x)g(x) + \\int{\\ f}^{''}(x)g(x) - \\int{\\ f}^{''}(x)g(x)$\n$= f(x)g^{'}(x) - f^{'}(x)g(x) + C$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.2",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11385
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.2",
+          "id": "mathematics-7-t1-s2",
+          "title": "विशिष्ट फलनों, आंशिक भिन्न एवं खंडशः समाकलन",
+          "titleEn": "Integrals of Some Particular Functions (7.4), Partial Fractions (7.5) & Integration by Parts (7.6)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11401",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$I = \\int_{- 1}^{1}\\mspace{2mu}\\left( \\cos^{- 1}x + \\frac{x^{7} - 3x^{5} + 7x^{3} - x}{\\cos^{2}x} \\right)dx$ का मान है",
+      "questionEn": "The Value\n$I = \\int_{- 1}^{1}\\mspace{2mu}\\left( \\cos^{- 1}x + \\frac{x^{7} - 3x^{5} + 7x^{3} - x}{\\cos^{2}x} \\right)dx$\nis",
+      "options": [
+        "$\\pi/2$",
+        "0",
+        "$2_{\\pi}$",
+        "$\\pi$"
+      ],
+      "optionsEn": [
+        "$\\pi/2$",
+        "0",
+        "$2_{\\pi}$",
+        "$\\pi$"
+      ],
+      "correctIndex": 3,
+      "explanation": "माना $f(x) = \\frac{x^{7} - 3x^{5} + 7x^{3} - x}{\\cos^{2}x}$ तो $f( - x) = - f(x)$ अतः, $\\int_{- 1}^{1}\\mspace{2mu} f(x)dx = 0$ (गुणधर्म 12)\nमाना $g(x) = \\cos^{- 1}x\\ $ तो\n$I_{1} = \\int_{- 1}^{1}\\mspace{2mu}\\cos^{- 1}xdx$\n$= \\int_{- 1}^{1}\\mspace{2mu}\\cos^{- 1}( - x)dx$ (गुणधर्म 8)\nइस प्रकार I = I_1 = $\\pi$",
+      "explanationEn": "Let $f(x) = \\frac{x^{7} - 3x^{5} + 7x^{3} - x}{\\cos^{2}x}$ then\n$f( - x) = - f(x)$ so, $\\int_{- 1}^{1}\\mspace{2mu} f(x)dx = 0$ (Property\n12)\nLet $g(x) = \\cos^{- 1}x\\ $then\n$I_{1} = \\int_{- 1}^{1}\\mspace{2mu}\\cos^{- 1}xdx$\n$= \\int_{- 1}^{1}\\mspace{2mu}\\cos^{- 1}( - x)dx$ (Property 8)\nThus I = I_1 = $\\pi$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11401
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11446",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$x = \\frac{1}{\\sqrt[4]{2}}$ पर वक्र $y = \\int_{x}^{x^{2}}\\mspace{2mu}\\cos^{- 1}t^{2}dt$ की स्पर्श रेखा की प्रवणता है",
+      "questionEn": "The slope of the tangent to curve\n$y = \\int_{x}^{x^{2}}\\mspace{2mu}\\cos^{- 1}t^{2}dt\\ at\\ x = \\frac{1}{\\sqrt[4]{2}}$ is",
+      "options": [
+        "$\\left( \\frac{\\sqrt[4]{8}}{2} - \\frac{3}{4} \\right)\\pi$",
+        "$\\left( \\frac{\\sqrt[4]{8}}{3} - \\frac{1}{4} \\right)\\pi$",
+        "$\\left( \\frac{\\sqrt[5]{8}}{4} - \\frac{1}{3} \\right)\\pi$",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "$\\left( \\frac{\\sqrt[4]{8}}{2} - \\frac{3}{4} \\right)\\pi$",
+        "$\\left( \\frac{\\sqrt[4]{8}}{3} - \\frac{1}{4} \\right)\\pi$",
+        "$\\left( \\frac{\\sqrt[5]{8}}{4} - \\frac{1}{3} \\right)\\pi$",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{dy}{dx} = \\cos^{- 1}\\left( x^{4} \\right) \\cdot 2x - \\cos^{- 1}\\left( x^{2} \\right).1$\n$\\left. \\ \\frac{dy}{dx} \\right|_{x = \\frac{1}{\\sqrt{2}}} = \\left( \\frac{\\sqrt[4]{8}}{3} - \\frac{1}{4} \\right)\\pi$",
+      "explanationEn": "$\\frac{dy}{dx} = \\cos^{- 1}\\left( x^{4} \\right) \\cdot 2x - \\cos^{- 1}\\left( x^{2} \\right).1$\n$\\left. \\ \\frac{dy}{dx} \\right|_{x = \\frac{1}{\\sqrt{2}}} = \\left( \\frac{\\sqrt[4]{8}}{3} - \\frac{1}{4} \\right)\\pi$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11446
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11466",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t1",
+      "subTopicId": "mathematics-7-t1-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि C स्वेच्छ अचर है तो $\\int\\frac{a^{x}}{\\sqrt{1 - a^{2x}}}dx =$",
+      "questionEn": "If C is arbitrary constant\nthen $\\int\\frac{a^{x}}{\\sqrt{1 - a^{2x}}}dx =$",
+      "options": [
+        "$\\frac{1}{\\log_{e}a}\\sin^{- 1}\\left( a^{x} \\right) + C$",
+        "$\\log_{e}a\\sin^{- 1}\\left( a^{x} \\right) + C$",
+        "$- \\frac{1}{\\log_{e}a}\\sin^{- 1}\\left( a^{x} \\right) + C$",
+        "$\\frac{1}{\\log_{e}a}\\cos^{- 1}\\left( a^{x} \\right) + C$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{\\log_{e}a}\\sin^{- 1}\\left( a^{x} \\right) + C$",
+        "$\\log_{e}a\\sin^{- 1}\\left( a^{x} \\right) + C$",
+        "$- \\frac{1}{\\log_{e}a}\\sin^{- 1}\\left( a^{x} \\right) + C$",
+        "$\\frac{1}{\\log_{e}a}\\cos^{- 1}\\left( a^{x} \\right) + C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "माना\n$I = \\int\\frac{a^{x}}{\\sqrt{1 - a^{2x}}}dx.$ $a^{x} = t$ रखिए\nताकि $a^{x}\\log_{e}adx = dt$ या $dx = dt/(a^{x}\\log_{e}a)$\n$\\therefore\\ $\n$I = \\frac{1}{\\log_{e}a}\\int\\frac{dt}{\\sqrt{1^{2} - t^{2}}}$\n$= \\frac{1}{\\log_{e}a} \\cdot \\sin^{- 1}(t) + C = \\frac{1}{\\log_{e}a}\\sin^{- 1}\\left( a^{x} \\right) + C$",
+      "explanationEn": "Let \n$I = \\int\\frac{a^{x}}{\\sqrt{1 - a^{2x}}}dx.$ Put $a^{x} = t$\n So that $a^{x}\\log_{e}adx = dt$ or $dx = dt/(a^{x}\\log_{e}a)$\n$\\therefore\\ $\n$I = \\frac{1}{\\log_{e}a}\\int\\frac{dt}{\\sqrt{1^{2} - t^{2}}}$\n$= \\frac{1}{\\log_{e}a} \\cdot \\sin^{- 1}(t) + C = \\frac{1}{\\log_{e}a}\\sin^{- 1}\\left( a^{x} \\right) + C$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11466
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "mathematics-7-t1",
+          "title": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+          "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "mathematics-7-t1-s1",
+          "title": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन",
+          "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11520",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "किसी भी पूर्णांक n के लिए, समाकल $\\int_{0}^{\\pi}\\mspace{2mu} e^{\\sin^{2}x}\\cos^{3}$(2n + 1)x dx का मान है।",
+      "questionEn": "For any integer n, the integral\n$\\int_{0}^{\\pi}\\mspace{2mu} e^{\\sin^{2}x}\\cos^{3}$(2n + 1)x dx has the\nvalue.",
+      "options": [
+        "0.0",
+        "0.1",
+        "0.2",
+        "0.3"
+      ],
+      "optionsEn": [
+        "0.0",
+        "0.1",
+        "0.2",
+        "0.3"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\because f(x) = e^{\\sin^{2}x}\\cos^{3}(2n + 1)x$\n$f(\\pi - x) = - e^{\\sin^{2}x}\\cos^{3}(2n + 1)x = - f(x)$\nगुणधर्म $\\int_{0}^{2a}\\mspace{2mu} f(x)dx = 0$ का उपयोग कीजिए (जहाँ f(2a - x) = - f(x))",
+      "explanationEn": "$\\because f(x) = e^{\\sin^{2}x}\\cos^{3}(2n + 1)x$\n$f(\\pi - x) = - e^{\\sin^{2}x}\\cos^{3}(2n + 1)x = - f(x)$\nUse property $\\int_{0}^{2a}\\mspace{2mu} f(x)dx = 0$ (where f(2a - x) =\n- f(x))",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:numerical",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11520
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11523",
+      "chapterId": 7,
+      "chapterTitle": "समाकलन",
+      "chapterTitleEn": "Integrals",
+      "topicId": "mathematics-7-t2",
+      "subTopicId": "mathematics-7-t2-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\int_{0}^{\\pi/4}\\mspace{2mu}\\mathcal{l}n(1 + cos4x)$dx का मान है।",
+      "questionEn": "Value\nof $\\int_{0}^{\\pi/4}\\mspace{2mu}\\mathcal{l}n(1 + cos4x)$dx is.",
+      "options": [
+        "$\\frac{\\pi}{4}\\ \\mathcal{l}n\\ 2$",
+        "$- \\frac{\\pi}{4}\\mathcal{l}n2$",
+        "$- \\frac{\\pi}{2}\\mathcal{l}n2$",
+        "0"
+      ],
+      "optionsEn": [
+        "$\\frac{\\pi}{4}\\ \\mathcal{l}n\\ 2$",
+        "$- \\frac{\\pi}{4}\\mathcal{l}n2$",
+        "$- \\frac{\\pi}{2}\\mathcal{l}n2$",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\int_{0}^{\\pi/4}\\mspace{2mu}\\mathcal{l}n(1 + cos4x)dx = \\int_{0}^{\\pi/4}\\mspace{2mu}\\mathcal{l}n\\left( 2\\cos^{2}2x \\right)dx = \\frac{1}{2}\\int_{0}^{\\pi/2}\\mspace{2mu}\\mathcal{l}n\\left( 2\\cos^{2}x \\right)dx$\n$= \\frac{1}{2}\\int_{0}^{\\pi/2}\\mspace{2mu}\\left( \\mathcal{l}n2 + \\mathcal{l}n\\cos^{2}x \\right)dx$\n$= \\frac{\\pi}{4}\\mathcal{l}n2 + \\int_{0}^{\\pi/2}\\mspace{2mu}\\mathcal{l}ncosxdx = - \\frac{\\pi}{4}\\mathcal{l}n2$",
+      "explanationEn": "$\\int_{0}^{\\pi/4}\\mspace{2mu}\\mathcal{l}n(1 + cos4x)dx = \\int_{0}^{\\pi/4}\\mspace{2mu}\\mathcal{l}n\\left( 2\\cos^{2}2x \\right)dx = \\frac{1}{2}\\int_{0}^{\\pi/2}\\mspace{2mu}\\mathcal{l}n\\left( 2\\cos^{2}x \\right)dx$\n$= \\frac{1}{2}\\int_{0}^{\\pi/2}\\mspace{2mu}\\left( \\mathcal{l}n2 + \\mathcal{l}n\\cos^{2}x \\right)dx$\n$= \\frac{\\pi}{4}\\mathcal{l}n2 + \\int_{0}^{\\pi/2}\\mspace{2mu}\\mathcal{l}ncosxdx = - \\frac{\\pi}{4}\\mathcal{l}n2$",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11523
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "समाकलन",
+          "titleEn": "Integrals"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "mathematics-7-t2",
+          "title": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+          "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "mathematics-7-t2-s1",
+          "title": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन",
+          "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -7,6 +7,7 @@ use App\Config\Database;
 use App\Middleware\AuthMiddleware;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\SessionService;
 
 /**
  * Study & Revision endpoints:

@@ -3,7 +3,7 @@
   "chapterId": 6,
   "chapterTitle": "अध्याय 6",
   "chapterTitleEn": "Chapter 6",
-  "totalMcqs": 236,
+  "totalMcqs": 273,
   "mcqs": [
     {
       "id": "12-MA-M-CN-L2-3554",
@@ -65,8 +65,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:comparison",
@@ -151,9 +156,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -214,6 +227,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -224,9 +238,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -307,18 +329,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -373,6 +405,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -383,9 +416,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -466,18 +507,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -542,8 +593,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -628,9 +684,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -701,8 +765,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -787,9 +856,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -860,8 +937,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -946,9 +1028,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1019,8 +1109,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1105,9 +1200,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1178,8 +1281,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1264,9 +1372,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1337,8 +1453,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1423,9 +1544,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1496,8 +1625,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1582,9 +1716,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1655,8 +1797,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1741,9 +1888,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1814,8 +1969,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1900,9 +2060,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1973,8 +2141,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2059,9 +2232,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2132,8 +2313,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2218,9 +2404,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2291,8 +2485,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2377,9 +2576,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2450,8 +2657,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2536,9 +2748,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2609,8 +2829,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2695,9 +2920,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2768,8 +3001,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2854,9 +3092,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2927,8 +3173,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3013,9 +3264,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3086,8 +3345,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3172,9 +3436,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3245,8 +3517,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3331,9 +3608,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3404,8 +3689,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3490,9 +3780,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3563,8 +3861,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3649,9 +3952,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3722,8 +4033,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3808,9 +4124,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3881,8 +4205,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3967,9 +4296,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4040,8 +4377,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4126,9 +4468,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4199,8 +4549,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4285,9 +4640,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4358,8 +4721,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4444,9 +4812,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4517,8 +4893,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4603,9 +4984,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4676,8 +5065,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4762,9 +5156,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4835,8 +5237,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4921,9 +5328,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4994,8 +5409,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5080,9 +5500,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5153,8 +5581,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5239,9 +5672,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5312,8 +5753,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5398,9 +5844,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5471,8 +5925,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5557,9 +6016,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5630,8 +6097,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5716,9 +6188,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5789,8 +6269,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5875,9 +6360,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5948,8 +6441,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6034,9 +6532,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6107,8 +6613,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6193,9 +6704,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6266,8 +6785,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6352,9 +6876,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6425,8 +6957,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6511,9 +7048,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6584,8 +7129,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6670,9 +7220,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6743,8 +7301,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6829,9 +7392,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6902,8 +7473,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6988,9 +7564,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7061,8 +7645,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7147,9 +7736,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7220,8 +7817,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7306,9 +7908,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7379,8 +7989,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7465,9 +8080,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7538,8 +8161,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7624,9 +8252,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7697,8 +8333,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7783,9 +8424,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7856,8 +8505,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7942,9 +8596,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8015,8 +8677,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8101,9 +8768,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8174,8 +8849,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8260,9 +8940,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8333,8 +9021,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8419,9 +9112,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8492,8 +9193,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8578,9 +9284,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8651,8 +9365,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8737,9 +9456,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8810,8 +9537,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8896,9 +9628,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8969,8 +9709,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9055,9 +9800,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9128,8 +9881,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9214,9 +9972,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9287,8 +10053,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9373,9 +10144,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9446,8 +10225,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9532,9 +10316,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9605,8 +10397,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9691,9 +10488,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9764,8 +10569,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -9850,9 +10660,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -9923,8 +10741,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -10009,9 +10832,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -31328,6 +32159,4652 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10139",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2020,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए फलन $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ और $g: \\mathbb{R} \\rightarrow \\mathbb{R}$ निम्न द्वारा परिभाषित हैं\n\n\\[\nf(x)=e^{x-1}-e^{-|x-1|} \\quad \\text { और } \\quad g(x)=\\frac{1}{2}\\left(e^{x-1}+e^{1-x}\\right)\n\\]\n\nतो प्रथम चतुर्थांश में वक्रों $y=f(x), y=g(x)$ और $x=0$ से परिबद्ध क्षेत्र का क्षेत्रफल है",
+      "questionEn": "Let the functions $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ and $g: \\mathbb{R} \\rightarrow \\mathbb{R}$ be defined by\n\n\\[\nf(x)=e^{x-1}-e^{-|x-1|} \\quad \\text { and } \\quad g(x)=\\frac{1}{2}\\left(e^{x-1}+e^{1-x}\\right)\n\\]\n\nThen the area of the region in the first quadrant bounded by the curves $y=f(x), y=g(x)$ and $x=0$ is",
+      "options": [
+        "$(2-\\sqrt{3})+\\frac{1}{2}\\left(e-e^{-1}\\right)$",
+        "$(2+\\sqrt{3})+\\frac{1}{2}\\left(e-e^{-1}\\right)$",
+        "$(2-\\sqrt{3})+\\frac{1}{2}\\left(e+e^{-1}\\right)$",
+        "$(2+\\sqrt{3})+\\frac{1}{2}\\left(e+e^{-1}\\right)$"
+      ],
+      "optionsEn": [
+        "$(2-\\sqrt{3})+\\frac{1}{2}\\left(e-e^{-1}\\right)$",
+        "$(2+\\sqrt{3})+\\frac{1}{2}\\left(e-e^{-1}\\right)$",
+        "$(2-\\sqrt{3})+\\frac{1}{2}\\left(e+e^{-1}\\right)$",
+        "$(2+\\sqrt{3})+\\frac{1}{2}\\left(e+e^{-1}\\right)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2020 पेपर 1 — सही विकल्प: (A) $(2-\\sqrt{3})+\\frac{1}{2}\\left(e-e^{-1}\\right)$",
+      "explanationEn": "JEE Adv 2020 Paper 1 — Correct Option: (A) $(2-\\sqrt{3})+\\frac{1}{2}\\left(e-e^{-1}\\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2020",
+        "pyq:jee",
+        "pyq:jee:2020",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.3.1",
+        "subtype:concept",
+        "topic:6.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10139
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.3",
+          "id": "mathematics-6-t2",
+          "title": "वर्धमान और ह्रासमान फलन",
+          "titleEn": "Increasing and Decreasing Functions"
+        },
+        "subTopic": {
+          "code": "6.3.1",
+          "id": "mathematics-6-t2-s1",
+          "title": "वर्धमान व ह्रासमान अंतराल ज्ञात करना",
+          "titleEn": "Sign of f'(x) & Finding Intervals of Strictly Increasing/Decreasing"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2020
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2020
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10166",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2020,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक इंजीनियर को प्रत्येक महीने के पहले 15 दिनों के दौरान ठीक चार दिनों के लिए एक कारखाने का दौरा करना होता है और यह अनिवार्य है कि कोई भी दो दौरे लगातार दिनों में न हों। तब 1-15 जून 2021 के दौरान इंजीनियर द्वारा कारखाने के ऐसे दौरे किए जाने के सभी संभावित तरीकों की संख्या क्या है?",
+      "questionEn": "An engineer is required to visit a factory for exactly four days during the first 15 days of every month and it is mandatory that no two visits take place on consecutive days. Then what is the number of all possible ways in which such visits to the factory can be made by the engineer during 1-15 June 2021?",
+      "options": [
+        "494",
+        "495",
+        "496",
+        "498"
+      ],
+      "optionsEn": [
+        "494",
+        "495",
+        "496",
+        "498"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2020 पेपर 2 (संख्यात्मक) — सही उत्तर: 495",
+      "explanationEn": "JEE Adv 2020 Paper 2 (Numeric) — Correct Answer: 495",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2020",
+        "pyq:jee",
+        "pyq:jee:2020",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:numerical",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10166
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2020
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2020
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10194",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $f_1:(0, \\infty) \\rightarrow \\mathbb{R}$ और $f_2:(0, \\infty) \\rightarrow \\mathbb{R}$\n\\[f_1(x)=\\int_0^x \\prod_{j=1}^{21}(t-j)^j d t, x>0\\]\nतथा\n\\[f_2(x)=98(x-1)^{50}-600(x-1)^{49}+2450, x>0\\]\nद्वारा परिभाषित हैं, जहाँ किसी भी धनात्मक पूर्णांक $\\mathrm{n}$ और वास्तविक संख्याओं $\\mathrm{a}_1, \\mathrm{a}_2, \\ldots, \\mathrm{a}_{\\mathrm{n}}$ के लिए, $\\prod_{i=1}^{\\mathrm{n}} \\mathrm{a}_i$ गुणनफल $\\mathrm{a}_1, \\mathrm{a}_2, \\ldots, \\mathrm{a}_{\\mathrm{n}}$ को दर्शाता है। मान लीजिए $\\mathrm{m}_i$ और $\\mathrm{n}_i$ क्रमशः अंतराल $(0, \\infty)$ में फलन $f_i, i=1,2$ के स्थानीय निम्निष्ठ बिंदुओं की संख्या और स्थानीय उच्चिष्ठ बिंदुओं की संख्या को दर्शाते हैं। $2 m_{1}+3 n_{1}+m_{1} n_{1}$ का मान क्या है?",
+      "questionEn": "Let $f_1:(0, \\infty) \\rightarrow \\mathbb{R}$ and $f_2:(0, \\infty) \\rightarrow \\mathbb{R}$ be defined by\n\\[f_1(x)=\\int_0^x \\prod_{j=1}^{21}(t-j)^j d t, x>0\\]\nand\n\\[f_2(x)=98(x-1)^{50}-600(x-1)^{49}+2450, x>0\\]\nwhere, for any positive integer $\\mathrm{n}$ and real numbers $\\mathrm{a}_1, \\mathrm{a}_2, \\ldots, \\mathrm{a}_{\\mathrm{n}}, \\prod_{i=1}^{\\mathrm{n}} \\mathrm{a}_i$ denotes the product of $\\mathrm{a}_1, \\mathrm{a}_2, \\ldots, \\mathrm{a}_{\\mathrm{n}}$. Let $\\mathrm{m}_i$ and $\\mathrm{n}_i$, respectively, denote the number of points of local minima and the number of points of local maxima of function $f_i, i=1,2$, in the interval $(0, \\infty)$. What is the value of $2 m_{1}+3 n_{1}+m_{1} n_{1}$?",
+      "options": [
+        "56",
+        "57",
+        "58",
+        "60"
+      ],
+      "optionsEn": [
+        "56",
+        "57",
+        "58",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2021 पेपर 2 (संख्यात्मक) — सही उत्तर: 57",
+      "explanationEn": "JEE Adv 2021 Paper 2 (Numeric) — Correct Answer: 57",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2021",
+        "pyq:jee",
+        "pyq:jee:2021",
+        "section:objective",
+        "skill:application",
+        "skill:comparison",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:numerical",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10194
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10252",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $P$ परवलय $y^{2}=4 a x$ पर एक बिंदु है, जहाँ $a>0$ है। $P$ पर परवलय का अभिलंब $x$-अक्ष को बिंदु $Q$ पर मिलता है। त्रिभुज $P F Q$ का क्षेत्रफल, जहाँ $F$ परवलय की नाभि है, 120 है। यदि अभिलंब की प्रवणता $m$ और $a$ दोनों धनात्मक पूर्णांक हैं, तो युग्म $(a, m)$ है",
+      "questionEn": "Let $P$ be a point on the parabola $y^{2}=4 a x$, where $a>0$. The normal to the parabola at $P$ meets the $x$-axis at a point $Q$. The area of the triangle $P F Q$, where $F$ is the focus of the parabola, is 120 . If the slope $m$ of the normal and $a$ are both positive integers, then the pair $(a, m)$ is",
+      "options": [
+        "$(2,3)$",
+        "$(1,3)$",
+        "$(2,4)$",
+        "$(3,4)$"
+      ],
+      "optionsEn": [
+        "$(2,3)$",
+        "$(1,3)$",
+        "$(2,4)$",
+        "$(3,4)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2023 पेपर 1 — सही विकल्प: (A) $(2,3)$",
+      "explanationEn": "JEE Adv 2023 Paper 1 — Correct Option: (A) $(2,3)$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10252
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10254",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $n \\geq 2$ एक प्राकृत संख्या है और $f:[0,1] \\rightarrow \\mathbb{R}$ फलन है जो\n\n\n\n$$\n\nf(x)= \\begin{cases}n(1-2 n x) & \\text { यदि } 0 \\leq x \\leq \\frac{1}{2 n} \\\\ 2 n(2 n x-1) & \\text { यदि } \\frac{1}{2 n} \\leq x \\leq \\frac{3}{4 n} \\\\ 4 n(1-n x) & \\text { यदि } \\frac{3}{4 n} \\leq x \\leq \\frac{1}{n} \\\\ \\frac{n}{n-1}(n x-1) & \\text { यदि } \\frac{1}{n} \\leq x \\leq 1\\end{cases}\n\n$$\n\n\n\nद्वारा परिभाषित है। यदि $n$ ऐसा है कि वक्रों $x=0, x=1, y=0$ और $y=f(x)$ से घिरे क्षेत्र का क्षेत्रफल 4 है, तो फलन $f$ का अधिकतम मान क्या है?",
+      "questionEn": "Let $n \\geq 2$ be a natural number and $f:[0,1] \\rightarrow \\mathbb{R}$ be the function defined by\n\n\n\n$$\n\nf(x)= \\begin{cases}n(1-2 n x) & \\text { if } 0 \\leq x \\leq \\frac{1}{2 n} \\\\ 2 n(2 n x-1) & \\text { if } \\frac{1}{2 n} \\leq x \\leq \\frac{3}{4 n} \\\\ 4 n(1-n x) & \\text { if } \\frac{3}{4 n} \\leq x \\leq \\frac{1}{n} \\\\ \\frac{n}{n-1}(n x-1) & \\text { if } \\frac{1}{n} \\leq x \\leq 1\\end{cases}\n\n$$\n\n\n\nIf $n$ is such that the area of the region bounded by the curves $x=0, x=1, y=0$ and $y=f(x)$ is 4 , then what is the maximum value of the function $f$?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "optionsEn": [
+        "7",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 पेपर 1 (पूर्णांक) — सही उत्तर: 8",
+      "explanationEn": "JEE Adv 2023 Paper 1 (Integer) — Correct Answer: 8",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:numerical",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10254
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10314",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t1",
+      "subTopicId": "mathematics-6-t1-s1",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "शब्द \\\"DAUGHTER\\\" के सभी अक्षरों का उपयोग करके ऐसे कितने शब्द बनाए जा सकते हैं जिनमें सभी स्वर कभी एक साथ न आएँ?",
+      "questionEn": "The number of words, which can be formed using all the letters of the word \"DAUGHTER\", so that all the vowels never come together, is",
+      "options": [
+        "36000",
+        "37000",
+        "34000",
+        "35000"
+      ],
+      "optionsEn": [
+        "36000",
+        "37000",
+        "34000",
+        "35000"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 36000",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 36000",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.2.1",
+        "subtype:concept",
+        "topic:6.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10314
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.2",
+          "id": "mathematics-6-t1",
+          "title": "राशियों के परिवर्तन की दर",
+          "titleEn": "Rate of Change of Quantities"
+        },
+        "subTopic": {
+          "code": "6.2.1",
+          "id": "mathematics-6-t1-s1",
+          "title": "परिवर्तन दर से संबंधित अनुप्रयोग प्रश्न",
+          "titleEn": "Related Rates Word Problems (Area, Volume, Marginal Cost/Revenue)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10332",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "वक्रों $y=x^2-4x+4$ और $y^2=16-8x$ द्वारा घिरे क्षेत्र का क्षेत्रफल है:",
+      "questionEn": "The area of the region enclosed by the curves $y=x^2-4x+4$ and $y^2=16-8x$ is:",
+      "options": [
+        "\\frac{8}{3}",
+        "\\frac{4}{3}",
+        "8",
+        "5"
+      ],
+      "optionsEn": [
+        "\\frac{8}{3}",
+        "\\frac{4}{3}",
+        "8",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: \\frac{8}{3}",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: \\frac{8}{3}",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10332
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10338",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए किसी समांतर श्रेणी (A.P.) में पदों की संख्या $2k, k \\in \\mathbb{N}$ है। यदि इस A.P. के सभी विषम पदों का योग 40 है, सभी सम पदों का योग 55 है और A.P. का अंतिम पद प्रथम पद से 27 अधिक है, तो $k$ बराबर है:",
+      "questionEn": "Suppose that the number of terms in an A.P. is $2k, k \\in \\mathbb{N}$. If the sum of all odd terms of the A.P. is 40, the sum of all even terms is 55 and the last term of the A.P. exceeds the first term by 27, then $k$ is equal to:",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "4"
+      ],
+      "optionsEn": [
+        "6",
+        "5",
+        "8",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 5",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 5",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10338
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10362",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $S_n = \\frac{1}{2} + \\frac{1}{6} + \\frac{1}{12} + \\frac{1}{20} + \\ldots$, $n$ पदों तक है। यदि प्रथम पद $-p$ और सार्व अंतर $p$ वाली एक समांतर श्रेणी (A.P.) के प्रथम छह पदों का योग $\\sqrt{2026 S_{2025}}$ है, तो इस A.P. के $20^{\\text{th}}$ और $15^{\\text{th}}$ पदों के बीच का निरपेक्ष अंतर है",
+      "questionEn": "Let $S_n = \\frac{1}{2} + \\frac{1}{6} + \\frac{1}{12} + \\frac{1}{20} + \\ldots$ up to $n$ terms. If the sum of the first six terms of an A.P. with first term $-p$ and common difference $p$ is $\\sqrt{2026 S_{2025}}$, then the absolute difference between $20^{\\text{th}}$ and $15^{\\text{th}}$ terms of the A.P. is",
+      "options": [
+        "20",
+        "90",
+        "45",
+        "25"
+      ],
+      "optionsEn": [
+        "20",
+        "90",
+        "45",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 25",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 25",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10362
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10365",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$A$ और $B$ बारी-बारी से पासों का एक जोड़ा फेंकते हैं। $A$ जीतता है यदि वह $B$ द्वारा योग 8 फेंकने से पहले योग 5 फेंकता है, और $B$ जीतता है यदि वह $A$ द्वारा योग 5 फेंकने से पहले योग 8 फेंकता है। यदि $A$ पहली बार फेंकता है, तो $A$ के जीतने की प्रायिकता है",
+      "questionEn": "$A$ and $B$ alternately throw a pair of dice. $A$ wins if he throws a sum of 5 before $B$ throws a sum of 8, and $B$ wins if he throws a sum of 8 before $A$ throws a sum of 5. The probability, that $A$ wins if $A$ makes the first throw, is",
+      "options": [
+        "$\\frac{8}{17}$",
+        "$\\frac{9}{19}$",
+        "$\\frac{9}{17}$",
+        "$\\frac{8}{19}$"
+      ],
+      "optionsEn": [
+        "$\\frac{8}{17}$",
+        "$\\frac{9}{19}$",
+        "$\\frac{9}{17}$",
+        "$\\frac{8}{19}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: $\\frac{9}{19}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $\\frac{9}{19}$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10365
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10390",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "वक्रों $x(1 + y^2) = 1$ और $y^2 = 2x$ द्वारा परिबद्ध क्षेत्र का क्षेत्रफल है:",
+      "questionEn": "The area of the region bounded by the curves $x(1 + y^2) = 1$ and $y^2 = 2x$ is:",
+      "options": [
+        "$2\\left(\\frac{\\pi}{2} - \\frac{1}{3}\\right)$",
+        "$\\frac{\\pi}{2} - \\frac{1}{3}$",
+        "$\\frac{\\pi}{4} - \\frac{1}{3}$",
+        "$\\frac{1}{2}\\left(\\frac{\\pi}{2} - \\frac{1}{3}\\right)$"
+      ],
+      "optionsEn": [
+        "$2\\left(\\frac{\\pi}{2} - \\frac{1}{3}\\right)$",
+        "$\\frac{\\pi}{2} - \\frac{1}{3}$",
+        "$\\frac{\\pi}{4} - \\frac{1}{3}$",
+        "$\\frac{1}{2}\\left(\\frac{\\pi}{2} - \\frac{1}{3}\\right)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: $\\frac{\\pi}{2} - \\frac{1}{3}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $\\frac{\\pi}{2} - \\frac{1}{3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10390
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10421",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t1",
+      "subTopicId": "mathematics-6-t1-s1",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "शब्द MATHS के अक्षरों का उपयोग करके (अर्थपूर्ण या अर्थहीन) बनाए जा सकने वाले ऐसे 6-अक्षरीय शब्दों की संख्या, जिनमें शब्द में आने वाला कोई भी अक्षर कम से कम दो बार अवश्य आए, है",
+      "questionEn": "The number of 6-letter words, with or without meaning, that can be formed using the letters of the word MATHS such that any letter that appears in the word must appear at least twice, is",
+      "options": [
+        "1404",
+        "1405",
+        "1406",
+        "1408"
+      ],
+      "optionsEn": [
+        "1404",
+        "1405",
+        "1406",
+        "1408"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 1405",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 1405",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.2.1",
+        "subtype:numerical",
+        "topic:6.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10421
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.2",
+          "id": "mathematics-6-t1",
+          "title": "राशियों के परिवर्तन की दर",
+          "titleEn": "Rate of Change of Quantities"
+        },
+        "subTopic": {
+          "code": "6.2.1",
+          "id": "mathematics-6-t1-s1",
+          "title": "परिवर्तन दर से संबंधित अनुप्रयोग प्रश्न",
+          "titleEn": "Related Rates Word Problems (Area, Volume, Marginal Cost/Revenue)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10430",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t1",
+      "subTopicId": "mathematics-6-t1-s1",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि शब्द 'KANPUR' के सभी अक्षरों का उपयोग करके बनाए गए सभी अर्थपूर्ण या अर्थहीन शब्दों को शब्दकोश के क्रम में व्यवस्थित किया जाए, तो इस व्यवस्था में $440^{\\text{th}}$ स्थान पर आने वाला शब्द है:",
+      "questionEn": "If all the words with or without meaning made using all the letters of the word 'KANPUR' are arranged as in a dictionary, then the word at $440^{\\text{th}}$ position in this arrangement is:",
+      "options": [
+        "PRNAUK",
+        "PRKANU",
+        "PRKAUN",
+        "PRNAKU"
+      ],
+      "optionsEn": [
+        "PRNAUK",
+        "PRKANU",
+        "PRKAUN",
+        "PRNAKU"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: PRKAUN",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: PRKAUN",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.2.1",
+        "subtype:concept",
+        "topic:6.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10430
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.2",
+          "id": "mathematics-6-t1",
+          "title": "राशियों के परिवर्तन की दर",
+          "titleEn": "Rate of Change of Quantities"
+        },
+        "subTopic": {
+          "code": "6.2.1",
+          "id": "mathematics-6-t1-s1",
+          "title": "परिवर्तन दर से संबंधित अनुप्रयोग प्रश्न",
+          "titleEn": "Related Rates Word Problems (Area, Volume, Marginal Cost/Revenue)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10434",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए वक्रों $|y|=1-x^2$ तथा $x^2+y^2=1$ के बीच घिरा क्षेत्रफल $\\alpha$ है। यदि $9\\alpha=\\beta\\pi+\\gamma$, जहाँ $\\beta, \\gamma$ पूर्णांक हैं, तो $|\\beta-\\gamma|$ का मान बराबर है:",
+      "questionEn": "Let the area enclosed between the curves $|y|=1-x^2$ and $x^2+y^2=1$ be $\\alpha$. If $9\\alpha=\\beta\\pi+\\gamma$, $\\beta, \\gamma$ are integers, then the value of $|\\beta-\\gamma|$ equals:",
+      "options": [
+        "27",
+        "33",
+        "15",
+        "18"
+      ],
+      "optionsEn": [
+        "27",
+        "33",
+        "15",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 33",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 33",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10434
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10475",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "वक्रों $y = e^x$, $y = |e^x - 1|$, तथा $y$-अक्ष द्वारा घिरे क्षेत्र का क्षेत्रफल है:",
+      "questionEn": "The area of the region enclosed by the curves $y = e^x$, $y = |e^x - 1|$, and the $y$-axis is:",
+      "options": [
+        "$1 - \\log_e 2$",
+        "$\\log_e 2$",
+        "$1 + \\log_e 2$",
+        "$2 \\log_e 2 - 1$"
+      ],
+      "optionsEn": [
+        "$1 - \\log_e 2$",
+        "$\\log_e 2$",
+        "$1 + \\log_e 2$",
+        "$2 \\log_e 2 - 1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $1 - \\log_e 2$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $1 - \\log_e 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10475
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10486",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $(2, 3)$ वह सबसे बड़ा विवृत अंतराल है जिसमें फलन $f(x) = 2 \\log_e (x - 2) - x^2 + a x + 1$ निरंतर वर्धमान है तथा $(b, c)$ वह सबसे बड़ा विवृत अंतराल है जिसमें फलन $g(x) = (x - 1)^3 (x + 2 - a)^2$ निरंतर ह्रासमान है। तब $100(a + b - c)$ बराबर है:",
+      "questionEn": "Let $(2, 3)$ be the largest open interval in which the function $f(x) = 2 \\log_e (x - 2) - x^2 + a x + 1$ is strictly increasing and $(b, c)$ be the largest open interval in which the function $g(x) = (x - 1)^3 (x + 2 - a)^2$ is strictly decreasing. Then $100(a + b - c)$ is equal to:",
+      "options": [
+        "420",
+        "360",
+        "160",
+        "280"
+      ],
+      "optionsEn": [
+        "420",
+        "360",
+        "160",
+        "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 360",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 360",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.3.1",
+        "subtype:concept",
+        "topic:6.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10486
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.3",
+          "id": "mathematics-6-t2",
+          "title": "वर्धमान और ह्रासमान फलन",
+          "titleEn": "Increasing and Decreasing Functions"
+        },
+        "subTopic": {
+          "code": "6.3.1",
+          "id": "mathematics-6-t2-s1",
+          "title": "वर्धमान व ह्रासमान अंतराल ज्ञात करना",
+          "titleEn": "Sign of f'(x) & Finding Intervals of Strictly Increasing/Decreasing"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10495",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $a_1, a_2, a_3, \\ldots$ वर्धमान धनात्मक पदों की एक गुणोत्तर श्रेणी (G.P.) है। यदि $a_1 a_5 = 28$ तथा $a_2 + a_4 = 29$ है, तो $a_6$ बराबर है:",
+      "questionEn": "Let $a_1, a_2, a_3, \\ldots$ be a G.P. of increasing positive terms. If $a_1 a_5 = 28$ and $a_2 + a_4 = 29$, then $a_6$ is equal to:",
+      "options": [
+        "628",
+        "812",
+        "526",
+        "784"
+      ],
+      "optionsEn": [
+        "628",
+        "812",
+        "526",
+        "784"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 784",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 784",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.3.1",
+        "subtype:concept",
+        "topic:6.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10495
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.3",
+          "id": "mathematics-6-t2",
+          "title": "वर्धमान और ह्रासमान फलन",
+          "titleEn": "Increasing and Decreasing Functions"
+        },
+        "subTopic": {
+          "code": "6.3.1",
+          "id": "mathematics-6-t2-s1",
+          "title": "वर्धमान व ह्रासमान अंतराल ज्ञात करना",
+          "titleEn": "Sign of f'(x) & Finding Intervals of Strictly Increasing/Decreasing"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10497",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "4 सफेद और 6 काली गेंदों वाले एक थैले से बिना प्रतिस्थापन के एक-एक करके यादृच्छया दो गेंदें चुनी जाती हैं। यदि यह दिया गया हो कि दूसरी चुनी गई गेंद भी काली है, तो पहली चुनी गई गेंद के काली होने की प्रायिकता $\\frac{m}{n}$ है, जहाँ $\\gcd(m, n) = 1$ है, तो $m + n$ बराबर है:",
+      "questionEn": "Two balls are selected at random one by one without replacement from a bag containing 4 white and 6 black balls. If the probability that the first selected ball is black, given that the second selected ball is also black, is $\\frac{m}{n}$, where $\\gcd(m, n) = 1$, then $m + n$ is equal to:",
+      "options": [
+        "4",
+        "14",
+        "13",
+        "11"
+      ],
+      "optionsEn": [
+        "4",
+        "14",
+        "13",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 14",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 14",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10497
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10531",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t1",
+      "subTopicId": "mathematics-6-t1-s1",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक गोलाकार चॉकलेट बॉल के चारों ओर एकसमान मोटाई की आइसक्रीम की एक परत है। जब आइसक्रीम की परत की मोटाई $1 \\, \\text{cm}$ होती है, तो आइसक्रीम $81 \\, \\text{cm}^3 / \\text{min}$ की दर से पिघलती है और आइसक्रीम की परत की मोटाई $\\frac{1}{4\\pi} \\, \\text{cm} / \\text{min}$ की दर से कम होती है। चॉकलेट बॉल (बिना आइसक्रीम की परत के) का पृष्ठीय क्षेत्रफल ($\\text{cm}^2$ में) है:",
+      "questionEn": "A spherical chocolate ball has a layer of ice-cream of uniform thickness around it. When the thickness of the ice-cream layer is $1 \\, \\text{cm}$, the ice-cream melts at the rate of $81 \\, \\text{cm}^3 / \\text{min}$ and the thickness of the ice-cream layer decreases at the rate of $\\frac{1}{4\\pi} \\, \\text{cm} / \\text{min}$. The surface area (in $\\text{cm}^2$) of the chocolate ball (without the ice-cream layer) is:",
+      "options": [
+        "$196\\pi$",
+        "$256\\pi$",
+        "$225\\pi$",
+        "$128\\pi$"
+      ],
+      "optionsEn": [
+        "$196\\pi$",
+        "$256\\pi$",
+        "$225\\pi$",
+        "$128\\pi$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $256\\pi$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $256\\pi$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.2.1",
+        "subtype:concept",
+        "topic:6.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10531
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.2",
+          "id": "mathematics-6-t1",
+          "title": "राशियों के परिवर्तन की दर",
+          "titleEn": "Rate of Change of Quantities"
+        },
+        "subTopic": {
+          "code": "6.2.1",
+          "id": "mathematics-6-t1-s1",
+          "title": "परिवर्तन दर से संबंधित अनुप्रयोग प्रश्न",
+          "titleEn": "Related Rates Word Problems (Area, Volume, Marginal Cost/Revenue)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10545",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक समांतर श्रेणी (A.P.) के पदों की संख्या सम है; सभी विषम पदों का योग 24 है, सभी सम पदों का योग 30 है तथा अंतिम पद पहले पद से $\\frac{21}{2}$ अधिक है। तब समांतर श्रेणी में पूर्णांक पदों की संख्या है:",
+      "questionEn": "The number of terms of an A.P. is even; the sum of all the odd terms is 24, the sum of all the even terms is 30 and the last term exceeds the first by $\\frac{21}{2}$. Then the number of terms which are integers in the A.P. is:",
+      "options": [
+        "4",
+        "10",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "4",
+        "10",
+        "6",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 4",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 4",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10545
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10546",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $A = \\{1, 2, 3, \\ldots, 10\\}$ तथा $R$, $A$ पर एक संबंध इस प्रकार है कि $R = \\{(a, b) : a = 2b + 1\\}$ है। मान लीजिए $(a_1, a_2), (a_2, a_3), (a_3, a_4), \\ldots, (a_k, a_{k+1})$, $R$ के $k$ अवयवों का एक अनुक्रम इस प्रकार है कि एक क्रमित युग्म की दूसरी प्रविष्टि अगले क्रमित युग्म की पहली प्रविष्टि के बराबर है। तब सबसे बड़ा पूर्णांक $k$, जिसके लिए ऐसा अनुक्रम अस्तित्व में है, बराबर है:",
+      "questionEn": "Let $A = \\{1, 2, 3, \\ldots, 10\\}$ and $R$ be a relation on $A$ such that $R = \\{(a, b) : a = 2b + 1\\}$. Let $(a_1, a_2), (a_2, a_3), (a_3, a_4), \\ldots, (a_k, a_{k+1})$ be a sequence of $k$ elements of $R$ such that the second entry of an ordered pair is equal to the first entry of the next ordered pair. Then the largest integer $k$, for which such a sequence exists, is equal to:",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "optionsEn": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 5",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 5",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10546
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10592",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $f: \\mathbb{R}\\to\\mathbb{R}$ एक फलन $$f(x)=\\lvert x+2\\rvert - 2\\lvert x\\rvert$$ द्वारा परिभाषित है। यदि $m$, $f$ के स्थानीय निम्निष्ठ के बिंदुओं की संख्या है और $n$, $f$ के स्थानीय उच्चिष्ठ के बिंदुओं की संख्या है, तो $m+n$ है:",
+      "questionEn": "Let $f: \\mathbb{R}\\to\\mathbb{R}$ be a function defined by $$f(x)=\\lvert x+2\\rvert - 2\\lvert x\\rvert.$$ If $m$ is the number of points of local minima and $n$ is the number of points of local maxima of $f$, then $m+n$ is:",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 3",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 3",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10592
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10599",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "ढाल $2$ वाली रेखा $L_1$ और ढाल $\\tfrac12$ वाली रेखा $L_2$ मूल बिंदु $O$ पर प्रतिच्छेद करती हैं। प्रथम चतुर्थांश में, $L_1$ पर 12 बिंदु $P_1,P_2,\\dots,P_{12}$ हैं और $L_2$ पर 9 बिंदु $Q_1,Q_2,\\dots,Q_9$ हैं। तब 22 बिंदुओं $O,P_1,\\dots,P_{12},Q_1,\\dots,Q_9$ में से शीर्ष चुनकर बनाए जा सकने वाले त्रिभुजों की कुल संख्या है:",
+      "questionEn": "Line $L_1$ of slope $2$ and line $L_2$ of slope $\\tfrac12$ intersect at the origin $O$. In the first quadrant, $P_1,P_2,\\dots,P_{12}$ are 12 points on $L_1$ and $Q_1,Q_2,\\dots,Q_9$ are 9 points on $L_2$. Then the total number of triangles that can be formed with vertices chosen from the 22 points $O,P_1,\\dots,P_{12},Q_1,\\dots,Q_9$ is:",
+      "options": [
+        "1080",
+        "1134",
+        "1026",
+        "1188"
+      ],
+      "optionsEn": [
+        "1080",
+        "1134",
+        "1026",
+        "1188"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 1134",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 1134",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10599
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10669",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए A = \\{1, 6, 11, 16, \\ldots\\} और B = \\{9, 16, 23, 30, \\ldots\\} दो समांतर श्रेढ़ियों के प्रथम 2025 पदों से बने समुच्चय हैं। तब n(A \\cup B) है:",
+      "questionEn": "Let A = \\{1, 6, 11, 16, \\ldots\\} and B = \\{9, 16, 23, 30, \\ldots\\} be the sets consisting of the first 2025 terms of two arithmetic progressions. Then n(A \\cup B) is:",
+      "options": [
+        "3814",
+        "4027",
+        "3761",
+        "4003"
+      ],
+      "optionsEn": [
+        "3814",
+        "4027",
+        "3761",
+        "4003"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 3761",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 3761",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10669
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10711",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि धनात्मक पदों वाली एक गुणोत्तर श्रेणी (G.P.) के दूसरे, चौथे और छठे पदों का योग 21 है तथा इसके आठवें, दसवें और बारहवें पदों का योग 15309 है, तो इसके प्रथम नौ पदों का योग है:",
+      "questionEn": "If the sum of the second, fourth and sixth terms of a G.P. of positive terms is 21 and the sum of its eighth, tenth and twelfth terms is 15309, then the sum of its first nine terms is:",
+      "options": [
+        "760",
+        "755",
+        "750",
+        "757"
+      ],
+      "optionsEn": [
+        "760",
+        "755",
+        "750",
+        "757"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 757",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 757",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10711
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10732",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि वक्रों \\( y = 4 - \\frac{x^2}{4} \\) और \\( y = \\frac{x - 4}{2} \\) से घिरे क्षेत्र का क्षेत्रफल \\( \\alpha \\) के बराबर है, तो \\( 6\\alpha \\) बराबर है:",
+      "questionEn": "If the area of the region bounded by the curves \\( y = 4 - \\frac{x^2}{4} \\) and \\( y = \\frac{x - 4}{2} \\) is equal to \\( \\alpha \\), then \\( 6\\alpha \\) equals:",
+      "options": [
+        "250",
+        "210",
+        "240",
+        "220"
+      ],
+      "optionsEn": [
+        "250",
+        "210",
+        "240",
+        "220"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 250",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 250",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10732
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10744",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए फलन \\( f(x) = \\frac{x}{3} + \\frac{3}{x} + 3, \\; x \\ne 0 \\), अंतराल \\( (-\\infty, \\alpha_1) \\cup (\\alpha_2, \\infty) \\) में निरंतर वर्धमान (strictly increasing) है और \\( (\\alpha_1, \\alpha_2) \\cup (\\alpha_4, \\alpha_5) \\) में निरंतर ह्रासमान (strictly decreasing) है। तब \\( \\sum_{i=1}^{5} \\alpha_i^2 \\) किसके बराबर है:",
+      "questionEn": "Let the function \\( f(x) = \\frac{x}{3} + \\frac{3}{x} + 3, \\; x \\ne 0 \\) be strictly increasing in \\( (-\\infty, \\alpha_1) \\cup (\\alpha_2, \\infty) \\) and strictly decreasing in \\( (\\alpha_1, \\alpha_2) \\cup (\\alpha_4, \\alpha_5) \\). Then \\( \\sum_{i=1}^{5} \\alpha_i^2 \\) is equal to:",
+      "options": [
+        "48",
+        "28",
+        "40",
+        "36"
+      ],
+      "optionsEn": [
+        "48",
+        "28",
+        "40",
+        "36"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 36",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 36",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.3.1",
+        "subtype:concept",
+        "topic:6.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10744
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.3",
+          "id": "mathematics-6-t2",
+          "title": "वर्धमान और ह्रासमान फलन",
+          "titleEn": "Increasing and Decreasing Functions"
+        },
+        "subTopic": {
+          "code": "6.3.1",
+          "id": "mathematics-6-t2-s1",
+          "title": "वर्धमान व ह्रासमान अंतराल ज्ञात करना",
+          "titleEn": "Sign of f'(x) & Finding Intervals of Strictly Increasing/Decreasing"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11199",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि शब्द 'KUBER' के अक्षरों को सभी संभावित क्रमों में लिखा जाए और शब्दकोश के अनुसार व्यवस्थित किया जाए, तो शब्द 'KUBER' की रैंक (स्थान) होगी:",
+      "questionEn": "If letters of the word 'KUBER' are written in all possible\norders and arranged as in a dictionary, then rank of the word 'KUBER'\nwill be",
+      "options": [
+        "66",
+        "67",
+        "68",
+        "70"
+      ],
+      "optionsEn": [
+        "66",
+        "67",
+        "68",
+        "70"
+      ],
+      "correctIndex": 1,
+      "explanation": "इन अक्षरों का वर्णानुक्रम B, E, K, R, U है\nB से शुरू होने वाले कुल शब्द = 4! = 24\nE से शुरू होने वाले कुल शब्द = 4! = 24\n'KB' से शुरू होने वाले कुल शब्द = 3! = 6\n'KE' से शुरू होने वाले कुल शब्द = 3! = 6\n'KR' से शुरू होने वाले कुल शब्द = 3! = 6\nअगला शब्द KUBER होगा\nअतः शब्द \"KUBER\" की रैंक = 24 + 24 + 18 + 1 = 67",
+      "explanationEn": "Alphabetical order of these letters is B, E, K, R, U\nTotal words starting with = 4! = 24\nTotal words starting with = 4! = 24\nTotal words starting with 'KB' = 3! = 6\nTotal words starting with 'KE' = 3! = 6\nTotal words starting with 'KR' = 3! = 6\nNext word will be KUBER\nThus rank of the word \"KUBER\" = 24 + 24 + 18 + 1 = 67",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:numerical",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11199
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11216",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "X-अक्ष के ऊपर वृत्त $(x - 3)^{2} + y^{2} = 9\\ $ और परवलय y^2 =4x को स्पर्श करने वाली उभयनिष्ठ स्पर्श रेखा का समीकरण है:",
+      "questionEn": "The equation of the common tangent touching the circle\n$(x - 3)^{2} + y^{2} = 9\\ $and the parabola\ny^2 =4x above the X-axis is",
+      "options": [
+        "$\\sqrt{3}y = 3x + 1$",
+        "$\\sqrt{3}y = - (x + 3)$",
+        "$\\sqrt{3}y = x + 3$",
+        "$\\sqrt{3}y = - (3x + 1)$"
+      ],
+      "optionsEn": [
+        "$\\sqrt{3}y = 3x + 1$",
+        "$\\sqrt{3}y = - (x + 3)$",
+        "$\\sqrt{3}y = x + 3$",
+        "$\\sqrt{3}y = - (3x + 1)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रवणता m वाले दिए गए परवलय की स्पर्श रेखा का समीकरण है\n$y = mx + \\frac{1}{m}$........(i)\nप्रवणता m वाले दिए गए वृत्त की स्पर्श रेखा का समीकरण है\n$y = m(x - 3) \\pm 3\\sqrt{1 + m^{2}}$\nसमीकरण (i) और (ii) सर्वसम हैं, इसलिए,\n$\\frac{1}{m} = - 3m \\pm 3\\sqrt{1 + m^{2}}$\nया $1 + 3m^{2} = \\pm 3m\\sqrt{1 + m^{2}}$\nया $1 + 6m^{2} + 9m^{4} = 9\\left( m^{2} + m^{4} \\right)$\nया $3m^{2} = 1$\nया $m = \\pm \\frac{1}{\\sqrt{3}}$",
+      "explanationEn": "The equation of tangent to the given parabola having slope m is\n$y = mx + \\frac{1}{m}$........(i)\nThe equation of tangent to the given circle having slope m is\n$y = m(x - 3) \\pm 3\\sqrt{1 + m^{2}}$\nEquations (i) and (ii) are identical, So,\n$\\frac{1}{m} = - 3m \\pm 3\\sqrt{1 + m^{2}}$\nOr $1 + 3m^{2} = \\pm 3m\\sqrt{1 + m^{2}}$\nOr $1 + 6m^{2} + 9m^{4} = 9\\left( m^{2} + m^{4} \\right)$\nOr $3m^{2} = 1$\nOr $m = \\pm \\frac{1}{\\sqrt{3}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11216
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11241",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "वह अंतराल जिस पर f(x) = 2x^3 + 9x^2 + 12x - 1 ह्रासमान है:",
+      "questionEn": "The interval on which f(x) = 2x^3 + 9x^2 + 12x - 1 is\ndecreasing in",
+      "options": [
+        "$( - 1,\\infty)$",
+        "$( - 2, - 1)$",
+        "$( - \\infty, - 2)$",
+        "$( - 1,1)$"
+      ],
+      "optionsEn": [
+        "$( - 1,\\infty)$",
+        "$( - 2, - 1)$",
+        "$( - \\infty, - 2)$",
+        "$( - 1,1)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f(x) = 2x^{3} + 9x^{2} + 12x - 1$\n$f'(x) = 6x^{2} + 18x + 12$\nह्रासमान होने के लिए\n$f'(x) < 0$\n$6x + 18x + 12 < 0$\n$x^{2} + 3x + 2 < 0$\n$(x + 1)(x + 2) < 0$\n$x \\in ( - 2, - 1)$",
+      "explanationEn": "$f(x) = 2x^{3} + 9x^{2} + 12x - 1$\n$f'(x) = 6x^{2} + 18x + 12$\nFor decreasing\n$f'(x) < 0$\n$6x + 18x + 12 < 0$\n$x^{2} + 3x + 2 < 0$\n$(x + 1)(x + 2) < 0$\n$x \\in ( - 2, - 1)$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.3.1",
+        "subtype:concept",
+        "topic:6.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11241
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.3",
+          "id": "mathematics-6-t2",
+          "title": "वर्धमान और ह्रासमान फलन",
+          "titleEn": "Increasing and Decreasing Functions"
+        },
+        "subTopic": {
+          "code": "6.3.1",
+          "id": "mathematics-6-t2-s1",
+          "title": "वर्धमान व ह्रासमान अंतराल ज्ञात करना",
+          "titleEn": "Sign of f'(x) & Finding Intervals of Strictly Increasing/Decreasing"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11306",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t1",
+      "subTopicId": "mathematics-6-t1-s1",
+      "topicCode": "6.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "परवलय $y^{2} = 18x$ पर वह बिंदु जिस पर कोटि, भुज की दोगुनी दर से बढ़ती है, है",
+      "questionEn": "A point on the parabola $y^{2} = 18x$at which the ordinate\nincreases at twice the rate of abscissa is",
+      "options": [
+        "(2, 4)",
+        "(2, -4)",
+        "$( - \\frac{9}{8},\\frac{9}{2})$",
+        "$(\\frac{9}{8},\\frac{9}{2})$"
+      ],
+      "optionsEn": [
+        "(2, 4)",
+        "(2, -4)",
+        "$( - \\frac{9}{8},\\frac{9}{2})$",
+        "$(\\frac{9}{8},\\frac{9}{2})$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$y^{2} = 18x$ $\\Rightarrow 2y\\frac{dy}{dt} = 18\\frac{dx}{dt}$\n$\\Rightarrow 2y\\frac{2dx}{dt} = 18\\frac{dx}{dt}$\n$4y = 18$ $\\Rightarrow y = \\frac{9}{2}$\n$\\frac{81}{4} = 18x$ $\\Rightarrow x = \\frac{9}{8}$",
+      "explanationEn": "$y^{2} = 18x$ $\\Rightarrow 2y\\frac{dy}{dt} = 18\\frac{dx}{dt}$\n$\\Rightarrow 2y\\frac{2dx}{dt} = 18\\frac{dx}{dt}$\n$4y = 18$ $\\Rightarrow y = \\frac{9}{2}$\n$\\frac{81}{4} = 18x$ $\\Rightarrow x = \\frac{9}{8}$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.2.1",
+        "subtype:concept",
+        "topic:6.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11306
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.2",
+          "id": "mathematics-6-t1",
+          "title": "राशियों के परिवर्तन की दर",
+          "titleEn": "Rate of Change of Quantities"
+        },
+        "subTopic": {
+          "code": "6.2.1",
+          "id": "mathematics-6-t1-s1",
+          "title": "परिवर्तन दर से संबंधित अनुप्रयोग प्रश्न",
+          "titleEn": "Related Rates Word Problems (Area, Volume, Marginal Cost/Revenue)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11316",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "वृत्त x^2 + y^2 - 6x = 0 और परवलय y^2 = 4x की एक उभयनिष्ठ स्पर्श रेखा का समीकरण है",
+      "questionEn": "Equation of a common tangent to the circle, x^2 + y^2 - 6x = 0\nand the parabola, y^2 = 4x, is",
+      "options": [
+        "$\\sqrt{3}y = 3x + 1$",
+        "$\\sqrt{3}y = x + 3$",
+        "$2\\sqrt{3}y = 12x + 1$",
+        "$\\sqrt{3}y = - x - 12$"
+      ],
+      "optionsEn": [
+        "$\\sqrt{3}y = 3x + 1$",
+        "$\\sqrt{3}y = x + 3$",
+        "$2\\sqrt{3}y = 12x + 1$",
+        "$\\sqrt{3}y = - x - 12$"
+      ],
+      "correctIndex": 1,
+      "explanation": "y^2 = 4x की स्पर्श रेखा y = mx + $\\frac{1}{m}$ है\nयदि यह दिए गए वृत्त की स्पर्श रेखा है तो (3, 0) से इसकी दूरी 3 के बराबर है\nअतः $\\left| \\frac{3m + \\frac{1}{m}}{\\sqrt{1 + m^{2}}} \\right| = 3$\n$\\Rightarrow \\left| 3m^{2} + 1 \\right| = 3m\\sqrt{1 + m^{2}}$\nदोनों पक्षों का वर्ग करने पर, हमें प्राप्त होता है\n$9m^{4} + 6m^{2} + 1 = 9m^{2} + 9m^{4} \\Rightarrow m = \\pm \\frac{1}{\\sqrt{3}}$\nअतः उभयनिष्ठ स्पर्श रेखाएँ $y = \\frac{x}{\\sqrt{3}} + \\sqrt{3}$ या $y = - \\left( \\frac{x}{\\sqrt{3}} + \\sqrt{3} \\right)$ हैं",
+      "explanationEn": "Tangent to y^2 = 4x is y = mx + $\\frac{1}{m}$\nIf it is tangent to given circle it's distance from (3, 0) is equal to\n3\n Hence $\\left| \\frac{3m + \\frac{1}{m}}{\\sqrt{1 + m^{2}}} \\right| = 3$\n$\\Rightarrow \\left| 3m^{2} + 1 \\right| = 3m\\sqrt{1 + m^{2}}$\nSquaring both sides, we get\n$9m^{4} + 6m^{2} + 1 = 9m^{2} + 9m^{4} \\Rightarrow m = \\pm \\frac{1}{\\sqrt{3}}$\nHence common tangents are $y = \\frac{x}{\\sqrt{3}} + \\sqrt{3}$ or\n $y = - \\left( \\frac{x}{\\sqrt{3}} + \\sqrt{3} \\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11316
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11334",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t3",
+      "subTopicId": "mathematics-6-t3-s1",
+      "topicCode": "6.4.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि वक्र $x^{2}y = c^{3}$ की एक चर स्पर्श रेखा x और y अक्ष पर क्रमशः a, b अंतःखंड बनाती है, तो $a^{2}b$ का मान है",
+      "questionEn": "If a variable tangent to the curve $x^{2}y = c^{3}$ makes\nintercepts a, b on x and y axis respectively, then the value of $a^{2}b$\nis",
+      "options": [
+        "$27c^{3}$",
+        "$\\frac{4}{27}c^{3}$",
+        "$\\frac{27}{4}c^{3}$",
+        "$\\frac{4}{9}c^{3}$"
+      ],
+      "optionsEn": [
+        "$27c^{3}$",
+        "$\\frac{4}{27}c^{3}$",
+        "$\\frac{27}{4}c^{3}$",
+        "$\\frac{4}{9}c^{3}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$x^{2}y = c^{3}$ $\\Rightarrow y = \\frac{c^{3}}{x^{2}}$\n$\\Rightarrow \\frac{dy}{dx} = - \\frac{2c^{3}}{x^{3}}$\nचर स्पर्श रेखा:\n$(y - y_{1}) = - \\frac{2c^{3}}{x_{1}^{3}}(x - x_{1})$\n$a = \\frac{y_{1}x_{1}^{3}}{2c^{3}} + x_{1}$ $= \\frac{x_{1}}{2} + x_{1}$\n$= \\frac{3x_{1}}{2}$\n$b = y_{1} + \\frac{2c^{3}}{x_{1}^{2}} = \\frac{3c^{3}}{x_{1}^{2}}$\n$\\Rightarrow a^{2}b = \\frac{9}{4}x_{1}^{2} \\times \\frac{3c^{3}}{x_{1}^{2}} = \\frac{27}{4}c^{3}$",
+      "explanationEn": "$x^{2}y = c^{3}$ $\\Rightarrow y = \\frac{c^{3}}{x^{2}}$\n$\\Rightarrow \\frac{dy}{dx} = - \\frac{2c^{3}}{x^{3}}$\nVariable tangent:\n$(y - y_{1}) = - \\frac{2c^{3}}{x_{1}^{3}}(x - x_{1})$\n$a = \\frac{y_{1}x_{1}^{3}}{2c^{3}} + x_{1}$ $= \\frac{x_{1}}{2} + x_{1}$\n$= \\frac{3x_{1}}{2}$\n$b = y_{1} + \\frac{2c^{3}}{x_{1}^{2}} = \\frac{3c^{3}}{x_{1}^{2}}$\n$\\Rightarrow a^{2}b = \\frac{9}{4}x_{1}^{2} \\times \\frac{3c^{3}}{x_{1}^{2}} = \\frac{27}{4}c^{3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.4.1",
+        "subtype:concept",
+        "topic:6.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11334
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.4",
+          "id": "mathematics-6-t3",
+          "title": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+          "titleEn": "Tangents and Normals & Approximations (6.5)"
+        },
+        "subTopic": {
+          "code": "6.4.1",
+          "id": "mathematics-6-t3-s1",
+          "title": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान",
+          "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11367",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि फलन $f(x) = \\frac{t + 3x - x^{2}}{x - 4}$ जहाँ t एक प्राचल है, का एक स्थानीय निम्निष्ठ और एक स्थानीय उच्चिष्ठ है, तो t के मानों का परिसर है।",
+      "questionEn": "If the function $f(x) = \\frac{t + 3x - x^{2}}{x - 4}$ where\n is a parameter has a local minima and a local maxima, then the\nrange of values of is.",
+      "options": [
+        "(0,4)",
+        "$(0,\\infty)$",
+        "$( - \\infty,4)$",
+        "$(4,\\infty)$"
+      ],
+      "optionsEn": [
+        "(0,4)",
+        "$(0,\\infty)$",
+        "$( - \\infty,4)$",
+        "$(4,\\infty)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$f(x) = \\frac{t + 3x - x^{2}}{x - 4};f^{'}(x) = \\frac{(x - 4)(3 - 2x) - \\left( t + 3x - x^{2} \\right)}{(x - 4)^{2}}$\nउच्चिष्ठ या निम्निष्ठ के लिए, f ' (x) = 0\n- 2x^2 + 11x - 12 - t - 3x + x^2 = 0\n- x^2 + 8x - (12 + t) = 0\nएक उच्चिष्ठ M और निम्निष्ठ m के लिए\nD > 0\n64 - 4(12 + t) > 0\n16 - 12 - t > 0\n$\\Rightarrow$ 4 > t या t < 4]",
+      "explanationEn": "$f(x) = \\frac{t + 3x - x^{2}}{x - 4};f^{'}(x) = \\frac{(x - 4)(3 - 2x) - \\left( t + 3x - x^{2} \\right)}{(x - 4)^{2}}$\nfor maximum or minimum, f ' (x) = 0\n- 2x^2 + 11x - 12 - t - 3x + x^2 = 0\n- x^2 + 8x - (12 + t) = 0\nfor one M and m\nD > 0\n64 - 4(12 + t) > 0\n16 - 12 - t > 0\n$\\Rightarrow$ 4 > t or t < 4]",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11367
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11394",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "शब्द INFINITESIMAL के अक्षरों से पाँच अक्षरों के कितने शब्द बनाए जा सकते हैं",
+      "questionEn": "How many five letter words are to be formed out of the letters of\nthe word INFINITESIMAL",
+      "options": [
+        "22640",
+        "22650",
+        "22660",
+        "22670"
+      ],
+      "optionsEn": [
+        "22640",
+        "22650",
+        "22660",
+        "22670"
+      ],
+      "correctIndex": 1,
+      "explanation": "13 अक्षर (4I, 2n, 7 भिन्न) 9 प्रकार\nसभी भिन्न $\\ ^{9}C_{5}5! = 15120$\n2 समान 3 भिन्न $\\ ^{2}C_{1}.\\ ^{8}C_{3}\\frac{5!}{2!} = 6720$\n3 समान 2 समान 1 भिन्न $\\ ^{2}C_{2.}\\ ^{7}C_{1}\\frac{5!}{2!2!} = 210$\n$3\\ alike\\ 2\\ different\\ \\ ^{1}C_{1}.\\ ^{8}C_{2}\\frac{5!}{3!} = 560$\n3 समान 2 समान$\\ \\ ^{1}C_{1}.\\ ^{1}C_{1}\\frac{5!}{3!2!} = 10$\n4 समान 1 भिन्न$\\ \\ ^{1}C_{1}.\\ ^{8}C_{1}\\frac{5!}{4!} = 40$\nकुल =",
+      "explanationEn": "13 letters (4I, 2n, 7 Diff) 9 type\nAll different $\\ ^{9}C_{5}5! = 15120$\n2 alike 3 different $\\ ^{2}C_{1}.\\ ^{8}C_{3}\\frac{5!}{2!} = 6720$\n3 alike 2 alike 1 different $\\ ^{2}C_{2.}\\ ^{7}C_{1}\\frac{5!}{2!2!} = 210$\n$3\\ alike\\ 2\\ different\\ \\ ^{1}C_{1}.\\ ^{8}C_{2}\\frac{5!}{3!} = 560$\n3 alike 2 alike$\\ \\ ^{1}C_{1}.\\ ^{1}C_{1}\\frac{5!}{3!2!} = 10$\n4 alike 1 different$\\ \\ ^{1}C_{1}.\\ ^{8}C_{1}\\frac{5!}{4!} = 40$\nTotal =",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11394
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11438",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t2",
+      "subTopicId": "mathematics-6-t2-s1",
+      "topicCode": "6.3.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उस श्रेणी के प्रथम 35 पदों का योगफल ज्ञात कीजिए जिसका pवाँ पद $\\frac{p}{7} + 2$ है।",
+      "questionEn": "Find the sum of first 35 terms of the series whose p^th term is\n$\\frac{p}{7} + 2$.",
+      "options": [
+        "159",
+        "160",
+        "161",
+        "163"
+      ],
+      "optionsEn": [
+        "159",
+        "160",
+        "161",
+        "163"
+      ],
+      "correctIndex": 1,
+      "explanation": "$a_{p} = a + (p - 1)d = \\frac{p}{7} + 2$\n$\\Rightarrow a - d + pd = \\frac{p}{7} + 2$\n$\\Rightarrow d = \\frac{1}{7};\\ \\ a - d = 2$\n$\\Rightarrow a = \\frac{15}{7}$\n$S_{35} = \\frac{35}{2}\\lbrack 2a + 34d\\rbrack$\n$\\Rightarrow \\frac{35}{2}\\left\\lbrack 2 \\times \\frac{15}{7} + 34 \\times \\frac{1}{7} \\right\\rbrack$\n$\\Rightarrow 160$",
+      "explanationEn": "$a_{p} = a + (p - 1)d = \\frac{p}{7} + 2$\n$\\Rightarrow a - d + pd = \\frac{p}{7} + 2$\n$\\Rightarrow d = \\frac{1}{7};\\ \\ a - d = 2$\n$\\Rightarrow a = \\frac{15}{7}$\n$S_{35} = \\frac{35}{2}\\lbrack 2a + 34d\\rbrack$\n$\\Rightarrow \\frac{35}{2}\\left\\lbrack 2 \\times \\frac{15}{7} + 34 \\times \\frac{1}{7} \\right\\rbrack$\n$\\Rightarrow 160$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.3.1",
+        "subtype:numerical",
+        "topic:6.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11438
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.3",
+          "id": "mathematics-6-t2",
+          "title": "वर्धमान और ह्रासमान फलन",
+          "titleEn": "Increasing and Decreasing Functions"
+        },
+        "subTopic": {
+          "code": "6.3.1",
+          "id": "mathematics-6-t2-s1",
+          "title": "वर्धमान व ह्रासमान अंतराल ज्ञात करना",
+          "titleEn": "Sign of f'(x) & Finding Intervals of Strictly Increasing/Decreasing"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11470",
+      "chapterId": 6,
+      "chapterTitle": "अवकलज के अनुप्रयोग",
+      "chapterTitleEn": "Applications of Derivatives",
+      "topicId": "mathematics-6-t4",
+      "subTopicId": "mathematics-6-t4-s1",
+      "topicCode": "6.6.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "तिर्यक ऊँचाई 3m वाले लंब वृत्तीय शंकु का अधिकतम आयतन (घन मी में) है",
+      "questionEn": "The maximum volume (in cu. m ) of the right circular cone having\nslant height 3m is",
+      "options": [
+        "6π",
+        "$2\\sqrt{3}\\pi$",
+        "$\\frac{4}{3}\\pi$",
+        "$3\\sqrt{3}\\pi$"
+      ],
+      "optionsEn": [
+        "6π",
+        "$2\\sqrt{3}\\pi$",
+        "$\\frac{4}{3}\\pi$",
+        "$3\\sqrt{3}\\pi$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$V = \\frac{1}{3}\\pi r^{2}h,r^{2} + h^{2} = 9$\n$V = \\frac{1}{3}\\pi h\\left( 9 - h^{2} \\right)$\n$\\frac{dv}{dh} = \\frac{1}{3}\\pi\\left( 9 - 3h^{2} \\right) = 0$\n$9 - 3h^{2} = 0$\n$h^{2} = 3,h = \\sqrt{3}$\n$v = \\frac{1}{3}(\\pi)(6)\\sqrt{3} = 2\\sqrt{3}\\pi$",
+      "explanationEn": "$V = \\frac{1}{3}\\pi r^{2}h,r^{2} + h^{2} = 9$\n$V = \\frac{1}{3}\\pi h\\left( 9 - h^{2} \\right)$\n$\\frac{dv}{dh} = \\frac{1}{3}\\pi\\left( 9 - 3h^{2} \\right) = 0$\n$9 - 3h^{2} = 0$\n$h^{2} = 3,h = \\sqrt{3}$\n$v = \\frac{1}{3}(\\pi)(6)\\sqrt{3} = 2\\sqrt{3}\\pi$",
+      "tags": [
+        "board:all",
+        "chapter:ch06",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:6.6.1",
+        "subtype:concept",
+        "topic:6.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11470
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 6,
+          "code": "CH06",
+          "title": "अवकलज के अनुप्रयोग",
+          "titleEn": "Applications of Derivatives"
+        },
+        "topic": {
+          "code": "6.6",
+          "id": "mathematics-6-t4",
+          "title": "उच्चतम और निम्नतम",
+          "titleEn": "Maxima and Minima"
+        },
+        "subTopic": {
+          "code": "6.6.1",
+          "id": "mathematics-6-t4-s1",
+          "title": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न",
+          "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

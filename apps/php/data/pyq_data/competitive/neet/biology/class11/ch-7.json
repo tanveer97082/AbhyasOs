@@ -3,7 +3,7 @@
   "chapterId": 7,
   "chapterTitle": "अध्याय 7",
   "chapterTitleEn": "Chapter 7",
-  "totalMcqs": 163,
+  "totalMcqs": 165,
   "mcqs": [
     {
       "id": "11-BI-M-EX-L3-2799",
@@ -67,6 +67,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -153,9 +158,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -228,6 +241,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -312,9 +330,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -387,6 +413,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -471,9 +502,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -546,6 +585,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -630,9 +674,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -19946,6 +19998,248 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11581",
+      "chapterId": 7,
+      "chapterTitle": "जन्तुओं में संरचनात्मक संगठन",
+      "chapterTitleEn": "Structural Organisation in Animals",
+      "topicId": "biologycb11-7-t1",
+      "subTopicId": "biologycb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न में कौन मस्किडी कुल में आता है?",
+      "questionEn": "Which one of the following belongs to the family Muscidae?",
+      "options": [
+        "जुगनू",
+        "टिड्डा",
+        "तिलचट्टा",
+        "मक्खी"
+      ],
+      "optionsEn": [
+        "Firefly",
+        "Grasshopper",
+        "Cockroach",
+        "Housefly"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) मक्खी",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Housefly",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11581
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "जन्तुओं में संरचनात्मक संगठन",
+          "titleEn": "Structural Organisation in Animals"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "biology-7-t1",
+          "title": "जीवन की उत्पत्ति",
+          "titleEn": "Origin of Life"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "biology-7-t1-s1",
+          "title": "बिग बैंग, ओपैरिन-हाल्डेन रासायनिक विकास एवं एस.एल. मिलर प्रयोग",
+          "titleEn": "Big Bang Theory, Oparin-Haldane Chemical Evolution & S.L. Miller Experiment"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11627",
+      "chapterId": 7,
+      "chapterTitle": "जन्तुओं में संरचनात्मक संगठन",
+      "chapterTitleEn": "Structural Organisation in Animals",
+      "topicId": "biologycb11-7-t1",
+      "subTopicId": "biologycb11-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से सही कथन चुनिए।",
+      "questionEn": "Identify the correct statement.",
+      "options": [
+        "कैपिंग में मेथिल ग्वानोसीन ट्राइफास्फेट को hnRNA के 3' सिरे से जोड़ा जाता है।",
+        "जीवाणुओं में अनुलेखन की प्रक्रिया का समापन करने के लिए आर.एन.ए. पॉलिमरेज, Rho कारक के साथ बन्धित हो जाता है।",
+        "एक अनुलेखन इकाई में कूट रज्जुक, एक mRNA पर प्रतिकृत होता है।",
+        "विभक्त जीन-व्यवस्था प्रोकैरियोटों का विशिष्ट लक्षण है।"
+      ],
+      "optionsEn": [
+        "In capping, methyl guanosine triphosphate is added to the 3' end of hnRNA.",
+        "RNA polymerase binds with Rho factor to terminate the process of transcription in bacteria.",
+        "The coding strand in a transcription unit is copied to an mRNA.",
+        "Split gene arrangement is characteristic of prokaryotes."
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) जीवाणुओं में अनुलेखन की प्रक्रिया का समापन करने के लिए आर.एन.ए. पॉलिमरेज, Rho कारक के साथ बन्धित हो जाता है।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) RNA polymerase binds with Rho factor to terminate the process of transcription in bacteria.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11627
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "जन्तुओं में संरचनात्मक संगठन",
+          "titleEn": "Structural Organisation in Animals"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "biology-7-t1",
+          "title": "जीवन की उत्पत्ति",
+          "titleEn": "Origin of Life"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "biology-7-t1-s1",
+          "title": "बिग बैंग, ओपैरिन-हाल्डेन रासायनिक विकास एवं एस.एल. मिलर प्रयोग",
+          "titleEn": "Big Bang Theory, Oparin-Haldane Chemical Evolution & S.L. Miller Experiment"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

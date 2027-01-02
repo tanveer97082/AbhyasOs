@@ -181,6 +181,7 @@ function bootPortalRuntime(shared) {
   // --- Synchronous shell boot (paints the first frame) ---
   initBasePortalState(ctx);
   createCoreHelpers(ctx);
+  createQuickRevCoreAndAudio(ctx);
   ctx.state.quickRev = ctx.fn.loadQuickRev();
   createFocusTimerAndScope(ctx);
   ctx.state.portalFocusStore = ctx.fn.loadPortalFocusStore();
@@ -194,6 +195,7 @@ function bootPortalRuntime(shared) {
   if (portalModules.revision) {
     portalModules.revision.createRevisionBuildersAndSheets(ctx);
     portalModules.revision.createRevisionStudioView(ctx);
+    portalModules.revision.createRevisionStudioEvents(ctx);
   }
   createCbtHelpersDataLoadersAndPool(ctx); // fn.buildQuestionPool (tests view needs it)
   ctx.state.analytics = ctx.fn.loadAnalytics();
@@ -229,6 +231,7 @@ function bootPortalRuntime(shared) {
     localModelReady: false,
     modelLabel: "Fast Offline Smart Engine"
   };
+  ensureAiTutor();
 }
 
 function ensureAiTutor() {

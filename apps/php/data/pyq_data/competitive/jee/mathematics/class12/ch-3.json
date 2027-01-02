@@ -3,7 +3,7 @@
   "chapterId": 3,
   "chapterTitle": "आव्यूह",
   "chapterTitleEn": "Matrices",
-  "totalMcqs": 236,
+  "totalMcqs": 269,
   "mcqs": [
     {
       "id": "12-MA-M-CN-L2-2846",
@@ -67,8 +67,13 @@
         "ncert",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2027",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -154,9 +159,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "JEE": [
             2027
           ]
@@ -218,6 +231,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l1",
         "marks:1",
@@ -228,9 +242,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -312,18 +334,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -378,6 +410,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -388,9 +421,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -470,18 +511,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -536,6 +587,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -546,9 +598,17 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -629,18 +689,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -694,6 +764,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l4",
         "marks:1",
@@ -703,9 +774,17 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:assertion-reason",
         "skill:formula",
@@ -789,18 +868,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -865,8 +954,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -951,9 +1045,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1024,8 +1126,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1110,9 +1217,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1183,8 +1298,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1269,9 +1389,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1342,8 +1470,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1428,9 +1561,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1501,8 +1642,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1587,9 +1733,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1660,8 +1814,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1746,9 +1905,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1819,8 +1986,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -1905,9 +2077,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -1978,8 +2158,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2064,9 +2249,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2137,8 +2330,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2223,9 +2421,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2296,8 +2502,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2382,9 +2593,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2455,8 +2674,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2541,9 +2765,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2614,8 +2846,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2700,9 +2937,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2773,8 +3018,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -2859,9 +3109,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -2932,8 +3190,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3018,9 +3281,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3091,8 +3362,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3177,9 +3453,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3250,8 +3534,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3335,9 +3624,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3408,8 +3705,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3493,9 +3795,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3566,8 +3876,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3651,9 +3966,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3724,8 +4047,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3809,9 +4137,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -3882,8 +4218,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -3967,9 +4308,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4040,8 +4389,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4125,9 +4479,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4198,8 +4560,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4283,9 +4650,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4356,8 +4731,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4441,9 +4821,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4514,8 +4902,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4599,9 +4992,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4672,8 +5073,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4757,9 +5163,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4830,8 +5244,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -4915,9 +5334,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -4988,8 +5415,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5073,9 +5505,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5146,8 +5586,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5231,9 +5676,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5304,8 +5757,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5389,9 +5847,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5462,8 +5928,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5547,9 +6018,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5621,8 +6100,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5708,9 +6192,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5782,8 +6274,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -5869,9 +6366,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -5943,8 +6448,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6030,9 +6540,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6104,8 +6622,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6191,9 +6714,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6265,8 +6796,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6352,9 +6888,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6426,8 +6970,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6513,9 +7062,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6587,8 +7144,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6674,9 +7236,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6748,8 +7318,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6835,9 +7410,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -6909,8 +7492,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -6996,9 +7584,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7070,8 +7666,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7157,9 +7758,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7231,8 +7840,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7318,9 +7932,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7392,8 +8014,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7479,9 +8106,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7553,8 +8188,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7640,9 +8280,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7714,8 +8362,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7801,9 +8454,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -7875,8 +8536,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -7962,9 +8628,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8036,8 +8710,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8123,9 +8802,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8197,8 +8884,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8284,9 +8976,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8358,8 +9058,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8445,9 +9150,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8519,8 +9232,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8606,9 +9324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -8680,8 +9406,13 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:concept",
@@ -8767,9 +9498,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -31066,6 +31805,4170 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10023",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $z=\\frac{-1+\\sqrt{3} i}{2}$, जहाँ $i=\\sqrt{-1}$, और $r, s \\in\\{1,2,3\\}$ हैं। मान लीजिए $P=\\left[\\begin{array}{cc}(-z)^{r} & z^{2 s} \\\\ z^{2 s} & z^{r}\\end{array}\\right]$ तथा $I$ कोटि 2 का तत्समक आव्यूह है। तो उन क्रमित युग्मों $(r, s)$ की कुल संख्या क्या है जिनके लिए $P^{2}=-I$ है?",
+      "questionEn": "Let $z=\\frac{-1+\\sqrt{3} i}{2}$, where $i=\\sqrt{-1}$, and $r, s \\in\\{1,2,3\\}$. Let $P=\\left[\\begin{array}{cc}(-z)^{r} & z^{2 s} \\\\ z^{2 s} & z^{r}\\end{array}\\right]$ and $I$ be the identity matrix of order 2 . Then what is the total number of ordered pairs $(r, s)$ for which $P^{2}=-I$?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 1 (पूर्णांक) — सही उत्तर: 1",
+      "explanationEn": "JEE Adv 2016 Paper 1 (Integer) — Correct Answer: 1",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:numerical",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10023
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10030",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $P=\\left[\\begin{array}{ccc}1 & 0 & 0 \\\\ 4 & 1 & 0 \\\\ 16 & 4 & 1\\end{array}\\right]$ है और $I$ कोटि 3 का तत्समक आव्यूह है। यदि $Q=\\left[q_{i j}\\right]$ एक ऐसा आव्यूह है कि $P^{50}-Q=I$, तो $\\frac{q_{31}+q_{32}}{q_{21}}$ बराबर है",
+      "questionEn": "Let $P=\\left[\\begin{array}{ccc}1 & 0 & 0 \\\\ 4 & 1 & 0 \\\\ 16 & 4 & 1\\end{array}\\right]$ and $I$ be the identity matrix of order 3. If $Q=\\left[q_{i j}\\right]$ is a matrix such that $P^{50}-Q=I$, then $\\frac{q_{31}+q_{32}}{q_{21}}$ equals",
+      "options": [
+        "52",
+        "103",
+        "201",
+        "205"
+      ],
+      "optionsEn": [
+        "52",
+        "103",
+        "201",
+        "205"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 2 — सही विकल्प: (B) 103",
+      "explanationEn": "JEE Adv 2016 Paper 2 — Correct Option: (B) 103",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10030
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10057",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2017,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\{0,1,2\\}$ से प्रविष्टियों वाले ऐसे कितने $3 \\times 3$ आव्यूह $M$ हैं, जिनके लिए $M^{T} M$ की विकर्ण प्रविष्टियों का योग $5$ है?",
+      "questionEn": "How many $3 \\times 3$ matrices $M$ with entries from $\\{0,1,2\\}$ are there, for which the sum of the diagonal entries of $M^{T} M$ is $5 ?$",
+      "options": [
+        "126",
+        "198",
+        "162",
+        "135"
+      ],
+      "optionsEn": [
+        "126",
+        "198",
+        "162",
+        "135"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2017 पेपर 2 — सही विकल्प: (B) 198",
+      "explanationEn": "JEE Adv 2017 Paper 2 — Correct Option: (B) 198",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2017",
+        "pyq:jee",
+        "pyq:jee:2017",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10057
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2017
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2017
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10124",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए किसी धनात्मक पूर्णांक $n$ के लिए\n\n\\[\n\\operatorname{det}\\left[\\begin{array}{cc}\n\n\\sum_{k=0}^{n} k & \\sum_{k=0}^{n}{ }^{n} C_{k} k^{2} \\\\\n\n\\sum_{k=0}^{n}{ }^{n} C_{k} k & \\sum_{k=0}^{n}{ }^{n} C_{k} 3^{k}\n\n\\end{array}\\right]=0\n\\]\n\nसत्य है। तो $\\sum_{k=0}^{n} \\frac{{ }^{n} C_{k}}{k+1}$ का मान क्या है?",
+      "questionEn": "Suppose\n\n\\[\n\\operatorname{det}\\left[\\begin{array}{cc}\n\n\\sum_{k=0}^{n} k & \\sum_{k=0}^{n}{ }^{n} C_{k} k^{2} \\\\\n\n\\sum_{k=0}^{n}{ }^{n} C_{k} k & \\sum_{k=0}^{n}{ }^{n} C_{k} 3^{k}\n\n\\end{array}\\right]=0\n\\]\n\nholds for some positive integer $n$. Then what does $\\sum_{k=0}^{n} \\frac{{ }^{n} C_{k}}{k+1}$?",
+      "options": [
+        "4.6",
+        "6.2",
+        "7.8",
+        "11.0"
+      ],
+      "optionsEn": [
+        "4.6",
+        "6.2",
+        "7.8",
+        "11.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 2 (संख्यात्मक) — सही उत्तर: 6.2",
+      "explanationEn": "JEE Adv 2019 Paper 2 (Numeric) — Correct Answer: 6.2",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:numerical",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10124
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10144",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2020,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $a_{1}, a_{2}, a_{3}, \\ldots$ सार्व अंतर 2 वाली समांतर श्रेढ़ी में धनात्मक पूर्णांकों का एक अनुक्रम है। साथ ही, मान लीजिए $b_{1}, b_{2}, b_{3}, \\ldots$ सार्व अनुपात 2 वाली गुणोत्तर श्रेढ़ी में धनात्मक पूर्णांकों का एक अनुक्रम है। यदि $a_{1}=b_{1}=c$ है, तो $c$ के उन सभी संभावित मानों की संख्या क्या है, जिनके लिए किसी धनात्मक पूर्णांक $n$ के लिए समिका\n\n\\[\n2\\left(a_{1}+a_{2}+\\cdots+a_{n}\\right)=b_{1}+b_{2}+\\cdots+b_{n}\n\\]\n\nसत्य है?",
+      "questionEn": "Let $a_{1}, a_{2}, a_{3}, \\ldots$ be a sequence of positive integers in arithmetic progression with common difference 2. Also, let $b_{1}, b_{2}, b_{3}, \\ldots$ be a sequence of positive integers in geometric progression with common ratio 2. If $a_{1}=b_{1}=c$, then what is the number of all possible values of $c$, for which the equality\n\n\\[\n2\\left(a_{1}+a_{2}+\\cdots+a_{n}\\right)=b_{1}+b_{2}+\\cdots+b_{n}\n\\]\n\nholds for some positive integer $n$?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2020 पेपर 1 (संख्यात्मक) — सही उत्तर: 1",
+      "explanationEn": "JEE Adv 2020 Paper 1 (Numeric) — Correct Answer: 1",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2020",
+        "pyq:jee",
+        "pyq:jee:2020",
+        "section:objective",
+        "skill:application",
+        "skill:comparison",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:numerical",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10144
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2020
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2020
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10163",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2020,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक वर्ग आव्यूह का अनुरेख (trace) उसके विकर्ण के अवयवों के योग के रूप में परिभाषित किया जाता है। यदि $A$ एक $2 \\times 2$ आव्यूह है इस प्रकार कि $A$ का अनुरेख 3 है और $A^{3}$ का अनुरेख -18 है, तो $A$ के सारणिक का मान क्या है?",
+      "questionEn": "The trace of a square matrix is defined to be the sum of its diagonal entries. If $A$ is a $2 \\times 2$ matrix such that the trace of $A$ is 3 and the trace of $A^{3}$ is -18 , then what is the value of the determinant of $A$?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2020 पेपर 2 (पूर्णांक) — सही उत्तर: 5",
+      "explanationEn": "JEE Adv 2020 Paper 2 (Integer) — Correct Answer: 5",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2020",
+        "pyq:jee",
+        "pyq:jee:2020",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:numerical",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10163
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2020
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2020
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10233",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $M=\\left(\\begin{array}{rr}\\frac{5}{2} & \\frac{3}{2} \\\\ -\\frac{3}{2} & -\\frac{1}{2}\\end{array}\\right)$ है, तो निम्नलिखित में से कौन-सा आव्यूह $M^{2022}$ के बराबर है?",
+      "questionEn": "If $M=\\left(\\begin{array}{rr}\\frac{5}{2} & \\frac{3}{2} \\\\ -\\frac{3}{2} & -\\frac{1}{2}\\end{array}\\right)$, then which of the following matrices is equal to $M^{2022}$ ?",
+      "options": [
+        "$\\left(\\begin{array}{rr}3034 & 3033 \\\\ -3033 & -3032\\end{array}\\right)$",
+        "$\\left(\\begin{array}{ll}3034 & -3033 \\\\ 3033 & -3032\\end{array}\\right)$",
+        "$\\left(\\begin{array}{rr}3033 & 3032 \\\\ -3032 & -3031\\end{array}\\right)$",
+        "$\\left(\\begin{array}{rr}3032 & 3031 \\\\ -3031 & -3030\\end{array}\\right)$"
+      ],
+      "optionsEn": [
+        "$\\left(\\begin{array}{rr}3034 & 3033 \\\\ -3033 & -3032\\end{array}\\right)$",
+        "$\\left(\\begin{array}{ll}3034 & -3033 \\\\ 3033 & -3032\\end{array}\\right)$",
+        "$\\left(\\begin{array}{rr}3033 & 3032 \\\\ -3032 & -3031\\end{array}\\right)$",
+        "$\\left(\\begin{array}{rr}3032 & 3031 \\\\ -3031 & -3030\\end{array}\\right)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Adv 2022 पेपर 2 — सही विकल्प: (A) $\\left(\\begin{array}{rr}3034 & 3033 \\\\ -3033 & -3032\\end{array}\\right)$",
+      "explanationEn": "JEE Adv 2022 Paper 2 — Correct Option: (A) $\\left(\\begin{array}{rr}3034 & 3033 \\\\ -3033 & -3032\\end{array}\\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10233
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10288",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t4",
+      "subTopicId": "mathematics-3-t4-s1",
+      "topicCode": "3.7.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$R=\\left\\{\\left(\\begin{array}{lll}a & 3 & b \\\\ c & 2 & d \\\\ 0 & 5 & 0\\end{array}\\right): a, b, c, d \\in\\{0,3,5,7,11,13,17,19\\}\\right\\}$। तब $R$ में व्युत्क्रमणीय आव्यूहों की संख्या क्या है?",
+      "questionEn": "$R=\\left\\{\\left(\\begin{array}{lll}a & 3 & b \\\\ c & 2 & d \\\\ 0 & 5 & 0\\end{array}\\right): a, b, c, d \\in\\{0,3,5,7,11,13,17,19\\}\\right\\}$. Then what is the number of invertible matrices in $R$?",
+      "options": [
+        "3779",
+        "3780",
+        "3781",
+        "3783"
+      ],
+      "optionsEn": [
+        "3779",
+        "3780",
+        "3781",
+        "3783"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 Paper 2 (Integer) — सही उत्तर: 3780",
+      "explanationEn": "JEE Adv 2023 Paper 2 (Integer) — Correct Answer: 3780",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.7.1",
+        "subtype:numerical",
+        "topic:3.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10288
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.7",
+          "id": "mathematics-3-t4",
+          "title": "प्रारंभिक संक्रिया एवं व्युत्क्रमणीय आव्यूह",
+          "titleEn": "Elementary Operation & Invertible Matrices (3.8)"
+        },
+        "subTopic": {
+          "code": "3.7.1",
+          "id": "mathematics-3-t4-s1",
+          "title": "व्युत्क्रम आव्यूह के गुणधर्म एवं प्रारंभिक रूपांतरण",
+          "titleEn": "Uniqueness of Inverse, (AB)⁻¹ = B⁻¹A⁻¹ & Inverse by Elementary Operations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10325",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "\\(\\left(1 + 2^{1/2} + 3^{1/2}\\right)^6\\) के प्रसार में सभी परिमेय पदों का योग बराबर है",
+      "questionEn": "The sum of all rational terms in the expansion of \\(\\left(1 + 2^{1/2} + 3^{1/2}\\right)^6\\) is equal to",
+      "options": [
+        "611",
+        "612",
+        "613",
+        "615"
+      ],
+      "optionsEn": [
+        "611",
+        "612",
+        "613",
+        "615"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) Numerical — सही उत्तर: 612",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 612",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:numerical",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10325
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10327",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक $3 \\times 3$ आव्यूह $M$ के लिए, मान लीजिए $\\text{trace}(M)$, $M$ के सभी विकर्ण अवयवों के योग को निरूपित करता है। मान लीजिए $A$ एक $3 \\times 3$ आव्यूह है ऐसा कि $|A|=\\frac{1}{2}$ और $\\text{trace}(A)=3$ है। यदि $B=\\text{adj}(\\text{adj}(2 A))$ है, तो $|B|+\\text{trace}(B)$ का मान बराबर है:",
+      "questionEn": "For a $3 \\times 3$ matrix $M$, let $\\text{trace}(M)$ denote the sum of all the diagonal elements of $M$. Let $A$ be a $3 \\times 3$ matrix such that $|A|=\\frac{1}{2}$ and $\\text{trace}(A)=3$. If $B=\\text{adj}(\\text{adj}(2 A))$, then the value of $|B|+\\text{trace}(B)$ equals:",
+      "options": [
+        "56",
+        "132",
+        "174",
+        "280"
+      ],
+      "optionsEn": [
+        "56",
+        "132",
+        "174",
+        "280"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 280",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 280",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10327
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10346",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\sum_{r=1}^{30} \\frac{r^3 (^{30}C_r)^2}{^{30}C_{r-1}} = \\alpha \\times 2^{29}$ है, तो $\\alpha$ बराबर है:",
+      "questionEn": "If $\\sum_{r=1}^{30} \\frac{r^3 (^{30}C_r)^2}{^{30}C_{r-1}} = \\alpha \\times 2^{29}$, then $\\alpha$ is equal to:",
+      "options": [
+        "464",
+        "465",
+        "466",
+        "468"
+      ],
+      "optionsEn": [
+        "464",
+        "465",
+        "466",
+        "468"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) Numerical — सही उत्तर: 465",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 465",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:numerical",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10346
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10387",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $f: \\mathbb{R} - \\{0\\} \\rightarrow (-\\infty, 1)$ घात 2 का एक बहुपद है, जो $f(x) f\\left(\\frac{1}{x}\\right) = f(x) + f\\left(\\frac{1}{x}\\right)$ को संतुष्ट करता है। यदि $f(K) = -2K$ है, तो $K$ के सभी संभावित मानों के वर्गों का योग है:",
+      "questionEn": "Let $f: \\mathbb{R} - \\{0\\} \\rightarrow (-\\infty, 1)$ be a polynomial of degree 2, satisfying $f(x) f\\left(\\frac{1}{x}\\right) = f(x) + f\\left(\\frac{1}{x}\\right)$. If $f(K) = -2K$, then the sum of squares of all possible values of $K$ is:",
+      "options": [
+        "7",
+        "6",
+        "1",
+        "9"
+      ],
+      "optionsEn": [
+        "7",
+        "6",
+        "1",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (Jan Session) — सही उत्तर: 6",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 6",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10387
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10428",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $A=\\left[a_{ij}\\right]$ कोटि $3 \\times 3$ का एक आव्यूह है, जहाँ $a_{ij}=(\\sqrt{2})^{i+j}$ है। यदि $A^2$ की तीसरी पंक्ति के सभी अवयवों का योग $\\alpha+\\beta\\sqrt{2}$, $\\alpha, \\beta \\in \\mathbb{Z}$ है, तो $\\alpha+\\beta$ बराबर है:",
+      "questionEn": "Let $A=\\left[a_{ij}\\right]$ be a matrix of order $3 \\times 3$, with $a_{ij}=(\\sqrt{2})^{i+j}$. If the sum of all the elements in the third row of $A^2$ is $\\alpha+\\beta\\sqrt{2}$, $\\alpha, \\beta \\in \\mathbb{Z}$, then $\\alpha+\\beta$ is equal to:",
+      "options": [
+        "280",
+        "224",
+        "210",
+        "168"
+      ],
+      "optionsEn": [
+        "280",
+        "224",
+        "210",
+        "168"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: 224",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: 224",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10428
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10455",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $f(x) = \\frac{x^2}{2^2 + \\sqrt{2}}$, $x \\in \\mathbb{R}$ है, तो $\\sum_{k=1}^{81} f\\left(\\frac{x}{82}\\right)$ बराबर है",
+      "questionEn": "If $f(x) = \\frac{x^2}{2^2 + \\sqrt{2}}$, $x \\in \\mathbb{R}$, then $\\sum_{k=1}^{81} f\\left(\\frac{x}{82}\\right)$ is equal to",
+      "options": [
+        "$1.81 \\sqrt{2}$",
+        "41",
+        "82",
+        "$\\frac{81}{2}$"
+      ],
+      "optionsEn": [
+        "$1.81 \\sqrt{2}$",
+        "41",
+        "82",
+        "$\\frac{81}{2}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $\\frac{81}{2}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $\\frac{81}{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10455
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10460",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समीकरण $x^2 + |2x - 3| - 4 = 0$ के सभी मूलों के वर्गों का योग है",
+      "questionEn": "The sum, of the squares of all the roots of the equation $x^2 + |2x - 3| - 4 = 0$, is",
+      "options": [
+        "$3(3 - \\sqrt{2})$",
+        "$6(3 - \\sqrt{2})$",
+        "$6(2 - \\sqrt{2})$",
+        "$3(2 - \\sqrt{2})$"
+      ],
+      "optionsEn": [
+        "$3(3 - \\sqrt{2})$",
+        "$6(3 - \\sqrt{2})$",
+        "$6(2 - \\sqrt{2})$",
+        "$3(2 - \\sqrt{2})$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $6(2 - \\sqrt{2})$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $6(2 - \\sqrt{2})$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10460
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10480",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $A = [a_{ij}]$ कोटि 2 का एक वर्ग आव्यूह है जिसकी प्रविष्टियाँ या तो 0 हैं या 1 हैं। मान लीजिए $E$ यह घटना है कि $A$ एक व्युत्क्रमणीय आव्यूह है। तब प्रायिकता $\\mathbf{P}(\\mathbf{E})$ है:",
+      "questionEn": "Let $A = [a_{ij}]$ be a square matrix of order 2 with entries either 0 or 1. Let $E$ be the event that $A$ is an invertible matrix. Then the probability $\\mathbf{P}(\\mathbf{E})$ is:",
+      "options": [
+        "$\\frac{3}{16}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{3}{8}$",
+        "$\\frac{1}{8}$"
+      ],
+      "optionsEn": [
+        "$\\frac{3}{16}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{3}{8}$",
+        "$\\frac{1}{8}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $\\frac{3}{8}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $\\frac{3}{8}$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10480
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10509",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\sum_{r=1}^n T_r = \\frac{(2n-1)(2n+1)(2n+3)(2n+5)}{64}$ है, तो $\\lim_{n \\to \\infty} \\sum_{r=1}^n \\left(\\frac{1}{T_r}\\right)$ बराबर है:",
+      "questionEn": "If $\\sum_{r=1}^n T_r = \\frac{(2n-1)(2n+1)(2n+3)(2n+5)}{64}$, then $\\lim_{n \\to \\infty} \\sum_{r=1}^n \\left(\\frac{1}{T_r}\\right)$ is equal to:",
+      "options": [
+        "0",
+        "$\\frac{2}{3}$",
+        "1",
+        "$\\frac{1}{3}$"
+      ],
+      "optionsEn": [
+        "0",
+        "$\\frac{2}{3}$",
+        "1",
+        "$\\frac{1}{3}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) — सही उत्तर: $\\frac{2}{3}$",
+      "explanationEn": "JEE Main 2025 (Jan Session) — Correct Answer: $\\frac{2}{3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10509
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10516",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\sum_{x=0}^5 \\frac{{ }^{11} C_{2x}}{2x + 2} = \\frac{m}{n}$, $\\gcd(m, n) = 1$ है, तो $m - n$ बराबर है:",
+      "questionEn": "If $\\sum_{x=0}^5 \\frac{{ }^{11} C_{2x}}{2x + 2} = \\frac{m}{n}$, $\\gcd(m, n) = 1$, then $m - n$ is equal to:",
+      "options": [
+        "2034",
+        "2035",
+        "2036",
+        "2038"
+      ],
+      "optionsEn": [
+        "2034",
+        "2035",
+        "2036",
+        "2038"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (जनवरी सत्र) संख्यात्मक — सही उत्तर: 2035",
+      "explanationEn": "JEE Main 2025 (Jan Session) Numerical — Correct Answer: 2035",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:numerical",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10516
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10557",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\sum_{r=0}^{10} \\left(\\frac{10^{r+1} - 1}{10^r}\\right) \\cdot {}^{11}C_{r+1} = \\frac{\\alpha^{11} - 11^{11}}{10^{10}}$ है, तो $\\alpha$ किसके बराबर है:",
+      "questionEn": "If $\\sum_{r=0}^{10} \\left(\\frac{10^{r+1} - 1}{10^r}\\right) \\cdot {}^{11}C_{r+1} = \\frac{\\alpha^{11} - 11^{11}}{10^{10}}$, then $\\alpha$ is equal to:",
+      "options": [
+        "15",
+        "11",
+        "24",
+        "20"
+      ],
+      "optionsEn": [
+        "15",
+        "11",
+        "24",
+        "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 20",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 20",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10557
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10561",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $A$ एक $3 \\times 3$ वास्तविक आव्यूह इस प्रकार है कि $A^2(A - 2I) - 4(A - I) = O$, जहाँ $I$ और $O$ क्रमशः तत्समक और शून्य आव्यूह हैं। यदि $A^5 = \\alpha A^2 + \\beta A + \\gamma I$, जहाँ $\\alpha$, $\\beta$ और $\\gamma$ वास्तविक अचर हैं, तो $\\alpha + \\beta + \\gamma$ किसके बराबर है:",
+      "questionEn": "Let $A$ be a $3 \\times 3$ real matrix such that $A^2(A - 2I) - 4(A - I) = O$, where $I$ and $O$ are the identity and null matrices, respectively. If $A^5 = \\alpha A^2 + \\beta A + \\gamma I$, where $\\alpha$, $\\beta$ and $\\gamma$ are real constants, then $\\alpha + \\beta + \\gamma$ is equal to:",
+      "options": [
+        "12",
+        "20",
+        "76",
+        "4"
+      ],
+      "optionsEn": [
+        "12",
+        "20",
+        "76",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 12",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 12",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10561
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10574",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $a_1,a_2,a_3,\\dots$ एक समांतर श्रेढ़ी (A.P.) में इस प्रकार हैं कि $\\displaystyle\\sum_{k=1}^{12}a_{2k-1}=-\\tfrac{72}{5}a_1$, $a_1\\neq0$ है। यदि $\\displaystyle\\sum_{k=1}^n a_k=0$ है, तो $n$ है:",
+      "questionEn": "Let $a_1,a_2,a_3,\\dots$ be in an A.P. such that $\\displaystyle\\sum_{k=1}^{12}a_{2k-1}=-\\tfrac{72}{5}a_1$, $a_1\\neq0$. If $\\displaystyle\\sum_{k=1}^n a_k=0$, then $n$ is:",
+      "options": [
+        "11",
+        "10",
+        "18",
+        "17"
+      ],
+      "optionsEn": [
+        "11",
+        "10",
+        "18",
+        "17"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 11",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 11",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10574
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10605",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $z_1, z_2, z_3\\in\\mathbb{C}$ एक समबाहु त्रिभुज के शीर्ष हैं जिसका केंद्रक $z_0$ है, तो $\\displaystyle\\sum_{k=1}^3 (z_k - z_0)^2$ किसके बराबर है:",
+      "questionEn": "If $z_1, z_2, z_3\\in\\mathbb{C}$ are the vertices of an equilateral triangle whose centroid is $z_0$, then $\\displaystyle\\sum_{k=1}^3 (z_k - z_0)^2$ is equal to:",
+      "options": [
+        "0",
+        "1",
+        "i",
+        "-i"
+      ],
+      "optionsEn": [
+        "0",
+        "1",
+        "i",
+        "-i"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 0",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 0",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10605
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10610",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अनंत पदों तक योगफल \\(1 + \\tfrac{1+3}{2!} + \\tfrac{1+3+5}{3!} + \\tfrac{1+3+5+7}{4!} + \\dots\\) किसके बराबर है:",
+      "questionEn": "The sum \\(1 + \\tfrac{1+3}{2!} + \\tfrac{1+3+5}{3!} + \\tfrac{1+3+5+7}{4!} + \\dots\\) up to infinitely many terms is equal to:",
+      "options": [
+        "6e",
+        "4e",
+        "3e",
+        "2e"
+      ],
+      "optionsEn": [
+        "6e",
+        "4e",
+        "3e",
+        "2e"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 2e",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 2e",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10610
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10620",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$(2+\\sqrt{3})^8$ के प्रसार में सभी परिमेय पदों का योगफल है:",
+      "questionEn": "The sum of all rational terms in the expansion of $(2+\\sqrt{3})^8$ is:",
+      "options": [
+        "16923",
+        "3763",
+        "33845",
+        "18817"
+      ],
+      "optionsEn": [
+        "16923",
+        "3763",
+        "33845",
+        "18817"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 18817",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 18817",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10620
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10623",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "20 पदों तक योगफल $1 + 3 + 11 + 25 + 45 + 71 + \\dots$ किसके बराबर है:",
+      "questionEn": "The sum $1 + 3 + 11 + 25 + 45 + 71 + \\dots$ up to 20 terms is equal to:",
+      "options": [
+        "7240",
+        "7130",
+        "6982",
+        "8124"
+      ],
+      "optionsEn": [
+        "7240",
+        "7130",
+        "6982",
+        "8124"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 7240",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 7240",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10623
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10625",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि \\(\\sum_{r=1}^9 \\binom{r+3}{2} C_r = \\alpha\\bigl(\\tfrac{3}{2}\\bigr)^9 - \\beta\\), जहाँ \\(\\alpha,\\beta\\in\\mathbb{N}\\) है, तो \\((\\alpha+\\beta)^2\\) किसके बराबर है:",
+      "questionEn": "If \\(\\sum_{r=1}^9 \\binom{r+3}{2} C_r = \\alpha\\bigl(\\tfrac{3}{2}\\bigr)^9 - \\beta\\), where \\(\\alpha,\\beta\\in\\mathbb{N}\\), then \\((\\alpha+\\beta)^2\\) is equal to:",
+      "options": [
+        "27",
+        "9",
+        "81",
+        "18"
+      ],
+      "optionsEn": [
+        "27",
+        "9",
+        "81",
+        "18"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 81",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 81",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10625
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10630",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए $z\\in\\mathbb{C}$ इस प्रकार है कि \\(\\frac{z^2 + 3i}{z - 2 + i} = 2 + 3i\\) है। तब $z^2$ के सभी संभावित मानों का योगफल है:",
+      "questionEn": "Let $z\\in\\mathbb{C}$ be such that \\(\\frac{z^2 + 3i}{z - 2 + i} = 2 + 3i\\). Then the sum of all possible values of $z^2$ is:",
+      "options": [
+        "19 - 2i",
+        "-19 - 2i",
+        "19 + 2i",
+        "-19 + 2i"
+      ],
+      "optionsEn": [
+        "19 - 2i",
+        "-19 - 2i",
+        "19 + 2i",
+        "-19 + 2i"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: -19 - 2i",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: -19 - 2i",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10630
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10652",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए आव्यूह \\(A=\\begin{pmatrix}1&0&0\\\\1&0&1\\\\0&1&0\\end{pmatrix}\\), \\(n\\ge3\\) के लिए \\(A^n = A^{n-2} + A^2 - I\\) को संतुष्ट करता है। तब \\(A^{50}\\) के सभी अवयवों का योगफल है:",
+      "questionEn": "Let the matrix \\(A=\\begin{pmatrix}1&0&0\\\\1&0&1\\\\0&1&0\\end{pmatrix}\\) satisfy \\(A^n = A^{n-2} + A^2 - I\\) for \\(n\\ge3\\). Then the sum of all the elements of \\(A^{50}\\) is:",
+      "options": [
+        "53",
+        "52",
+        "39",
+        "44"
+      ],
+      "optionsEn": [
+        "53",
+        "52",
+        "39",
+        "44"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 53",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 53",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10652
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-10688",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए A = \\begin{pmatrix} \\cos\\theta & 0 & -\\sin\\theta \\\\ 0 & 1 & 0 \\\\ \\sin\\theta & 0 & \\cos\\theta \\end{pmatrix} है। यदि किसी \\theta \\in (0,\\pi) के लिए, A^2 = A^T है, तो आव्यूह (A + I)^3 + (A - I)^3 - 6A के विकर्ण अवयवों का योगफल किसके बराबर है:",
+      "questionEn": "Let A = \\begin{pmatrix} \\cos\\theta & 0 & -\\sin\\theta \\\\ 0 & 1 & 0 \\\\ \\sin\\theta & 0 & \\cos\\theta \\end{pmatrix}. If for some \\theta \\in (0,\\pi), A^2 = A^T, then the sum of the diagonal elements of the matrix (A + I)^3 + (A - I)^3 - 6A is equal to:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) संख्यात्मक — सही उत्तर: 6",
+      "explanationEn": "JEE Main 2025 (Apr Session) Numerical — Correct Answer: 6",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:numerical",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10688
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-10731",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए \\( A \\) एक \\( 3 \\times 3 \\) आव्यूह है इस प्रकार कि \\( |\\operatorname{adj} (\\operatorname{adj}(\\operatorname{adj} A))| = 81 \\) है। यदि\n\\[ S = \\left\\{ n \\in \\mathbb{Z} : |\\operatorname{adj}(\\operatorname{adj} A)|^{\\frac{(n-1)^2}{2}} = |A|^{3n^2 - 5n - 4} \\right\\}, \\]\nतो \\( \\sum_{n \\in S} \\left| A^{n^2 + n} \\right| \\) किसके बराबर है:",
+      "questionEn": "Let \\( A \\) be a \\( 3 \\times 3 \\) matrix such that \\( |\\operatorname{adj} (\\operatorname{adj}(\\operatorname{adj} A))| = 81 \\). If \\[ S = \\left\\{ n \\in \\mathbb{Z} : |\\operatorname{adj}(\\operatorname{adj} A)|^{\\frac{(n-1)^2}{2}} = |A|^{3n^2 - 5n - 4} \\right\\}, \\] then \\( \\sum_{n \\in S} \\left| A^{n^2 + n} \\right| \\) is equal to:",
+      "options": [
+        "866",
+        "750",
+        "820",
+        "732"
+      ],
+      "optionsEn": [
+        "866",
+        "750",
+        "820",
+        "732"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: 732",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: 732",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10731
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11243",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t3",
+      "subTopicId": "mathematics-3-t3-s1",
+      "topicCode": "3.5.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि A और B दो समुच्चय इस प्रकार हैं कि n(A) = 15, n(B) = 25, तो $n(A\\Delta B)$ (A और B का सममित अंतर) के संभावित मानों की संख्या है:",
+      "questionEn": "If A and B be two sets such that n(A) = 15, n(B) = 25, then\nnumber of possible values of $n(A\\Delta B)$ (symmetric difference of A\nand B) is",
+      "options": [
+        "30",
+        "16",
+        "26",
+        "40"
+      ],
+      "optionsEn": [
+        "30",
+        "16",
+        "26",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "$n(A\\Delta B) = n(A \\cup B) - n(A \\cap B)$\nअधिकतम $n(A\\Delta B)$ के लिए, $n(A \\cup B)$ अधिकतम होना चाहिए और $n(A \\cap B)$ न्यूनतम होना चाहिए\n$n(A \\cap B)$ के न्यूनतम होने के लिए, $A \\cap B = \\phi$\n$\\Rightarrow n(A \\cup B) = 25 + 15 = 40$\n$n(A\\Delta B) = 40$\n$n(A \\cap B)$ के अधिकतम होने के लिए, $A \\subset B$\n$n(A \\cap B) = 15$\n$\\Rightarrow n(A \\cup B) = 25$\n$\\Rightarrow n(A\\Delta B) = 25 - 15 = 10$\n$\\Rightarrow (A\\Delta B)\\text{ का परिसर } = \\{ 10,\\ 12,\\ 14,\\ 16,\\ldots..,\\ 40\\}$",
+      "explanationEn": "$n(A\\Delta B) = n(A \\cup B) - n(A \\cap B)$\nfor maximum $n(A\\Delta B),n(A \\cup B)$ should be maximum and\n$n(A \\cap B)$ is minimum\nFor $n(A \\cap B)$ to be minimum, $A \\cap B = \\phi$\n$\\Rightarrow n(A \\cup B) = 25 + 15 = 40$\n$n(A\\Delta B) = 40$\nFor $n(A \\cap B)$ to be maximum, $A \\subset B$\n$n(A \\cap B) = 15$\n$\\Rightarrow n(A \\cup B) = 25$\n$\\Rightarrow n(A\\Delta B) = 25 - 15 = 10$\n$\\Rightarrow \\ Range\\ of\\ (A\\Delta B) = \\{ 10,\\ 12,\\ 14,\\ 16,\\ldots..,\\ 40\\}$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.5.1",
+        "subtype:concept",
+        "topic:3.5",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11243
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.5",
+          "id": "mathematics-3-t3",
+          "title": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+          "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)"
+        },
+        "subTopic": {
+          "code": "3.5.1",
+          "id": "mathematics-3-t3-s1",
+          "title": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग",
+          "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-CN-L3-11424",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t1",
+      "subTopicId": "mathematics-3-t1-s1",
+      "topicCode": "3.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $A = \\begin{bmatrix}\ncos\\theta & - sin\\theta \\\\\nsin\\theta & cos\\theta\n\\end{bmatrix}$, तो $\\theta = \\frac{\\pi}{12}$ होने पर आव्यूह $A^{- 50}$ बराबर है",
+      "questionEn": "If $A = \\begin{bmatrix}\ncos\\theta & - sin\\theta \\\\\nsin\\theta & cos\\theta\n\\end{bmatrix}$, then the\nmatrix $A^{- 50}when\\ \\theta = \\frac{\\pi}{12},$ is equal to",
+      "options": [
+        "$\\begin{bmatrix}\n\\frac{1}{2} & - \\frac{\\sqrt{3}}{2} \\\\\n\\frac{\\sqrt{3}}{2} & \\frac{1}{2}\n\\end{bmatrix}$",
+        "$\\begin{bmatrix}\n\\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\\\\n - \\frac{1}{2} & \\frac{\\sqrt{3}}{2}\n\\end{bmatrix}$",
+        "$\\begin{bmatrix}\n\\frac{\\sqrt{3}}{2} & - \\frac{1}{2} \\\\\n\\frac{1}{2} & \\frac{\\sqrt{3}}{2}\n\\end{bmatrix}$",
+        "$\\begin{bmatrix}\n\\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\\\\n - \\frac{\\sqrt{3}}{2} & \\frac{1}{2}\n\\end{bmatrix}$"
+      ],
+      "optionsEn": [
+        "$\\begin{bmatrix}\n\\frac{1}{2} & - \\frac{\\sqrt{3}}{2} \\\\\n\\frac{\\sqrt{3}}{2} & \\frac{1}{2}\n\\end{bmatrix}$",
+        "$\\begin{bmatrix}\n\\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\\\\n - \\frac{1}{2} & \\frac{\\sqrt{3}}{2}\n\\end{bmatrix}$",
+        "$\\begin{bmatrix}\n\\frac{\\sqrt{3}}{2} & - \\frac{1}{2} \\\\\n\\frac{1}{2} & \\frac{\\sqrt{3}}{2}\n\\end{bmatrix}$",
+        "$\\begin{bmatrix}\n\\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\\\\n - \\frac{\\sqrt{3}}{2} & \\frac{1}{2}\n\\end{bmatrix}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$A = \\begin{bmatrix}\n\\cos\\theta & - \\sin\\theta \\\\\n\\sin\\theta & \\cos\\theta\n\\end{bmatrix},{adj}A = \\begin{bmatrix}\n\\cos\\theta & \\sin\\theta \\\\\n - \\sin\\theta & \\cos\\theta\n\\end{bmatrix}$ $\\Rightarrow$ $A^{- 1} = \\begin{bmatrix}\n\\cos\\theta & \\sin\\theta \\\\\n - \\sin\\theta & \\cos\\theta\n\\end{bmatrix}$\n$\\left( A^{- 1} \\right)^{20} = \\begin{bmatrix}\ncos2\\theta & sin2\\theta \\\\\n - sin2\\theta & cos2\\theta\n\\end{bmatrix}$\n$A^{- 50} = \\begin{bmatrix}\ncos( - 50\\theta) & - sin( - 50\\theta) \\\\\nsin( - 50\\theta) & cos( - 50\\theta)\n\\end{bmatrix}$\n$A^{- 50}at\\ \\theta = \\frac{\\pi}{12}\\ is\\ \\begin{bmatrix}\ncos\\frac{25\\pi}{6} & sin\\frac{25\\pi}{6} \\\\\n - sin\\frac{25\\pi}{6} & cos\\frac{25\\pi}{6}\n\\end{bmatrix} = \\begin{bmatrix}\ncos\\frac{\\pi}{6} & sin\\frac{\\pi}{6} \\\\\n - sin\\frac{\\pi}{6} & cos\\frac{\\pi}{6}\n\\end{bmatrix} = \\b",
+      "explanationEn": "$A = \\begin{bmatrix}\n\\cos\\theta & - \\sin\\theta \\\\\n\\sin\\theta & \\cos\\theta\n\\end{bmatrix},{adj}A = \\begin{bmatrix}\n\\cos\\theta & \\sin\\theta \\\\\n - \\sin\\theta & \\cos\\theta\n\\end{bmatrix}$ $\\Rightarrow$ $A^{- 1} = \\begin{bmatrix}\n\\cos\\theta & \\sin\\theta \\\\\n - \\sin\\theta & \\cos\\theta\n\\end{bmatrix}$\n$\\left( A^{- 1} \\right)^{20} = \\begin{bmatrix}\ncos2\\theta & sin2\\theta \\\\\n - sin2\\theta & cos2\\theta\n\\end{bmatrix}$\n$A^{- 50} = \\begin{bmatrix}\ncos( - 50\\theta) & - sin( - 50\\theta) \\\\\nsin( - 50\\theta) & cos( - 50\\theta)\n\\end{bmatrix}$\n$A^{- 50}at\\ \\theta = \\frac{\\pi}{12}\\ is\\ \\begin{bmatrix}\ncos\\frac{25\\pi}{6} & sin\\frac{25\\pi}{6} \\\\\n - sin\\frac{25\\pi}{6} & cos\\frac{25\\pi}{6}\n\\end{bmatrix} = \\begin{bmatrix}\ncos\\frac{\\pi}{6} & sin\\frac{\\pi}{6} \\\\\n - sin\\frac{\\pi}{6} & cos\\frac{\\pi}{6}\n\\end{bmatrix} = \\b",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.2.1",
+        "subtype:concept",
+        "topic:3.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11424
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.2",
+          "id": "mathematics-3-t1",
+          "title": "आव्यूह एवं आव्यूहों के प्रकार",
+          "titleEn": "Matrix & Types of Matrices (3.3)"
+        },
+        "subTopic": {
+          "code": "3.2.1",
+          "id": "mathematics-3-t1-s1",
+          "title": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता",
+          "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-MA-M-NU-L3-11444",
+      "chapterId": 3,
+      "chapterTitle": "आव्यूह",
+      "chapterTitleEn": "Matrices",
+      "topicId": "mathematics-3-t2",
+      "subTopicId": "mathematics-3-t2-s1",
+      "topicCode": "3.4.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\overset{\\rightarrow}{a},\\overset{\\rightarrow}{b}\\ and\\ \\overset{\\rightarrow}{c}$ मात्रक सदिश हैं, तो $|\\overset{\\rightarrow}{a} - \\overset{\\rightarrow}{b}|^{2} + |\\overset{\\rightarrow}{b} - \\overset{\\rightarrow}{c}|^{2} + |\\overset{\\rightarrow}{c} - \\overset{\\rightarrow}{a}|^{2}$ किससे अधिक नहीं होता है",
+      "questionEn": "If $\\overset{\\rightarrow}{a},\\overset{\\rightarrow}{b}\\ and\\ \\overset{\\rightarrow}{c}$ are unit vectors, then $|\\overset{\\rightarrow}{a} - \\overset{\\rightarrow}{b}|^{2} + |\\overset{\\rightarrow}{b} - \\overset{\\rightarrow}{c}|^{2} + |\\overset{\\rightarrow}{c} - \\overset{\\rightarrow}{a}|^{2}$ does NOT exceed",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "optionsEn": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\because(\\overset{\\rightarrow}{a} + \\overset{\\rightarrow}{b} + \\overset{\\rightarrow}{c})^{2} = \\Sigma{\\overset{\\rightarrow}{a}}^{2} + 2\\Sigma\\overset{\\rightarrow}{a} \\cdot \\overset{\\rightarrow}{b} \\geq 0 \\Rightarrow 2\\Sigma\\overset{\\rightarrow}{a}\\overset{\\rightarrow}{b} \\geq - 3$\n$\\Rightarrow \\Sigma|\\overset{\\rightarrow}{a} - \\overset{\\rightarrow}{b}|^{2} = 2\\Sigma{\\overset{\\rightarrow}{a}}^{2} - 2\\Sigma\\overset{\\rightarrow}{a}\\overset{\\rightarrow}{b} \\Rightarrow \\Sigma|\\overset{\\rightarrow}{a} - \\overset{\\rightarrow}{b}|^{2} \\Rightarrow \\Sigma|\\overset{\\rightarrow}{a} - \\overset{\\rightarrow}{b}|^{2} \\geq 9$",
+      "explanationEn": "$\\because(\\overset{\\rightarrow}{a} + \\overset{\\rightarrow}{b} + \\overset{\\rightarrow}{c})^{2} = \\Sigma{\\overset{\\rightarrow}{a}}^{2} + 2\\Sigma\\overset{\\rightarrow}{a} \\cdot \\overset{\\rightarrow}{b} \\geq 0 \\Rightarrow 2\\Sigma\\overset{\\rightarrow}{a}\\overset{\\rightarrow}{b} \\geq - 3$\n$\\Rightarrow \\Sigma|\\overset{\\rightarrow}{a} - \\overset{\\rightarrow}{b}|^{2} = 2\\Sigma{\\overset{\\rightarrow}{a}}^{2} - 2\\Sigma\\overset{\\rightarrow}{a}\\overset{\\rightarrow}{b} \\Rightarrow \\Sigma|\\overset{\\rightarrow}{a} - \\overset{\\rightarrow}{b}|^{2} \\Rightarrow \\Sigma|\\overset{\\rightarrow}{a} - \\overset{\\rightarrow}{b}|^{2} \\geq 9$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:3.4.1",
+        "subtype:numerical",
+        "topic:3.4",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11444
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "आव्यूह",
+          "titleEn": "Matrices"
+        },
+        "topic": {
+          "code": "3.4",
+          "id": "mathematics-3-t2",
+          "title": "आव्यूहों पर संक्रियाएँ",
+          "titleEn": "Operations on Matrices"
+        },
+        "subTopic": {
+          "code": "3.4.1",
+          "id": "mathematics-3-t2-s1",
+          "title": "योग, अदिश गुणन एवं आव्यूहों का गुणन",
+          "titleEn": "Addition, Scalar Multiplication, Matrix Multiplication (AB ≠ BA) & Properties"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -3,7 +3,7 @@
   "chapterId": 1,
   "chapterTitle": "अध्याय 1",
   "chapterTitleEn": "Chapter 1",
-  "totalMcqs": 163,
+  "totalMcqs": 167,
   "mcqs": [
     {
       "id": "11-BI-M-EX-L3-0191",
@@ -67,6 +67,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -153,9 +158,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -228,6 +241,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -314,9 +332,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -389,6 +415,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -473,9 +504,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -548,6 +587,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -632,9 +676,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -19985,6 +20037,491 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11541",
+      "chapterId": 1,
+      "chapterTitle": "जीव जगत",
+      "chapterTitleEn": "The Living World",
+      "topicId": "biologycb11-1-t1",
+      "subTopicId": "biologycb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जलकोलॉइड (हाइड्रोकोलॉइड) कैराजीन किससे प्राप्त होता है?",
+      "questionEn": "Hydrocolloid carrageen is obtained from:",
+      "options": [
+        "केवल रोडोफाइसी से",
+        "केवल फियोफाइसी से",
+        "क्लोरोफाइसी एवं फियोफाइसी से",
+        "फियोफाइसी एवं रोडोफाइसी से"
+      ],
+      "optionsEn": [
+        "Rhodophyceae only",
+        "Phaeophyceae only",
+        "Chlorophyceae and Phaeophyceae",
+        "Phaeophyceae and Rhodophyceae"
+      ],
+      "correctIndex": 0,
+      "explanation": "जलकोलॉइड कैराजीन लाल शैवाल (रोडोफाइसी) से प्राप्त होता है।",
+      "explanationEn": "Hydrocolloid carrageen is obtained from red algae.",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11541
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "जीव जगत",
+          "titleEn": "The Living World"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "biology-1-t1",
+          "title": "अलैंगिक जनन",
+          "titleEn": "Asexual Reproduction"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "biology-1-t1-s1",
+          "title": "द्विखंडन, मुकुलन, चलबीजाणु, कोनिडिया एवं जेम्यूल",
+          "titleEn": "Binary Fission, Budding, Zoospores, Conidia & Gemmules"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11544",
+      "chapterId": 1,
+      "chapterTitle": "जीव जगत",
+      "chapterTitleEn": "The Living World",
+      "topicId": "biologycb11-1-t1",
+      "subTopicId": "biologycb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "वह उपकरण जो ताप विद्युत संयंत्र से निकलने वाले धुएँ में मौजूद कणिकीय पदार्थ को हटा सकता है, वह है:",
+      "questionEn": "The device which can remove particulate matter present in the exhaust from a thermal power plant is:",
+      "options": [
+        "स्थिरवैद्युत अवक्षेपित्र (इलेक्ट्रोस्टैटिक प्रेसिपिटेटर)",
+        "उत्प्रेरक परिवर्तक (कैटेलिटिक कन्वर्टर)",
+        "एस.टी.पी. (STP)",
+        "भस्मक (इंसिनरेटर)"
+      ],
+      "optionsEn": [
+        "Electrostatic Precipitator",
+        "Catalytic Convertor",
+        "STP",
+        "Incinerator"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्थिरवैद्युत अवक्षेपित्र (ESP) अत्यंत कुशल उपकरण हैं जो औद्योगिक और ताप विद्युत संयंत्रों के निकास में मौजूद 99% कणिकीय पदार्थों को हटा देते हैं।",
+      "explanationEn": "Electrostatic Precipitators (ESP) are very efficient devices which remove 99% of the particulate present in the industrial and thermal plant exhaust.",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11544
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "जीव जगत",
+          "titleEn": "The Living World"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "biology-1-t1",
+          "title": "अलैंगिक जनन",
+          "titleEn": "Asexual Reproduction"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "biology-1-t1-s1",
+          "title": "द्विखंडन, मुकुलन, चलबीजाणु, कोनिडिया एवं जेम्यूल",
+          "titleEn": "Binary Fission, Budding, Zoospores, Conidia & Gemmules"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11548",
+      "chapterId": 1,
+      "chapterTitle": "जीव जगत",
+      "chapterTitleEn": "The Living World",
+      "topicId": "biologycb11-1-t1",
+      "subTopicId": "biologycb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एपोप्लास्ट (अपरद्रव्य) पथ के दौरान निम्नलिखित में से क्या नहीं देखा जाता है?",
+      "questionEn": "Which of the following is not observed during the apoplastic pathway?",
+      "options": [
+        "यह गति कोशिकाद्रव्यी प्रवाहन (साइटोप्लाज्मिक स्ट्रीमिंग) द्वारा सहायता प्राप्त होती है",
+        "एपोप्लास्ट सतत होता है और जल की गति के लिए कोई अवरोध उत्पन्न नहीं करता है।",
+        "जल की गति अंतरकोशिकीय अवकाशों और कोशिकाओं की भित्ति के माध्यम से होती है",
+        "इस गति में कोशिका झिल्ली को पार करना शामिल नहीं होता है"
+      ],
+      "optionsEn": [
+        "The movement is aided by cytoplasmic streaming",
+        "Apoplast is continuous and does not provide any barrier to water movement.",
+        "Movement of water occurs through intercellular spaces and wall of the cells",
+        "The movement does not involve crossing of the cell membrane"
+      ],
+      "correctIndex": 0,
+      "explanation": "एपोप्लास्ट पथ कोशिकाद्रव्यी प्रवाहन द्वारा सहायता प्राप्त नहीं होता है।\n\nकोशिकाद्रव्यी प्रवाहन सिम्प्लास्ट पथ में सहायता करता है।",
+      "explanationEn": "Apoplastic pathway is not aided by cytoplasmic streaming.\n\nCytoplasmic streaming helps in symplastic pathway.",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11548
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "जीव जगत",
+          "titleEn": "The Living World"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "biology-1-t1",
+          "title": "अलैंगिक जनन",
+          "titleEn": "Asexual Reproduction"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "biology-1-t1-s1",
+          "title": "द्विखंडन, मुकुलन, चलबीजाणु, कोनिडिया एवं जेम्यूल",
+          "titleEn": "Binary Fission, Budding, Zoospores, Conidia & Gemmules"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11552",
+      "chapterId": 1,
+      "chapterTitle": "जीव जगत",
+      "chapterTitleEn": "The Living World",
+      "topicId": "biologycb11-1-t1",
+      "subTopicId": "biologycb11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन सा कथन परभक्षण (प्रीडेशन) से संबंधित नहीं हो सकता है?",
+      "questionEn": "Which one of the following statements cannot be connected to Predation?",
+      "options": [
+        "दोनों अंतःक्रिया करने वाली जातियों पर नकारात्मक प्रभाव पड़ता है",
+        "पारिस्थितिक संतुलन बनाए रखने के लिए प्रकृति द्वारा यह आवश्यक है",
+        "यह एक समुदाय में जाति विविधता बनाए रखने में मदद करता है",
+        "इससे किसी जाति का विलोपन हो सकता है"
+      ],
+      "optionsEn": [
+        "Both the interacting species are negatively impacted",
+        "It is necessitated by nature to maintain the ecological balance",
+        "It helps in maintaining species diversity in a community",
+        "It might lead to extinction of a species"
+      ],
+      "correctIndex": 0,
+      "explanation": "परभक्षण अंतःक्रिया में, यह (+, -) होती है अर्थात परभक्षी जाति के लिए यह लाभकारी और दूसरी जाति (शिकार) के लिए हानिकारक होती है।",
+      "explanationEn": "In Predation interaction, it is + - i.e., for the species (Host), it is beneficial, and for others (Prey), it is detrimental.",
+      "tags": [
+        "board:all",
+        "chapter:ch01",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:1.1.1",
+        "subtype:concept",
+        "topic:1.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11552
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 1,
+          "code": "CH01",
+          "title": "जीव जगत",
+          "titleEn": "The Living World"
+        },
+        "topic": {
+          "code": "1.1",
+          "id": "biology-1-t1",
+          "title": "अलैंगिक जनन",
+          "titleEn": "Asexual Reproduction"
+        },
+        "subTopic": {
+          "code": "1.1.1",
+          "id": "biology-1-t1-s1",
+          "title": "द्विखंडन, मुकुलन, चलबीजाणु, कोनिडिया एवं जेम्यूल",
+          "titleEn": "Binary Fission, Budding, Zoospores, Conidia & Gemmules"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

@@ -3,7 +3,7 @@
   "chapterId": 13,
   "chapterTitle": "अध्याय 13",
   "chapterTitleEn": "Chapter 13",
-  "totalMcqs": 205,
+  "totalMcqs": 221,
   "mcqs": [
     {
       "id": "12-PH-M-CN-L1-1248",
@@ -70,8 +70,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -161,16 +166,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -179,7 +191,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -247,8 +259,13 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -340,16 +357,23 @@
         "isPyq": true,
         "years": [
           2024,
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025,
+            2027
           ],
           "JEE": [
             2025
@@ -358,7 +382,7 @@
             2025
           ]
         },
-        "frequency": 2,
+        "frequency": 3,
         "repeated": true,
         "recent": true
       },
@@ -428,8 +452,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -521,13 +548,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -604,8 +636,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -700,13 +735,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -785,8 +825,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -879,13 +922,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -965,8 +1013,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1059,13 +1110,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1142,8 +1198,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1239,13 +1298,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1324,8 +1388,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1418,13 +1485,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1503,8 +1575,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1597,13 +1672,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1682,8 +1762,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1776,13 +1859,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -1861,8 +1949,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1955,13 +2046,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2040,8 +2136,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2134,13 +2233,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2219,8 +2323,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2313,13 +2420,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2398,8 +2510,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2492,13 +2607,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2577,8 +2697,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2671,13 +2794,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2756,8 +2884,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2850,13 +2981,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -2935,8 +3071,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3029,13 +3168,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3114,8 +3258,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3208,13 +3355,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3293,8 +3445,11 @@
         "pyq",
         "pyq:2024",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
         "pyq:cbse",
         "pyq:cbse:2024",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3387,13 +3542,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
           "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
           "CBSE": [
-            2024
+            2024,
+            2025
           ],
           "JEE": [
             2025
@@ -3470,6 +3630,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3560,10 +3724,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3639,6 +3811,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3729,10 +3905,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3808,6 +3992,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3898,10 +4086,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3977,6 +4173,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4067,10 +4267,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4146,6 +4354,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4236,10 +4448,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4315,6 +4535,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4405,10 +4629,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4483,6 +4715,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4576,10 +4812,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4654,6 +4898,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4747,10 +4995,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4825,6 +5081,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -4918,10 +5178,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -4996,6 +5264,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5089,10 +5361,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5167,6 +5447,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5260,10 +5544,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5338,6 +5630,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5431,10 +5727,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5509,6 +5813,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5602,10 +5910,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5680,6 +5996,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5773,10 +6093,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -5851,6 +6179,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -5944,10 +6276,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6022,6 +6362,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6115,10 +6459,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6193,6 +6545,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6286,10 +6642,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6364,6 +6728,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6457,10 +6825,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6535,6 +6911,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6628,10 +7008,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6706,6 +7094,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6799,10 +7191,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -6877,6 +7277,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -6970,10 +7374,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7048,6 +7460,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7141,10 +7557,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7219,6 +7643,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7312,10 +7740,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7390,6 +7826,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7483,10 +7923,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7561,6 +8009,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7654,10 +8106,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7732,6 +8192,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7825,10 +8289,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -7903,6 +8375,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -7996,10 +8472,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8074,6 +8558,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8167,10 +8655,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8245,6 +8741,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8338,10 +8838,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8416,6 +8924,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8509,10 +9021,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8587,6 +9107,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8680,10 +9204,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8758,6 +9290,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -8851,10 +9387,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -8929,6 +9473,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9022,10 +9570,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9100,6 +9656,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9193,10 +9753,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9271,6 +9839,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9364,10 +9936,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9442,6 +10022,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9535,10 +10119,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9613,6 +10205,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9706,10 +10302,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9784,6 +10388,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -9877,10 +10485,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -9955,6 +10571,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10048,10 +10668,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10126,6 +10754,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10219,10 +10851,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10297,6 +10937,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10390,10 +11034,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10468,6 +11120,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10561,10 +11217,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10639,6 +11303,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10732,10 +11400,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10810,6 +11486,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -10903,10 +11583,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -10981,6 +11669,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11074,10 +11766,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11152,6 +11852,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11245,10 +11949,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11323,6 +12035,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11416,10 +12132,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11494,6 +12218,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11587,10 +12315,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11665,6 +12401,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11758,10 +12498,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -11836,6 +12584,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -11929,10 +12681,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12007,6 +12767,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12100,10 +12864,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12178,6 +12950,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12271,10 +13047,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12349,6 +13133,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12442,10 +13230,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12520,6 +13316,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12613,10 +13413,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12691,6 +13499,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12784,10 +13596,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -12862,6 +13682,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -12955,10 +13779,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13033,6 +13865,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13126,10 +13962,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13204,6 +14048,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13297,10 +14145,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13375,6 +14231,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13468,10 +14328,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13546,6 +14414,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13639,10 +14511,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13717,6 +14597,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13810,10 +14694,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -13888,6 +14780,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -13981,10 +14877,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14059,6 +14963,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14152,10 +15060,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -14230,6 +15146,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -14323,10 +15243,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -29557,6 +30485,2066 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10001",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s2",
+      "topicCode": "13.1.2",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "द्रव्यमान $1.6 \\mathrm{~kg}$ और लंबाई $l$ की एक एकसमान लकड़ी की छड़ ऊँचाई $h(<l)$ की एक चिकनी, ऊर्ध्वाधर दीवार पर इस प्रकार झुकी हुई टिकी है कि छड़ का एक छोटा भाग दीवार से बाहर निकला हुआ है। छड़ पर दीवार का प्रतिक्रिया बल छड़ के लंबवत है। छड़ दीवार के साथ $30^{\\circ}$ का कोण बनाती है और छड़ का निचला सिरा एक खुरदरे फर्श पर है। छड़ पर दीवार की प्रतिक्रिया का परिमाण छड़ पर फर्श की प्रतिक्रिया के परिमाण के बराबर है। अनुपात $h / l$ और छड़ के निचले सिरे पर घर्षण बल $f$ हैं\n\n$\\left(g=10 \\mathrm{~ms} \\mathrm{~s}^{2}\\right)$",
+      "questionEn": "A uniform wooden stick of mass $1.6 \\mathrm{~kg}$ and length $l$ rests in an inclined manner on a smooth, vertical wall of height $h(<l)$ such that a small portion of the stick extends beyond the wall. The reaction force of the wall on the stick is perpendicular to the stick. The stick makes an angle of $30^{\\circ}$ with the wall and the bottom of the stick is on a rough floor. The reaction of the wall on the stick is equal in magnitude to the reaction of the floor on the stick. The ratio $h / l$ and the frictional force $f$ at the bottom of the stick are\n\n$\\left(g=10 \\mathrm{~ms} \\mathrm{~s}^{2}\\right)$",
+      "options": [
+        "$\\frac{h}{l}=\\frac{\\sqrt{3}}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$",
+        "$\\frac{h}{l}=\\frac{3}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$",
+        "$\\frac{h}{l}=\\frac{3 \\sqrt{3}}{16}, f=\\frac{8 \\sqrt{3}}{3} \\mathrm{~N}$",
+        "$\\frac{h}{l}=\\frac{3 \\sqrt{3}}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$"
+      ],
+      "optionsEn": [
+        "$\\frac{h}{l}=\\frac{\\sqrt{3}}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$",
+        "$\\frac{h}{l}=\\frac{3}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$",
+        "$\\frac{h}{l}=\\frac{3 \\sqrt{3}}{16}, f=\\frac{8 \\sqrt{3}}{3} \\mathrm{~N}$",
+        "$\\frac{h}{l}=\\frac{3 \\sqrt{3}}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Adv 2016 पेपर 1 — सही विकल्प: (D) $\\frac{h}{l}=\\frac{3 \\sqrt{3}}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$",
+      "explanationEn": "JEE Adv 2016 Paper 1 — Correct Option: (D) $\\frac{h}{l}=\\frac{3 \\sqrt{3}}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.2",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10001
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.2",
+          "id": "physics-13-t1-s2",
+          "title": "द्रव्यमान क्षति, बंधन ऊर्जा वक्र एवं नाभिकीय बल",
+          "titleEn": "Mass-Energy and Nuclear Binding Energy (13.4) & Nuclear Force (13.5)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10003",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "द्रव्यमान 12.014 u वाला समस्थानिक ${ }_{5}^{12} \\mathrm{~B}$, $\\beta$-क्षय द्वारा ${ }_{6}^{12} \\mathrm{C}$ में रूपांतरित होता है। ${ }_{6}^{12} \\mathrm{C}$ के नाभिक की अपनी मूल अवस्था से $4.041 \\mathrm{MeV}$ ऊपर एक उत्तेजित अवस्था $\\left({ }_{6}^{12} \\mathrm{C}^{*}\\right)$ है। यदि ${ }_{5}^{12} \\mathrm{~B}$ का क्षय ${ }_{6}^{12} \\mathrm{C}^{*}$ में होता है, तो $\\mathrm{MeV}$ मात्रक में $\\beta$-कण की अधिकतम गतिज ऊर्जा क्या है?\n\n$\\left(1 \\mathrm{u}=931.5 \\mathrm{MeV} / c^{2}\\right.$, जहाँ $c$ निर्वात में प्रकाश की चाल है)।",
+      "questionEn": "The isotope ${ }_{5}^{12} \\mathrm{~B}$ having a mass 12.014 u undergoes $\\beta$-decay to ${ }_{6}^{12} \\mathrm{C}$. ${ }_{6}^{12} \\mathrm{C}$ has an excited state of the nucleus $\\left({ }_{6}^{12} \\mathrm{C}^{*}\\right)$ at $4.041 \\mathrm{MeV}$ above its ground state. If ${ }_{5}^{12} \\mathrm{~B}$ decays to ${ }_{6}^{12} \\mathrm{C}^{*}$, what is the maximum kinetic energy of the $\\beta$-particle in units of $\\mathrm{MeV}$?\n\n$\\left(1 \\mathrm{u}=931.5 \\mathrm{MeV} / c^{2}\\right.$, where $c$ is the speed of light in vacuum).",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "optionsEn": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2016 पेपर 1 (पूर्णांक) — सही उत्तर: 9",
+      "explanationEn": "JEE Adv 2016 Paper 1 (Integer) — Correct Answer: 9",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:numerical",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10003
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10024",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "त्रिज्या $R$ के एक गोलाकार नाभिक में एकसमान रूप से वितरित $Z$ प्रोटॉनों की स्थिरवैद्युत ऊर्जा निम्न द्वारा दी जाती है\n\n\\[\nE=\\frac{3}{5} \\frac{Z(Z-1) e^{2}}{4 \\pi \\varepsilon_{0} R}\n\\]\n\nन्यूट्रॉन, ${ }_{1}^{1} \\mathrm{H},{ }_{7}^{15} \\mathrm{~N}$ और ${ }_{8}^{15} \\mathrm{O}$ के मापित द्रव्यमान क्रमशः $1.008665 \\mathrm{u}, 1.007825 \\mathrm{u}$, $15.000109 \\mathrm{u}$ और $15.003065 \\mathrm{u}$ हैं। दिया गया है कि ${ }_{7}^{15} \\mathrm{~N}$ और ${ }_{8}^{15} \\mathrm{O}$ दोनों नाभिकों की त्रिज्याएँ समान हैं, $1 \\mathrm{u}=931.5 \\mathrm{MeV} / c^{2}$ ( $c$ प्रकाश की चाल है) और $e^{2} /\\left(4 \\pi \\varepsilon_{0}\\right)=1.44 \\mathrm{MeV} \\mathrm{fm}$ है। यह मानते हुए कि ${ }_{7}^{15} \\mathrm{~N}$ और ${ }_{8}^{15} \\mathrm{O}$ की बंधन ऊर्जाओं के बीच का अंतर पूर्णतः स्थिरवैद्युत ऊर्जा के कारण है, दोनों में से किसी भी नाभिक की त्रिज्या है\n\n$\\left(1 \\mathrm{fm}=10^{-15} \\mathrm{~m}\\right)$",
+      "questionEn": "The electrostatic energy of $Z$ protons uniformly distributed throughout a spherical nucleus of radius $R$ is given by\n\n\\[\nE=\\frac{3}{5} \\frac{Z(Z-1) e^{2}}{4 \\pi \\varepsilon_{0} R}\n\\]\n\nThe measured masses of the neutron, ${ }_{1}^{1} \\mathrm{H},{ }_{7}^{15} \\mathrm{~N}$ and ${ }_{8}^{15} \\mathrm{O}$ are $1.008665 \\mathrm{u}, 1.007825 \\mathrm{u}$, $15.000109 \\mathrm{u}$ and $15.003065 \\mathrm{u}$, respectively. Given that the radii of both the ${ }_{7}^{15} \\mathrm{~N}$ and ${ }_{8}^{15} \\mathrm{O}$ nuclei are same, $1 \\mathrm{u}=931.5 \\mathrm{MeV} / c^{2}$ ( $c$ is the speed of light) and $e^{2} /\\left(4 \\pi \\varepsilon_{0}\\right)=1.44 \\mathrm{MeV} \\mathrm{fm}$. Assuming that the difference between the binding energies of ${ }_{7}^{15} \\mathrm{~N}$ and ${ }_{8}^{15} \\mathrm{O}$ is purely due to the electrostatic energy, the radius of either of the nuclei is\n\n$\\left(1 \\mathrm{fm}=10^{-15} \\mathrm{~m}\\right)$",
+      "options": [
+        "$2.85 \\mathrm{fm}$",
+        "$3.03 \\mathrm{fm}$",
+        "$3.42 \\mathrm{fm}$",
+        "$3.80 \\mathrm{fm}$"
+      ],
+      "optionsEn": [
+        "$2.85 \\mathrm{fm}$",
+        "$3.03 \\mathrm{fm}$",
+        "$3.42 \\mathrm{fm}$",
+        "$3.80 \\mathrm{fm}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Adv 2016 पेपर 2 — सही विकल्प: (C) $3.42 \\mathrm{fm}$",
+      "explanationEn": "JEE Adv 2016 Paper 2 — Correct Option: (C) $3.42 \\mathrm{fm}$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10024
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10025",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t2",
+      "subTopicId": "physics-13-t2-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2016,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक नाभिकीय प्रयोगशाला में हुई दुर्घटना के परिणामस्वरूप प्रयोगशाला के अंदर 18 दिनों की अर्ध-आयु वाले एक रेडियोधर्मी पदार्थ की एक निश्चित मात्रा जमा हो गई। परीक्षणों से पता चला कि विकिरण प्रयोगशाला के सुरक्षित संचालन के लिए आवश्यक अनुमेय स्तर से 64 गुना अधिक था। वह न्यूनतम दिनों की संख्या क्या है जिसके बाद प्रयोगशाला को उपयोग के लिए सुरक्षित माना जा सकता है?",
+      "questionEn": "An accident in a nuclear laboratory resulted in deposition of a certain amount of radioactive material of half-life 18 days inside the laboratory. Tests revealed that the radiation was 64 times more than the permissible level required for safe operation of the laboratory. What is the minimum number of days after which the laboratory can be considered safe for use?",
+      "options": [
+        "64",
+        "90",
+        "108",
+        "120"
+      ],
+      "optionsEn": [
+        "64",
+        "90",
+        "108",
+        "120"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Adv 2016 पेपर 2 — सही विकल्प: (C) 108",
+      "explanationEn": "JEE Adv 2016 Paper 2 — Correct Option: (C) 108",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2016",
+        "pyq:jee",
+        "pyq:jee:2016",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.2.1",
+        "subtype:concept",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10025
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "physics-13-t2",
+          "title": "रेडियोधर्मिता एवं नाभिकीय ऊर्जा",
+          "titleEn": "Radioactivity & Nuclear Energy"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "physics-13-t2-s1",
+          "title": "रेडियोसक्रिय क्षय नियम, अर्ध-आयु एवं α, β, γ क्षय",
+          "titleEn": "Radioactivity (13.6): Law of Radioactive Decay, Half-Life, α/β/γ Decay"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2016
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2016
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10037",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2017,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "${ }^{131} \\mathrm{I}$ आयोडीन का एक समस्थानिक है जो 8 दिनों की अर्ध-आयु के साथ ज़ीनॉन के एक समस्थानिक में $\\beta$ क्षय करता है। ${ }^{131} \\mathrm{I}$ से चिह्नित सीरम की एक छोटी मात्रा एक व्यक्ति के रक्त में इंजेक्ट की जाती है। इंजेक्ट किए गए ${ }^{131} \\mathrm{I}$ की मात्रा की सक्रियता $2.4 \\times 10^{5}$ बेकुरल (Bq) थी। यह ज्ञात है कि इंजेक्ट किया गया सीरम आधे घंटे से भी कम समय में रक्त प्रवाह में एकसमान रूप से वितरित हो जाएगा। 11.5 घंटों के बाद, व्यक्ति के शरीर से $2.5 \\mathrm{ml}$ रक्त निकाला जाता है, और यह $115 \\mathrm{~Bq}$ की सक्रियता देता है। व्यक्ति के शरीर में रक्त का कुल आयतन लीटर में लगभग क्या है? (आप $|x| \\ll 1$ के लिए $e^{x} \\approx 1+x$ और $\\ln 2 \\approx 0.7$ का उपयोग कर सकते हैं)।",
+      "questionEn": "${ }^{131} \\mathrm{I}$ is an isotope of Iodine that $\\beta$ decays to an isotope of Xenon with a half-life of 8 days. A small amount of a serum labelled with ${ }^{131} \\mathrm{I}$ is injected into the blood of a person. The activity of the amount of ${ }^{131} \\mathrm{I}$ injected was $2.4 \\times 10^{5}$ Becquerel (Bq). It is known that the injected serum will get distributed uniformly in the blood stream in less than half an hour. After 11.5 hours, $2.5 \\mathrm{ml}$ of blood is drawn from the person's body, and gives an activity of $115 \\mathrm{~Bq}$. What is the total volume of blood in the person's body, in liters is approximately? (you may use $e^{x} \\approx 1+x$ for $|x| \\ll 1$ and $\\ln 2 \\approx 0.7$ ).",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2017 पेपर 1 (पूर्णांक) — सही उत्तर: 5",
+      "explanationEn": "JEE Adv 2017 Paper 1 (Integer) — Correct Answer: 5",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2017",
+        "pyq:jee",
+        "pyq:jee:2017",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:numerical",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10037
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2017
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2017
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10077",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक गेंद को जमीन से क्षैतिज सतह के साथ $45^{\\circ}$ के कोण पर प्रक्षेपित किया जाता है। यह $120 \\mathrm{~m}$ की अधिकतम ऊँचाई तक पहुँचती है और जमीन पर लौट आती है। पहली बार जमीन से टकराने पर, यह अपनी गतिज ऊर्जा का आधा भाग खो देती है। उछाल के ठीक बाद, गेंद का वेग क्षैतिज सतह के साथ $30^{\\circ}$ का कोण बनाता है। उछाल के बाद यह अधिकतम कितनी ऊँचाई मीटर में प्राप्त करती है?",
+      "questionEn": "A ball is projected from the ground at an angle of $45^{\\circ}$ with the horizontal surface. It reaches a maximum height of $120 \\mathrm{~m}$ and returns to the ground. Upon hitting the ground for the first time, it loses half of its kinetic energy. Immediately after the bounce, the velocity of the ball makes an angle of $30^{\\circ}$ with the horizontal surface. What is the maximum height it reaches after the bounce, in metres?",
+      "options": [
+        "29",
+        "30",
+        "31",
+        "33"
+      ],
+      "optionsEn": [
+        "29",
+        "30",
+        "31",
+        "33"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 30",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 30",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:numerical",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10077
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10080",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "व्यास $0.5 \\mathrm{~mm}$ और यंग प्रत्यास्थता गुणांक $2 \\times 10^{11} \\mathrm{~N} \\mathrm{~m}^{-2}$ का एक इस्पात का तार द्रव्यमान $M$ का भार वहन करता है। भार सहित तार की लंबाई $1.0 \\mathrm{~m}$ है। इस तार के सिरे पर 10 भागों वाला एक वर्नियर पैमाना जुड़ा हुआ है। इस्पात के तार के बगल में एक संदर्भ तार है जिससे $1.0 \\mathrm{~mm}$ अल्पतमांक वाला एक मुख्य पैमाना जुड़ा है। वर्नियर पैमाने के 10 भाग मुख्य पैमाने के 9 भागों के संगत हैं। प्रारंभ में, वर्नियर पैमाने का शून्य मुख्य पैमाने के शून्य से संपाती होता है। यदि इस्पात के तार पर भार $1.2 \\mathrm{~kg}$ बढ़ा दिया जाए, तो वर्नियर पैमाने का कौन-सा भाग मुख्य पैमाने के किसी भाग से संपाती होगा? $g=10 \\mathrm{~ms}^{-2}$ और $\\pi=3.2$ लें",
+      "questionEn": "A steel wire of diameter $0.5 \\mathrm{~mm}$ and Young's modulus $2 \\times 10^{11} \\mathrm{~N} \\mathrm{~m}^{-2}$ carries a load of mass $M$. The length of the wire with the load is $1.0 \\mathrm{~m}$. A vernier scale with 10 divisions is attached to the end of this wire. Next to the steel wire is a reference wire to which a main scale, of least count $1.0 \\mathrm{~mm}$, is attached. The 10 divisions of the vernier scale correspond to 9 divisions of the main scale. Initially, the zero of vernier scale coincides with the zero of main scale. If the load on the steel wire is increased by $1.2 \\mathrm{~kg}$, what is the vernier scale division which coincides with a main scale division? Take $g=10 \\mathrm{~ms}^{-2}$ and $\\pi=3.2$",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 2 (संख्यात्मक) — सही उत्तर: 3",
+      "explanationEn": "JEE Adv 2018 Paper 2 (Numeric) — Correct Answer: 3",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:numerical",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10080
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10099",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक रेडियोधर्मी प्रतिदर्श में, ${ }_{19}^{40} \\mathrm{~K}$ नाभिक या तो $4.5 \\times 10^{-10}$ प्रति वर्ष क्षय नियतांक के साथ स्थायी ${ }_{20}^{40} \\mathrm{Ca}$ नाभिकों में क्षय करते हैं या $0.5 \\times 10^{-10}$ प्रति वर्ष क्षय नियतांक के साथ स्थायी ${ }_{18}^{40} \\mathrm{Ar}$ नाभिकों में क्षय करते हैं। दिया गया है कि इस प्रतिदर्श में सभी स्थायी ${ }_{20}^{40} \\mathrm{Ca}$ और ${ }_{18}^{40} \\mathrm{Ar}$ नाभिक केवल ${ }_{19}^{40} \\mathrm{~K}$ नाभिकों द्वारा उत्पन्न होते हैं। $t \\times 10^{9}$ वर्षों के समय में, यदि स्थायी ${ }_{20}^{40} \\mathrm{Ca}$ और ${ }_{18}^{40} \\mathrm{Ar}$ नाभिकों के योग का रेडियोधर्मी ${ }_{19}^{40} \\mathrm{~K}$ नाभिकों से अनुपात 99 है, तो $t$ का मान होगा,\n\n[दिया गया है: $\\ln 10=2.3]$",
+      "questionEn": "In a radioactive sample, ${ }_{19}^{40} \\mathrm{~K}$ nuclei either decay into stable ${ }_{20}^{40} \\mathrm{Ca}$ nuclei with decay constant $4.5 \\times 10^{-10}$ per year or into stable ${ }_{18}^{40} \\mathrm{Ar}$ nuclei with decay constant $0.5 \\times 10^{-10}$ per year. Given that in this sample all the stable ${ }_{20}^{40} \\mathrm{Ca}$ and ${ }_{18}^{40} \\mathrm{Ar}$ nuclei are produced by the ${ }_{19}^{40} \\mathrm{~K}$ nuclei only. In time $t \\times 10^{9}$ years, if the ratio of the sum of stable ${ }_{20}^{40} \\mathrm{Ca}$ and ${ }_{18}^{40} \\mathrm{Ar}$ nuclei to the radioactive ${ }_{19}^{40} \\mathrm{~K}$ nuclei is 99 , the value of $t$ will be,\n\n[Given: $\\ln 10=2.3]$",
+      "options": [
+        "1.15",
+        "9.2",
+        "2.3",
+        "4.6"
+      ],
+      "optionsEn": [
+        "1.15",
+        "9.2",
+        "2.3",
+        "4.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 1 — सही विकल्प: (B) 9.2",
+      "explanationEn": "JEE Adv 2019 Paper 1 — Correct Option: (B) 9.2",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10099
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10117",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए विरामावस्था में और अपनी मूल अवस्था में स्थित एक ${ }_{88}^{226} R a$ नाभिक $\\alpha$-क्षय द्वारा अपनी उत्तेजित अवस्था में स्थित ${ }_{86}^{222} R n$ नाभिक में रूपांतरित होता है। उत्सर्जित $\\alpha$ कण की गतिज ऊर्जा $4.44 \\mathrm{MeV}$ पाई जाती है। ${ }_{86}^{222} R n$ नाभिक फिर $\\gamma$-क्षय द्वारा अपनी मूल अवस्था में जाता है। उत्सर्जित $\\gamma$ फोटॉन की ऊर्जा $\\mathrm{keV}$ में क्या है?\n\n[दिया गया है: ${ }_{88}^{226} R a$ का परमाणु द्रव्यमान $=226.005 \\mathrm{u}$, ${ }_{86}^{222} R n$ का परमाणु द्रव्यमान $=222.000 \\mathrm{u}$, $\\alpha$ कण का परमाणु द्रव्यमान $=4.000 \\mathrm{u}, 1 \\mathrm{u}=931 \\mathrm{MeV} / \\mathrm{c}^{2}, \\mathrm{c}$ प्रकाश की चाल है]",
+      "questionEn": "Suppose a ${ }_{88}^{226} R a$ nucleus at rest and in ground state undergoes $\\alpha$-decay to a ${ }_{86}^{222} R n$ nucleus in its excited state. The kinetic energy of the emitted $\\alpha$ particle is found to be $4.44 \\mathrm{MeV}$. ${ }_{86}^{222} R n$ nucleus then goes to its ground state by $\\gamma$-decay. What is the energy of the emitted $\\gamma$ photon is $\\mathrm{keV}$?\n\n[Given: atomic mass of ${ }_{88}^{226} R a=226.005 \\mathrm{u}$, atomic mass of ${ }_{86}^{222} R n=222.000 \\mathrm{u}$, atomic mass of $\\alpha$ particle $=4.000 \\mathrm{u}, 1 \\mathrm{u}=931 \\mathrm{MeV} / \\mathrm{c}^{2}, \\mathrm{c}$ is speed of the light]",
+      "options": [
+        "134",
+        "135",
+        "136",
+        "138"
+      ],
+      "optionsEn": [
+        "134",
+        "135",
+        "136",
+        "138"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2019 पेपर 2 (संख्यात्मक) — सही उत्तर: 135",
+      "explanationEn": "JEE Adv 2019 Paper 2 (Numeric) — Correct Answer: 135",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:numerical",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10117
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10172",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "20 मिनट अर्ध-आयु वाला एक भारी नाभिक $Q$, $60 \\%$ प्रायिकता के साथ अल्फा-क्षय और $40 \\%$ प्रायिकता के साथ बीटा-क्षय से गुजरता है। प्रारंभ में, $Q$ नाभिकों की संख्या 1000 है। पहले एक घंटे में $Q$ के अल्फा-क्षयों की संख्या है",
+      "questionEn": "A heavy nucleus $Q$ of half-life 20 minutes undergoes alpha-decay with probability of $60 \\%$ and beta-decay with probability of $40 \\%$. Initially, the number of $Q$ nuclei is 1000. The number of alpha-decays of $Q$ in the first one hour is",
+      "options": [
+        "50",
+        "75",
+        "350",
+        "525"
+      ],
+      "optionsEn": [
+        "50",
+        "75",
+        "350",
+        "525"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Adv 2021 पेपर 1 — सही विकल्प: (D) 525",
+      "explanationEn": "JEE Adv 2021 Paper 1 — Correct Option: (D) 525",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2021",
+        "pyq:jee",
+        "pyq:jee:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10172
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10210",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "दो गोलाकार तारों $A$ और $B$ के घनत्व क्रमशः $\\rho_{A}$ और $\\rho_{B}$ हैं। $A$ और $B$ की त्रिज्या समान है, और उनके द्रव्यमान $M_{A}$ और $M_{B}$, $M_{B}=2 M_{A}$ द्वारा संबंधित हैं। एक अन्योन्यक्रिया प्रक्रिया के कारण, तारा $A$ अपना कुछ द्रव्यमान खो देता है, जिससे उसकी त्रिज्या आधी हो जाती है, जबकि उसका गोलाकार आकार बना रहता है, और उसका घनत्व $\\rho_{A}$ बना रहता है। $A$ द्वारा खोया गया संपूर्ण द्रव्यमान $B$ पर एक मोटे गोलाकार कोश के रूप में जमा हो जाता है, जिसमें कोश का घनत्व $\\rho_{A}$ होता है। यदि अन्योन्यक्रिया प्रक्रिया के बाद $A$ और $B$ से पलायन वेग $v_{A}$ और $v_{B}$ हैं, तो अनुपात $\\frac{v_{B}}{v_{A}}=\\sqrt{\\frac{10 n}{15^{1 / 3}}}$ है। $n$ का मान क्या है?",
+      "questionEn": "Two spherical stars $A$ and $B$ have densities $\\rho_{A}$ and $\\rho_{B}$, respectively. $A$ and $B$ have the same radius, and their masses $M_{A}$ and $M_{B}$ are related by $M_{B}=2 M_{A}$. Due to an interaction process, star $A$ loses some of its mass, so that its radius is halved, while its spherical shape is retained, and its density remains $\\rho_{A}$. The entire mass lost by $A$ is deposited as a thick spherical shell on $B$ with the density of the shell being $\\rho_{A}$. If $v_{A}$ and $v_{B}$ are the escape velocities from $A$ and $B$ after the interaction process, the ratio $\\frac{v_{B}}{v_{A}}=\\sqrt{\\frac{10 n}{15^{1 / 3}}}$. What is the value of $n$?",
+      "options": [
+        "1.7",
+        "2.3",
+        "2.9",
+        "4.1"
+      ],
+      "optionsEn": [
+        "1.7",
+        "2.3",
+        "2.9",
+        "4.1"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2022 पेपर 1 (संख्यात्मक) — सही उत्तर: 2.3",
+      "explanationEn": "JEE Adv 2022 Paper 1 (Numeric) — Correct Answer: 2.3",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:numerical",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10210
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10237",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक रेडियोधर्मी क्षय श्रृंखला अभिक्रिया में, ${ }_{90}^{230} \\mathrm{Th}$ नाभिक ${ }_{84}^{214} \\mathrm{Po}$ नाभिक में क्षयित होता है। इस प्रक्रम में उत्सर्जित $\\alpha$ कणों की संख्या और $\\beta^{-}$ कणों की संख्या का अनुपात क्या है?",
+      "questionEn": "In a radioactive decay chain reaction, ${ }_{90}^{230} \\mathrm{Th}$ nucleus decays into ${ }_{84}^{214} \\mathrm{Po}$ nucleus. What is the ratio of the number of $\\alpha$ to number of $\\beta^{-}$particles emitted in this process?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2022 पेपर 2 (पूर्णांक) — सही उत्तर: 2",
+      "explanationEn": "JEE Adv 2022 Paper 2 (Integer) — Correct Answer: 2",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:numerical",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10237
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-NU-L3-10295",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t2",
+      "subTopicId": "physics-13-t2-s1",
+      "topicCode": "13.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक रेडियोधर्मी क्षय प्रक्रिया में, सक्रियता को $A=-\\frac{d N}{d t}$ के रूप में परिभाषित किया जाता है, जहाँ $N(t)$ समय $t$ पर रेडियोधर्मी नाभिकों की संख्या है। दो रेडियोधर्मी स्रोतों, $S_{1}$ और $S_{2}$ की सक्रियता समय $t=0$ पर समान है। किसी बाद के समय पर, $S_{1}$ और $S_{2}$ की सक्रियताएँ क्रमशः $A_{1}$ और $A_{2}$ हैं। जब $S_{1}$ और $S_{2}$ ने क्रमशः अपनी $3^{\\text {rd }}$ और $7^{\\text {th }}$ अर्ध-आयु अभी-अभी पूरी की हैं, तो अनुपात $A_{1} / A_{2}$ क्या है?",
+      "questionEn": "In a radioactive decay process, the activity is defined as $A=-\\frac{d N}{d t}$, where $N(t)$ is the number of radioactive nuclei at time $t$. Two radioactive sources, $S_{1}$ and $S_{2}$ have same activity at time $t=0$. At a later time, the activities of $S_{1}$ and $S_{2}$ are $A_{1}$ and $A_{2}$, respectively. When $S_{1}$ and $S_{2}$ have just completed their $3^{\\text {rd }}$ and $7^{\\text {th }}$ half-lives, respectively, what is the ratio $A_{1} / A_{2}$?",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "19"
+      ],
+      "optionsEn": [
+        "15",
+        "16",
+        "17",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2023 Paper 2 (Integer) — सही उत्तर: 16",
+      "explanationEn": "JEE Adv 2023 Paper 2 (Integer) — Correct Answer: 16",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.2.1",
+        "subtype:numerical",
+        "topic:13.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10295
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.2",
+          "id": "physics-13-t2",
+          "title": "रेडियोधर्मिता एवं नाभिकीय ऊर्जा",
+          "titleEn": "Radioactivity & Nuclear Energy"
+        },
+        "subTopic": {
+          "code": "13.2.1",
+          "id": "physics-13-t2-s1",
+          "title": "रेडियोसक्रिय क्षय नियम, अर्ध-आयु एवं α, β, γ क्षय",
+          "titleEn": "Radioactivity (13.6): Law of Radioactive Decay, Half-Life, α/β/γ Decay"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10771",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक थर्मोफ्लास्क में 100 g पानी का तापमान काफी लंबे समय तक 50ºC पर स्थिर रहता है। फ्लास्क में 20ºC पर समान द्रव्यमान की रेत डाली जाती है और कुछ समय तक हिलाया जाता है जिससे मिश्रण का तापमान 40ºC हो जाता है। अब इस प्रयोग को 50ºC पर 100 g एक द्रव और 20ºC पर समान मात्रा की रेत के साथ दोहराया जाता है, तब मिश्रण का तापमान 30ºC पाया जाता है। द्रव की विशिष्ट ऊष्मा ($kJ{kg}^{- 1}K^{- 1}$ में) है",
+      "questionEn": "Temperature of 100 g of water in a thermoflaskremains fixed for\na pretty long time at 50ºC. Anequal mass of sand at 20ºC is poured in\nthe flaskand shaken for some time so that the temperatureof the mixture\nis 40ºC. Now the experiment is repeated with 100 g of a liquid at 50ºC\nand an equalamount of sand at 20ºC when the temperature ofthe mixture is\nfound to be 30ºC. The specific heat of the liquid (in\n$kJ{kg}^{- 1}K^{- 1}$ ) is",
+      "options": [
+        "1.05",
+        "2.01",
+        "1.55",
+        "1.95"
+      ],
+      "optionsEn": [
+        "1.05",
+        "2.01",
+        "1.55",
+        "1.95"
+      ],
+      "correctIndex": 0,
+      "explanation": "$m_{\\omega}\\ S_{\\omega}\\ \\Delta T_{\\omega} = m_{S}\\ S_{S}\\ \\Delta T_{S}$\n$100 \\times 1 \\times 10 = 100 \\times S_{S} \\times 20$\n$\\Rightarrow S_{S} = \\frac{1}{2}cal/{gm}^{\\circ}C$\n$m_{S}\\ S_{S}\\ \\Delta T_{S} = m_{\\mathcal{l}}{\\ S}_{\\mathcal{l}}\\ \\Delta T_{\\mathcal{l}}$\n$100 \\times \\frac{1}{2} \\times 10 = 100 \\times {\\ S}_{\\mathcal{l}} \\times 20$\n$\\Rightarrow S_{\\mathcal{l}} = \\frac{1}{4}cal/ºC\\ gm$\n$S_{\\mathcal{l}} = \\frac{4.2kJ}{4}/^{\\circ}cgm = 1.05kJ/ºC\\ gm$",
+      "explanationEn": "$m_{\\omega}\\ S_{\\omega}\\ \\Delta T_{\\omega} = m_{S}\\ S_{S}\\ \\Delta T_{S}$\n$100 \\times 1 \\times 10 = 100 \\times S_{S} \\times 20$\n$\\Rightarrow S_{S} = \\frac{1}{2}cal/{gm}^{\\circ}C$\n$m_{S}\\ S_{S}\\ \\Delta T_{S} = m_{\\mathcal{l}}{\\ S}_{\\mathcal{l}}\\ \\Delta T_{\\mathcal{l}}$\n$100 \\times \\frac{1}{2} \\times 10 = 100 \\times {\\ S}_{\\mathcal{l}} \\times 20$\n$\\Rightarrow S_{\\mathcal{l}} = \\frac{1}{4}cal/ºC\\ gm$\n$S_{\\mathcal{l}} = \\frac{4.2kJ}{4}/^{\\circ}cgm = 1.05kJ/ºC\\ gm$",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10771
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10772",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक धूमकेतु (Comet) को हमारे सौरमंडल से गुजरते हुए देखा जाता है। सूर्य से इसकी निकटतम पहुँच r = 6.67 × 10^10 m है, उस समय इसका वेग v = 2 × 10^6 m/s है। यदि G = 6.67 × 10^-11 N m^-2 kg^-2 और सूर्य का द्रव्यमान 2 × 10^30kg है, तो इस धूमकेतु के संबंध में निम्नलिखित में से कौन-सा सत्य है?",
+      "questionEn": "A Comet is observed as it passes our solar system. Its closest\napproach to the sun is r = 6.67 × 10^10 m,at that time it has velocity\nv = 2 × 10^6 m/s. If G = 6.67 × 10^-11 N m^-2 kg^-2 and mass of\nthe sun is 2 × 10^30kg. Then which of the following is true in respect\nwith this comet?",
+      "options": [
+        "धूमकेतु 20 वर्षों के बाद वापस लौटेगा",
+        "धूमकेतु सौरमंडल में कभी वापस नहीं लौटेगा",
+        "धूमकेतु का पथ वृत्ताकार है",
+        "धूमकेतु की कुल ऊर्जा ऋणात्मक है"
+      ],
+      "optionsEn": [
+        "The comet will return after 20 years",
+        "The comet will never return to the solar system",
+        "The comets path is circular",
+        "The comets total energy is negative"
+      ],
+      "correctIndex": 1,
+      "explanation": "धूमकेतु की कुल ऊर्जा = U+K\n$= \\frac{- GM_{s}m}{r} + \\frac{1}{2}m\\left( 2 \\times 10^{6} \\right)^{2}$ जहाँ m धूमकेतु का द्रव्यमान है\n$= m\\left\\lbrack \\left( - 2 \\times 10^{9} \\right) + \\left( 2 \\times 10^{12} \\right) \\right\\rbrack > 0$\n$\\therefore$ धूमकेतु सौरमंडल में कभी वापस नहीं लौटेगा क्योंकि कुल ऊर्जा धनात्मक (+ve) है।",
+      "explanationEn": "Total energy of the comet = U+K\n$= \\frac{- GM_{s}m}{r} + \\frac{1}{2}m\\left( 2 \\times 10^{6} \\right)^{2}$ where m mass\nof the Comet\n$= m\\left\\lbrack \\left( - 2 \\times 10^{9} \\right) + \\left( 2 \\times 10^{12} \\right) \\right\\rbrack$>0\n$\\therefore$Comets will never returns to the solar system because total\nenergy is +ve.",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10772
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-PH-M-CN-L3-10821",
+      "chapterId": 13,
+      "chapterTitle": "नाभिक",
+      "chapterTitleEn": "Nuclei",
+      "topicId": "physics-13-t1",
+      "subTopicId": "physics-13-t1-s1",
+      "topicCode": "13.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "1 kg द्रव्यमान के एक कण को 100 m/s की चाल से ऊर्ध्वाधर ऊपर की ओर फेंका जाता है। 5s के बाद यह दो भागों में विस्फोटित हो जाता है। 400g द्रव्यमान का एक भाग 25 m/s की चाल से वापस नीचे आता है, विस्फोट के ठीक बाद दूसरे भाग की चाल क्या है?",
+      "questionEn": "A particle of mass 1 kg is thrown vertically upwards with speed\n100 m/s. After 5s it explodes into twoparts. One part of mass 400g comes\nback with speed 25 m/s, what is the speed of other part just\nafterexplosion?",
+      "options": [
+        "100 m/s ऊपर की ओर",
+        "600 m/s ऊपर की ओर",
+        "100 m/s नीचे की ओर",
+        "300 m/s ऊपर की ओर"
+      ],
+      "optionsEn": [
+        "100 m/s upwards",
+        "600 m/s upwards",
+        "100 m/s downwards",
+        "300 m/s upwards"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 s के बाद कण का वेग\nv = u - gt\nv = 100 - 10 × 5\n= 100 - 50 = 50 m/s (ऊपर की ओर)\nरेखीय संवेग संरक्षण देता है\nMv = m1v1 + m2v2......(i)\nऊपर की दिशा को धनात्मक लेने पर, वेग v_1 ऋणात्मक होगा।\n$\\therefore v_{1} = - 25m/s,v = 50m/s$\nसाथ ही M=1kg, m_1=400g=0.4kg\nऔर m_2=(M - m_1)=1 - 0.4=0.6kg\nइस प्रकार, समीकरण (i) बन जाता है,\n$1*50 = 0.4 \\times ( - 25) + 0.6v_{2}$\nया $50 = -10 + 0.6v_2$\nया 0.6v_2=60\nया $v_{2} = \\frac{60}{0.6} = 100m/s$\nचूँकि v_2 धनात्मक है, इसलिए दूसरा भाग 100 m/s के वेग से ऊपर की ओर गति करेगा।",
+      "explanationEn": "Velocity of particle after 5 s\nv = u - gt\nv = 100 - 10 × 5\n= 100 - 50 = 50 m/s (upwards)\nConservation of linear momentum gives\nMv = m1v1 + m2v2......(i)\nTaking upward direction positive, the velocity v_1 will be negative.\n$\\therefore v_{1} = - 25m/s,v = 50m/s$\n$\\ $ Also M=1kg,m_1=400g=0.4kg\nand m_2=(M - m_1)=1 - 0.4=0.6kg\nThus,Eq.(i) becomes,\n$1*50 = 0.4 \\times ( - 25) + 0.6v_{2}$\nor $50 = -10 + 0.6v_2$\nor 0.6v_2=60\nor$v_{2} = \\frac{60}{0.6} = 100m/s$\nAs v_2 is positive, therefore the other part will move upwards with a\nvelocity 100 m/s.",
+      "tags": [
+        "board:all",
+        "chapter:ch13",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:13.1.1",
+        "subtype:concept",
+        "topic:13.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10821
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 13,
+          "code": "CH13",
+          "title": "नाभिक",
+          "titleEn": "Nuclei"
+        },
+        "topic": {
+          "code": "13.1",
+          "id": "physics-13-t1",
+          "title": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+          "titleEn": "Atomic Masses, Nuclear Size & Binding Energy"
+        },
+        "subTopic": {
+          "code": "13.1.1",
+          "id": "physics-13-t1-s1",
+          "title": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या",
+          "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

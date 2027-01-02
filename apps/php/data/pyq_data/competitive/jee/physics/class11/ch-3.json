@@ -3,7 +3,7 @@
   "chapterId": 3,
   "chapterTitle": "अध्याय 3",
   "chapterTitleEn": "Chapter 3",
-  "totalMcqs": 220,
+  "totalMcqs": 222,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-1681",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -499,10 +527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -580,6 +616,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -668,10 +708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27467,6 +27515,256 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10789",
+      "chapterId": 3,
+      "chapterTitle": "समतल में गति",
+      "chapterTitleEn": "Motion in a Plane",
+      "topicId": "physicscb11-3-t1",
+      "subTopicId": "physicscb11-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक कण को $\\beta$ आनति वाले एक आनत तल पर ऊपर की ओर क्षैतिज से $\\alpha$ उन्नयन कोण पर प्रक्षेपित किया जाता है। यदि कण आनत तल से समकोण पर टकराता है, तो $\\tan\\alpha =$",
+      "questionEn": "A particle is projected up an inclined plane of inclination\n$\\beta$ at an elevation $\\alpha$ to the horizontal. If the particle\nstrikes the inclined plane at right angles then $\\tan\\alpha =$",
+      "options": [
+        "$(cot\\beta - 2tan\\beta)$",
+        "$(tan\\beta + 2cot\\beta)$",
+        "$(cot\\beta + 2tan\\beta)$",
+        "$(tan\\beta - 2cot\\beta)$"
+      ],
+      "optionsEn": [
+        "$(cot\\beta - 2tan\\beta)$",
+        "$(tan\\beta + 2cot\\beta)$",
+        "$(cot\\beta + 2tan\\beta)$",
+        "$(tan\\beta - 2cot\\beta)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$T = \\frac{2usin(\\alpha - \\beta)}{gcos\\beta}$......(1)\n$O = ucos(\\alpha - \\beta) - (gsin\\beta)T$\n$\\Rightarrow T = \\frac{ucos(\\alpha - \\beta)}{gsin\\beta}$......(2)\n(1) और (2) से\n$2tan(\\alpha - \\beta) = cot\\beta$\n$\\Rightarrow tan\\alpha = (cot\\beta + 2tan\\beta)$",
+      "explanationEn": "$T = \\frac{2usin(\\alpha - \\beta)}{gcos\\beta}$......(1)\n$O = ucos(\\alpha - \\beta) - (gsin\\beta)T$\n$\\Rightarrow T = \\frac{ucos(\\alpha - \\beta)}{gsin\\beta}$......(2)\nfrom (1) &(2)\n$2tan(\\alpha - \\beta) = cot\\beta$\n$\\Rightarrow tan\\alpha = (cot\\beta + 2tan\\beta)$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10789
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "समतल में गति",
+          "titleEn": "Motion in a Plane"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "physics-3-t1",
+          "title": "विद्युत धारा, ओम का नियम एवं इलेक्ट्रॉनों का अपवाह",
+          "titleEn": "Electric Current, Ohm's Law & Drift of Electrons"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "physics-3-t1-s1",
+          "title": "विद्युत धारा, चालकों में धारा एवं ओम का नियम",
+          "titleEn": "Electric Current (3.2), Current in Conductors (3.3) & Ohm's Law (3.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10829",
+      "chapterId": 3,
+      "chapterTitle": "समतल में गति",
+      "chapterTitleEn": "Motion in a Plane",
+      "topicId": "physicscb11-3-t1",
+      "subTopicId": "physicscb11-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "विरामावस्था से प्रारंभ करते हुए, एक पिंड $45^{\\circ}$ आनत तल पर नीचे फिसलने में, घर्षण की अनुपस्थिति में समान दूरी फिसलने में लगने वाले समय से दोगुना समय लेता है। पिंड और आनत तल के बीच घर्षण गुणांक है",
+      "questionEn": "Starting from rest, a body slides down a $45^{\\circ}$ inclined\nplane in twice the time it takes to slide down the same distance in the\nabsence of friction. The coefficient of friction between the body and\nthe inclined plane is",
+      "options": [
+        "0.33",
+        "0.25",
+        "0.75",
+        "0.80"
+      ],
+      "optionsEn": [
+        "0.33",
+        "0.25",
+        "0.75",
+        "0.80"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\mu = tan\\theta\\left( 1 - \\frac{1}{n^{2}} \\right)$\n$\\theta = 45^{\\circ}$ और $n = 2$ (दिया है)\n$\\therefore\\mu = tan45^{\\circ}\\left( 1 - \\frac{1}{2^{2}} \\right) = 1 - \\frac{1}{4} = \\frac{3}{4} = 0.75$",
+      "explanationEn": "$\\mu = tan\\theta\\left( 1 - \\frac{1}{n^{2}} \\right)$\n$\\theta = 45^{\\circ}$ and $n = 2$ (Given)\n$\\therefore\\mu = tan45^{\\circ}\\left( 1 - \\frac{1}{2^{2}} \\right) = 1 - \\frac{1}{4} = \\frac{3}{4} = 0.75$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10829
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "समतल में गति",
+          "titleEn": "Motion in a Plane"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "physics-3-t1",
+          "title": "विद्युत धारा, ओम का नियम एवं इलेक्ट्रॉनों का अपवाह",
+          "titleEn": "Electric Current, Ohm's Law & Drift of Electrons"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "physics-3-t1-s1",
+          "title": "विद्युत धारा, चालकों में धारा एवं ओम का नियम",
+          "titleEn": "Electric Current (3.2), Current in Conductors (3.3) & Ohm's Law (3.4)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -3,7 +3,7 @@
   "chapterId": 15,
   "chapterTitle": "जैव विविधता एवं संरक्षण",
   "chapterTitleEn": "Biodiversity and Conservation",
-  "totalMcqs": 193,
+  "totalMcqs": 199,
   "mcqs": [
     {
       "id": "12-BI-M-CN-L2-2489",
@@ -67,6 +67,11 @@
         "neet",
         "pyq",
         "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2027",
+        "pyq:cbse",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2027",
         "pyq:recent",
@@ -153,9 +158,17 @@
           2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2027
+          ],
+          "CBSE": [
+            2027
+          ],
           "NEET": [
             2027
           ]
@@ -226,6 +239,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -312,9 +330,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -385,6 +411,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -471,9 +502,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -543,6 +582,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -628,9 +672,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -701,6 +753,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -787,9 +844,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -860,6 +925,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -946,9 +1016,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1019,6 +1097,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1104,9 +1187,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1177,6 +1268,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1264,9 +1360,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1337,6 +1441,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1423,9 +1532,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1496,6 +1613,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1582,9 +1704,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1655,6 +1785,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1741,9 +1876,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -24137,6 +24280,743 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11538",
+      "chapterId": 15,
+      "chapterTitle": "जैव विविधता एवं संरक्षण",
+      "chapterTitleEn": "Biodiversity and Conservation",
+      "topicId": "biology-15-t2",
+      "subTopicId": "biology-15-t2-s2",
+      "topicCode": "15.2.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन बाह्य-स्थाने (एक्स-सीटू) संरक्षण की विधि नहीं है?",
+      "questionEn": "Which of the following is not a method of ex situ conservation?",
+      "options": [
+        "सूक्ष्मप्रवर्धन",
+        "निम्नताप परिरक्षण (क्रायोप्रिजर्वेशन)",
+        "पात्रे निषेचन (इन-विट्रो फर्टिलाइजेशन)",
+        "राष्ट्रीय उद्यान"
+      ],
+      "optionsEn": [
+        "Micropropagation",
+        "Cryopreservation",
+        "Invitro fertilization",
+        "National Parks"
+      ],
+      "correctIndex": 3,
+      "explanation": "राष्ट्रीय उद्यान स्व-स्थाने (इन-सीटू) संरक्षण का उदाहरण हैं।",
+      "explanationEn": "National parks are the example of in-situ conservation.",
+      "tags": [
+        "board:all",
+        "chapter:ch15",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:15.2.2",
+        "subtype:concept",
+        "topic:15.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11538
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 15,
+          "code": "CH15",
+          "title": "जैव विविधता एवं संरक्षण",
+          "titleEn": "Biodiversity and Conservation"
+        },
+        "topic": {
+          "code": "15.2",
+          "id": "biology-15-t2",
+          "title": "जैव विविधता संरक्षण",
+          "titleEn": "Biodiversity Conservation"
+        },
+        "subTopic": {
+          "code": "15.2.2",
+          "id": "biology-15-t2-s2",
+          "title": "स्वस्थाने बनाम बाह्यस्थाने संरक्षण (तप्तस्थल, पवित्र उपवन, निम्नताप परिरक्षण)",
+          "titleEn": "In-situ Conservation (Hotspots, National Parks, Sanctuaries, Biosphere Reserves, Sacred Groves) vs Ex-situ Conservation (Cryopreservation, Earth Summit)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11570",
+      "chapterId": 15,
+      "chapterTitle": "जैव विविधता एवं संरक्षण",
+      "chapterTitleEn": "Biodiversity and Conservation",
+      "topicId": "biology-15-t2",
+      "subTopicId": "biology-15-t2-s1",
+      "topicCode": "15.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न कथनों को पढ़ें।",
+      "questionEn": "Read the following statements.",
+      "options": [
+        "(c), (d) एवं (e) सही हैं।",
+        "(a), (b) एवं (c) सही हैं।",
+        "(a), (d) एवं (e) सही हैं।",
+        "(b), (c) एवं (e) सही हैं।"
+      ],
+      "optionsEn": [
+        "(c), (d) and (e) are correct.",
+        "(a), (b) and (c) are correct.",
+        "(a), (d) and (e) are correct.",
+        "(b), (c) and (e) are correct."
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) (b), (c) एवं (e) सही हैं।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) (b), (c) and (e) are correct.",
+      "tags": [
+        "board:all",
+        "chapter:ch15",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:15.2.1",
+        "subtype:concept",
+        "topic:15.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11570
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 15,
+          "code": "CH15",
+          "title": "जैव विविधता एवं संरक्षण",
+          "titleEn": "Biodiversity and Conservation"
+        },
+        "topic": {
+          "code": "15.2",
+          "id": "biology-15-t2",
+          "title": "जैव विविधता संरक्षण",
+          "titleEn": "Biodiversity Conservation"
+        },
+        "subTopic": {
+          "code": "15.2.1",
+          "id": "biology-15-t2-s1",
+          "title": "हमें जैव विविधता को क्यों संरक्षित करना चाहिए?",
+          "titleEn": "Why Should We Conserve Biodiversity? (Narrowly, Broadly Utilitarian & Ethical)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11573",
+      "chapterId": 15,
+      "chapterTitle": "जैव विविधता एवं संरक्षण",
+      "chapterTitleEn": "Biodiversity and Conservation",
+      "topicId": "biology-15-t2",
+      "subTopicId": "biology-15-t2-s1",
+      "topicCode": "15.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "असंगत युग्म को पहचानिए।",
+      "questionEn": "Identify the incorrect pair.",
+      "options": [
+        "एल्केलॉइड्स - कोडीन",
+        "विष - एब्रिन",
+        "लैक्टिन - कॉनकैनावलिन A",
+        "ड्रग - रिसिन"
+      ],
+      "optionsEn": [
+        "Alkaloids - Codeine",
+        "Toxin - Abrin",
+        "Lectin - Concanavalin A",
+        "Drug - Ricin"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) ड्रग - रिसिन",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Drug - Ricin",
+      "tags": [
+        "board:all",
+        "chapter:ch15",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:15.2.1",
+        "subtype:concept",
+        "topic:15.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11573
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 15,
+          "code": "CH15",
+          "title": "जैव विविधता एवं संरक्षण",
+          "titleEn": "Biodiversity and Conservation"
+        },
+        "topic": {
+          "code": "15.2",
+          "id": "biology-15-t2",
+          "title": "जैव विविधता संरक्षण",
+          "titleEn": "Biodiversity Conservation"
+        },
+        "subTopic": {
+          "code": "15.2.1",
+          "id": "biology-15-t2-s1",
+          "title": "हमें जैव विविधता को क्यों संरक्षित करना चाहिए?",
+          "titleEn": "Why Should We Conserve Biodiversity? (Narrowly, Broadly Utilitarian & Ethical)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11580",
+      "chapterId": 15,
+      "chapterTitle": "जैव विविधता एवं संरक्षण",
+      "chapterTitleEn": "Biodiversity and Conservation",
+      "topicId": "biology-15-t2",
+      "subTopicId": "biology-15-t2-s1",
+      "topicCode": "15.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "'AB' रक्त समूह के व्यक्तियों को सर्व ग्राही क्यों कहते हैं?",
+      "questionEn": "Persons with 'AB' blood group are called as 'Universal recipients'. This is due to:",
+      "options": [
+        "RBC की सतह पर प्रतिजन A एवं B की अनुपस्थिति के कारण",
+        "प्लाज्मा में प्रतिजन A एवं B की अनुपस्थिति के कारण",
+        "RBC में एंटी-A एवं एंटी-B प्रतिरक्षी की उपस्थिति के कारण",
+        "प्लाज्मा में एंटी-A एवं एंटी-B प्रतिरक्षी की अनुपस्थिति के कारण"
+      ],
+      "optionsEn": [
+        "Absence of antigens A and B on the surface of RBCs",
+        "Absence of antigens A and B in plasma",
+        "Presence of antibodies, anti-A and anti-B, on RBCs",
+        "Absence of antibodies, anti-A and anti-B, in plasma"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) प्लाज्मा में एंटी-A एवं एंटी-B प्रतिरक्षी की अनुपस्थिति के कारण",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Absence of antibodies, anti-A and anti-B, in plasma",
+      "tags": [
+        "board:all",
+        "chapter:ch15",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:15.2.1",
+        "subtype:concept",
+        "topic:15.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11580
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 15,
+          "code": "CH15",
+          "title": "जैव विविधता एवं संरक्षण",
+          "titleEn": "Biodiversity and Conservation"
+        },
+        "topic": {
+          "code": "15.2",
+          "id": "biology-15-t2",
+          "title": "जैव विविधता संरक्षण",
+          "titleEn": "Biodiversity Conservation"
+        },
+        "subTopic": {
+          "code": "15.2.1",
+          "id": "biology-15-t2-s1",
+          "title": "हमें जैव विविधता को क्यों संरक्षित करना चाहिए?",
+          "titleEn": "Why Should We Conserve Biodiversity? (Narrowly, Broadly Utilitarian & Ethical)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11628",
+      "chapterId": 15,
+      "chapterTitle": "जैव विविधता एवं संरक्षण",
+      "chapterTitleEn": "Biodiversity and Conservation",
+      "topicId": "biology-15-t1",
+      "subTopicId": "biology-15-t1-s1",
+      "topicCode": "15.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से सही युग्म को चुनिए।",
+      "questionEn": "Select the correct pair.",
+      "options": [
+        "घास की पत्तियों की वाह्यत्वचा - सहायक कोशिकाएँ में बड़ी रंगहीन रिक्त कोशिकाएँ",
+        "द्विबीजपत्री पत्तियों में - यौगिक ऊतक संवहन बण्डल, मोटी भित्ति वाली बड़ी कोशिकाओं से घिरे होते हैं",
+        "मध्या किरणों की कोशिकाएँ जो - अंतरापृष्ठीय कैम्बियम वलय के भाग का कैम्बियम निर्माण करती हैं",
+        "वाह्यत्वचा को फाड़ने वाली - स्पंजी मृदूतक शिथिल मृदु कोशिकाएँ जो छाल में लेंस के आकार की छिद्र बनाती हैं"
+      ],
+      "optionsEn": [
+        "Large colorless empty cells in the epidermis of grass leaves - Subsidiary cells",
+        "In dicot leaves, vascular bundles are surrounded by large thick-walled cells - Conjunctive tissue",
+        "Cells of medullary rays that form part of cambial ring - Interfascicular cambium",
+        "Loose parenchyma cells rupturing the epidermis and forming a lens-shaped opening in bark - Spongy parenchyma"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) मध्या किरणों की कोशिकाएँ जो - अंतरापृष्ठीय कैम्बियम वलय के भाग का कैम्बियम निर्माण करती हैं",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Cells of medullary rays that form part of cambial ring - Interfascicular cambium",
+      "tags": [
+        "board:all",
+        "chapter:ch15",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:15.1.1",
+        "subtype:concept",
+        "topic:15.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11628
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 15,
+          "code": "CH15",
+          "title": "जैव विविधता एवं संरक्षण",
+          "titleEn": "Biodiversity and Conservation"
+        },
+        "topic": {
+          "code": "15.1",
+          "id": "biology-15-t1",
+          "title": "जैव विविधता",
+          "titleEn": "Biodiversity"
+        },
+        "subTopic": {
+          "code": "15.1.1",
+          "id": "biology-15-t1-s1",
+          "title": "आनुवंशिक, जातीय व पारिस्थितिक विविधता एवं भारत में विविधता",
+          "titleEn": "Genetic, Species & Ecological Diversity; Global & India Species Estimates (Robert May)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11636",
+      "chapterId": 15,
+      "chapterTitle": "जैव विविधता एवं संरक्षण",
+      "chapterTitleEn": "Biodiversity and Conservation",
+      "topicId": "biology-15-t1",
+      "subTopicId": "biology-15-t1-s2",
+      "topicCode": "15.1.2",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "तिलचट्टे के संबंध में कौन सी विशिष्टताएँ अनुचित हैं?",
+      "questionEn": "Which of the following characteristics is incorrect with respect to cockroach?",
+      "options": [
+        "मध्यांत्र एवं पश्चांत्र के संधि स्थल पर जठरीय अंधनाल का एक वलय होता है।",
+        "अधोग्रसनी मुख भागों द्वारा बनाई गयी गुहा में होती है।",
+        "मादा में 7-9 तक अधखंड मिलकर जननिक कोष्ठ बनाते हैं।",
+        "दोनों लिंगों में दसवें खंड में गुदीय लघु पाये जाते हैं।"
+      ],
+      "optionsEn": [
+        "A ring of gastric caeca is present at the junction of midgut and hindgut.",
+        "Hypopharynx lies within the cavity enclosed by the mouth parts.",
+        "In females, 7th-9th sterna together form a genital pouch.",
+        "10th abdominal segment in both sexes, bears anal cerci."
+      ],
+      "correctIndex": 0,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (1) मध्यांत्र एवं पश्चांत्र के संधि स्थल पर जठरीय अंधनाल का एक वलय होता है।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (1) A ring of gastric caeca is present at the junction of midgut and hindgut.",
+      "tags": [
+        "board:all",
+        "chapter:ch15",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:15.1.2",
+        "subtype:concept",
+        "topic:15.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11636
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 15,
+          "code": "CH15",
+          "title": "जैव विविधता एवं संरक्षण",
+          "titleEn": "Biodiversity and Conservation"
+        },
+        "topic": {
+          "code": "15.1",
+          "id": "biology-15-t1",
+          "title": "जैव विविधता",
+          "titleEn": "Biodiversity"
+        },
+        "subTopic": {
+          "code": "15.1.2",
+          "id": "biology-15-t1-s2",
+          "title": "जैव विविधता के प्रतिरूप: अक्षांशीय प्रवणता एवं जाति-क्षेत्र संबंध",
+          "titleEn": "Patterns of Biodiversity: Latitudinal Gradients & Species-Area Relationships (log S = log C + Z log A)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

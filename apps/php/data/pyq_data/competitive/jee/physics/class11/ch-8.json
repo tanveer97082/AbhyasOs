@@ -3,7 +3,7 @@
   "chapterId": 8,
   "chapterTitle": "अध्याय 8",
   "chapterTitleEn": "Chapter 8",
-  "totalMcqs": 220,
+  "totalMcqs": 221,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-2781",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -499,10 +527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -580,6 +616,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -668,10 +708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27416,6 +27464,131 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10862",
+      "chapterId": 8,
+      "chapterTitle": "ठोसों के यांत्रिक गुण",
+      "chapterTitleEn": "Mechanical Properties of Solids",
+      "topicId": "physicscb11-8-t1",
+      "subTopicId": "physicscb11-8-t1-s1",
+      "topicCode": "8.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि भिन्न-भिन्न त्रिज्याओं के दो साबुन के बुलबुलों को एक नली द्वारा जोड़ा जाए:",
+      "questionEn": "If two soap bubbles of different radii are connected by a tube:",
+      "options": [
+        "बड़े बुलबुले से छोटे बुलबुले की ओर हवा प्रवाहित होती है जब तक कि आकार समान न हो जाएँ",
+        "बड़े बुलबुले से छोटे बुलबुले की ओर हवा प्रवाहित होती है जब तक कि आकार आपस में बदल न जाएँ",
+        "छोटे बुलबुले से बड़े बुलबुले की ओर हवा प्रवाहित होती है",
+        "हवा का कोई प्रवाह नहीं होता है"
+      ],
+      "optionsEn": [
+        "air flows from the bigger bubble to the smaller bubble till the\nsizes become",
+        "air flows from bigger bubble to the smaller bubble till the sizes\nare intercha",
+        "air flows from the smaller bubble to the bigger bubble",
+        "there is no flow of air"
+      ],
+      "correctIndex": 2,
+      "explanation": "साबुन के बुलबुले के अंदर दाब आधिक्य बुलबुले की त्रिज्या के व्युत्क्रमानुपाती होता है अर्थात् $P \\propto 1/r$, जहाँ r बुलबुले की त्रिज्या है। इससे स्पष्ट होता है कि छोटे बुलबुले के अंदर दाब बड़े बुलबुले के अंदर की तुलना में अधिक होता है। इस प्रकार, यदि इन दोनों बुलबुलों को एक नली द्वारा जोड़ दिया जाए, तो हवा छोटे बुलबुले से बड़े बुलबुले की ओर प्रवाहित होगी और छोटे बुलबुले की कीमत पर बड़ा बुलबुला बड़ा होता जाएगा।",
+      "explanationEn": "The excess pressure inside the soap bubble in inversely\nproportional to radius of soap bubble i.e. $P \\propto 1/r$, r being the\nradius of bubble. It follows that pressure inside a smaller bubble is\ngreater than that inside a bigger bubble. Thus, if these two bubbles are\nconnected by a tube, air will flow from smaller bubble to bigger bubble\nand the bigger bubble grows at the expense of the smaller one.",
+      "tags": [
+        "board:all",
+        "chapter:ch08",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:8.1.1",
+        "subtype:concept",
+        "topic:8.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10862
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 8,
+          "code": "CH08",
+          "title": "ठोसों के यांत्रिक गुण",
+          "titleEn": "Mechanical Properties of Solids"
+        },
+        "topic": {
+          "code": "8.1",
+          "id": "physics-8-t1",
+          "title": "विस्थापन धारा एवं विद्युतचुंबकीय तरंगें",
+          "titleEn": "Displacement Current & Electromagnetic Waves"
+        },
+        "subTopic": {
+          "code": "8.1.1",
+          "id": "physics-8-t1-s1",
+          "title": "विस्थापन धारा एवं ऐम्पियर-मैक्सवेल समीकरण",
+          "titleEn": "Displacement Current (8.2): Ampere-Maxwell Law (I_d = ε₀ dΦ_E/dt)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

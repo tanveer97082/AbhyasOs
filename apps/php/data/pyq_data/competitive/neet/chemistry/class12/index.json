@@ -1,6 +1,6 @@
 {
   "subjectId": "neet-chemistry12",
-  "totalMcqs": 3782,
+  "totalMcqs": 3811,
   "totalShort": 14,
   "totalLong": 7,
   "chapters": [
@@ -8,41 +8,41 @@
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "mcqCount": 193,
+      "mcqCount": 204,
       "shortCount": 5,
       "longCount": 3,
       "file": "ch-1.json",
-      "bytes": 272641
+      "bytes": 888157
     },
     {
       "chapterId": 2,
       "chapterTitle": "विलयन",
       "chapterTitleEn": "Solutions",
-      "mcqCount": 519,
+      "mcqCount": 524,
       "shortCount": 6,
       "longCount": 3,
       "file": "ch-2.json",
-      "bytes": 498967
+      "bytes": 2040342
     },
     {
       "chapterId": 3,
       "chapterTitle": "वैद्युतरसायन",
       "chapterTitleEn": "Electrochemistry",
-      "mcqCount": 339,
+      "mcqCount": 345,
       "shortCount": 2,
       "longCount": 1,
       "file": "ch-3.json",
-      "bytes": 381984
+      "bytes": 1413668
     },
     {
       "chapterId": 4,
       "chapterTitle": "रासायनिक बलगतिकी",
       "chapterTitleEn": "Chemical Kinetics",
-      "mcqCount": 415,
+      "mcqCount": 418,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-4.json",
-      "bytes": 438572
+      "bytes": 1639044
     },
     {
       "chapterId": 5,
@@ -52,27 +52,27 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-5.json",
-      "bytes": 441825
+      "bytes": 883381
     },
     {
       "chapterId": 6,
       "chapterTitle": "अध्याय 6",
       "chapterTitleEn": "Chapter 6",
-      "mcqCount": 193,
+      "mcqCount": 194,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-6.json",
-      "bytes": 415975
+      "bytes": 900412
     },
     {
       "chapterId": 7,
       "chapterTitle": "अध्याय 7",
       "chapterTitleEn": "Chapter 7",
-      "mcqCount": 193,
+      "mcqCount": 194,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-7.json",
-      "bytes": 384182
+      "bytes": 875123
     },
     {
       "chapterId": 8,
@@ -82,7 +82,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-8.json",
-      "bytes": 347762
+      "bytes": 849697
     },
     {
       "chapterId": 9,
@@ -92,7 +92,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-9.json",
-      "bytes": 352549
+      "bytes": 882417
     },
     {
       "chapterId": 10,
@@ -102,7 +102,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-10.json",
-      "bytes": 376178
+      "bytes": 837302
     },
     {
       "chapterId": 11,
@@ -112,7 +112,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-11.json",
-      "bytes": 385634
+      "bytes": 847500
     },
     {
       "chapterId": 12,
@@ -122,7 +122,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-12.json",
-      "bytes": 448459
+      "bytes": 925882
     },
     {
       "chapterId": 13,
@@ -132,27 +132,27 @@
       "shortCount": 1,
       "longCount": 0,
       "file": "ch-13.json",
-      "bytes": 433469
+      "bytes": 877622
     },
     {
       "chapterId": 14,
       "chapterTitle": "जैव-अणु",
       "chapterTitleEn": "Biomolecules",
-      "mcqCount": 193,
+      "mcqCount": 194,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-14.json",
-      "bytes": 404828
+      "bytes": 851467
     },
     {
       "chapterId": 15,
       "chapterTitle": "अध्याय 15",
       "chapterTitleEn": "Chapter 15",
-      "mcqCount": 193,
+      "mcqCount": 194,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-15.json",
-      "bytes": 364793
+      "bytes": 806202
     },
     {
       "chapterId": 16,
@@ -162,7 +162,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-16.json",
-      "bytes": 478994
+      "bytes": 926041
     }
   ]
 }

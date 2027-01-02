@@ -3,7 +3,7 @@
   "chapterId": 9,
   "chapterTitle": "अध्याय 9",
   "chapterTitleEn": "Chapter 9",
-  "totalMcqs": 220,
+  "totalMcqs": 233,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-3000",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -27012,6 +27064,1574 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11177",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि समीकरण $4y^{3} - 8a^{2}yx^{2} - 3ay^{2}x + 8x^{3} = 0$ तीन सरल रेखाओं को निरूपित करता है, जिनमें से दो परस्पर लंबवत हैं, तो a के सभी संभावित मानों का योग ज्ञात कीजिए।",
+      "questionEn": "If equation $4y^{3} - 8a^{2}yx^{2} - 3ay^{2}x + 8x^{3} = 0$\nrepresents three straight lines, two of which are perpendicular to each\nother, then find sum of all possible values of a.",
+      "options": [
+        "$\\frac{3}{8}$",
+        "$- \\frac{3}{4}$",
+        "$\\frac{1}{4}$",
+        "-2"
+      ],
+      "optionsEn": [
+        "$\\frac{3}{8}$",
+        "$- \\frac{3}{4}$",
+        "$\\frac{1}{4}$",
+        "-2"
+      ],
+      "correctIndex": 1,
+      "explanation": "$4m^{3} - 3am^{2} - 8a^{2}m + 8 = 0$\n$\\Rightarrow m_{1}m_{2}m_{3} = - 2$ $\\Rightarrow m_{3} = 2$\n$\\Rightarrow 4(2)^{3} - 3a(4) - 16a^{2} + 8 = 0$\n$\\text{योग } = - \\frac{12}{16}$",
+      "explanationEn": "$4m^{3} - 3am^{2} - 8a^{2}m + 8 = 0$\n$\\Rightarrow m_{1}m_{2}m_{3} = - 2$ $\\Rightarrow m_{3} = 2$\n$\\Rightarrow 4(2)^{3} - 3a(4) - 16a^{2} + 8 = 0$\n$\\ sum\\ = - \\frac{12}{16}$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11177
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11181",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि a^2 + b^2 - c^2 - 2ab = 0, तो सरल रेखाओं का कुल ax + by + c = 0 किन बिंदुओं पर संगामी है?",
+      "questionEn": "If a^2 + b^2 - c^2 - 2ab = 0, then the family of straight\nlines ax + by + c = 0 is concurrent at the points",
+      "options": [
+        "(-1, 1), (1, - 1)",
+        "(1, 1), (1, - 1)",
+        "(-1, -1), (1, 1)",
+        "(-1, -1)"
+      ],
+      "optionsEn": [
+        "(-1, 1), (1, - 1)",
+        "(1, 1), (1, - 1)",
+        "(-1, -1), (1, 1)",
+        "(-1, -1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिया है, a^2 + b^2 - c^2 - 2ab = 0\n$\\Rightarrow$ (a - b)^2 - c^2 = 0\n$\\Rightarrow$ (a - b - c) (a - b + c) = 0\n$\\Rightarrow$ - a + b + c = 0\nया a - b + c = 0\nax + by + c = से तुलना करने पर",
+      "explanationEn": "Given, a^2 + b^2 - c^2 - 2ab = 0\n$\\Rightarrow$ (a - b)^2 - c^2 = 0\n$\\Rightarrow$ (a - b - c) (a - b + c) = 0\n$\\Rightarrow$ - a + b + c = 0\nor a - b + c = 0\nOn comparing with ax + by + c =",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11181
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11246",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "उन बिंदुओं का बिंदुपथ जो 3x + 4y - 11 = 0 और 12x + 5y + 2 = 0 से समान दूरी पर हैं और जो मूल बिंदु के अधिक निकट हैं, है:",
+      "questionEn": "Locus of the points which are at equal distance from 3x + 4y -\n11 = 0 and 12x + 5y + 2 = 0 and which is nearer to origin is",
+      "options": [
+        "$21x - 77y + 153 = 0$",
+        "$99x + 77y - 133 = 0$",
+        "$7x - 11y = 19$",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "$21x - 77y + 153 = 0$",
+        "$99x + 77y - 133 = 0$",
+        "$7x - 11y = 19$",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\left( \\frac{3x + 4y - 11}{5} \\right) = - \\left( \\frac{12x + 5y + 2}{13} \\right)$\nअभीष्ट समद्विभाजक है क्योंकि इस कोण में मूल बिंदु स्थित है",
+      "explanationEn": "$\\left( \\frac{3x + 4y - 11}{5} \\right) = - \\left( \\frac{12x + 5y + 2}{13} \\right)$\nis required bisector as the angle contains origin",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11246
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11253",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "k के उन मानों की संख्या ज्ञात कीजिए जिनके लिए रेखाएँ\n$kx + 2y + 2 = 0,2x + ky + 3 = 0,3x + 3y + k = 0$ संगामी हैं",
+      "questionEn": "Find the number of the values of k for which the lines\n$kx + 2y + 2 = 0,2x + ky + 3 = 0,3x + 3y + k = 0$ are concurrent",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\Delta = 0 \\Rightarrow \\left| \\begin{matrix}\n2\\ \\ \\ \\ k\\ \\ \\ \\ 3 \\\\\n3\\ \\ \\ \\ 3\\ \\ \\ \\ k \\\\\nk\\ \\ \\ \\ 2\\ \\ \\ \\ 2\n\\end{matrix} \\right| = 0 \\Rightarrow k^{3} - 19k + 30 = 0 \\Rightarrow k = 2,3, - 5$\nk = 2 के लिए, रेखाएँ समांतर हैं। k = 2",
+      "explanationEn": "$\\Delta = 0 \\Rightarrow \\left| \\begin{matrix}\n2\\ \\ \\ \\ k\\ \\ \\ \\ 3 \\\\\n3\\ \\ \\ \\ 3\\ \\ \\ \\ k \\\\\nk\\ \\ \\ \\ 2\\ \\ \\ \\ 2\n\\end{matrix} \\right| = 0 \\Rightarrow k^{3} - 19k + 30 = 0 \\Rightarrow k = 2,3, - 5$\nFor k = 2, lines are parallel. k = 2",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:numerical",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11253
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11274",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि समीकरण\n$2x^{2} + 2hxy + 6y^{2} - 4x + 5y - 6 = 0$ सरल रेखाओं के एक युग्म को निरूपित करती है, तो रेखाओं द्वारा x-अक्ष पर काटे गए अंतःखंड की लंबाई ज्ञात कीजिए",
+      "questionEn": "If the equation\n$2x^{2} + 2hxy + 6y^{2} - 4x + 5y - 6 = 0$ represents a pair of straight\nlines then find the length of intercept on the x-axis cut by the lines",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "y = 0 रखने पर\n$\\Rightarrow 2x^{2} - 4x - 6 = 0 \\Rightarrow x = - 1,x = 3$",
+      "explanationEn": "Put y = 0\n$\\Rightarrow 2x^{2} - 4x - 6 = 0 \\Rightarrow x = - 1,x = 3$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:numerical",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11274
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11278",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lambda$ के वे मान जिनके लिए समीकरण x^2 - y^2 - x - $\\lambda$y - 2 = 0 सरल रेखाओं के एक युग्म को निरूपित करती है, हैं",
+      "questionEn": "The values of $\\lambda$ for which equation x^2 - y^2 - x -\n$\\lambda$y - 2 = 0 represents a pair of straight lines, are",
+      "options": [
+        "3, -3",
+        "-3, 1",
+        "3, 1",
+        "-1, 1"
+      ],
+      "optionsEn": [
+        "3, -3",
+        "-3, 1",
+        "3, 1",
+        "-1, 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\left| \\begin{matrix}\n1 & 0 & - 1/2 \\\\\n0 & - 1 & - \\lambda/2 \\\\\n - 1/2 & - \\lambda/2 & - 2\n\\end{matrix} \\right| = 0 \\Rightarrow \\lambda = \\pm 3$",
+      "explanationEn": "$\\left| \\begin{matrix}\n1 & 0 & - 1/2 \\\\\n0 & - 1 & - \\lambda/2 \\\\\n - 1/2 & - \\lambda/2 & - 2\n\\end{matrix} \\right| = 0 \\Rightarrow \\lambda = \\pm 3$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11278
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11333",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि समीकरण $kx^{2} + 4xy + 3y^{2} = 0$ में रेखाओं की प्रवणताओं का अनुपात 2 है, तो k का मान है",
+      "questionEn": "If ratio of slopes of lines in $kx^{2} + 4xy + 3y^{2} = 0$ is 2,\nthen the value of k is",
+      "options": [
+        "0.89",
+        "1.18",
+        "1.47",
+        "2.05"
+      ],
+      "optionsEn": [
+        "0.89",
+        "1.18",
+        "1.47",
+        "2.05"
+      ],
+      "correctIndex": 1,
+      "explanation": "$kx^{2} + 4yx + 3y^{2} = 0;\\frac{m_{1}}{m_{2}} = 2m_{1} = 2m_{2}$\n$m_{1} + m_{2} = \\frac{- 2h}{b}m_{1}m_{2} = \\frac{a}{b}$\n$3m_{2} = \\frac{- 2(2)}{3}2m_{2}^{2} = \\frac{k}{3}$\n$\\Rightarrow k = \\frac{32}{27} \\approx 1.185185$",
+      "explanationEn": "$kx^{2} + 4yx + 3y^{2} = 0;\\frac{m_{1}}{m_{2}} = 2m_{1} = 2m_{2}$\n$m_{1} + m_{2} = \\frac{- 2h}{b}m_{1}m_{2} = \\frac{a}{b}$\n$3m_{2} = \\frac{- 2(2)}{3}2m_{2}^{2} = \\frac{k}{3}$\n$\\Rightarrow k = \\frac{32}{27} \\approx 1.185185$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:numerical",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11333
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11379",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "समीकरण $2x^{2} - 10xy + 12y^{2} + 5x - 16y - 3 = 0$ द्वारा निरूपित रेखाओं के प्रतिच्छेदन बिंदु की मूल बिंदु से दूरी है",
+      "questionEn": "The distance of point of intersection of lines represented by the\nequation\n$2x^{2} - 10xy + 12y^{2} + 5x - 16y - 3 = 0$ from origin is",
+      "options": [
+        "$\\frac{\\sqrt{449}}{4}$",
+        "$\\frac{\\sqrt{449}}{2}$",
+        "$\\frac{\\sqrt{349}}{2}$",
+        "$\\frac{\\sqrt{451}}{2}$"
+      ],
+      "optionsEn": [
+        "$\\frac{\\sqrt{449}}{4}$",
+        "$\\frac{\\sqrt{449}}{2}$",
+        "$\\frac{\\sqrt{349}}{2}$",
+        "$\\frac{\\sqrt{451}}{2}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "दिया गया सरल रेखाओं के युग्म का समीकरण है\n$2x^{2} - 10xy + 12y^{2} + 5x - 16y - 3 = 0$\nप्रतिच्छेदन बिंदु $A\\left( - 10, - \\frac{7}{2} \\right)$ है\n$\\therefore$ दूरी\n$OA = \\sqrt{100 + \\frac{49}{4}} = \\sqrt{\\frac{449}{4}}$",
+      "explanationEn": "Given equation of pair of straight line is\n$2x^{2} - 10xy + 12y^{2} + 5x - 16y - 3 = 0$\npoint of intersection is $A\\left( - 10, - \\frac{7}{2} \\right)$\n$\\therefore$ distance\n$OA = \\sqrt{100 + \\frac{49}{4}} = \\sqrt{\\frac{449}{4}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11379
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11396",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "रेखाओं 4y - 3x + 1 = 0, 4y - 3x - 1 = 0, 3y - 4x + 1 = 0 और 3y - 4x + 2 = 0 से घिरे समांतर चतुर्भुज का क्षेत्रफल $\\frac{p}{q}$ है, जहाँ p और q अभाज्य संख्याएँ हैं, तो $\\left| p^{2}\\ –\\ q^{2} \\right|$ का मान है।",
+      "questionEn": "The area of the parallelogram contained by the lines 4y - 3x +\n1 = 0, 4y - 3x - 1 = 0, 3y - 4x + 1 = 0 and 3y - 4x + 2 = 0 is\n$\\frac{p}{q}$, where p and q are prime, then the value of\n$\\left| p^{2}\\ –\\ q^{2} \\right|$ is.",
+      "options": [
+        "33.75",
+        "45.00",
+        "56.25",
+        "78.75"
+      ],
+      "optionsEn": [
+        "33.75",
+        "45.00",
+        "56.25",
+        "78.75"
+      ],
+      "correctIndex": 1,
+      "explanation": "क्षेत्रफल $= \\frac{2}{7} = \\frac{p}{q}$\n$\\therefore$ $p + q = 9$",
+      "explanationEn": "Area $= \\frac{2}{7} = \\frac{p}{q}$\n$\\therefore$ $p + q = 9$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:numerical",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11396
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11460",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\Delta ABC$ के शीर्षों $A(3,4),\\ \\ B(\\beta,\\alpha)$ तथा $C(7,7)$ और रेखा $L:\\alpha(3x + 6y - 37) - \\beta(6x + 3y - 36) = 0$ पर विचार कीजिए। यदि रेखा L, $\\Delta ABC$ के केंद्रक से होकर जाती है, तो बिंदु B का बिंदुपथ है",
+      "questionEn": "Consider vertices of $\\Delta ABC,\\ \\ A(3,4),\\ \\ B(\\beta,\\alpha)$\nand $C(7,7)$ and line$L:\\alpha(3x + 6y - 37) - \\beta(6x + 3y - 36) = 0$.\nIf line L passes through centroid of $\\Delta ABC$ then locus of point B\nis",
+      "options": [
+        "केवल एक विलगित बिंदु",
+        "एक वृत्त",
+        "सरल रेखाओं का युग्म",
+        "दीर्घवृत्त"
+      ],
+      "optionsEn": [
+        "an isolated point only",
+        "a circle",
+        "pair of straight lines",
+        "ellipse"
+      ],
+      "correctIndex": 2,
+      "explanation": "यदि L केंद्रक $\\left( \\frac{10 + \\beta}{3},\\frac{11 + \\alpha}{3} \\right)$ से होकर जाती है तो\n$\\alpha\\left( \\frac{30 + 3\\beta}{3} + \\frac{66 + 6\\alpha}{3} - 37 \\right) = \\beta\\left( \\frac{60 + 6\\beta}{3} + \\frac{33 + 3\\alpha}{3} - 36 \\right)$\n$\\Rightarrow 2\\alpha^{2} - 2\\beta^{2} + 5\\beta - 5\\alpha = 0 \\Rightarrow (\\alpha - \\beta)(2\\alpha + 2\\beta - 5) = 0$\nबिंदुपथ $(x - y)(2x + 2y - 5) = 0$ का युग्म है",
+      "explanationEn": "If L passes through centroid $\\left( \\frac{10 + \\beta}{3},\\frac{11 + \\alpha}{3} \\right)$ then\n$\\alpha\\left( \\frac{30 + 3\\beta}{3} + \\frac{66 + 6\\alpha}{3} - 37 \\right) = \\beta\\left( \\frac{60 + 6\\beta}{3} + \\frac{33 + 3\\alpha}{3} - 36 \\right)$\n$\\Rightarrow 2\\alpha^{2} - 2\\beta^{2} + 5\\beta - 5\\alpha = 0 \\Rightarrow (\\alpha - \\beta)(2\\alpha + 2\\beta - 5) = 0$\nLocus is pair of $(x - y)(2x + 2y - 5) = 0$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11460
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11471",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि px + qy + r = 0 सरल रेखाओं के एक कुल को इस प्रकार निरूपित करता है कि 3p + 2q + 4r = 0, तो",
+      "questionEn": "If px + qy + r = 0 represent a family of straight lines such\nthat 3p + 2q + 4r = 0 then",
+      "options": [
+        "सभी रेखाएँ समांतर हैं",
+        "सभी रेखाएँ असंगत हैं",
+        "सभी रेखाएँ $\\left( \\frac{3}{4},\\frac{1}{2} \\right)$ पर संगामी हैं",
+        "सभी रेखाएँ (3, 2) पर संगामी हैं"
+      ],
+      "optionsEn": [
+        "All lines are parallel",
+        "All lines are inconsistence",
+        "All lines are concurrent at\n$\\left( \\frac{3}{4},\\frac{1}{2} \\right)$",
+        "All lines are concurrent at (3, 2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "दिया गया संबंध 3p + 2q + 4r = 0 है\n$\\Rightarrow$ $\\ \\frac{3}{4}p + \\frac{q}{2} + r = 0$...........(ii)\n(1) और (2) की तुलना करने पर हमें $x = \\frac{3}{4},y = \\frac{1}{2}$ प्राप्त होता है\nअतः हम कह सकते हैं कि ये रेखाएँ $\\left( \\frac{3}{4},\\frac{1}{2} \\right)$ पर संगामी हैं",
+      "explanationEn": "Given relation is 3p + 2q + 4r = 0\n$\\Rightarrow$ $\\ \\frac{3}{4}p + \\frac{q}{2} + r = 0$...........(ii)\nComparing (1) and (2) we get $x = \\frac{3}{4},y = \\frac{1}{2}$\nHence we can say that these lines are concurrent at\n$\\left( \\frac{3}{4},\\frac{1}{2} \\right)$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11471
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11498",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक बिंदु P रेखा 2x - 3y +4 = 0 पर चलता है। यदि Q(1, 4) और R(3, -2) स्थिर बिंदु हैं, तो $\\Delta$PQR के केंद्रक का बिंदुपथ एक रेखा है",
+      "questionEn": "A point P moves on the line 2x - 3y +4 = 0. If Q(1, 4) and R(3,\n-2) are fixed points, then the locus of the centroid of $\\Delta$PQR is\na line",
+      "options": [
+        "x-अक्ष के समांतर",
+        "प्रवणता $\\frac{3}{2}$ वाली",
+        "प्रवणता $\\frac{2}{3}$ वाली",
+        "y-अक्ष के समांतर"
+      ],
+      "optionsEn": [
+        "Parallel to x-axis",
+        "With slope $\\frac{3}{2}$",
+        "With slope $\\frac{2}{3}$",
+        "Parallel to y-axis"
+      ],
+      "correctIndex": 2,
+      "explanation": "माना बिंदु P ($\\alpha$, $\\beta$) है और $\\Delta$PQR का केंद्रक (h, k) है, तो 3h = $\\alpha$ + 1 + 3 और 3k = $\\beta$ + 4 - 2\n$\\Rightarrow \\alpha$ = 3h - 4 और $\\beta$ = 3k - 2\nचूँकि ($\\alpha$, $\\beta$), 2x - 3y + 4 = 0 पर स्थित है\n$\\Rightarrow$ 2(3h - 4) - 3(3k - 2) + 4 = 0\n$\\Rightarrow$ बिंदुपथ 6x - 9y + 2 = 0 है जिसकी प्रवणता $\\frac{2}{3}$ है",
+      "explanationEn": "Let Point P is ($\\alpha$, $\\beta$) and centroid of $\\Delta$PQR\nis (h, k), then 3h = $\\alpha$ + 1 + 3 and 3k = $\\beta$ + 4 - 2\n$\\Rightarrow \\alpha$ = 3h - 4 and $\\beta$ = 3k - 2\nBecause ($\\alpha$, $\\beta$) lies on 2x - 3y + 4 = 0\n$\\Rightarrow$ 2(3h - 4) - 3(3k - 2) + 4 = 0\n$\\Rightarrow$ locus is 6x - 9y + 2 = 0 whose slope $\\frac{2}{3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11498
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11536",
+      "chapterId": 9,
+      "chapterTitle": "सरल रेखाएँ",
+      "chapterTitleEn": "Straight Lines",
+      "topicId": "mathematicscb11-9-t1",
+      "subTopicId": "mathematicscb11-9-t1-s1",
+      "topicCode": "9.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि तीन भिन्न-भिन्न बिंदु $\\left( t_{i},2{at}_{i} + {at}_{i}^{3} \\right)$, i=1, 2, 3 के लिए संरेख हैं, तो इन बिंदुओं के भुजों का योगफल है:",
+      "questionEn": "If the three distinct points\n$\\left( t_{i},2{at}_{i} + {at}_{i}^{3} \\right)$ for i=1, 2, 3 are\ncollinear then the sum of the abscissae of the points is",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "3"
+      ],
+      "optionsEn": [
+        "-1",
+        "0",
+        "1",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\left| \\begin{matrix}\nt_{1}\\ \\ \\ \\ 2at_{1} + at_{1}^{3}\\ \\ \\ \\ 1 \\\\\nt_{2}\\ \\ \\ \\ 2at_{2} + at_{2}^{3}\\ \\ \\ \\ 1 \\\\\nt_{3}\\ \\ \\ \\ 2at_{3} + at_{3}^{3}\\ \\ \\ \\ 1\n\\end{matrix} \\right| = 0$\n$\\Rightarrow a\\left| \\begin{matrix}\nt_{1} & t_{1}^{3} & 1 \\\\\nt_{2} & t_{3}^{2} & 1 \\\\\nt_{3} & t_{3}^{3} & 1\n\\end{matrix} \\right| = 0$\n$\\Rightarrow \\left( t_{1} - t_{2} \\right)\\left( t_{2} - t_{3} \\right)\\left( t_{3} - t_{1} \\right)\\left( t_{1} + t_{2} + t_{3} \\right) = 0 \\Rightarrow t_{1} + t_{2} + t_{3} = 0$",
+      "explanationEn": "$\\left| \\begin{matrix}\nt_{1}\\ \\ \\ \\ 2at_{1} + at_{1}^{3}\\ \\ \\ \\ 1 \\\\\nt_{2}\\ \\ \\ \\ 2at_{2} + at_{2}^{3}\\ \\ \\ \\ 1 \\\\\nt_{3}\\ \\ \\ \\ 2at_{3} + at_{3}^{3}\\ \\ \\ \\ 1\n\\end{matrix} \\right| = 0$\n$\\Rightarrow a\\left| \\begin{matrix}\nt_{1} & t_{1}^{3} & 1 \\\\\nt_{2} & t_{3}^{2} & 1 \\\\\nt_{3} & t_{3}^{3} & 1\n\\end{matrix} \\right| = 0$\n$\\Rightarrow \\left( t_{1} - t_{2} \\right)\\left( t_{2} - t_{3} \\right)\\left( t_{3} - t_{1} \\right)\\left( t_{1} + t_{2} + t_{3} \\right) = 0 \\Rightarrow t_{1} + t_{2} + t_{3} = 0$",
+      "tags": [
+        "board:all",
+        "chapter:ch09",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:9.1.1",
+        "subtype:concept",
+        "topic:9.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11536
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 9,
+          "code": "CH09",
+          "title": "सरल रेखाएँ",
+          "titleEn": "Straight Lines"
+        },
+        "topic": {
+          "code": "9.1",
+          "id": "mathematicscb11-9-t1"
+        },
+        "subTopic": {
+          "code": "9.1.1",
+          "id": "mathematicscb11-9-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

@@ -194,7 +194,7 @@ class Level3ReadinessTest {
         val topBarXml = readAppFile("src/main/res/layout/include_main_top_bar.xml")
         listOf("btnTopBarTarget", "btnTopBarStreak", "btnTopBarXp", "btnTopBarLeaderboard").forEach { id ->
             val block = topBarXml.substringAfter("android:id=\"@+id/$id\"").substringBefore("/>")
-            assertTrue("$id must use 44dp width", block.contains("android:layout_width=\"44dp\""))
+            assertTrue("$id must use 48dp touch width", block.contains("android:layout_width=\"48dp\""))
             assertTrue("$id must use 48dp touch height", block.contains("android:layout_height=\"48dp\""))
             assertTrue("$id must use 1dp horizontal inset for 42dp visual width", block.contains("android:insetLeft=\"1dp\"") && block.contains("android:insetRight=\"1dp\""))
             assertTrue("$id must use 3dp vertical inset for 42dp visual height", block.contains("android:insetTop=\"3dp\"") && block.contains("android:insetBottom=\"3dp\""))

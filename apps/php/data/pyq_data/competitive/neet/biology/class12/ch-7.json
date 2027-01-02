@@ -3,7 +3,7 @@
   "chapterId": 7,
   "chapterTitle": "अध्याय 7",
   "chapterTitleEn": "Chapter 7",
-  "totalMcqs": 193,
+  "totalMcqs": 231,
   "mcqs": [
     {
       "id": "12-BI-M-CN-L2-3869",
@@ -55,6 +55,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -65,9 +66,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -148,18 +157,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -214,6 +233,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -224,9 +244,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -306,18 +334,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -371,6 +409,7 @@
         "exam:neet-aligned",
         "has:explanation",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -381,9 +420,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -463,18 +510,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -529,6 +586,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "level:l2",
         "marks:1",
         "mcq",
@@ -539,9 +597,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -622,18 +688,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -696,9 +772,17 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:hots",
@@ -781,18 +865,28 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "NEET": [
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -855,6 +949,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -944,9 +1043,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1016,6 +1123,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1105,9 +1217,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1177,6 +1297,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1266,9 +1391,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1338,6 +1471,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1427,9 +1565,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1499,6 +1645,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1588,9 +1739,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1660,6 +1819,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1749,9 +1913,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1821,6 +1993,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -1910,9 +2087,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -1982,6 +2167,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2071,9 +2261,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2143,6 +2341,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2232,9 +2435,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2304,6 +2515,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2393,9 +2609,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2465,6 +2689,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2554,9 +2783,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2626,6 +2863,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2715,9 +2957,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2787,6 +3037,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -2876,9 +3131,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -2948,6 +3211,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3037,9 +3305,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3109,6 +3385,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3198,9 +3479,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3270,6 +3559,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3359,9 +3653,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3431,6 +3733,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3520,9 +3827,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3592,6 +3907,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3681,9 +4001,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3753,6 +4081,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -3842,9 +4175,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -3914,6 +4255,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4003,9 +4349,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4075,6 +4429,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4164,9 +4523,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4236,6 +4603,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4325,9 +4697,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4397,6 +4777,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4486,9 +4871,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4558,6 +4951,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4647,9 +5045,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4719,6 +5125,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4808,9 +5219,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -4880,6 +5299,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -4969,9 +5393,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5041,6 +5473,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5130,9 +5567,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5202,6 +5647,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5291,9 +5741,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5363,6 +5821,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5452,9 +5915,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5524,6 +5995,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5613,9 +6089,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5685,6 +6169,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5774,9 +6263,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -5846,6 +6343,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -5935,9 +6437,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6007,6 +6517,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6096,9 +6611,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6168,6 +6691,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6257,9 +6785,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6329,6 +6865,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6418,9 +6959,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6490,6 +7039,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6579,9 +7133,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6651,6 +7213,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6740,9 +7307,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6812,6 +7387,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -6901,9 +7481,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -6973,6 +7561,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7062,9 +7655,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7134,6 +7735,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7223,9 +7829,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7295,6 +7909,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7384,9 +8003,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7457,6 +8084,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7543,9 +8175,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7615,6 +8255,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7700,9 +8345,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -7773,6 +8426,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -7859,9 +8517,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -25595,6 +26261,4678 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11540",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t3",
+      "subTopicId": "biology-7-t3-s1",
+      "topicCode": "7.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "आवासीय क्षति एवं विखंडन, अतिदोहन, विदेशी जातियों का आक्रमण और सह-विलुप्तता किसके कारण हैं?",
+      "questionEn": "Habitat loss and fragmentation, over exploitation, alien species invasion and co-extinction are causes for:",
+      "options": [
+        "जैव विविधता क्षति",
+        "जन्म दर",
+        "जनसंख्या विस्फोट",
+        "प्रतिस्पर्धा"
+      ],
+      "optionsEn": [
+        "Biodiversity loss",
+        "Natality",
+        "Population explosion",
+        "Competition"
+      ],
+      "correctIndex": 0,
+      "explanation": "जैव विविधता क्षति के चार मुख्य कारण ('द ईविल क्वार्टेट') हैं: 1. आवासीय क्षति एवं विखंडन 2. अतिदोहन 3. विदेशी जातियों का आक्रमण 4. सह-विलुप्तता।",
+      "explanationEn": "The evil quartet for biodiversity loss are 1. Habitat loss and fragmentation 2. Over exploitation 3. Alien species invasion 4. Co-extinction.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.3.1",
+        "subtype:concept",
+        "topic:7.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11540
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.3",
+          "id": "biology-7-t3",
+          "title": "विकास के प्रमाण क्या हैं?",
+          "titleEn": "What are the Evidences for Evolution?"
+        },
+        "subTopic": {
+          "code": "7.3.1",
+          "id": "biology-7-t3-s1",
+          "title": "जीवाश्म, भ्रूणीय, समजात व समवृत्ति अंग एवं औद्योगिक मेलेनिज्म",
+          "titleEn": "Palaeontological, Embryological, Homologous & Analogous Organs, Industrial Melanism"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11551",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t3",
+      "subTopicId": "biology-7-t3-s1",
+      "topicCode": "7.3.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "लैक्टिक अम्ल किण्वन के दौरान ग्लूकोज से कितनी मात्रा में ऊर्जा मुक्त होती है?",
+      "questionEn": "What amount of energy is released from glucose during lactic acid fermentation",
+      "options": [
+        "लगभग 10%",
+        "7% से कम",
+        "लगभग 15%",
+        "18% से अधिक"
+      ],
+      "optionsEn": [
+        "About 10%",
+        "Less than 7%",
+        "Approximately 15%",
+        "More than 18%"
+      ],
+      "correctIndex": 1,
+      "explanation": "लैक्टिक अम्ल और ऐल्कोहॉलिक किण्वन में 7% से कम ऊर्जा मुक्त होती है।",
+      "explanationEn": "Less than 7% of energy is released in lactic acid and alcoholic fermentation.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2022",
+        "pyq:neet",
+        "pyq:neet:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.3.1",
+        "subtype:concept",
+        "topic:7.3",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11551
+      },
+      "attribution": {
+        "dataset": "neet_mini",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.3",
+          "id": "biology-7-t3",
+          "title": "विकास के प्रमाण क्या हैं?",
+          "titleEn": "What are the Evidences for Evolution?"
+        },
+        "subTopic": {
+          "code": "7.3.1",
+          "id": "biology-7-t3-s1",
+          "title": "जीवाश्म, भ्रूणीय, समजात व समवृत्ति अंग एवं औद्योगिक मेलेनिज्म",
+          "titleEn": "Palaeontological, Embryological, Homologous & Analogous Organs, Industrial Melanism"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11560",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t9",
+      "subTopicId": "biology-7-t9-s1",
+      "topicCode": "7.9.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "लिपिड से संबंधित कथन नीचे दिए गए हैं।",
+      "questionEn": "Following are the statements with reference to 'lipids'.",
+      "options": [
+        "केवल (a) एवं (b)",
+        "केवल (c) एवं (d)",
+        "केवल (b) एवं (c)",
+        "केवल (b) एवं (e)"
+      ],
+      "optionsEn": [
+        "(a) and (b) only",
+        "(c) and (d) only",
+        "(b) and (c) only",
+        "(b) and (e) only"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) केवल (b) एवं (c)",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) (b) and (c) only",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.9.1",
+        "subtype:concept",
+        "topic:7.9",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11560
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.9",
+          "id": "biology-7-t9",
+          "title": "मानव का उद्भव और विकास",
+          "titleEn": "Origin and Evolution of Man"
+        },
+        "subTopic": {
+          "code": "7.9.1",
+          "id": "biology-7-t9-s1",
+          "title": "ड्रायोपिथेकस से होमो सैपियंस तक मानव विकास क्रम",
+          "titleEn": "Dryopithecus, Ramapithecus, Australopithecines, Homo habilis, erectus, Neanderthal & sapiens"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11566",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t2",
+      "subTopicId": "biology-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एडीनोसिन डिएमिनेज की कमी से क्या होता है ?",
+      "questionEn": "Adenosine deaminase deficiency results in:",
+      "options": [
+        "प्रतिरक्षी तंत्र कार्यहीन होना",
+        "पार्किन्सन रोग",
+        "पाचन विकार",
+        "एडीसन रोग"
+      ],
+      "optionsEn": [
+        "Dysfunction of Immune system",
+        "Parkinson's disease",
+        "Digestive disorder",
+        "Addison's disease"
+      ],
+      "correctIndex": 0,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (1) प्रतिरक्षी तंत्र कार्यहीन होना",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (1) Dysfunction of Immune system",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11566
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "biology-7-t2",
+          "title": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+          "titleEn": "Evolution of Life Forms — A Theory"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "biology-7-t2-s1",
+          "title": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण",
+          "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11569",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t2",
+      "subTopicId": "biology-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अर्धसूत्री पूर्वावस्था की कौन सी प्रावस्था का विशिष्ट लक्षण काइएस्मेटा का उपांतीभवन है?",
+      "questionEn": "Which stage of meiotic prophase shows terminalisation of chiasmata as its distinctive feature?",
+      "options": [
+        "तनुपट्ट",
+        "युग्मपट्ट",
+        "पारगतिक्रम",
+        "स्थूलपट्ट"
+      ],
+      "optionsEn": [
+        "Leptotene",
+        "Zygotene",
+        "Diakinesis",
+        "Pachytene"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) पारगतिक्रम",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Diakinesis",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11569
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "biology-7-t2",
+          "title": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+          "titleEn": "Evolution of Life Forms — A Theory"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "biology-7-t2-s1",
+          "title": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण",
+          "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11585",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t7",
+      "subTopicId": "biology-7-t7-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "इरिथ्रोपोइटीन हार्मोन जो आर.बी.सी. के निर्माण को प्रेरित करता है उसका उत्पादन कौन करता है?",
+      "questionEn": "Erythropoietin hormone which stimulates R.B.C. formation is produced by:",
+      "options": [
+        "आग्नाशय की α-कोशिकाएँ",
+        "रोस्ट्रल एडिनोहाइपोफाइसिस की कोशिकाएँ",
+        "अस्थि मज्जा की कोशिकाएँ",
+        "वृक्क की जक्स्टाग्लोमेरुलर कोशिकाएँ"
+      ],
+      "optionsEn": [
+        "Alpha cells of pancreas",
+        "The cells of rostral adenohypophysis",
+        "The cells of bone marrow",
+        "Juxtaglomerular cells of the kidney"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) वृक्क की जक्स्टाग्लोमेरुलर कोशिकाएँ",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Juxtaglomerular cells of the kidney",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11585
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "biology-7-t7",
+          "title": "हार्डी-वाइनबर्ग सिद्धांत",
+          "titleEn": "Hardy-Weinberg Principle"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "biology-7-t7-s1",
+          "title": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार",
+          "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11593",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t2",
+      "subTopicId": "biology-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि एक डी एन ए अणु में एडेनीन की मात्रा 30% है तब थायमीन, ग्वानीन एवं साइटोसीन कितने प्रतिशत होंगे?",
+      "questionEn": "If Adenine makes 30% of the DNA molecule, what will be the percentage of Thymine, Guanine and Cytosine in it?",
+      "options": [
+        "T : 20 ; G : 30 ; C : 20",
+        "T : 20 ; G : 20 ; C : 30",
+        "T : 30 ; G : 20 ; C : 20",
+        "T : 20 ; G : 25 ; C : 25"
+      ],
+      "optionsEn": [
+        "T : 20 ; G : 30 ; C : 20",
+        "T : 20 ; G : 20 ; C : 30",
+        "T : 30 ; G : 20 ; C : 20",
+        "T : 20 ; G : 25 ; C : 25"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) T : 30 ; G : 20 ; C : 20",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) T : 30 ; G : 20 ; C : 20",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11593
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "biology-7-t2",
+          "title": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+          "titleEn": "Evolution of Life Forms — A Theory"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "biology-7-t2-s1",
+          "title": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण",
+          "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11595",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t7",
+      "subTopicId": "biology-7-t7-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कोशिका संधियों को पहचानिए जो पदार्थों को ऊतक से बाहर निकलने से रोकती हैं एवं आसन्न एवं अणुओं के द्रुत स्थानांतरण से पड़ोसी कोशिकाओं के मध्य संचरण स्थापित करती हैं :",
+      "questionEn": "Identify the cell junctions that help to stop substances from leaking across a tissue and facilitate communication with neighbouring cells via rapid transfer of ions and molecules:",
+      "options": [
+        "क्रमशः अंतराली संधि एवं आसंजी संधि",
+        "क्रमशः दृढ़ संधि एवं अंतराली संधि",
+        "क्रमशः आसंजी संधि एवं दृढ़ संधि",
+        "क्रमशः आसंजी संधि एवं अंतराली संधि"
+      ],
+      "optionsEn": [
+        "Gap junctions and Adhering junctions, respectively",
+        "Tight junctions and Gap junctions, respectively",
+        "Adhering junctions and Tight junctions, respectively",
+        "Adhering junctions and Gap junctions, respectively"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) क्रमशः दृढ़ संधि एवं अंतराली संधि",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Tight junctions and Gap junctions, respectively",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11595
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "biology-7-t7",
+          "title": "हार्डी-वाइनबर्ग सिद्धांत",
+          "titleEn": "Hardy-Weinberg Principle"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "biology-7-t7-s1",
+          "title": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार",
+          "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11598",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t1",
+      "subTopicId": "biology-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "द्विबंधी पंकेसर किसमें पाये जाते हैं?",
+      "questionEn": "Diadelphous stamens are found in:",
+      "options": [
+        "चाइना रोज",
+        "नींबू",
+        "मटर",
+        "चाइना रोज और नींबू"
+      ],
+      "optionsEn": [
+        "China rose",
+        "Citrus",
+        "Pea",
+        "China rose and citrus"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) मटर",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Pea",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11598
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "biology-7-t1",
+          "title": "जीवन की उत्पत्ति",
+          "titleEn": "Origin of Life"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "biology-7-t1-s1",
+          "title": "बिग बैंग, ओपैरिन-हाल्डेन रासायनिक विकास एवं एस.एल. मिलर प्रयोग",
+          "titleEn": "Big Bang Theory, Oparin-Haldane Chemical Evolution & S.L. Miller Experiment"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11606",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t7",
+      "subTopicId": "biology-7-t7-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कुछ वंश जैसे कि सिलेजिनेला और साल्विनिया, दो प्रकार के बीजाणु उत्पादित करते हैं। ऐसे पादपों को क्या कहा जाता है?",
+      "questionEn": "Genera like Selaginella and Salvinia produce two kinds of spores. Such plants are known as:",
+      "options": [
+        "होमोस्पोरस",
+        "हेटेरोस्पोरस",
+        "समबीजाणुक",
+        "विषमबीजाणुक"
+      ],
+      "optionsEn": [
+        "Homosporous",
+        "Heterosporous",
+        "Homosorus",
+        "Heterosorus"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) विषमबीजाणुक",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Heterosporous",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11606
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "biology-7-t7",
+          "title": "हार्डी-वाइनबर्ग सिद्धांत",
+          "titleEn": "Hardy-Weinberg Principle"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "biology-7-t7-s1",
+          "title": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार",
+          "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11607",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t9",
+      "subTopicId": "biology-7-t9-s1",
+      "topicCode": "7.9.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन सा कथन सही नहीं है?",
+      "questionEn": "Which of the following statements is not correct?",
+      "options": [
+        "समुद्र में जीवभार का पिरैमिड साधारणतया उल्टा होता है।",
+        "समुद्र में जीवभार का पिरैमिड साधारणतया सीधा होता है।",
+        "ऊर्जा का पिरैमिड सदैव सीधा होता है।",
+        "एक घास भूमि पारितंत्र में संख्या का पिरैमिड सीधा होता है।"
+      ],
+      "optionsEn": [
+        "Pyramid of biomass in sea is generally inverted.",
+        "Pyramid of biomass in sea is generally upright.",
+        "Pyramid of energy is always upright.",
+        "Pyramid of numbers in a grassland ecosystem is upright."
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) समुद्र में जीवभार का पिरैमिड साधारणतया सीधा होता है।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Pyramid of biomass in sea is generally upright.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.9.1",
+        "subtype:concept",
+        "topic:7.9",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11607
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.9",
+          "id": "biology-7-t9",
+          "title": "मानव का उद्भव और विकास",
+          "titleEn": "Origin and Evolution of Man"
+        },
+        "subTopic": {
+          "code": "7.9.1",
+          "id": "biology-7-t9-s1",
+          "title": "ड्रायोपिथेकस से होमो सैपियंस तक मानव विकास क्रम",
+          "titleEn": "Dryopithecus, Ramapithecus, Australopithecines, Homo habilis, erectus, Neanderthal & sapiens"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11609",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t6",
+      "subTopicId": "biology-7-t6-s1",
+      "topicCode": "7.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "पुनर्योगज डी.एन.ए. प्रौद्योगिकी के लिए शुद्धीकरण प्रक्रिया में शीतल इथेनॉल को मिलाने से यह किसे अवक्षेपित करता है?",
+      "questionEn": "During the purification process for recombinant DNA technology, addition of chilled ethanol precipitates out:",
+      "options": [
+        "आर.एन.ए.",
+        "डी.एन.ए.",
+        "हिस्टोन",
+        "पॉलिसैकेराइड"
+      ],
+      "optionsEn": [
+        "RNA",
+        "DNA",
+        "Histones",
+        "Polysaccharides"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) डी.एन.ए.",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) DNA",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.6.1",
+        "subtype:concept",
+        "topic:7.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11609
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.6",
+          "id": "biology-7-t6",
+          "title": "विकास की क्रियाविधि",
+          "titleEn": "Mechanism of Evolution"
+        },
+        "subTopic": {
+          "code": "7.6.1",
+          "id": "biology-7-t6-s1",
+          "title": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत",
+          "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11610",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t7",
+      "subTopicId": "biology-7-t7-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन सा कारक एक समष्टि फाउंडर प्रभाव उत्पन्न करता है?",
+      "questionEn": "Which of the following factor produces a founder effect in a population?",
+      "options": [
+        "प्राकृतिक चयन",
+        "आनुवंशिक पुनर्योजन",
+        "उत्परिवर्तन",
+        "आनुवंशिक विचलन"
+      ],
+      "optionsEn": [
+        "Natural selection",
+        "Genetic recombination",
+        "Mutation",
+        "Genetic drift"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) आनुवंशिक विचलन",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Genetic drift",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11610
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "biology-7-t7",
+          "title": "हार्डी-वाइनबर्ग सिद्धांत",
+          "titleEn": "Hardy-Weinberg Principle"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "biology-7-t7-s1",
+          "title": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार",
+          "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11620",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t7",
+      "subTopicId": "biology-7-t7-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अन्तराजातीय परजीविता को किस प्रकार निरूपित किया जा सकता है ?",
+      "questionEn": "Amensalism (interspecific parasitism) can be represented as:",
+      "options": [
+        "जाति A (-) ; जाति B (0)",
+        "जाति A (+) ; जाति B (+)",
+        "जाति A (-) ; जाति B (-)",
+        "जाति A (+) ; जाति B (0)"
+      ],
+      "optionsEn": [
+        "Species A (-) ; Species B (0)",
+        "Species A (+) ; Species B (+)",
+        "Species A (-) ; Species B (-)",
+        "Species A (+) ; Species B (0)"
+      ],
+      "correctIndex": 0,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (1) जाति A (-) ; जाति B (0)",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (1) Species A (-) ; Species B (0)",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11620
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "biology-7-t7",
+          "title": "हार्डी-वाइनबर्ग सिद्धांत",
+          "titleEn": "Hardy-Weinberg Principle"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "biology-7-t7-s1",
+          "title": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार",
+          "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11622",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t7",
+      "subTopicId": "biology-7-t7-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक पादप के परागकोश से परागकणों के, एक भिन्न पादप के वर्तिकाग्र पर स्थानांतरण के लिए कौन सा शब्द प्रयुक्त होता है जिससे परागण के दौरान वर्तिकाग्र पर आनुवंशिक रूप से भिन्न प्रकार के परागकण लाये जाते हैं?",
+      "questionEn": "The term used for transfer of pollen grains from anthers of one plant to stigma of a different plant which, during pollination, brings genetically different types of pollen grains to stigma, is:",
+      "options": [
+        "परनिषेचन",
+        "सजातपुष्पी परागण",
+        "उन्मील परागणी",
+        "अनुन्मील परागणी"
+      ],
+      "optionsEn": [
+        "Xenogamy",
+        "Geitonogamy",
+        "Chasmogamy",
+        "Cleistogamy"
+      ],
+      "correctIndex": 0,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (1) परनिषेचन",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (1) Xenogamy",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11622
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "biology-7-t7",
+          "title": "हार्डी-वाइनबर्ग सिद्धांत",
+          "titleEn": "Hardy-Weinberg Principle"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "biology-7-t7-s1",
+          "title": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार",
+          "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11624",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t2",
+      "subTopicId": "biology-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कार्बन, नाइट्रोजन, फास्फोरस और कैल्शियम जैसे पोषकों की मृदा में मात्रा, किसी दिये गये समय में कैसे संदर्भित की जाती है?",
+      "questionEn": "The amount of nutrients, such as carbon, nitrogen, phosphorus and calcium present in the soil at any given time, is referred as:",
+      "options": [
+        "चरम अवस्था",
+        "चरम समुदाय",
+        "स्थायी अवस्था",
+        "स्थायी फसल"
+      ],
+      "optionsEn": [
+        "Climax",
+        "Climax community",
+        "Standing state",
+        "Standing crop"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) स्थायी अवस्था",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Standing state",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11624
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "biology-7-t2",
+          "title": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+          "titleEn": "Evolution of Life Forms — A Theory"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "biology-7-t2-s1",
+          "title": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण",
+          "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11625",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t1",
+      "subTopicId": "biology-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सोरघम में CO₂ स्थिरीकरण में पहला स्थायी उत्पाद क्या है?",
+      "questionEn": "The first stable product of CO₂ fixation in sorghum is:",
+      "options": [
+        "पाइरूविक अम्ल",
+        "आक्सैलोऐसिटिक अम्ल",
+        "सक्सीनिक अम्ल",
+        "फास्फोग्लीसरिक अम्ल"
+      ],
+      "optionsEn": [
+        "Pyruvic acid",
+        "Oxaloacetic acid",
+        "Succinic acid",
+        "Phosphoglyceric acid"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) आक्सैलोऐसिटिक अम्ल",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Oxaloacetic acid",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11625
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "biology-7-t1",
+          "title": "जीवन की उत्पत्ति",
+          "titleEn": "Origin of Life"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "biology-7-t1-s1",
+          "title": "बिग बैंग, ओपैरिन-हाल्डेन रासायनिक विकास एवं एस.एल. मिलर प्रयोग",
+          "titleEn": "Big Bang Theory, Oparin-Haldane Chemical Evolution & S.L. Miller Experiment"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11626",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t9",
+      "subTopicId": "biology-7-t9-s1",
+      "topicCode": "7.9.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन सा कथन गलत है?",
+      "questionEn": "Which of the following statements is incorrect?",
+      "options": [
+        "ATP और NADPH + H+ दोनों का गैर चक्रीय प्रकाश फास्फोरिलेशन के दौरान संश्लेषण होता है।",
+        "पीठिका - लैमेली में केवल PS I होता है और NADP रिडक्टेज का अभाव होता है।",
+        "ग्राना लैमेली में PS I और PS II दोनों होते हैं।",
+        "चक्रीय प्रकाश फास्फोरिलेशन में PS I और PS II दोनों शामिल होते हैं।"
+      ],
+      "optionsEn": [
+        "Both ATP and NADPH + H+ are synthesized during non-cyclic photophosphorylation.",
+        "Stroma lamellae have PS I only and lack NADP reductase.",
+        "Grana lamellae have both PS I and PS II.",
+        "Cyclic photophosphorylation involves both PS I and PS II."
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) चक्रीय प्रकाश फास्फोरिलेशन में PS I और PS II दोनों शामिल होते हैं।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Cyclic photophosphorylation involves both PS I and PS II.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.9.1",
+        "subtype:concept",
+        "topic:7.9",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11626
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.9",
+          "id": "biology-7-t9",
+          "title": "मानव का उद्भव और विकास",
+          "titleEn": "Origin and Evolution of Man"
+        },
+        "subTopic": {
+          "code": "7.9.1",
+          "id": "biology-7-t9-s1",
+          "title": "ड्रायोपिथेकस से होमो सैपियंस तक मानव विकास क्रम",
+          "titleEn": "Dryopithecus, Ramapithecus, Australopithecines, Homo habilis, erectus, Neanderthal & sapiens"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11629",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t6",
+      "subTopicId": "biology-7-t6-s1",
+      "topicCode": "7.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जेल पर रखे, एथिडियम ब्रोमाइड से अभिरंजित डी.एन.ए. रज्जुकों को जब यू.वी. विकिरण के अन्तर्गत देखा जाता है तब वे कैसे दिखते हैं ?",
+      "questionEn": "DNA strands on a gel stained with ethidium bromide when viewed under UV radiation, appear as:",
+      "options": [
+        "पीली पट्टियाँ",
+        "चमकीली नारंगी पट्टियाँ",
+        "गहरी लाल पट्टियाँ",
+        "चमकीली नीली पट्टियाँ"
+      ],
+      "optionsEn": [
+        "Yellow bands",
+        "Bright orange bands",
+        "Dark red bands",
+        "Bright blue bands"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) चमकीली नारंगी पट्टियाँ",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Bright orange bands",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.6.1",
+        "subtype:concept",
+        "topic:7.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11629
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.6",
+          "id": "biology-7-t6",
+          "title": "विकास की क्रियाविधि",
+          "titleEn": "Mechanism of Evolution"
+        },
+        "subTopic": {
+          "code": "7.6.1",
+          "id": "biology-7-t6-s1",
+          "title": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत",
+          "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11630",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t1",
+      "subTopicId": "biology-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जेमी किसमें पाये जाते हैं?",
+      "questionEn": "Gemmae are present in:",
+      "options": [
+        "मॉस में",
+        "टेरिडोफाइट में",
+        "कुछ अनावृतबीजीयों में",
+        "कुछ लिवरवर्ट में"
+      ],
+      "optionsEn": [
+        "Mosses",
+        "Pteridophytes",
+        "Some Gymnosperms",
+        "Some Liverworts"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) कुछ लिवरवर्ट में",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Some Liverworts",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11630
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "biology-7-t1",
+          "title": "जीवन की उत्पत्ति",
+          "titleEn": "Origin of Life"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "biology-7-t1-s1",
+          "title": "बिग बैंग, ओपैरिन-हाल्डेन रासायनिक विकास एवं एस.एल. मिलर प्रयोग",
+          "titleEn": "Big Bang Theory, Oparin-Haldane Chemical Evolution & S.L. Miller Experiment"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11631",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t7",
+      "subTopicId": "biology-7-t7-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "पर्यावरण के प्रत्युत्तर में पादप विभिन्न पथों का अनुसरण करते हैं या विभिन्न प्रकार की संरचनाओं के निर्माण के लिए विभिन्न अवस्थाओं का अनुसरण करते हैं। इस क्षमता को क्या कहा जाता है?",
+      "questionEn": "Plants follow different pathways in response to environment or phases of life to form different kinds of structures. This ability is called:",
+      "options": [
+        "प्रत्यास्थता",
+        "नम्यता",
+        "सुघट्यता",
+        "परिपक्वता"
+      ],
+      "optionsEn": [
+        "Elasticity",
+        "Flexibility",
+        "Plasticity",
+        "Maturity"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) सुघट्यता",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Plasticity",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11631
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "biology-7-t7",
+          "title": "हार्डी-वाइनबर्ग सिद्धांत",
+          "titleEn": "Hardy-Weinberg Principle"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "biology-7-t7-s1",
+          "title": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार",
+          "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11635",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t6",
+      "subTopicId": "biology-7-t6-s1",
+      "topicCode": "7.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्न के कौन हार्मोन मोचक आई यू डी का उदाहरण है?",
+      "questionEn": "Which one of the following is an example of Hormone releasing IUD?",
+      "options": [
+        "CuT",
+        "LNG 20",
+        "Cu 7",
+        "मल्टीलोड 375"
+      ],
+      "optionsEn": [
+        "CuT",
+        "LNG 20",
+        "Cu 7",
+        "Multiload 375"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) LNG 20",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) LNG 20",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.6.1",
+        "subtype:concept",
+        "topic:7.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11635
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.6",
+          "id": "biology-7-t6",
+          "title": "विकास की क्रियाविधि",
+          "titleEn": "Mechanism of Evolution"
+        },
+        "subTopic": {
+          "code": "7.6.1",
+          "id": "biology-7-t6-s1",
+          "title": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत",
+          "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11638",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t1",
+      "subTopicId": "biology-7-t1-s1",
+      "topicCode": "7.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "ओड्डी अवरोधिनी कहाँ उपस्थित होती है?",
+      "questionEn": "Sphincter of Oddi is present at:",
+      "options": [
+        "जिक्रोव संधि",
+        "यकृत आमाशयी वाहिनी एवं ग्रहणी संधि",
+        "जठर-ग्रसिका संधि",
+        "आमाशद्वार एवं ग्रहणी संधि"
+      ],
+      "optionsEn": [
+        "Ileo-caecal junction",
+        "Junction of hepato-pancreatic duct and duodenum",
+        "Gastro-oesophageal junction",
+        "Junction of stomach and duodenum"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) यकृत आमाशयी वाहिनी एवं ग्रहणी संधि",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Junction of hepato-pancreatic duct and duodenum",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.1.1",
+        "subtype:concept",
+        "topic:7.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11638
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.1",
+          "id": "biology-7-t1",
+          "title": "जीवन की उत्पत्ति",
+          "titleEn": "Origin of Life"
+        },
+        "subTopic": {
+          "code": "7.1.1",
+          "id": "biology-7-t1-s1",
+          "title": "बिग बैंग, ओपैरिन-हाल्डेन रासायनिक विकास एवं एस.एल. मिलर प्रयोग",
+          "titleEn": "Big Bang Theory, Oparin-Haldane Chemical Evolution & S.L. Miller Experiment"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11639",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t9",
+      "subTopicId": "biology-7-t9-s1",
+      "topicCode": "7.9.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अंत:झिल्लिका तंत्र में कौन से कोशिकांग सम्मिलित होते हैं?",
+      "questionEn": "Which are the organelles included in the endomembrane system?",
+      "options": [
+        "अंतर्द्रव्यी जालिका, सूत्रकणिका, राइबोसोम एवं लयनकाय",
+        "अंतर्द्रव्यी जालिका, गॉल्जी सम्मिश्र, लयनकाय एवं रसधानी",
+        "गॉल्जी सम्मिश्र, सूत्रकणिका, राइबोसोम एवं लयनकाय",
+        "गॉल्जी सम्मिश्र, अंतर्द्रव्यी जालिका, सूत्रकणिका एवं लयनकाय"
+      ],
+      "optionsEn": [
+        "Endoplasmic reticulum, Mitochondria, Ribosomes and Lysosomes",
+        "Endoplasmic reticulum, Golgi complex, Lysosomes and Vacuoles",
+        "Golgi complex, Mitochondria, Ribosomes and Lysosomes",
+        "Golgi complex, Endoplasmic reticulum, Mitochondria and Lysosomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) अंतर्द्रव्यी जालिका, गॉल्जी सम्मिश्र, लयनकाय एवं रसधानी",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Endoplasmic reticulum, Golgi complex, Lysosomes and Vacuoles",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.9.1",
+        "subtype:concept",
+        "topic:7.9",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11639
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.9",
+          "id": "biology-7-t9",
+          "title": "मानव का उद्भव और विकास",
+          "titleEn": "Origin and Evolution of Man"
+        },
+        "subTopic": {
+          "code": "7.9.1",
+          "id": "biology-7-t9-s1",
+          "title": "ड्रायोपिथेकस से होमो सैपियंस तक मानव विकास क्रम",
+          "titleEn": "Dryopithecus, Ramapithecus, Australopithecines, Homo habilis, erectus, Neanderthal & sapiens"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11640",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t6",
+      "subTopicId": "biology-7-t6-s1",
+      "topicCode": "7.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कोशिकाओं के एक क्लोन में रेडियोधर्मी प्रोब से इसके डी.एन.ए. का संकरण कर और उसके बाद ऑटोरेडियोग्राफी प्रयुक्त कर इसकी पहचान कर कैंसर उत्पन्न करने वाली उत्परिवर्तित जीन का पता लगाना आजकल संभव है क्योंकि :",
+      "questionEn": "Now a days it is possible to detect the mutated gene causing cancer by allowing radioactive probe to hybridise its DNA in a clone of cells, followed by its detection using autoradiography because:",
+      "options": [
+        "उत्परिवर्तित जीन फोटोग्राफिक फिल्म पर आंशिक रूप में आती है।",
+        "उत्परिवर्तित जीन फोटोग्राफिक फिल्म पर पूर्ण और स्पष्ट रूप में आती है।",
+        "उत्परिवर्तित जीन फोटोग्राफिक फिल्म पर नहीं आती क्योंकि प्रोब में इसका कोई पूरक नहीं है।",
+        "उत्परिवर्तित जीन फोटोग्राफिक फिल्म पर नहीं आती क्योंकि प्रोब में इसका पूरक होता है।"
+      ],
+      "optionsEn": [
+        "mutated gene partially appears on a photographic film.",
+        "mutated gene completely and clearly appears on a photographic film.",
+        "mutated gene does not appear on a photographic film as the probe has no complementarity with it.",
+        "mutated gene does not appear on photographic film as the probe has complementarity with it."
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) उत्परिवर्तित जीन फोटोग्राफिक फिल्म पर नहीं आती क्योंकि प्रोब में इसका कोई पूरक नहीं है।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) mutated gene does not appear on a photographic film as the probe has no complementarity with it.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.6.1",
+        "subtype:concept",
+        "topic:7.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11640
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.6",
+          "id": "biology-7-t6",
+          "title": "विकास की क्रियाविधि",
+          "titleEn": "Mechanism of Evolution"
+        },
+        "subTopic": {
+          "code": "7.6.1",
+          "id": "biology-7-t6-s1",
+          "title": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत",
+          "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11641",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t2",
+      "subTopicId": "biology-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "डी.एन.ए. अंगुलिछापी में डी.एन.ए. अनुक्रम में कुछ विशिष्ट स्थानों में भिन्नताओं की पहचान की जाती है। इन विशिष्ट स्थानों को क्या कहा जाता है?",
+      "questionEn": "DNA fingerprinting involves identifying differences in some specific regions in DNA sequence, called as:",
+      "options": [
+        "अनुषंगी डी.एन.ए.",
+        "पुनरावृत्ति डी.एन.ए.",
+        "एकल न्यूक्लियोटाइड",
+        "बहुरूपीय डी.एन.ए."
+      ],
+      "optionsEn": [
+        "Satellite DNA",
+        "Repetitive DNA",
+        "Single nucleotides",
+        "Polymorphic DNA"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) पुनरावृत्ति डी.एन.ए.",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Repetitive DNA",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11641
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "biology-7-t2",
+          "title": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+          "titleEn": "Evolution of Life Forms — A Theory"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "biology-7-t2-s1",
+          "title": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण",
+          "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11652",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t9",
+      "subTopicId": "biology-7-t9-s1",
+      "topicCode": "7.9.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन सा कथन सही है?",
+      "questionEn": "Which of the following statements is correct?",
+      "options": [
+        "दो कोशिकाओं के संलयन को केन्द्रक संलयन कहा जाता है।",
+        "अचल युग्मकों पर दो चल युग्मकों के बीच जीवद्रव्य के संलयन को कोशिका द्रव्य-लयन कहा जाता है।",
+        "जो जीव जीवित पादपों पर निर्भर होते हैं उन्हें मृतोपजीवी कहा जाता है।",
+        "कुछ जीव वायुमंडलीय नाइट्रोजन के आच्छाद कोशिका कही जाने वाली विशिष्ट कोशिकाओं में स्थिरीकृत कर सकते हैं।"
+      ],
+      "optionsEn": [
+        "Fusion of two cells is called Karyogamy.",
+        "Fusion of protoplasms between two motile or non-motile gametes is called plasmogamy.",
+        "Organisms that depend on living plants are called saprophytes.",
+        "Some of the organisms can fix atmospheric nitrogen in specialized cells called sheath cells."
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) अचल युग्मकों पर दो चल युग्मकों के बीच जीवद्रव्य के संलयन को कोशिका द्रव्य-लयन कहा जाता है।",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Fusion of protoplasms between two motile or non-motile gametes is called plasmogamy.",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.9.1",
+        "subtype:concept",
+        "topic:7.9",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11652
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.9",
+          "id": "biology-7-t9",
+          "title": "मानव का उद्भव और विकास",
+          "titleEn": "Origin and Evolution of Man"
+        },
+        "subTopic": {
+          "code": "7.9.1",
+          "id": "biology-7-t9-s1",
+          "title": "ड्रायोपिथेकस से होमो सैपियंस तक मानव विकास क्रम",
+          "titleEn": "Dryopithecus, Ramapithecus, Australopithecines, Homo habilis, erectus, Neanderthal & sapiens"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11653",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t9",
+      "subTopicId": "biology-7-t9-s1",
+      "topicCode": "7.9.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किन कुलों के युग्म में उनके कुछ सदस्यों में परागकणों की जीवनक्षमता, उनके मुक्त होने के बाद महीनों तक रहती है?",
+      "questionEn": "In some members of which of the following pairs of families, pollen grains retain their viability for months after release?",
+      "options": [
+        "पोएसी, रोजेसी",
+        "पोएसी, लेग्युमिनोसी",
+        "पोएसी, सोलेनेसी",
+        "रोजेसी, लेग्युमिनोसी"
+      ],
+      "optionsEn": [
+        "Poaceae ; Rosaceae",
+        "Poaceae ; Leguminosae",
+        "Poaceae ; Solanaceae",
+        "Rosaceae ; Leguminosae"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) रोजेसी, लेग्युमिनोसी",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Rosaceae ; Leguminosae",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.9.1",
+        "subtype:concept",
+        "topic:7.9",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11653
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.9",
+          "id": "biology-7-t9",
+          "title": "मानव का उद्भव और विकास",
+          "titleEn": "Origin and Evolution of Man"
+        },
+        "subTopic": {
+          "code": "7.9.1",
+          "id": "biology-7-t9-s1",
+          "title": "ड्रायोपिथेकस से होमो सैपियंस तक मानव विकास क्रम",
+          "titleEn": "Dryopithecus, Ramapithecus, Australopithecines, Homo habilis, erectus, Neanderthal & sapiens"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11654",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t2",
+      "subTopicId": "biology-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक विशिष्ट पहचान अनुक्रम जो एंडोन्यूक्लिएज द्वारा डी एन ए की विशिष्ट स्थिति पर काटने के लिए पहचाना जाता है, क्या कहलाता है ?",
+      "questionEn": "A specific recognition sequence identified by endonucleases to make cuts at specific positions within the DNA is:",
+      "options": [
+        "(1) अपक्रमित प्रारम्भक अनुक्रम",
+        "(2) ओकाजाकी अनुक्रम",
+        "(3) पैलीन्ड्रोमिक न्यूक्लिओटाइड अनुक्रम",
+        "(4) बहु (ए) पुच्छल अनुक्रम"
+      ],
+      "optionsEn": [
+        "(1) Degenerate primer sequence",
+        "(2) Okazaki sequences",
+        "(3) Palindromic Nucleotide sequences",
+        "(4) Poly(A) tail sequences"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) (3) पैलीन्ड्रोमिक न्यूक्लिओटाइड अनुक्रम",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) (3) Palindromic Nucleotide sequences",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11654
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "biology-7-t2",
+          "title": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+          "titleEn": "Evolution of Life Forms — A Theory"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "biology-7-t2-s1",
+          "title": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण",
+          "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11661",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t6",
+      "subTopicId": "biology-7-t6-s1",
+      "topicCode": "7.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सक्कस एंटेरिकस का संदर्भ है :",
+      "questionEn": "Succus entericus is referred to as:",
+      "options": [
+        "आमाशयी रस से",
+        "आंत्र रस से",
+        "जठर रस से",
+        "काइम से"
+      ],
+      "optionsEn": [
+        "Stomach juice",
+        "Intestinal juice",
+        "Gastric juice",
+        "Chyme"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) आंत्र रस से",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Intestinal juice",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.6.1",
+        "subtype:concept",
+        "topic:7.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11661
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.6",
+          "id": "biology-7-t6",
+          "title": "विकास की क्रियाविधि",
+          "titleEn": "Mechanism of Evolution"
+        },
+        "subTopic": {
+          "code": "7.6.1",
+          "id": "biology-7-t6-s1",
+          "title": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत",
+          "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11664",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t2",
+      "subTopicId": "biology-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "फलमक्खी की प्रत्येक कोशिका में 8 गुणसूत्र (2n) होते हैं। यदि सूत्री विभाजन की अंतरावस्था की G₁ प्रावस्था में गुणसूत्रों की संख्या 8 है तब S-प्रावस्था के बाद गुणसूत्रों की संख्या क्या होगी ?",
+      "questionEn": "The fruit fly has 8 chromosomes (2n) in each cell. During interphase of Mitosis if the number of chromosomes at G₁ phase is 8, what would be the number of chromosomes after S phase?",
+      "options": [
+        "8",
+        "16",
+        "4",
+        "32"
+      ],
+      "optionsEn": [
+        "8",
+        "16",
+        "4",
+        "32"
+      ],
+      "correctIndex": 0,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (1) 8",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (1) 8",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11664
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "biology-7-t2",
+          "title": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+          "titleEn": "Evolution of Life Forms — A Theory"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "biology-7-t2-s1",
+          "title": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण",
+          "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11666",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t6",
+      "subTopicId": "biology-7-t6-s1",
+      "topicCode": "7.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक नर और मादा दोनों दात्र कोशिका अरक्तता के जीन के लिए विषमयुग्मजी हैं के संकरण से उत्पन्न संतति का कितना प्रतिशत रोगयुक्त होगा ?",
+      "questionEn": "In a cross between a male and female, both heterozygous for sickle cell anaemia gene, what percentage of the progeny will be diseased?",
+      "options": [
+        "50%",
+        "75%",
+        "25%",
+        "100%"
+      ],
+      "optionsEn": [
+        "50%",
+        "75%",
+        "25%",
+        "100%"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) 25%",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) 25%",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.6.1",
+        "subtype:concept",
+        "topic:7.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11666
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.6",
+          "id": "biology-7-t6",
+          "title": "विकास की क्रियाविधि",
+          "titleEn": "Mechanism of Evolution"
+        },
+        "subTopic": {
+          "code": "7.6.1",
+          "id": "biology-7-t6-s1",
+          "title": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत",
+          "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11683",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t2",
+      "subTopicId": "biology-7-t2-s1",
+      "topicCode": "7.2.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से अर्धसूत्री विभाजन की किस अवस्था में गुणसूत्रबिन्दु का विभाजन होता है?",
+      "questionEn": "Which of the following stages of meiosis involves division of centromere?",
+      "options": [
+        "मध्यावस्था - I",
+        "मध्यावस्था - II",
+        "पश्चावस्था - II",
+        "अंत्यावस्था - II"
+      ],
+      "optionsEn": [
+        "Metaphase I",
+        "Metaphase II",
+        "Anaphase II",
+        "Telophase II"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) पश्चावस्था - II",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Anaphase II",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.2.1",
+        "subtype:concept",
+        "topic:7.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11683
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.2",
+          "id": "biology-7-t2",
+          "title": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+          "titleEn": "Evolution of Life Forms — A Theory"
+        },
+        "subTopic": {
+          "code": "7.2.1",
+          "id": "biology-7-t2-s1",
+          "title": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण",
+          "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11685",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t8",
+      "subTopicId": "biology-7-t8-s1",
+      "topicCode": "7.8.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन सा पादप उभयलिंगाश्रयी है?",
+      "questionEn": "Which of the following plants is monoecious?",
+      "options": [
+        "कैरिका पपाया",
+        "कारा",
+        "मार्केशिया पालिमार्फा",
+        "साइकस सर्सिनेलिस"
+      ],
+      "optionsEn": [
+        "Carica papaya",
+        "Chara",
+        "Marchantia polymorpha",
+        "Cycas circinalis"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) कारा",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Chara",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.8.1",
+        "subtype:concept",
+        "topic:7.8",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11685
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.8",
+          "id": "biology-7-t8",
+          "title": "विकास का एक संक्षिप्त विवरण",
+          "titleEn": "A Brief Account of Evolution"
+        },
+        "subTopic": {
+          "code": "7.8.1",
+          "id": "biology-7-t8-s1",
+          "title": "भूवैज्ञानिक समय सारणी: पादप व जंतु विकास क्रम",
+          "titleEn": "Geological Time Scale: Plants, Invertebrates, Fishes, Amphibians, Reptiles & Mammals"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11687",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t6",
+      "subTopicId": "biology-7-t6-s1",
+      "topicCode": "7.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन एक, पी.सी.आर.(पॉलिमरेज श्रृंखला अभिक्रिया) का एक अनुप्रयोग नहीं है?",
+      "questionEn": "Which of the following is not an application of PCR (Polymerase Chain Reaction)?",
+      "options": [
+        "आणविक निदान",
+        "जीन प्रवर्धन",
+        "पृथक किये गये प्रोटीन का शुद्धीकरण",
+        "जीन उत्परिवर्तन का पता लगाना"
+      ],
+      "optionsEn": [
+        "Molecular diagnosis",
+        "Gene amplification",
+        "Purification of isolated protein",
+        "Detection of gene mutation"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) पृथक किये गये प्रोटीन का शुद्धीकरण",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Purification of isolated protein",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.6.1",
+        "subtype:concept",
+        "topic:7.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11687
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.6",
+          "id": "biology-7-t6",
+          "title": "विकास की क्रियाविधि",
+          "titleEn": "Mechanism of Evolution"
+        },
+        "subTopic": {
+          "code": "7.6.1",
+          "id": "biology-7-t6-s1",
+          "title": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत",
+          "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11689",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t7",
+      "subTopicId": "biology-7-t7-s1",
+      "topicCode": "7.7.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एक खेत में घासपात को समाप्त करने के लिए कौन सा पादप हारमोन उपयोग में लाया जाता है?",
+      "questionEn": "Which plant hormone is used to destroy weeds in a field?",
+      "options": [
+        "आई.ए.ए.",
+        "एन.ए.ए.",
+        "2, 4-डी",
+        "आई.बी.ए."
+      ],
+      "optionsEn": [
+        "IAA",
+        "NAA",
+        "2, 4-D",
+        "IBA"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) 2, 4-डी",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) 2, 4-D",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.7.1",
+        "subtype:concept",
+        "topic:7.7",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11689
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.7",
+          "id": "biology-7-t7",
+          "title": "हार्डी-वाइनबर्ग सिद्धांत",
+          "titleEn": "Hardy-Weinberg Principle"
+        },
+        "subTopic": {
+          "code": "7.7.1",
+          "id": "biology-7-t7-s1",
+          "title": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार",
+          "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11690",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t9",
+      "subTopicId": "biology-7-t9-s1",
+      "topicCode": "7.9.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन से शैवाल कैराजीन उत्पन्न करते हैं?",
+      "questionEn": "Which of the following algae produce carrageen?",
+      "options": [
+        "हरित शैवाल",
+        "भूरे शैवाल",
+        "लाल शैवाल",
+        "नील-हरित शैवाल"
+      ],
+      "optionsEn": [
+        "Green algae",
+        "Brown algae",
+        "Red algae",
+        "Blue-green algae"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) लाल शैवाल",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Red algae",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.9.1",
+        "subtype:concept",
+        "topic:7.9",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11690
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.9",
+          "id": "biology-7-t9",
+          "title": "मानव का उद्भव और विकास",
+          "titleEn": "Origin and Evolution of Man"
+        },
+        "subTopic": {
+          "code": "7.9.1",
+          "id": "biology-7-t9-s1",
+          "title": "ड्रायोपिथेकस से होमो सैपियंस तक मानव विकास क्रम",
+          "titleEn": "Dryopithecus, Ramapithecus, Australopithecines, Homo habilis, erectus, Neanderthal & sapiens"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-BI-M-CN-L3-11691",
+      "chapterId": 7,
+      "chapterTitle": "विकास",
+      "chapterTitleEn": "Evolution",
+      "topicId": "biology-7-t6",
+      "subTopicId": "biology-7-t6-s1",
+      "topicCode": "7.6.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "पादप कोशिकाओं में किसके द्वारा उत्परिवर्तन प्रेरित किया जा सकता है?",
+      "questionEn": "Mutations in plant cells can be induced by:",
+      "options": [
+        "काइनेटिन",
+        "अवरक्त किरणें",
+        "गामा किरणें",
+        "जियेटिन"
+      ],
+      "optionsEn": [
+        "Kinetin",
+        "Infrared rays",
+        "Gamma rays",
+        "Zeatin"
+      ],
+      "correctIndex": 2,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (3) गामा किरणें",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (3) Gamma rays",
+      "tags": [
+        "board:all",
+        "chapter:ch07",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:7.6.1",
+        "subtype:concept",
+        "topic:7.6",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11691
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 7,
+          "code": "CH07",
+          "title": "विकास",
+          "titleEn": "Evolution"
+        },
+        "topic": {
+          "code": "7.6",
+          "id": "biology-7-t6",
+          "title": "विकास की क्रियाविधि",
+          "titleEn": "Mechanism of Evolution"
+        },
+        "subTopic": {
+          "code": "7.6.1",
+          "id": "biology-7-t6-s1",
+          "title": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत",
+          "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

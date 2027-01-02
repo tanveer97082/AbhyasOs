@@ -3,7 +3,7 @@
   "chapterId": 12,
   "chapterTitle": "अध्याय 12",
   "chapterTitleEn": "Chapter 12",
-  "totalMcqs": 220,
+  "totalMcqs": 224,
   "mcqs": [
     {
       "id": "11-PH-M-EX-L3-0801",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -328,10 +344,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -409,6 +433,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -497,10 +525,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -578,6 +614,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -666,10 +706,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -27487,6 +27535,506 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10781",
+      "chapterId": 12,
+      "chapterTitle": "अणुगति सिद्धान्त",
+      "chapterTitleEn": "Kinetic Theory",
+      "topicId": "physicscb11-12-t1",
+      "subTopicId": "physicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "किसी निश्चित ताप पर एक द्विपरमाणुक गैस की वर्ग-माध्य-मूल (r.m.s.) चाल और r.m.s. कोणीय चाल का अनुपात है: (मान लीजिए m = एक अणु का द्रव्यमान, I = अणुओं का जड़त्व आघूर्ण)",
+      "questionEn": "The ratio of r.m.s. speed to the r.m.s. angular speed of a\ndiatomic gas at certain temperature is:(assume m= mass of one molecule,\nI = moment of inertia of the molecules)",
+      "options": [
+        "$\\sqrt{\\frac{3}{2}}$",
+        "$\\sqrt{\\frac{3I}{2M}}$",
+        "$\\sqrt{\\frac{3I}{2m}}$",
+        "1"
+      ],
+      "optionsEn": [
+        "$\\sqrt{\\frac{3}{2}}$",
+        "$\\sqrt{\\frac{3I}{2M}}$",
+        "$\\sqrt{\\frac{3I}{2m}}$",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{1}{2}{mV}^{2} = \\frac{3}{2}kT$\n$\\frac{1}{2}I\\omega^{2} = \\frac{2}{2}kT$\n$\\frac{V}{\\omega} = \\sqrt{\\frac{3I}{2m}}$",
+      "explanationEn": "$\\frac{1}{2}{mV}^{2} = \\frac{3}{2}kT$\n$\\frac{1}{2}I\\omega^{2} = \\frac{2}{2}kT$\n$\\frac{V}{\\omega} = \\sqrt{\\frac{3I}{2m}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10781
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "अणुगति सिद्धान्त",
+          "titleEn": "Kinetic Theory"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "physics-12-t1",
+          "title": "अल्फा-कण प्रकीर्णन एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-Particle Scattering & Atomic Spectra"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "physics-12-t1-s1",
+          "title": "रदरफोर्ड का नाभिकीय मॉडल, निकटतम पहुँच की दूरी एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom (12.2) & Atomic Spectra (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10842",
+      "chapterId": 12,
+      "chapterTitle": "अणुगति सिद्धान्त",
+      "chapterTitleEn": "Kinetic Theory",
+      "topicId": "physicscb11-12-t1",
+      "subTopicId": "physicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "हीलियम गैस के n मोल और ऑक्सीजन गैस (अणुओं को दृढ़ मानते हुए) के 2n मोल के मिश्रण को एक आदर्श गैस के रूप में मानें। इसका CP/CV मान होगा:",
+      "questionEn": "Consider a mixture of n moles of helium gas and 2n moles of\noxygen gas (molecules taken to be rigid)as an ideal gas. Its CP/CV value\nwill be:",
+      "options": [
+        "$\\frac{23}{15}$",
+        "$\\frac{40}{27}$",
+        "$\\frac{67}{45}$",
+        "$\\frac{19}{13}$"
+      ],
+      "optionsEn": [
+        "$\\frac{23}{15}$",
+        "$\\frac{40}{27}$",
+        "$\\frac{67}{45}$",
+        "$\\frac{19}{13}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\gamma_{mix} = \\frac{n_{1}C_{p_{1}} + n_{2}C_{p_{2}}}{n_{1}C_{v_{1}} + n_{2}c_{v_{2}}}$\n$= \\frac{n\\left( \\frac{5}{2}R \\right) + 2n\\left( \\frac{7}{2}R \\right)}{n\\left( \\frac{3}{2}R \\right) + 2n\\left( \\frac{5}{2}R \\right)}$\n$= \\frac{5 + 14}{3 + 10} = \\frac{19}{13}$",
+      "explanationEn": "$\\gamma_{mix} = \\frac{n_{1}C_{p_{1}} + n_{2}C_{p_{2}}}{n_{1}C_{v_{1}} + n_{2}c_{v_{2}}}$\n$= \\frac{n\\left( \\frac{5}{2}R \\right) + 2n\\left( \\frac{7}{2}R \\right)}{n\\left( \\frac{3}{2}R \\right) + 2n\\left( \\frac{5}{2}R \\right)}$\n$= \\frac{5 + 14}{3 + 10} = \\frac{19}{13}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10842
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "अणुगति सिद्धान्त",
+          "titleEn": "Kinetic Theory"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "physics-12-t1",
+          "title": "अल्फा-कण प्रकीर्णन एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-Particle Scattering & Atomic Spectra"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "physics-12-t1-s1",
+          "title": "रदरफोर्ड का नाभिकीय मॉडल, निकटतम पहुँच की दूरी एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom (12.2) & Atomic Spectra (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10847",
+      "chapterId": 12,
+      "chapterTitle": "अणुगति सिद्धान्त",
+      "chapterTitleEn": "Kinetic Theory",
+      "topicId": "physicscb11-12-t1",
+      "subTopicId": "physicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "हाइड्रोजन के दो मोल को हीलियम के n मोल के साथ मिलाया जाता है। मिश्रण में गैस अणुओं की वर्ग माध्य मूल चाल मिश्रण में ध्वनि की चाल की $\\sqrt{2}$ गुनी है। तब n का मान है।",
+      "questionEn": "Two moles of hydrogen are mixed with n moles of helium. The root\nmean square speed of gas molecules in the mixture is $\\sqrt{2}$ times\nthe speed of sound in the mixture. Then n is.",
+      "options": [
+        "3",
+        "2",
+        "1.5",
+        "2.5"
+      ],
+      "optionsEn": [
+        "3",
+        "2",
+        "1.5",
+        "2.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$V_{rms} = \\sqrt{\\frac{3RT}{M_{mix}}}$\n$V_{sound\\ } = \\sqrt{\\frac{\\gamma RT}{M_{mix}}}$\n$V_{rms} = \\sqrt{2}V_{sound\\ }$\n$\\sqrt{\\frac{3RT}{M_{mix}}} = \\sqrt{2}\\sqrt{\\frac{\\gamma RT}{M_{mix}}}$\n$\\gamma_{mix} = \\frac{3}{2}$\n$\\gamma_{mix} = \\frac{n_{1}C_{P_{1}} + n_{2}C_{P_{2}}}{n_{1}C_{v_{1}} + n_{2}C_{v_{2}}}$\n$\\frac{3}{2} = \\frac{2 \\times \\frac{7R}{2} + n \\times \\frac{5R}{2}}{2 \\times \\frac{5R}{2} + n \\times \\frac{3R}{2}}$\n$\\Rightarrow \\frac{3}{2} = \\frac{14 + 5n}{10 + 3n}$\n$\\Rightarrow 30 + 9n = 28 + 10n$\n$\\Rightarrow n = 2$",
+      "explanationEn": "$V_{rms} = \\sqrt{\\frac{3RT}{M_{mix}}}$\n$V_{sound\\ } = \\sqrt{\\frac{\\gamma RT}{M_{mix}}}$\n$V_{rms} = \\sqrt{2}V_{sound\\ }$\n$\\sqrt{\\frac{3RT}{M_{mix}}} = \\sqrt{2}\\sqrt{\\frac{\\gamma RT}{M_{mix}}}$\n$\\gamma_{mix} = \\frac{3}{2}$\n$\\gamma_{mix} = \\frac{n_{1}C_{P_{1}} + n_{2}C_{P_{2}}}{n_{1}C_{v_{1}} + n_{2}C_{v_{2}}}$\n$\\frac{3}{2} = \\frac{2 \\times \\frac{7R}{2} + n \\times \\frac{5R}{2}}{2 \\times \\frac{5R}{2} + n \\times \\frac{3R}{2}}$\n$\\Rightarrow \\frac{3}{2} = \\frac{14 + 5n}{10 + 3n}$\n$\\Rightarrow 30 + 9n = 28 + 10n$\n$\\Rightarrow n = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10847
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "अणुगति सिद्धान्त",
+          "titleEn": "Kinetic Theory"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "physics-12-t1",
+          "title": "अल्फा-कण प्रकीर्णन एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-Particle Scattering & Atomic Spectra"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "physics-12-t1-s1",
+          "title": "रदरफोर्ड का नाभिकीय मॉडल, निकटतम पहुँच की दूरी एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom (12.2) & Atomic Spectra (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-PH-M-CN-L3-10849",
+      "chapterId": 12,
+      "chapterTitle": "अणुगति सिद्धान्त",
+      "chapterTitleEn": "Kinetic Theory",
+      "topicId": "physicscb11-12-t1",
+      "subTopicId": "physicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "नियत आयतन के एक पात्र में तापमान T पर साम्यावस्था में एक मोल हाइड्रोजन और एक मोल हीलियम का मिश्रण है। गैसों को आदर्श मानते हुए, सही कथन है (हैं)",
+      "questionEn": "A container of fixed volume has a mixture of one mole of hydrogen\nand one mole of helium in equilibrium at temperature T. Assuming the\ngases are ideal, the correct statement(s) is (are)",
+      "options": [
+        "गैस मिश्रण के प्रति मोल की औसत ऊर्जा 2RT है।",
+        "गैस मिश्रण में ध्वनि की चाल और हीलियम गैस में ध्वनि की चाल का अनुपात $\\sqrt{6/5}$ है",
+        "हीलियम परमाणुओं की rms चाल और हाइड्रोजन अणुओं की rms चाल का अनुपात $1/\\sqrt{2}$ है",
+        "उपरोक्त सभी"
+      ],
+      "optionsEn": [
+        "The average energy per mole of the gas mixture is 2RT.",
+        "The ratio of speed of sound in the gas mixture to that in helium\ngas is $\\sqrt{6/5}$",
+        "The ratio of the rms speed of helium atoms to that of hydrogen\nmolecules is $1/\\sqrt{2}$",
+        "$\\ $All of the above"
+      ],
+      "correctIndex": 3,
+      "explanation": "हाइड्रोजन के लिए, $n_{1} = 1,C_{v,} = \\frac{5}{2}R$\nगैसों के मिश्रण के लिए,\n$C_{v} = \\frac{n_{1}C_{V,} + n_{2}C_{V_{2}}}{n_{1} + n_{2}}$\n$= \\frac{1 \\times \\frac{5}{2}R + 1 \\times \\frac{3}{2}R}{1 + 1} = 2R$\n$C_{P} = C_{v} + R = 3R,\\gamma_{mix} = \\frac{C_{P}}{C_{v}} = \\frac{3}{2}$\nसाथ ही, $\\gamma_{mx} = 1 + \\frac{2}{f} \\Rightarrow \\frac{3}{2} = 1 + \\frac{2}{f}\\therefore f = 4$\n$\\therefore$ प्रति मोल औसत ऊर्जा $= \\frac{1}{2}fRT = 2RT$\n$M_{\\max} = \\frac{n_{1}M_{1} + n_{2}M_{2}}{n_{1} + n_{2}} = \\frac{1 \\times 2 + 1 \\times 4}{1 + 1} = 3gm{ol}^{- 1}$\nकिसी गैस में ध्वनि की चाल, $v = \\sqrt{\\frac{\\gamma RT}{M}}$\nT के दिए गए मान के लिए, $v \\propto \\sqrt{\\frac{\\gamma}{M}}$\nतापमान T पर गैस अणु की rms चाल निम्न द्वारा दी जाती है\n$T,v \\propto \\sqrt{\\frac{\\gamma}{M}}$\nT के दिए गए मान के लिए, $v_{rms'}$",
+      "explanationEn": "$\\ $For hydrogen,$\\ n_{1} = 1,C_{v,} = \\frac{5}{2}R$\n For mixture of gases,\n$C_{v} = \\frac{n_{1}C_{V,} + n_{2}C_{V_{2}}}{n_{1} + n_{2}}$\n$= \\frac{1 \\times \\frac{5}{2}R + 1 \\times \\frac{3}{2}R}{1 + 1} = 2R$\n$C_{P} = C_{v} + R = 3R,\\gamma_{mix} = \\frac{C_{P}}{C_{v}} = \\frac{3}{2}$\nAlso, $\\gamma_{mx} = 1 + \\frac{2}{f} \\Rightarrow \\frac{3}{2} = 1 + \\frac{2}{f}\\therefore f = 4$\n$\\therefore$ Average energy per mole $= \\frac{1}{2}fRT = 2RT$\n$M_{\\max} = \\frac{n_{1}M_{1} + n_{2}M_{2}}{n_{1} + n_{2}} = \\frac{1 \\times 2 + 1 \\times 4}{1 + 1} = 3gm{ol}^{- 1}$\n Speed of sound in a gas, $v = \\sqrt{\\frac{\\gamma RT}{M}}$\nFor a given value of T,v$\\propto \\sqrt{\\frac{\\gamma}{M}}$\n Rms speed of a gas molecule at temperature T is given by \n$T,v \\propto \\sqrt{\\frac{\\gamma}{M}}$\n For a given value of T,$\\ v_{rms",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:physics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "PH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10849
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "अणुगति सिद्धान्त",
+          "titleEn": "Kinetic Theory"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "physics-12-t1",
+          "title": "अल्फा-कण प्रकीर्णन एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-Particle Scattering & Atomic Spectra"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "physics-12-t1-s1",
+          "title": "रदरफोर्ड का नाभिकीय मॉडल, निकटतम पहुँच की दूरी एवं परमाण्वीय स्पेक्ट्रम",
+          "titleEn": "Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom (12.2) & Atomic Spectra (12.3)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

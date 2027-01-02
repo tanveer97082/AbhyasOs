@@ -3,7 +3,7 @@
   "chapterId": 4,
   "chapterTitle": "अध्याय 4",
   "chapterTitleEn": "Chapter 4",
-  "totalMcqs": 349,
+  "totalMcqs": 366,
   "mcqs": [
     {
       "id": "11-CH-M-EX-L3-1541",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -328,10 +344,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -409,6 +433,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -497,10 +525,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -578,6 +614,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -666,10 +706,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -43535,6 +43583,2134 @@
           ],
           "NEET": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10914",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अभिकथन: कार्बन के अपररूपों में, हीरा एक कुचालक है, जबकि ग्रेफाइट विद्युत का एक अच्छा सुचालक है। कारण: हीरे और ग्रेफाइट में कार्बन का संकरण क्रमशः sp^3 और sp^2 है।",
+      "questionEn": "Assertion: Among the carbon allotropes, diamond is an insulator,\nwhereas, graphite is a good conductor of electricity. Reason:\nHybridization of carbon in diamond and graphite aresp^3 and sp^2,\nrespectively.",
+      "options": [
+        "अभिकथन और कारण दोनों सही हैं, और कारण अभिकथन की सही व्याख्या है।",
+        "अभिकथन और कारण दोनों सही हैं, लेकिन कारण अभिकथन की सही व्याख्या नहीं है।",
+        "अभिकथन गलत कथन है, लेकिन कारण सही है।",
+        "अभिकथन और कारण दोनों गलत हैं।"
+      ],
+      "optionsEn": [
+        "Both assertion and reason are correct, and the reason is the\ncorrect explanation for the assertion.",
+        "Both assertion and reason are correct, but the reason is not the\ncorrect explanation for the assertion.",
+        "Assertion is incorrect statement, but the reason is correct.",
+        "Both assertion and reason are incorrect."
+      ],
+      "correctIndex": 0,
+      "explanation": "हीरे में कार्बन परमाणु होते हैं जो चतुष्फलकीय रूप से चार अन्य कार्बन परमाणुओं से सहसंयोजक बंध द्वारा जुड़े होते हैं।\nहीरे में कार्बन परमाणु का संकरण $sp^3$ होता है। हीरे में, कार्बन बंध निर्माण में अपने अयुग्मित इलेक्ट्रॉनों का उपयोग करता है। इसलिए, यह विद्युत का कुचालक है।\nजब ग्रेफाइट में एक कार्बन परमाणु तीन अन्य कार्बन परमाणुओं से सहसंयोजक बंध द्वारा जुड़ा होता है तो त्रिकोणीय ज्यामिति प्राप्त होती है।\nग्रेफाइट में कार्बन परमाणु का संकरण $sp^2$ होता है। ग्रेफाइट में, कार्बन के तीन अयुग्मित इलेक्ट्रॉनों का उपयोग बंध निर्माण में होता है।",
+      "explanationEn": "Diamond has carbon atoms that are bonded via a covalent bond to\nfour other carbon atoms in a tetrahedral manner.\nThe$a = \\frac{a_{0}}{\\sqrt{2}} = \\frac{bt}{m}$\nhybridization of carbon atom in diamond is\n$\\frac{a_{0}}{\\sqrt{2}} = \\frac{bt}{m}$. In\n$= \\frac{10^{- 2}t}{0.1} = \\frac{t}{10}$\ndiamond, carbon utilizes its unpaired electrons in the formation of the\nbond. Therefore, it is a poor conductor of electricity.\nA trigonal geometry is obtained when a carbon atom in graphite is bonded\nvia a covalent bond to three other carbon atoms.\nThe$\\frac{a_{0}}{\\sqrt{2}} = a_{0}e^{\\frac{t}{10}}$\n hybridization of carbon atom in graphite\nis $\\frac{1}{\\sqrt{2}} = e^{- \\frac{1}{10}}$. In \n$ln\\sqrt{2} = \\frac{t}{10}$\nt = 3.5 sec\ngraphite, the three unpaired electrons of carbon is utilized in the\nformation",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10914
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10926",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अणु AX4 के सभी बंध कोण बराबर हैं और अणु अध्रुवीय भी है, तो निम्नलिखित में से कौन-सा निष्कर्ष गलत है?",
+      "questionEn": "Molecule AX4 have all bond angles equal and molecule is non-polar\nalso then which of the following conclusion is incorrect?",
+      "options": [
+        "अणु चतुष्फलकीय हो सकता है।",
+        "अणु वर्ग समतलीय हो सकता है।",
+        "केंद्रीय परमाणु में कम से कम छह संयोजकता इलेक्ट्रॉन होने चाहिए।",
+        "केंद्रीय परमाणु पर या तो शून्य एकाकी युग्म या दो एकाकी युग्म होते हैं"
+      ],
+      "optionsEn": [
+        "Molecule may be tetrahedral.",
+        "Molecule may be square planar.",
+        "Central atom must have at least six valence electrons.",
+        "Central atom has either zero lone pair or two lone pairs"
+      ],
+      "correctIndex": 2,
+      "explanation": "AX_4 प्रकार के अणु के लिए\nयदि $\\mu$ = 0, तो यह अध्रुवीय है। यह चतुष्फलकीय (या) वर्ग समतलीय होना चाहिए।\nउदा.: CH4, SiH_4 $\\rightarrow$ चतुष्फलकीय (शून्य एकाकी युग्म)\nXeF_4, ICl_4 $\\rightarrow$ वर्ग समतलीय (दो एकाकी युग्म)",
+      "explanationEn": "For AX_4 type molecule\nIf $\\mu$ = 0, it is non-polar. It must be tetrahedral (or) square\nplanar.\nEx: CH4, SiH_4$\\rightarrow \\ $ tetrahedral (Zero lone pairs)\nXeF_4, ICl_4$\\rightarrow \\ $ square planar (Two lone pairs)",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10926
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-NU-L3-10949",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "मान लीजिए कि C_2H_2 के सभी परमाणु Z-अक्ष पर हैं। Z-अक्ष के अनुदिश अतिव्यापन में भाग लेने वाले कक्षकों की कुल संख्या ज्ञात कीजिए",
+      "questionEn": "Consider all the atoms of C_2H_2 are on Z-axis. Find total no.\nof orbitals which involve in overlapping along Z-axis",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "कक्षकों की कुल संख्या = [2 कार्बन परमाणुओं से 4-sp कक्षक + 2 हाइड्रोजन परमाणुओं से दो 1s-कक्षक] = 6",
+      "explanationEn": "Total no. of orbitals = [4-sp orbitals from 2 carbon atoms +\ntwo 1s-orbitals from 2 hydrogen atoms] = 6",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:numerical",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10949
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10956",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "CCl_4, SiCl_4, GeCl_4 और SnCl_4 के बंध कोण का सही क्रम है",
+      "questionEn": "The correct bond angle order of CCl_4, SiCl_4, GeCl_4 and\nSnCl_4 is",
+      "options": [
+        "CCl_4> SiCl_4> GeCl_4> SnCl_4",
+        "CCl_4< SiCl_4< GeCl_4< SnCl_4",
+        "CCl_4 = SiCl_4 = GeCl_4 = SnCl_4",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "CCl_4> SiCl_4> GeCl_4> SnCl_4",
+        "CCl_4< SiCl_4< GeCl_4< SnCl_4",
+        "CCl_4 = SiCl_4 = GeCl_4 = SnCl_4",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "explanation": "CCl_4, SiCl_4, GeCl_4 और SnCl_4 सभी sp^3 संकरित सममित प्रजातियाँ हैं इसलिए बंध कोण समान होगा।",
+      "explanationEn": "CCl_4, SiCl_4, GeCl_4 and SnCl_4 all are sp^3 hybridised\nsymmetrical species there fore bond angle will be same.",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10956
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10976",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से किस स्पीशीज़ में केंद्रीय परमाणु के संकरण का प्रकार अन्य तीन में उपस्थित संकरण के समान नहीं है?",
+      "questionEn": "In which one of the following species the central atom has the\ntype of hybridization which is not the same as that present in the other\nthree?",
+      "options": [
+        "SF_4",
+        "$l_{3}^{-}$",
+        "ICl_5",
+        "PCl_5"
+      ],
+      "optionsEn": [
+        "SF_4",
+        "$l_{3}^{-}$",
+        "ICl_5",
+        "PCl_5"
+      ],
+      "correctIndex": 2,
+      "explanation": "ICl_5 में sp^3d^2 संकरण है।\n$l_{3}^{-}$, SF_4, और PCl_5; सभी में sp3d संकरण है।",
+      "explanationEn": "ICl_5 has sp^3d^2 hybridization.\n$l_{3}^{-}$, SF_4, and PCl_5; all have sp3d hybridization",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10976
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10990",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "Li2+ आयन के लिए बामर श्रेणी की प्रथम रेखा तथा पाशन श्रेणी की अंतिम रेखा की तरंग संख्या के बीच का अंतर है:",
+      "questionEn": "The difference between the wave number of 1st line of Balmer series and last line of paschen series for Li2+ ion is:",
+      "options": [
+        "$\\frac{R}{36}$",
+        "$\\frac{5R}{36}$",
+        "4R",
+        "$\\frac{R}{4}$"
+      ],
+      "optionsEn": [
+        "$\\frac{R}{36}$",
+        "$\\frac{5R}{36}$",
+        "4R",
+        "$\\frac{R}{4}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "बामर श्रेणी की प्रथम रेखा के लिए\n${\\overline{v}}_{1} = R_{H}(3)^{2}\\left\\lbrack \\frac{1}{(2)^{2}} - \\frac{1}{(3)^{2}} \\right\\rbrack = 9R\\left( \\frac{5}{36} \\right) = \\frac{5}{4}R$\nपाशन श्रेणी की अंतिम रेखा के लिए\n${\\overline{v}}_{2} = R_{H}(3)^{2}\\left\\lbrack \\frac{1}{(3)^{2}} - \\frac{1}{(\\infty)^{2}} \\right\\rbrack = R$\nअतः, ${\\overline{v}}_{1} - {\\overline{v}}_{2} = \\frac{5}{4}R - R = \\frac{R}{4}$",
+      "explanationEn": "For 1st line of Balmer series\n${\\overline{v}}_{1} = R_{H}(3)^{2}\\left\\lbrack \\frac{1}{(2)^{2}} - \\frac{1}{(3)^{2}} \\right\\rbrack = 9R\\left( \\frac{5}{36} \\right) = \\frac{5}{4}R$\nFor last line of Pachen series\n${\\overline{v}}_{2} = R_{H}(3)^{2}\\left\\lbrack \\frac{1}{(3)^{2}} - \\frac{1}{(\\infty)^{2}} \\right\\rbrack = R$\nso,${\\overline{v}}_{1} - {\\overline{v}}_{2} = \\frac{5}{4}R - R = \\frac{R}{4}$",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:comparison",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10990
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11014",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$CO,{CO}_{3}^{2 -},{CO}_{2}$ की C-O बंध लंबाई के बढ़ते क्रम का सही क्रम है",
+      "questionEn": "The correct order of increasing C-O bond length of\n$CO,{CO}_{3}^{2 -},{CO}_{2}$ is",
+      "options": [
+        "${CO}_{3}^{2 -} < {CO}_{2} < CO$",
+        "${CO}_{2} < {CO}_{3}^{2 -} < CO$",
+        "$CO < {CO}_{3}^{2 -} < {CO}_{2}$",
+        "$CO < {CO}_{2} < {CO}_{3}^{2 -}$"
+      ],
+      "optionsEn": [
+        "${CO}_{3}^{2 -} < {CO}_{2} < CO$",
+        "${CO}_{2} < {CO}_{3}^{2 -} < CO$",
+        "$CO < {CO}_{3}^{2 -} < {CO}_{2}$",
+        "$CO < {CO}_{2} < {CO}_{3}^{2 -}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "CO अर्थात् $:\\overset{-}{C} = \\overset{+}{O}:$ में B.O. 3 है, $O = C = O$ में 2 है जबकि ${CO}_{3}^{2 -}$ आयन में 1 है।",
+      "explanationEn": "B.O. in CO i.e.$:\\overset{-}{C} = \\overset{+}{O}:$ is 3, that\nof$O = C = O$is 2 while that of${CO}_{3}^{2 -}$ ion is 1.",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11014
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11021",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "इन स्पीशीज़ में से किसमें सबसे दुर्बल कार्बन-ऑक्सीजन बंध है",
+      "questionEn": "Among the species, which has the weakest carbon- oxygen bond",
+      "options": [
+        "CO_2",
+        "CH_3COO^",
+        "CO",
+        "CO_3^2"
+      ],
+      "optionsEn": [
+        "CO_2",
+        "CH_3COO^",
+        "CO",
+        "CO_3^2"
+      ],
+      "correctIndex": 3,
+      "explanation": "(1) CO_2 = 2\n(2) CH_3COO^-= 1.5\n(3) CO = 3\n(4) CO_3^2- = 1.33",
+      "explanationEn": "(1) CO_2 = 2\n(2) CH_3COO^-= 1.5\n(3) CO = 3\n(4) CO_3^2- = 1.33",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11021
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-NU-L3-11037",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कितने ऑक्साइड अम्लीय हैं?",
+      "questionEn": "How many of the following oxides are acidic?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "${Mn}_{2}O_{7},{SO}_{2},{NO}_{2},{CrO}_{3},{SiO}_{2}$ = अम्लीय",
+      "explanationEn": "${Mn}_{2}O_{7},{SO}_{2},{NO}_{2},{CrO}_{3},{SiO}_{2}$ = acidic",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:numerical",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11037
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11039",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित समूहों में से कौन समइलेक्ट्रॉनी स्पीशीज़ के संग्रह को निरूपित करता है?",
+      "questionEn": "Among the following groupings which represents the collection of\nisoelectronic species ?",
+      "options": [
+        "$NO,{CN}^{-},N_{2},O_{2}^{-}$",
+        "${NO}^{+},C_{2}^{2 -},O_{2} - CO$",
+        "$N_{2},C_{2}^{2 -},CO,NO$",
+        "$CO,{NO}^{+},{CN}^{-},C_{2}^{2 -}$"
+      ],
+      "optionsEn": [
+        "$NO,{CN}^{-},N_{2},O_{2}^{-}$",
+        "${NO}^{+},C_{2}^{2 -},O_{2} - CO$",
+        "$N_{2},C_{2}^{2 -},CO,NO$",
+        "$CO,{NO}^{+},{CN}^{-},C_{2}^{2 -}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "पदार्थ CO NO^+ CN^- $C_{2}^{2 -}$ N_2 NO $O_{1}^{-}$\nइलेक्ट्रॉनों की संख्या 14 14 14 14 14 14 15 17",
+      "explanationEn": "Substance CO NO^+ CN^- $C_{2}^{2 -}$ N_2 NO $O_{1}^{-}$\nNo. of electrons 14 14 14 14 14 14 15 17",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11039
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11051",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से दो या अधिक $p\\pi –d\\pi$ बंध रखने वाले अणुओं की संख्या है:\n$H_{3}{PO}_{4},P_{4}O_{10},{SO}_{3},{SO}_{2},{HClO}_{4},{HClO}_{3},{HClO}_{2},N_{2}O_{5}$",
+      "questionEn": "The number of molecules having two or more $p\\pi –d\\pi$ bond\namongs the following is:\n$H_{3}{PO}_{4},P_{4}O_{10},{SO}_{3},{SO}_{2},{HClO}_{4},{HClO}_{3},{HClO}_{2},N_{2}O_{5}$",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "H3PO4, HClO2: केवल $1\\pi$-बंध\nN_2O_5: कोई d-कक्षक नहीं",
+      "explanationEn": "H3PO4, HClO2: Only $1\\pi$-bond\nN_2O_5: No d-orbital's",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11051
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11059",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$SF_{4},CF_{4}$ तथा $XeF_{4}$ की आणविक आकृतियाँ हैं",
+      "questionEn": "Molecular shapes of $SF_{4},CF_{4}$ and $XeF_{4}$ are",
+      "options": [
+        "समान, क्रमशः 2, 0 तथा 1 एकाकी इलेक्ट्रॉन युग्मों के साथ",
+        "समान, क्रमशः 1, 1 तथा 1 एकाकी इलेक्ट्रॉन युग्मों के साथ",
+        "भिन्न, क्रमशः 0, 1 तथा 2 एकाकी इलेक्ट्रॉन युग्मों के साथ",
+        "भिन्न, क्रमशः 1, 0 तथा 2 एकाकी इलेक्ट्रॉन युग्मों के साथ"
+      ],
+      "optionsEn": [
+        "The same with 2,0 and 1 lone pairs of electrons respectively",
+        "The same, with 1,1 and 1 lone pairs of electrons respectively",
+        "Different, with 0,1 and 2 lone pairs of electrons respectively",
+        "Different, with 1,0 and 2 lone pairs of electrons respectively"
+      ],
+      "correctIndex": 3,
+      "explanation": "SF_4 की आकृति ढेंकुली (see saw) है, CF_4 की आकृति चतुष्फलकीय (tetrahedral) है, XeF_4 की आकृति वर्ग समतलीय (square planar) है।",
+      "explanationEn": "SF_4 shape is see saw, CF_4 shape is tetrahedral, XeF_4\nshape is square planar.",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11059
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11089",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "स्पीशीज़ N22-, O2 और NO- के उभयनिष्ठ लक्षण हैं",
+      "questionEn": "The common features of the species N22-, O2 and NO- are",
+      "options": [
+        "बंध क्रम तीन और समइलेक्ट्रॉनी।",
+        "बंध क्रम दो और समइलेक्ट्रॉनी।",
+        "बंध क्रम तीन परन्तु समइलेक्ट्रॉनी नहीं।",
+        "बंध क्रम दो परन्तु समइलेक्ट्रॉनी नहीं।"
+      ],
+      "optionsEn": [
+        "bond order three and isoelectronic.",
+        "bond order two and isoelectronic.",
+        "bond order three but not isoelectronic.",
+        "bond order two but not isoelectronic."
+      ],
+      "correctIndex": 2,
+      "explanation": "$N_{2}^{2 -}:\\sigma 1s^{2}\\sigma^{\\star}1s^{2}\\ \\sigma 2s^{2}\\sigma^{\\star}2s^{2}\\ \\pi 2p_{x\\ }^{2}\\ \\pi 2p_{y}^{2}\\ \\sigma 2p_{z}^{2}\\ \\pi 2p_{x}^{1}\\pi^{*}2p_{y}^{1}$\nO2, NO-O2$= \\frac{10 - 6}{2} = 2$",
+      "explanationEn": "$N_{2}^{2 -}:\\sigma 1s^{2}\\sigma^{\\star}1s^{2}\\ \\sigma 2s^{2}\\sigma^{\\star}2s^{2}\\ \\pi 2p_{x\\ }^{2}\\ \\pi 2p_{y}^{2}\\ \\sigma 2p_{z}^{2}\\ \\pi 2p_{x}^{1}\\pi^{*}2p_{y}^{1}$\nO2, NO-O2$= \\frac{10 - 6}{2} = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11089
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-NU-L3-11095",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कितने अणुओं में 75 p-लक्षण होता है?\nBeCl_2(g), BCl_3, SiCl_4, AsF_5, H_2S, PH_3",
+      "questionEn": "How many of the following molecules has 75 p-character ?\nBeCl_2(g), BCl_3, SiCl_4, AsF_5, H_2S, PH_3",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sp^3 संकरित अणु SiCl_4, H_2S हैं",
+      "explanationEn": "Sp^3Hybridized molecules are SiCl_4, H_2S",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:numerical",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11095
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11109",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-से समतलीय हैं?",
+      "questionEn": "Which of the following are planar ?",
+      "options": [
+        "XeF_2, SF_4,PCl_5",
+        "PCl_5, SF_6, IF_7",
+        "H_2O, XeF_4, ClF_3",
+        "${SF}_{4},\\ {ClF}_{3},l_{3}^{-}$"
+      ],
+      "optionsEn": [
+        "XeF_2, SF_4,PCl_5",
+        "PCl_5, SF_6, IF_7",
+        "H_2O, XeF_4, ClF_3",
+        "${SF}_{4},\\ {ClF}_{3},l_{3}^{-}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "समतलीय अणु:\n${XeF}_{2},{ClF}_{3},H_{2}O,I_{3}^{-},{XeF}_{4}$.\nSF_4- ढेंकुली आकृति\nPCl_5- त्रिकोणीय द्विपिरैमिडी\nSF_6- वर्ग द्विपिरैमिडी\nIF_7- पंचकोणीय द्विपिरैमिडी",
+      "explanationEn": "Planar molecules:\n${XeF}_{2},{ClF}_{3},H_{2}O,I_{3}^{-},{XeF}_{4}$.\nSF_4- See - Saw shape\nPCl_5- Trigonal bipyramidal\nSF_6- Square bipyramidal\nIF_7- Pentagonal bipyramidal",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11109
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11144",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन-सा एक उभयधर्मी ऑक्साइड है?",
+      "questionEn": "Which one of the following is an amphoteric oxide?",
+      "options": [
+        "ZnO",
+        "Na_2O",
+        "SO_2",
+        "B_2O_3"
+      ],
+      "optionsEn": [
+        "ZnO",
+        "Na_2O",
+        "SO_2",
+        "B_2O_3"
+      ],
+      "correctIndex": 0,
+      "explanation": "ZnO एक उभयधर्मी ऑक्साइड है और यह अम्लों में आसानी से घुलकर संगत जिंक लवण तथा क्षारों में घुलकर जिंकेट बनाता है।\n$ZnO + H_{2}{SO}_{4} \\rightarrow {ZnSO}_{4} + H_{2}O$ जिंक सल्फेट\n$ZnO + 2NaOH \\rightarrow {Na}_{2}{ZnO}_{2} + H_{2}O$ सोडियम जिंकेट",
+      "explanationEn": "ZnO is an amphoteric oxide and dissolves readily in acids\nforming corresponding zinc salts and alkalies forming zincates.\n$ZnO + H_{2}{SO}_{4} \\rightarrow {ZnSO}_{4} + H_{2}O$ zinc sulphate\n$ZnO + 2NaOH \\rightarrow {Na}_{2}{ZnO}_{2} + H_{2}O$ sodium zincate",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11144
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11150",
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बंधन तथा आणविक संरचना",
+      "chapterTitleEn": "Chemical Bonding and Molecular Structure",
+      "topicId": "chemistrycb11-4-t1",
+      "subTopicId": "chemistrycb11-4-t1-s1",
+      "topicCode": "4.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "बढ़ते सहसंयोजक लक्षण का सही अनुक्रम किसके द्वारा दर्शाया जाता है?",
+      "questionEn": "The correct sequence of increasing covalent character is\nrepresented by",
+      "options": [
+        "$LiCl < NaCl < BeCl_{2}$",
+        "${BeCl}_{2} < NaCl < LiCl$",
+        "$NaCl < LiCl < {BeCl}_{2}$",
+        "${BeCl}_{2} < LiCl < NaCl$"
+      ],
+      "optionsEn": [
+        "$LiCl < NaCl < BeCl_{2}$",
+        "${BeCl}_{2} < NaCl < LiCl$",
+        "$NaCl < LiCl < {BeCl}_{2}$",
+        "${BeCl}_{2} < LiCl < NaCl$"
+      ],
+      "correctIndex": 2,
+      "explanation": "ध्रुवण क्षमता का क्रम $Be^{+ +} > Li^{+} > Na^{+}$ अतः सहसंयोजक लक्षण का क्रम\n${BeCl}_{2} > LiCl > NaCl$",
+      "explanationEn": "Order of polarising power$Be^{+ +} > Li^{+} > Na^{+}$Hence\norder of covalent character\n${BeCl}_{2} > LiCl > NaCl$",
+      "tags": [
+        "board:all",
+        "chapter:ch04",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:4.1.1",
+        "subtype:concept",
+        "topic:4.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11150
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 4,
+          "code": "CH04",
+          "title": "रासायनिक बंधन तथा आणविक संरचना",
+          "titleEn": "Chemical Bonding and Molecular Structure"
+        },
+        "topic": {
+          "code": "4.1",
+          "id": "chemistry-4-t1",
+          "title": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+          "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate"
+        },
+        "subTopic": {
+          "code": "4.1.1",
+          "id": "chemistry-4-t1-s1",
+          "title": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता",
+          "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

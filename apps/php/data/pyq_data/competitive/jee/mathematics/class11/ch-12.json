@@ -3,7 +3,7 @@
   "chapterId": 12,
   "chapterTitle": "अध्याय 12",
   "chapterTitleEn": "Chapter 12",
-  "totalMcqs": 220,
+  "totalMcqs": 232,
   "mcqs": [
     {
       "id": "11-MA-M-EX-L3-0801",
@@ -67,8 +67,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -149,9 +154,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -224,8 +237,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -306,9 +324,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -381,8 +407,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -463,9 +494,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -538,8 +577,13 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
+        "pyq:multi-exam",
         "pyq:recent",
         "section:objective",
         "skill:formula",
@@ -620,9 +664,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ]
@@ -26995,6 +27047,1453 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-10556",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2025,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\lim\\limits_{x \\to 0} \\frac{\\cos(2x) + a\\cos(4x) - b}{x^4}$ परिमित है, तो $(a + b)$ किसके बराबर है:",
+      "questionEn": "If $\\lim\\limits_{x \\to 0} \\frac{\\cos(2x) + a\\cos(4x) - b}{x^4}$ is finite, then $(a + b)$ is equal to:",
+      "options": [
+        "$\\frac{1}{2}$",
+        "0",
+        "$\\frac{3}{4}$",
+        "$-1$"
+      ],
+      "optionsEn": [
+        "$\\frac{1}{2}$",
+        "0",
+        "$\\frac{3}{4}$",
+        "$-1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "JEE Main 2025 (अप्रैल सत्र) — सही उत्तर: $\\frac{1}{2}$",
+      "explanationEn": "JEE Main 2025 (Apr Session) — Correct Answer: $\\frac{1}{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2025",
+        "pyq:jee",
+        "pyq:jee:2025",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10556
+      },
+      "attribution": {
+        "dataset": "pw_jeemain_2025",
+        "license": "Apache-2.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2025
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11167",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{y \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{1 + \\sqrt{1 + y^{4}}} - \\sqrt{2}}{y^{4}}$",
+      "questionEn": "$\\lim_{y \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{1 + \\sqrt{1 + y^{4}}} - \\sqrt{2}}{y^{4}}$",
+      "options": [
+        "का अस्तित्व है और यह $\\frac{1}{2\\sqrt{2}}$ के बराबर है",
+        "का अस्तित्व है और यह $\\frac{1}{2\\sqrt{2}(\\sqrt{2} + 1)}$ के बराबर है",
+        "का अस्तित्व है और यह $\\frac{1}{4\\sqrt{2}}$ के बराबर है",
+        "का अस्तित्व नहीं है"
+      ],
+      "optionsEn": [
+        "exists and equals$\\frac{1}{2\\sqrt{2}}$",
+        "exists and equals$\\frac{1}{2\\sqrt{2}(\\sqrt{2} + 1)}$",
+        "exists and equals $\\frac{1}{4\\sqrt{2}}$",
+        "does not exist"
+      ],
+      "correctIndex": 2,
+      "explanation": "परिमेयीकरण का उपयोग करने पर\n$\\lim_{y \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{1 + \\sqrt{1 + y^{4}}} - \\sqrt{2}}{y^{4}} \\times \\frac{\\sqrt{1 + \\sqrt{1 + y^{4}}} + \\sqrt{2}}{\\sqrt{1 + \\sqrt{1 + y^{4}}} + \\sqrt{2}}$\n$= \\lim_{y \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{1 + y^{4}} - \\sqrt{1}}{y^{4}} \\times \\frac{1}{\\sqrt{1 + \\sqrt{1 + y^{4}}} + \\sqrt{2}} \\times \\frac{\\sqrt{1 + y^{4}} + 1}{\\sqrt{1 + y^{4}} + 1}$\n$= \\lim_{y \\rightarrow 0}\\mspace{2mu}\\frac{1}{\\sqrt{1 + \\sqrt{1 + y^{4}}} + \\sqrt{2}} \\times \\frac{1}{\\sqrt{1 + y^{4}} + 1}$\nसीमा का मान रखने पर\n$= \\frac{1}{2\\sqrt{2}} \\times \\frac{1}{2} = \\frac{1}{4\\sqrt{2}}$",
+      "explanationEn": "Using rationalization\n$\\lim_{y \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{1 + \\sqrt{1 + y^{4}}} - \\sqrt{2}}{y^{4}} \\times \\frac{\\sqrt{1 + \\sqrt{1 + y^{4}}} + \\sqrt{2}}{\\sqrt{1 + \\sqrt{1 + y^{4}}} + \\sqrt{2}}$\n$= \\lim_{y \\rightarrow 0}\\mspace{2mu}\\frac{\\sqrt{1 + y^{4}} - \\sqrt{1}}{y^{4}} \\times \\frac{1}{\\sqrt{1 + \\sqrt{1 + y^{4}}} + \\sqrt{2}} \\times \\frac{\\sqrt{1 + y^{4}} + 1}{\\sqrt{1 + y^{4}} + 1}$\n$= \\lim_{y \\rightarrow 0}\\mspace{2mu}\\frac{1}{\\sqrt{1 + \\sqrt{1 + y^{4}}} + \\sqrt{2}} \\times \\frac{1}{\\sqrt{1 + y^{4}} + 1}$\nby putting value of limit\n$= \\frac{1}{2\\sqrt{2}} \\times \\frac{1}{2} = \\frac{1}{4\\sqrt{2}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:en",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11167
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "en"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11185",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{1^{2} + 2^{2} + 3^{2} + \\ldots\\ldots\\ldots + n^{2}}{n^{3}} =$",
+      "questionEn": "$\\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{1^{2} + 2^{2} + 3^{2} + \\ldots\\ldots\\ldots + n^{2}}{n^{3}} =$",
+      "options": [
+        "$1$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{3}$",
+        "$0$"
+      ],
+      "optionsEn": [
+        "$1$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{3}$",
+        "$0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{1^{2} + 2^{2} + 3^{2} + \\ldots\\ldots\\ldots + n^{2}}{n^{3}} = \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{n(n + 1)(2n + 1)}{6n^{3}}$\n$= \\frac{1}{6}\\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{1\\left( 1 + \\frac{1}{n} \\right)\\left( 2 + \\frac{1}{n} \\right)}{1} = \\frac{1}{6}(1 + 0)(2 + 0) = \\frac{1}{3}$",
+      "explanationEn": "$\\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{1^{2} + 2^{2} + 3^{2} + \\ldots\\ldots\\ldots + n^{2}}{n^{3}} = \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{n(n + 1)(2n + 1)}{6n^{3}}$\n$= \\frac{1}{6}\\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{1\\left( 1 + \\frac{1}{n} \\right)\\left( 2 + \\frac{1}{n} \\right)}{1} = \\frac{1}{6}(1 + 0)(2 + 0) = \\frac{1}{3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:en",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11185
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "en"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11194",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "फलन $f(x) = x + \\frac{1}{x}, x \\in (\\frac{1}{2},\\frac{9}{2})$ पर विचार कीजिए। यदि $\\alpha$ ह्रासमान अंतराल की लंबाई है और $\\beta$ वर्धमान अंतराल की लंबाई है, तो $\\frac{\\beta}{\\alpha}$ ____ है।",
+      "questionEn": "Consider the function\n$f(x) = x + \\frac{1}{x},x \\in (\\frac{1}{2},\\frac{9}{2})$. If $\\alpha$ is\nthe length of interval of decrease and $\\beta$ be the length of interval\nof increase, then $\\frac{\\beta}{\\alpha}$ is ____.",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "optionsEn": [
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f(x) = x + \\frac{1}{x},x \\in (\\frac{1}{2},\\frac{9}{2})$, अंतराल $(\\frac{1}{2},1)$ में ह्रासमान है और $(1,\\frac{9}{2})$ में वर्धमान है\n$\\alpha = 1 - \\frac{1}{2} = \\frac{1}{2},\\beta = \\frac{9}{2} - 1 = \\frac{7}{2}$\n$\\therefore\\frac{\\beta}{\\alpha} = 7$",
+      "explanationEn": "$f(x) = x + \\frac{1}{x},x \\in (\\frac{1}{2},\\frac{9}{2})$ is\ndecreasing in $(\\frac{1}{2},1)$ and increasing in $(1,\\frac{9}{2})$\n$\\alpha = 1 - \\frac{1}{2} = \\frac{1}{2},\\beta = \\frac{9}{2} - 1 = \\frac{7}{2}$\n$\\therefore\\frac{\\beta}{\\alpha} = 7$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:comparison",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:numerical",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11194
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11268",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{\\sqrt{1 + \\sqrt{2 + x}} - \\sqrt{3}}{x - 2}$ का मान $\\frac{1}{2\\sqrt{p}}$ है। p ज्ञात कीजिए।",
+      "questionEn": "The value of\n$\\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{\\sqrt{1 + \\sqrt{2 + x}} - \\sqrt{3}}{x - 2}\\ is\\ \\frac{1}{2\\sqrt{p}}.$ Find p.",
+      "options": [
+        "36.0",
+        "48.0",
+        "60.0",
+        "84.0"
+      ],
+      "optionsEn": [
+        "36.0",
+        "48.0",
+        "60.0",
+        "84.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{\\sqrt{1 + \\sqrt{2 + x}} - \\sqrt{3}}{x - 2}$\n$= \\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{1 + \\sqrt{2 + x} - 3}{(\\sqrt{1 + \\sqrt{2 + x}} + \\sqrt{3})(x - 2)}$\n(परिमेयकरण करने पर)\n$= \\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{\\sqrt{2 + x} - 2}{\\left( \\sqrt{1 + \\sqrt{2 + x}} + \\sqrt{3} \\right)(x - 2)}$\n$= \\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{(x - 2)}{(\\sqrt{1 + \\sqrt{2 + x}} + \\sqrt{3})(\\sqrt{2 + x} + 2)(x - 2)}$\n(परिमेयकरण करने पर)\n$= \\frac{1}{(2\\sqrt{3})4} = \\frac{1}{8\\sqrt{3}}$",
+      "explanationEn": "$\\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{\\sqrt{1 + \\sqrt{2 + x}} - \\sqrt{3}}{x - 2}$\n$= \\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{1 + \\sqrt{2 + x} - 3}{(\\sqrt{1 + \\sqrt{2 + x}} + \\sqrt{3})(x - 2)}$\n(Rationalizing)\n$= \\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{\\sqrt{2 + x} - 2}{\\left( \\sqrt{1 + \\sqrt{2 + x}} + \\sqrt{3} \\right)(x - 2)}$\n$= \\lim_{x \\rightarrow 2}\\mspace{2mu}\\frac{(x - 2)}{(\\sqrt{1 + \\sqrt{2 + x}} + \\sqrt{3})(\\sqrt{2 + x} + 2)(x - 2)}$\n(Rationalizing)\n$= \\frac{1}{(2\\sqrt{3})4} = \\frac{1}{8\\sqrt{3}}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:numerical",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11268
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-NU-L3-11285",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "फलन y=f(x) के आलेख की (e^a, 0) पर एक अद्वितीय गैर-ऊर्ध्वाधर स्पर्श रेखा है जिससे होकर आलेख गुजरता है, तो $\\lim_{x \\rightarrow e^{a}}\\mspace{2mu}\\frac{\\mathcal{l}n(1 + 7f(x)) - sin(f(x))}{3f(x)}$",
+      "questionEn": "The graph of the function y=f(x) has a unique non-vertical\ntangent at (e^a, 0) through which the graph passes then\n$\\lim_{x \\rightarrow e^{a}}\\mspace{2mu}\\frac{\\mathcal{l}n(1 + 7f(x)) - sin(f(x))}{3f(x)}$",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f\\left( e^{a} \\right) = 0,f^{'}\\left( e^{a} \\right)$ परिभाषित है\n$= \\lim_{x \\rightarrow e^{a}}\\mspace{2mu}\\frac{\\frac{7f^{'}(x)}{1 + 7f(x)} - cos(f(x)) \\cdot f^{'}(x)}{3f^{'}(x)}$\n$= \\lim_{x \\rightarrow e^{a}}\\mspace{2mu}\\frac{\\frac{7}{1 + 7f(x)} - cos(f(x))}{3} = \\frac{7 - 1}{3} = 2$",
+      "explanationEn": "$f\\left( e^{a} \\right) = 0,f^{'}\\left( e^{a} \\right)\\ is\\ defined$\n$= \\lim_{x \\rightarrow e^{a}}\\mspace{2mu}\\frac{\\frac{7f^{'}(x)}{1 + 7f(x)} - cos(f(x)) \\cdot f^{'}(x)}{3f^{'}(x)}$\n$= \\lim_{x \\rightarrow e^{a}}\\mspace{2mu}\\frac{\\frac{7}{1 + 7f(x)} - cos(f(x))}{3} = \\frac{7 - 1}{3} = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "numerical",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:numerical",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 11285
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11327",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sum_{r = 1}^{2n}\\mspace{2mu}\\left( \\sqrt{r}\\sum_{r = 1}^{2n}\\mspace{2mu}\\frac{1}{\\sqrt{r}} \\right)}{4\\sum_{r = 1}^{n}\\mspace{2mu} r} = \\frac{\\lambda}{3}$, तो $\\lambda =$",
+      "questionEn": "$\\ If\\ \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sum_{r = 1}^{2n}\\mspace{2mu}\\left( \\sqrt{r}\\sum_{r = 1}^{2n}\\mspace{2mu}\\frac{1}{\\sqrt{r}} \\right)}{4\\sum_{r = 1}^{n}\\mspace{2mu} r} = \\frac{\\lambda}{3},\\ then\\ \\lambda =$",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "optionsEn": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\ \\ \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sum_{r = 1}^{2n}\\mspace{2mu}\\left( \\sqrt{r}\\sum_{r = 1}^{2n}\\mspace{2mu}\\frac{1}{\\sqrt{r}} \\right)}{4\\sum_{r = 1}^{n}\\mspace{2mu} r} = \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sum_{r = 1}^{2n}\\mspace{2mu}\\sqrt{r}\\sum_{r = 1}^{2n}\\mspace{2mu}\\frac{1}{\\sqrt{r}}}{2n(n + 1)} = \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{\\frac{1}{n}\\sum_{r = 1}^{2n}\\mspace{2mu}\\sqrt{\\frac{r}{n}}\\frac{1}{n}\\sum_{r = 1}^{2n}\\mspace{2mu}\\frac{1}{\\sqrt{\\frac{r}{n}}}}{2\\left( 1 + \\frac{1}{n} \\right)}$\n$= \\frac{\\int_{0}^{2}\\mspace{2mu}\\sqrt{x}dx\\int_{0}^{2}\\mspace{2mu}\\frac{1}{\\sqrt{x}}dx}{2} = \\frac{\\frac{2}{3}2^{\\frac{3}{2}} \\cdot 2 \\cdot 2^{\\frac{1}{2}}}{2} = \\frac{8}{3}$",
+      "explanationEn": "$\\ \\ \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sum_{r = 1}^{2n}\\mspace{2mu}\\left( \\sqrt{r}\\sum_{r = 1}^{2n}\\mspace{2mu}\\frac{1}{\\sqrt{r}} \\right)}{4\\sum_{r = 1}^{n}\\mspace{2mu} r} = \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sum_{r = 1}^{2n}\\mspace{2mu}\\sqrt{r}\\sum_{r = 1}^{2n}\\mspace{2mu}\\frac{1}{\\sqrt{r}}}{2n(n + 1)} = \\lim_{n \\rightarrow \\infty}\\mspace{2mu}\\frac{\\frac{1}{n}\\sum_{r = 1}^{2n}\\mspace{2mu}\\sqrt{\\frac{r}{n}}\\frac{1}{n}\\sum_{r = 1}^{2n}\\mspace{2mu}\\frac{1}{\\sqrt{\\frac{r}{n}}}}{2\\left( 1 + \\frac{1}{n} \\right)}$\n$= \\frac{\\int_{0}^{2}\\mspace{2mu}\\sqrt{x}dx\\int_{0}^{2}\\mspace{2mu}\\frac{1}{\\sqrt{x}}dx}{2} = \\frac{\\frac{2}{3}2^{\\frac{3}{2}} \\cdot 2 \\cdot 2^{\\frac{1}{2}}}{2} = \\frac{8}{3}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11327
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11358",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "यदि $\\lim_{x \\rightarrow 1}\\mspace{2mu}\\frac{1 - x + lnx}{1 + cos\\pi x} = L$, तो $|\\lbrack 17L\\rbrack|$ बराबर है (महत्तम पूर्णांक फलन को दर्शाता है)",
+      "questionEn": "If\n$\\lim_{x \\rightarrow 1}\\mspace{2mu}\\frac{1 - x + lnx}{1 + cos\\pi x} = L$,\nthen $|\\lbrack 17L\\rbrack|$ equals denotes greatest integer\nfunction)",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\lim_{x \\rightarrow 1}\\mspace{2mu}\\frac{1 - x + lnx}{1 + cos\\pi x} = L$\nमाना $x = 1 + h;h \\rightarrow 0$\n$L = = \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{1 - (1 + h) + ln(1 + h)}{1 - cos\\pi h} \\cdot \\frac{\\pi^{2}h^{2}}{\\pi^{2}h^{2}}$\n$L = \\frac{2}{\\pi^{2}} \\cdot \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{- h + ln(1 + h)}{h^{2}}\\left( \\text{चूँकि } \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{\\pi^{2}h^{2}}{1 - cos\\pi h} = 2 \\right)$\nln(1 + h) = t रखने पर\n$L = \\frac{2}{\\pi^{2}} \\cdot \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{t - \\left( e^{t} - 1 \\right)}{\\left( \\frac{e^{t} - 1}{t} \\right)t^{2}} = - \\frac{2}{\\pi^{2}} \\cdot \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{e^{t} - 1 - t}{t^{2}} = - \\frac{2}{\\pi^{2}} \\cdot \\frac{1}{2} = - \\frac{1}{\\pi^{2}}$\n$\\therefore \\mid \\lbrack 17L\\rbrack = 2$",
+      "explanationEn": "$\\lim_{x \\rightarrow 1}\\mspace{2mu}\\frac{1 - x + lnx}{1 + cos\\pi x} = L$\n Let $x = 1 + h;h \\rightarrow 0$\n$L = = \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{1 - (1 + h) + ln(1 + h)}{1 - cos\\pi h} \\cdot \\frac{\\pi^{2}h^{2}}{\\pi^{2}h^{2}}$\n$L = \\frac{2}{\\pi^{2}} \\cdot \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{- h + ln(1 + h)}{h^{2}}\\left( \\ as\\ \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{\\pi^{2}h^{2}}{1 - cos\\pi h} = 2 \\right)$\nPut in (1 + h) = t\n$L = \\frac{2}{\\pi^{2}} \\cdot \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{t - \\left( e^{t} - 1 \\right)}{\\left( \\frac{e^{t} - 1}{t} \\right)t^{2}} = - \\frac{2}{\\pi^{2}} \\cdot \\lim_{h \\rightarrow 0}\\mspace{2mu}\\frac{e^{t} - 1 - t}{t^{2}} = - \\frac{2}{\\pi^{2}} \\cdot \\frac{1}{2} = - \\frac{1}{\\pi^{2}}$\n$\\therefore \\mid \\lbrack 17L\\rbrack = 2$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11358
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11362",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{x \\rightarrow - 1}\\mspace{2mu}\\left( \\frac{1}{1 + x} - \\frac{3}{1 + x^{3}} \\right)$ किसके बराबर है?",
+      "questionEn": "$\\lim_{x \\rightarrow - 1}\\mspace{2mu}\\left( \\frac{1}{1 + x} - \\frac{3}{1 + x^{3}} \\right)$\nis equal to",
+      "options": [
+        "- 2",
+        "-1",
+        "1",
+        "2"
+      ],
+      "optionsEn": [
+        "- 2",
+        "-1",
+        "1",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\lim_{x \\rightarrow - 1}\\mspace{2mu}\\left( \\frac{1}{1 + x} - \\frac{3}{1 + x^{3}} \\right) = \\lim_{x \\rightarrow - 1}\\mspace{2mu}\\frac{1 + x^{2} - x - 3}{(1 + x)\\left( x^{2} - x + 1 \\right)}$\n$= \\lim_{x \\rightarrow - 1}\\mspace{2mu}\\frac{(x + 1)(x - 2)}{(x + 1)\\left( x^{2} - x + 1 \\right)} = \\frac{- 3}{3} = - 1$",
+      "explanationEn": "$\\lim_{x \\rightarrow - 1}\\mspace{2mu}\\left( \\frac{1}{1 + x} - \\frac{3}{1 + x^{3}} \\right) = \\lim_{x \\rightarrow - 1}\\mspace{2mu}\\frac{1 + x^{2} - x - 3}{(1 + x)\\left( x^{2} - x + 1 \\right)}$\n$= \\lim_{x \\rightarrow - 1}\\mspace{2mu}\\frac{(x + 1)(x - 2)}{(x + 1)\\left( x^{2} - x + 1 \\right)} = \\frac{- 3}{3} = - 1$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11362
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11395",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{ln\\left( tan\\left( \\frac{\\pi}{4} + ax \\right) \\right)}{sinbx},b \\neq 0$ बराबर है",
+      "questionEn": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{ln\\left( tan\\left( \\frac{\\pi}{4} + ax \\right) \\right)}{sinbx},b \\neq 0$\nis equal to",
+      "options": [
+        "$\\frac{a}{b}$",
+        "$\\frac{2a}{b}$",
+        "$\\frac{a}{2b}$",
+        "$\\frac{b}{a}$"
+      ],
+      "optionsEn": [
+        "$\\frac{a}{b}$",
+        "$\\frac{2a}{b}$",
+        "$\\frac{a}{2b}$",
+        "$\\frac{b}{a}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\mathcal{l}n\\left( tan\\left( \\frac{\\pi}{4} + ax \\right) \\right)}{sinbx},b \\neq 0$\n$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\mathcal{l}n\\left( 1 + \\frac{2tanax}{1 - tanax} \\right) \\cdot \\left( \\frac{2tanax}{1 - tanax} \\right)(bx)}{\\left( \\frac{2tanax}{1 - tanax} \\right)}sinh(bx)$\n$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{2tanax}{bx} = \\frac{2a}{b}$",
+      "explanationEn": "$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\mathcal{l}n\\left( tan\\left( \\frac{\\pi}{4} + ax \\right) \\right)}{sinbx},b \\neq 0$\n$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{\\mathcal{l}n\\left( 1 + \\frac{2tanax}{1 - tanax} \\right) \\cdot \\left( \\frac{2tanax}{1 - tanax} \\right)(bx)}{\\left( \\frac{2tanax}{1 - tanax} \\right)}sinh(bx)$\n$\\lim_{x \\rightarrow 0}\\mspace{2mu}\\frac{2tanax}{bx} = \\frac{2a}{b}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11395
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11458",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{x \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sqrt{x^{2} + 1} - \\sqrt[3]{x^{3} + 1}}{\\sqrt[4]{x^{4} + 1} - \\sqrt[5]{x^{4} + 1}}$ बराबर है",
+      "questionEn": "$\\lim_{x \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sqrt{x^{2} + 1} - \\sqrt[3]{x^{3} + 1}}{\\sqrt[4]{x^{4} + 1} - \\sqrt[5]{x^{4} + 1}}$\nequals",
+      "options": [
+        "$1$",
+        "$0$",
+        "$- 1$",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "$1$",
+        "$0$",
+        "$- 1$",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\lim_{x \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sqrt{1 + \\frac{1}{x^{2}}} - \\sqrt[3]{1 + \\frac{1}{x^{3}}}}{\\sqrt[4]{1 + \\frac{1}{x^{4}}} - \\sqrt[5]{\\frac{1}{x} + \\frac{1}{x^{5}}}} = \\frac{1 - 1}{1 - 0} = 0$",
+      "explanationEn": "$\\lim_{x \\rightarrow \\infty}\\mspace{2mu}\\frac{\\sqrt{1 + \\frac{1}{x^{2}}} - \\sqrt[3]{1 + \\frac{1}{x^{3}}}}{\\sqrt[4]{1 + \\frac{1}{x^{4}}} - \\sqrt[5]{\\frac{1}{x} + \\frac{1}{x^{5}}}} = \\frac{1 - 1}{1 - 0} = 0$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11458
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-MA-M-CN-L3-11513",
+      "chapterId": 12,
+      "chapterTitle": "सीमाएँ एवं अवकलज",
+      "chapterTitleEn": "Limits and Derivatives",
+      "topicId": "mathematicscb11-12-t1",
+      "subTopicId": "mathematicscb11-12-t1-s1",
+      "topicCode": "12.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "$\\lim_{x \\rightarrow \\alpha}\\mspace{2mu}\\frac{1 - cos\\left( ax^{2} + bx + c \\right)}{(x - \\alpha)^{2}}$ का मान जहाँ $\\alpha,\\beta$, ax^2 + bx + c = 0 के भिन्न मूल हैं, है।",
+      "questionEn": "The value of\n$\\lim_{x \\rightarrow \\alpha}\\mspace{2mu}\\frac{1 - cos\\left( ax^{2} + bx + c \\right)}{(x - \\alpha)^{2}}$\nwhere $\\alpha,\\beta$ are the distinct roots ax^2 + bx + c = 0 is.",
+      "options": [
+        "$(\\alpha - \\beta)^{2}$",
+        "$\\frac{(\\alpha - \\beta)^{2}}{2}$",
+        "$\\left( \\frac{a(\\alpha - \\beta)}{2} \\right)^{2}$",
+        "$\\frac{a^{2}(\\alpha - \\beta)^{2}}{2}$"
+      ],
+      "optionsEn": [
+        "$(\\alpha - \\beta)^{2}$",
+        "$\\frac{(\\alpha - \\beta)^{2}}{2}$",
+        "$\\left( \\frac{a(\\alpha - \\beta)}{2} \\right)^{2}$",
+        "$\\frac{a^{2}(\\alpha - \\beta)^{2}}{2}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\lim_{x \\rightarrow \\alpha}\\mspace{2mu}\\frac{1 - cos\\left( ax^{2} + bx + c \\right)}{(x - \\alpha)^{2}} = \\lim_{x \\rightarrow \\alpha}\\mspace{2mu}\\frac{2\\sin^{2}\\frac{ax^{2} + bx + c}{2}}{(x - \\alpha)^{2}}$\n$= \\lim_{x \\rightarrow \\alpha}\\mspace{2mu}\\frac{\\frac{\\sin^{2}a(x - \\alpha)(x - \\beta)}{2}}{\\left( \\frac{a(x - \\alpha)(x - \\beta)}{2} \\right)^{2}} \\times \\frac{a^{2}}{2}(x - \\beta)^{2} = \\frac{a^{2}(\\alpha - \\beta)^{2}}{2}$",
+      "explanationEn": "$\\lim_{x \\rightarrow \\alpha}\\mspace{2mu}\\frac{1 - cos\\left( ax^{2} + bx + c \\right)}{(x - \\alpha)^{2}} = \\lim_{x \\rightarrow \\alpha}\\mspace{2mu}\\frac{2\\sin^{2}\\frac{ax^{2} + bx + c}{2}}{(x - \\alpha)^{2}}$\n$= \\lim_{x \\rightarrow \\alpha}\\mspace{2mu}\\frac{\\frac{\\sin^{2}a(x - \\alpha)(x - \\beta)}{2}}{\\left( \\frac{a(x - \\alpha)(x - \\beta)}{2} \\right)^{2}} \\times \\frac{a^{2}}{2}(x - \\beta)^{2} = \\frac{a^{2}(\\alpha - \\beta)^{2}}{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch12",
+        "class:11",
+        "diff:medium",
+        "exam:jee",
+        "exam:jee-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:mathematics",
+        "subtopic:12.1.1",
+        "subtype:concept",
+        "topic:12.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "MA",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11513
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 12,
+          "code": "CH12",
+          "title": "सीमाएँ एवं अवकलज",
+          "titleEn": "Limits and Derivatives"
+        },
+        "topic": {
+          "code": "12.1",
+          "id": "mathematicscb11-12-t1"
+        },
+        "subTopic": {
+          "code": "12.1.1",
+          "id": "mathematicscb11-12-t1-s1"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

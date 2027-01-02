@@ -1,6 +1,6 @@
 {
   "subjectId": "jee-chemistry11",
-  "totalMcqs": 3688,
+  "totalMcqs": 3826,
   "totalShort": 9,
   "totalLong": 0,
   "chapters": [
@@ -8,41 +8,41 @@
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "mcqCount": 742,
+      "mcqCount": 804,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-1.json",
-      "bytes": 1208464
+      "bytes": 3135097
     },
     {
       "chapterId": 2,
       "chapterTitle": "अध्याय 2",
       "chapterTitleEn": "Chapter 2",
-      "mcqCount": 401,
+      "mcqCount": 406,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-2.json",
-      "bytes": 871750
+      "bytes": 1774022
     },
     {
       "chapterId": 3,
       "chapterTitle": "अध्याय 3",
       "chapterTitleEn": "Chapter 3",
-      "mcqCount": 339,
+      "mcqCount": 341,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-3.json",
-      "bytes": 883131
+      "bytes": 1660712
     },
     {
       "chapterId": 4,
       "chapterTitle": "अध्याय 4",
       "chapterTitleEn": "Chapter 4",
-      "mcqCount": 349,
+      "mcqCount": 366,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-4.json",
-      "bytes": 835303
+      "bytes": 1664818
     },
     {
       "chapterId": 5,
@@ -52,7 +52,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-5.json",
-      "bytes": 943142
+      "bytes": 1988213
     },
     {
       "chapterId": 6,
@@ -62,27 +62,27 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-6.json",
-      "bytes": 834855
+      "bytes": 1629564
     },
     {
       "chapterId": 7,
       "chapterTitle": "अध्याय 7",
       "chapterTitleEn": "Chapter 7",
-      "mcqCount": 352,
+      "mcqCount": 353,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-7.json",
-      "bytes": 780478
+      "bytes": 1562672
     },
     {
       "chapterId": 8,
       "chapterTitle": "अध्याय 8",
       "chapterTitleEn": "Chapter 8",
-      "mcqCount": 339,
+      "mcqCount": 390,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-8.json",
-      "bytes": 912309
+      "bytes": 1817721
     },
     {
       "chapterId": 9,
@@ -92,7 +92,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-9.json",
-      "bytes": 799610
+      "bytes": 1544335
     }
   ],
   "unassignedFile": "general.json"

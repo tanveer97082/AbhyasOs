@@ -9,6 +9,7 @@ use App\Middleware\RoleMiddleware;
 use App\Support\Http;
 use App\Support\NotesRepository;
 use App\Support\RequestLogger;
+use App\Support\SessionService;
 
 /**
  * Core Admin Controller (WordPress-style dashboard metrics, user & helpdesk ops, feeds, reports, audit logs).

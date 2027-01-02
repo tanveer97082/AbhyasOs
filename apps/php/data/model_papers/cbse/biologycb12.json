@@ -73,6 +73,11 @@
           "ncert",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2027",
           "pyq:recent",
@@ -160,9 +165,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "NEET": [
               2027
             ]
@@ -232,6 +245,11 @@
           "ncert",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2027",
           "pyq:recent",
@@ -315,9 +333,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "NEET": [
               2027
             ]
@@ -387,6 +413,11 @@
           "ncert",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2027",
           "pyq:recent",
@@ -471,9 +502,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "NEET": [
               2027
             ]
@@ -542,6 +581,11 @@
           "ncert",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2027",
           "pyq:recent",
@@ -625,9 +669,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "NEET": [
               2027
             ]
@@ -697,6 +749,11 @@
           "ncert",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2027",
           "pyq:recent",
@@ -780,9 +837,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "NEET": [
               2027
             ]
@@ -852,9 +917,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -932,18 +1005,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -1007,9 +1090,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -1087,18 +1178,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -1161,9 +1262,17 @@
           "multi-exam",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -1243,18 +1352,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -1318,9 +1437,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -1397,18 +1524,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -1472,9 +1609,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -1551,18 +1696,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -1626,9 +1781,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -1705,18 +1868,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -1779,9 +1952,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -1858,18 +2039,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -1933,9 +2124,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -2013,18 +2212,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -2087,9 +2296,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -2166,18 +2383,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -2241,9 +2468,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -2320,18 +2555,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -2394,9 +2639,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -2473,18 +2726,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -2547,9 +2810,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -2626,18 +2897,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -2701,9 +2982,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -2781,18 +3070,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -2856,9 +3155,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -2936,18 +3243,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -3011,9 +3328,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -3091,18 +3416,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -3166,9 +3501,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -3246,18 +3589,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -3320,9 +3673,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -3399,18 +3760,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -3474,9 +3845,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -3554,18 +3933,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -3629,9 +4018,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -3708,18 +4105,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -3783,9 +4190,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -3863,18 +4278,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -3931,6 +4356,11 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2027",
           "pyq:recent",
@@ -4015,9 +4445,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "NEET": [
               2027
             ]
@@ -4077,6 +4515,11 @@
           "multi-exam",
           "pyq",
           "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2027",
+          "pyq:cbse",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2027",
           "pyq:recent",
@@ -4160,9 +4603,17 @@
             2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2027
+            ],
+            "CBSE": [
+              2027
+            ],
             "NEET": [
               2027
             ]
@@ -5162,9 +5613,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -5246,18 +5705,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -5321,9 +5790,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -5403,18 +5880,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -5477,9 +5964,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -5560,18 +6055,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -5635,9 +6140,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -5718,18 +6231,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -5793,9 +6316,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -5873,18 +6404,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -5948,9 +6489,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -6028,18 +6577,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -6103,9 +6662,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -6182,18 +6749,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -6256,9 +6833,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -6335,18 +6920,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -6410,9 +7005,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -6490,18 +7093,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -6563,9 +7176,17 @@
           "multi-exam",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:hots",
@@ -6644,18 +7265,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -6720,9 +7351,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -6801,18 +7440,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -6876,9 +7525,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -6956,18 +7613,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -7031,9 +7698,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -7111,18 +7786,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -7186,9 +7871,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -7266,18 +7959,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -7340,9 +8043,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -7419,18 +8130,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -7494,9 +8215,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -7574,18 +8303,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -7649,9 +8388,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -7729,18 +8476,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -7803,9 +8560,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -7882,18 +8647,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -7958,9 +8733,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:recall",
@@ -8038,18 +8821,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -8112,9 +8905,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -8191,18 +8992,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -8266,9 +9077,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -8346,18 +9165,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -8421,9 +9250,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -8501,18 +9338,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -8576,9 +9423,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "source:model-paper",
@@ -8655,18 +9510,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -8730,9 +9595,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:comparison",
           "skill:concept",
@@ -8811,18 +9684,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"
@@ -8886,9 +9769,17 @@
           "ncert",
           "pyq",
           "pyq:2025",
+          "pyq:2027",
+          "pyq:bseb",
+          "pyq:bseb:2025",
+          "pyq:cbse",
+          "pyq:cbse:2025",
+          "pyq:cbse:2027",
+          "pyq:multi-exam",
           "pyq:neet",
           "pyq:neet:2025",
           "pyq:recent",
+          "pyq:repeated",
           "section:objective",
           "skill:concept",
           "skill:formula",
@@ -8966,18 +9857,28 @@
         "pyq": {
           "isPyq": true,
           "years": [
-            2025
+            2025,
+            2027
           ],
           "exams": [
+            "BSEB",
+            "CBSE",
             "NEET"
           ],
           "byExam": {
+            "BSEB": [
+              2025
+            ],
+            "CBSE": [
+              2025,
+              2027
+            ],
             "NEET": [
               2025
             ]
           },
-          "frequency": 1,
-          "repeated": false,
+          "frequency": 2,
+          "repeated": true,
           "recent": true
         },
         "medium": "bilingual"

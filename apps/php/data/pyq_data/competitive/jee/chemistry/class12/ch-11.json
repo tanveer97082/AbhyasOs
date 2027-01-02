@@ -3,7 +3,7 @@
   "chapterId": 11,
   "chapterTitle": "अध्याय 11",
   "chapterTitleEn": "Chapter 11",
-  "totalMcqs": 193,
+  "totalMcqs": 200,
   "mcqs": [
     {
       "id": "12-CH-M-CN-L2-1747",
@@ -56,6 +56,7 @@
         "exam:neet-aligned",
         "has:explanation",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -66,12 +67,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "source:ncert",
@@ -152,13 +160,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -166,8 +184,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -224,6 +242,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -234,12 +253,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -321,13 +347,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -335,8 +371,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -393,6 +429,7 @@
         "has:explanation",
         "has:formula",
         "has:options",
+        "high-yield",
         "jee-main",
         "level:l2",
         "marks:1",
@@ -403,12 +440,19 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:2027",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:cbse:2027",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
+        "pyq:repeated",
         "section:objective",
         "skill:concept",
         "skill:formula",
@@ -490,13 +534,23 @@
       "pyq": {
         "isPyq": true,
         "years": [
-          2025
+          2025,
+          2027
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025,
+            2027
+          ],
           "JEE": [
             2025
           ],
@@ -504,8 +558,8 @@
             2025
           ]
         },
-        "frequency": 1,
-        "repeated": false,
+        "frequency": 2,
+        "repeated": true,
         "recent": true
       },
       "medium": "bilingual"
@@ -570,6 +624,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -664,10 +722,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -742,6 +808,10 @@
         "multi-exam",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -835,10 +905,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -914,6 +992,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1004,10 +1086,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1083,6 +1173,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1173,10 +1267,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1253,6 +1355,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1344,10 +1450,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1424,6 +1538,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1515,10 +1633,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1595,6 +1721,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1686,10 +1816,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1766,6 +1904,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -1857,10 +1999,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -1937,6 +2087,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2028,10 +2182,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2108,6 +2270,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2199,10 +2365,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2278,6 +2452,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2368,10 +2546,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2447,6 +2633,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2537,10 +2727,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2616,6 +2814,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2706,10 +2908,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2785,6 +2995,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -2875,10 +3089,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -2954,6 +3176,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3044,10 +3270,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3123,6 +3357,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3213,10 +3451,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3292,6 +3538,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3382,10 +3632,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -3461,6 +3719,10 @@
         "ncert",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -3551,10 +3813,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -25156,6 +25426,898 @@
         "byExam": {
           "JEE": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-NU-L3-10064",
+      "chapterId": 11,
+      "chapterTitle": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+      "chapterTitleEn": "Alcohols, Phenols and Ethers",
+      "topicId": "chemistry-11-t1",
+      "subTopicId": "chemistry-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2018,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "numerical",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "अमोनियम सल्फेट को कैल्शियम हाइड्रॉक्साइड के साथ अभिकृत करके बनाई गई अमोनिया का उपयोग एक स्थायी उपसहसंयोजन यौगिक बनाने के लिए $\\mathrm{NiCl}_{2} \\cdot 6 \\mathrm{H}_{2} \\mathrm{O}$ द्वारा पूर्णतः कर लिया जाता है। मान लें कि दोनों अभिक्रियाएँ $100 \\%$ पूर्ण होती हैं। यदि इस विरचन में $1584 \\mathrm{~g}$ अमोनियम सल्फेट और $952 \\mathrm{~g}$ $\\mathrm{NiCl}_{2} .6 \\mathrm{H}_{2} \\mathrm{O}$ का उपयोग किया जाता है, तो इस प्रकार उत्पादित जिप्सम और निकल-अमोनिया उपसहसंयोजन यौगिक का संयुक्त भार (ग्राम में) क्या है?\n\n($\\mathrm{g} \\mathrm{mol}^{-1}$ में परमाणु भार: $\\mathrm{H}=1, \\mathrm{~N}=14, \\mathrm{O}=16, \\mathrm{~S}=32, \\mathrm{Cl}=35.5, \\mathrm{Ca}=40, \\mathrm{Ni}=59$ )",
+      "questionEn": "The ammonia prepared by treating ammonium sulphate with calcium hydroxide is completely used by $\\mathrm{NiCl}_{2} \\cdot 6 \\mathrm{H}_{2} \\mathrm{O}$ to form a stable coordination compound. Assume that both the reactions are $100 \\%$ complete. If $1584 \\mathrm{~g}$ of ammonium sulphate and $952 \\mathrm{~g}$ of $\\mathrm{NiCl}_{2} .6 \\mathrm{H}_{2} \\mathrm{O}$ are used in the preparation, what is the combined weight (in grams) of gypsum and the nickelammonia coordination compound thus produced?\n\n(Atomic weights in $\\mathrm{g} \\mathrm{mol}^{-1}: \\mathrm{H}=1, \\mathrm{~N}=14, \\mathrm{O}=16, \\mathrm{~S}=32, \\mathrm{Cl}=35.5, \\mathrm{Ca}=40, \\mathrm{Ni}=59$ )",
+      "options": [
+        "2991",
+        "2992",
+        "2993",
+        "2995"
+      ],
+      "optionsEn": [
+        "2991",
+        "2992",
+        "2993",
+        "2995"
+      ],
+      "correctIndex": 1,
+      "explanation": "JEE Adv 2018 पेपर 1 (संख्यात्मक) — सही उत्तर: 2992",
+      "explanationEn": "JEE Adv 2018 Paper 1 (Numeric) — Correct Answer: 2992",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "numerical",
+        "pyq",
+        "pyq:2018",
+        "pyq:jee",
+        "pyq:jee:2018",
+        "section:objective",
+        "skill:application",
+        "skill:formula",
+        "skill:hots",
+        "skill:numerical",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:11.1.1",
+        "subtype:numerical",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "NU",
+        "level": "L3",
+        "seq": 10064
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+          "titleEn": "Alcohols, Phenols and Ethers"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "chemistry-11-t1",
+          "title": "वर्गीकरण, नामकरण एवं ऐल्कोहॉल तथा फीनॉल",
+          "titleEn": "Classification, Nomenclature, Structures & Alcohols/Phenols"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "chemistry-11-t1-s1",
+          "title": "ऐल्कोहॉल विरचन, ल्यूकास परीक्षण एवं निर्जलीकरण क्रियाविधि",
+          "titleEn": "Classification (11.1), Nomenclature (11.2), Structures of Functional Groups (11.3) & Preparation/Reactions of Alcohols (11.4: Lucas Test, Dehydration)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2018
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2018
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10191",
+      "chapterId": 11,
+      "chapterTitle": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+      "chapterTitleEn": "Alcohols, Phenols and Ethers",
+      "topicId": "chemistry-11-t2",
+      "subTopicId": "chemistry-11-t2-s1",
+      "topicCode": "11.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "ताजा तैयार $\\mathrm{FeSO}_4$ विलयन के साथ $\\mathrm{K}_3\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$ की अभिक्रिया से एक गहरा नीला अवक्षेप उत्पन्न होता है जिसे टर्नबुल ब्लू कहा जाता है। वायु की पूर्ण अनुपस्थिति में $\\mathrm{FeSO}_4$ विलयन के साथ $\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$ की अभिक्रिया से एक श्वेत अवक्षेप $\\mathbf{X}$ उत्पन्न होता है, जो वायु में नीला हो जाता है। $\\mathrm{FeSO}_4$ विलयन को $\\mathrm{NaNO}_3$ के साथ मिलाने के बाद, परखनली की दीवार के सहारे धीरे-धीरे सांद्र $\\mathrm{H}_2 \\mathrm{SO}_4$ मिलाने पर एक भूरी वलय बनती है। अवक्षेप $\\mathbf{X}$ है",
+      "questionEn": "The reaction of $\\mathrm{K}_3\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$ with freshly prepared $\\mathrm{FeSO}_4$ solution produces a dark blue precipitate called Turnbull's blue. Reaction of $\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$ with the $\\mathrm{FeSO}_4$ solution in complete absence of air produces a white precipitate $\\mathbf{X}$, which turns blue in air. Mixing the $\\mathrm{FeSO}_4$ solution with $\\mathrm{NaNO}_3$, followed by a slow addition of concentrated $\\mathrm{H}_2 \\mathrm{SO}_4$ through the side of the test tube produces a brown ring. Precipitate $\\mathbf{X}$ is",
+      "options": [
+        "$\\mathrm{Fe}_{4}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]_{3}$",
+        "$\\mathrm{Fe}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]$",
+        "$\\mathrm{K}_{2} \\mathrm{Fe}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]$",
+        "$\\mathrm{KFe}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]$"
+      ],
+      "optionsEn": [
+        "$\\mathrm{Fe}_{4}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]_{3}$",
+        "$\\mathrm{Fe}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]$",
+        "$\\mathrm{K}_{2} \\mathrm{Fe}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]$",
+        "$\\mathrm{KFe}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Adv 2021 पेपर 2 — सही विकल्प: (C) $\\mathrm{K}_{2} \\mathrm{Fe}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]$",
+      "explanationEn": "JEE Adv 2021 Paper 2 — Correct Option: (C) $\\mathrm{K}_{2} \\mathrm{Fe}\\left[\\mathrm{Fe}(\\mathrm{CN})_{6}\\right]$",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2021",
+        "pyq:jee",
+        "pyq:jee:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:11.2.1",
+        "subtype:concept",
+        "topic:11.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10191
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+          "titleEn": "Alcohols, Phenols and Ethers"
+        },
+        "topic": {
+          "code": "11.2",
+          "id": "chemistry-11-t2",
+          "title": "ईथर",
+          "titleEn": "Ethers"
+        },
+        "subTopic": {
+          "code": "11.2.1",
+          "id": "chemistry-11-t2-s1",
+          "title": "विलियमसन संश्लेषण, HI से अभिक्रिया एवं ऐनिसोल प्रतिस्थापन",
+          "titleEn": "Ethers (11.6): Williamson Synthesis, Reaction with HI & Electrophilic Substitution in Anisole"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10221",
+      "chapterId": 11,
+      "chapterTitle": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+      "chapterTitleEn": "Alcohols, Phenols and Ethers",
+      "topicId": "chemistry-11-t2",
+      "subTopicId": "chemistry-11-t2-s1",
+      "topicCode": "11.2.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2022,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सूची-I में यौगिक हैं और सूची-II में अभिक्रियाएँ हैं\n\n\nसूची-I\n(I) $\\mathrm{H}_2 \\mathrm{O}_2$\n(II) $\\mathrm{Mg}(\\mathrm{OH})_2$\n(III) $\\mathrm{BaCl}_2$\n(IV) $\\mathrm{CaCO}_3$\n\nसूची-II\n(P) $\\mathrm{Mg}\\left(\\mathrm{HCO}_{3}\\right)_{2}+\\mathrm{Ca}(\\mathrm{OH})_{2} \\rightarrow$\n(Q) $\\mathrm{BaO}_{2}+\\mathrm{H}_{2} \\mathrm{SO}_{4} \\rightarrow$\n(R) $\\mathrm{Ca}(\\mathrm{OH})_{2}+\\mathrm{MgCl}_{2} \\rightarrow$\n(S) $\\mathrm{BaO}_{2}+\\mathrm{HCl} \\rightarrow$\n(T) $\\mathrm{Ca}\\left(\\mathrm{HCO}_{3}\\right)_{2}+\\mathrm{Ca}(\\mathrm{OH})_{2} \\rightarrow$\n\nसूची-I में प्रत्येक यौगिक का सूची-II में इसकी निर्माण अभिक्रिया(ओं) से मिलान कीजिए, और सही विकल्प चुनिए",
+      "questionEn": "LIST-I contains compounds and LIST-II contains reactions\n\n\nLIST-I\n(I) $\\mathrm{H}_2 \\mathrm{O}_2$\n(II) $\\mathrm{Mg}(\\mathrm{OH})_2$\n(III) $\\mathrm{BaCl}_2$\n(IV) $\\mathrm{CaCO}_3$\n\nLIST-II\n(P) $\\mathrm{Mg}\\left(\\mathrm{HCO}_{3}\\right)_{2}+\\mathrm{Ca}(\\mathrm{OH})_{2} \\rightarrow$\n(Q) $\\mathrm{BaO}_{2}+\\mathrm{H}_{2} \\mathrm{SO}_{4} \\rightarrow$\n(R) $\\mathrm{Ca}(\\mathrm{OH})_{2}+\\mathrm{MgCl}_{2} \\rightarrow$\n(S) $\\mathrm{BaO}_{2}+\\mathrm{HCl} \\rightarrow$\n(T) $\\mathrm{Ca}\\left(\\mathrm{HCO}_{3}\\right)_{2}+\\mathrm{Ca}(\\mathrm{OH})_{2} \\rightarrow$\n\nMatch each compound in LIST-I with its formation reaction(s) in LIST-II, and choose the correct option\\",
+      "options": [
+        "I $\\rightarrow$ Q; II $\\rightarrow$ P; III $\\rightarrow \\mathrm{S}$; IV $\\rightarrow$ R",
+        "I $\\rightarrow$ T; II $\\rightarrow$ P; III $\\rightarrow$ Q; IV $\\rightarrow \\mathrm{R}$",
+        "I $\\rightarrow$ T; II $\\rightarrow$ R; III $\\rightarrow$ Q; IV $\\rightarrow$ P",
+        "I $\\rightarrow$ Q; II $\\rightarrow$ R; III $\\rightarrow \\mathrm{S}$; IV $\\rightarrow \\mathrm{P}$"
+      ],
+      "optionsEn": [
+        "I $\\rightarrow$ Q; II $\\rightarrow$ P; III $\\rightarrow \\mathrm{S}$; IV $\\rightarrow$ R",
+        "I $\\rightarrow$ T; II $\\rightarrow$ P; III $\\rightarrow$ Q; IV $\\rightarrow \\mathrm{R}$",
+        "I $\\rightarrow$ T; II $\\rightarrow$ R; III $\\rightarrow$ Q; IV $\\rightarrow$ P",
+        "I $\\rightarrow$ Q; II $\\rightarrow$ R; III $\\rightarrow \\mathrm{S}$; IV $\\rightarrow \\mathrm{P}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Adv 2022 पेपर 1 — सही विकल्प: (D) I $\\rightarrow$ Q; II $\\rightarrow$ R; III $\\rightarrow \\mathrm{S}$; IV $\\rightarrow \\mathrm{P}$",
+      "explanationEn": "JEE Adv 2022 Paper 1 — Correct Option: (D) I $\\rightarrow$ Q; II $\\rightarrow$ R; III $\\rightarrow \\mathrm{S}$; IV $\\rightarrow \\mathrm{P}$",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2022",
+        "pyq:jee",
+        "pyq:jee:2022",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:11.2.1",
+        "subtype:concept",
+        "topic:11.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10221
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+          "titleEn": "Alcohols, Phenols and Ethers"
+        },
+        "topic": {
+          "code": "11.2",
+          "id": "chemistry-11-t2",
+          "title": "ईथर",
+          "titleEn": "Ethers"
+        },
+        "subTopic": {
+          "code": "11.2.1",
+          "id": "chemistry-11-t2-s1",
+          "title": "विलियमसन संश्लेषण, HI से अभिक्रिया एवं ऐनिसोल प्रतिस्थापन",
+          "titleEn": "Ethers (11.6): Williamson Synthesis, Reaction with HI & Electrophilic Substitution in Anisole"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2022
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2022
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10277",
+      "chapterId": 11,
+      "chapterTitle": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+      "chapterTitleEn": "Alcohols, Phenols and Ethers",
+      "topicId": "chemistry-11-t1",
+      "subTopicId": "chemistry-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "सूची-I में दी गई अभिक्रियाओं (अभिकारकों की दी गई रससमीकरणमिति में) का सूची-II में दिए गए उनके उत्पादों में से एक के साथ मिलान कीजिए और सही विकल्प चुनिए।\n\n\n\n\\textbf{सूची-I}\n\n\n\n(P) $\\mathrm{P}_{2} \\mathrm{O}_{3}+3 \\mathrm{H}_{2} \\mathrm{O} \\rightarrow$\n\n\n\n(Q) $\\mathrm{P}_{4}+3 \\mathrm{NaOH}+3 \\mathrm{H}_{2} \\mathrm{O} \\rightarrow$\n\n\n\n(R) $\\mathrm{PCl}_{5}+\\mathrm{CH}_{3} \\mathrm{COOH} \\rightarrow$\n\n\n\n(S) $\\mathrm{H}_{3} \\mathrm{PO}_{2}+2 \\mathrm{H}_{2} \\mathrm{O}+4 \\mathrm{AgNO}_{3} \\rightarrow$\n\n\n\n\\textbf{सूची-II}\n\n\n\n(1) $\\mathrm{P}(\\mathrm{O})\\left(\\mathrm{OCH}_{3}\\right) \\mathrm{Cl}_{2}$\n\n\n\n(2) $\\mathrm{H}_{3} \\mathrm{PO}_{3}$\n\n\n\n(3) $\\mathrm{PH}_{3}$\n\n\n\n(4) $\\mathrm{POCl}_{3}$\n\n\n\n(5) $\\mathrm{H}_{3} \\mathrm{PO}_{4}$",
+      "questionEn": "Match the reactions (in the given stoichiometry of the reactants) in List-I with one of their products given in List-II and choose the correct option.\n\n\n\n\\textbf{List-I}\n\n\n\n(P) $\\mathrm{P}_{2} \\mathrm{O}_{3}+3 \\mathrm{H}_{2} \\mathrm{O} \\rightarrow$\n\n\n\n(Q) $\\mathrm{P}_{4}+3 \\mathrm{NaOH}+3 \\mathrm{H}_{2} \\mathrm{O} \\rightarrow$\n\n\n\n(R) $\\mathrm{PCl}_{5}+\\mathrm{CH}_{3} \\mathrm{COOH} \\rightarrow$\n\n\n\n(S) $\\mathrm{H}_{3} \\mathrm{PO}_{2}+2 \\mathrm{H}_{2} \\mathrm{O}+4 \\mathrm{AgNO}_{3} \\rightarrow$\n\n\n\n\\textbf{List-II}\n\n\n\n(1) $\\mathrm{P}(\\mathrm{O})\\left(\\mathrm{OCH}_{3}\\right) \\mathrm{Cl}_{2}$\n\n\n\n(2) $\\mathrm{H}_{3} \\mathrm{PO}_{3}$\n\n\n\n(3) $\\mathrm{PH}_{3}$\n\n\n\n(4) $\\mathrm{POCl}_{3}$\n\n\n\n(5) $\\mathrm{H}_{3} \\mathrm{PO}_{4}$",
+      "options": [
+        "$\\mathrm{P} \\rightarrow 2$; $\\mathrm{Q} \\rightarrow 3$; $\\mathrm{R} \\rightarrow 1$; $\\mathrm{S} \\rightarrow 5$",
+        "$\\mathrm{P} \\rightarrow 3$; Q $\\rightarrow 5$; R $\\rightarrow 4$; $\\mathrm{S} \\rightarrow 2$",
+        "$\\mathrm{P} \\rightarrow 5 ; \\mathrm{Q} \\rightarrow 2 ; \\mathrm{R} \\rightarrow 1$; S $\\rightarrow 3$",
+        "P $\\rightarrow 2$; Q $\\rightarrow 3$; R $\\rightarrow 4$; $\\mathrm{S} \\rightarrow 5$"
+      ],
+      "optionsEn": [
+        "$\\mathrm{P} \\rightarrow 2$; $\\mathrm{Q} \\rightarrow 3$; $\\mathrm{R} \\rightarrow 1$; $\\mathrm{S} \\rightarrow 5$",
+        "$\\mathrm{P} \\rightarrow 3$; Q $\\rightarrow 5$; R $\\rightarrow 4$; $\\mathrm{S} \\rightarrow 2$",
+        "$\\mathrm{P} \\rightarrow 5 ; \\mathrm{Q} \\rightarrow 2 ; \\mathrm{R} \\rightarrow 1$; S $\\rightarrow 3$",
+        "P $\\rightarrow 2$; Q $\\rightarrow 3$; R $\\rightarrow 4$; $\\mathrm{S} \\rightarrow 5$"
+      ],
+      "correctIndex": 3,
+      "explanation": "JEE Adv 2023 पेपर 1 — सही विकल्प: (D) P $\\rightarrow 2$; Q $\\rightarrow 3$; R $\\rightarrow 4$; $\\mathrm{S} \\rightarrow 5$",
+      "explanationEn": "JEE Adv 2023 Paper 1 — Correct Option: (D) P $\\rightarrow 2$; Q $\\rightarrow 3$; R $\\rightarrow 4$; $\\mathrm{S} \\rightarrow 5$",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:12",
+        "diff:hard",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10277
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+          "titleEn": "Alcohols, Phenols and Ethers"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "chemistry-11-t1",
+          "title": "वर्गीकरण, नामकरण एवं ऐल्कोहॉल तथा फीनॉल",
+          "titleEn": "Classification, Nomenclature, Structures & Alcohols/Phenols"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "chemistry-11-t1-s1",
+          "title": "ऐल्कोहॉल विरचन, ल्यूकास परीक्षण एवं निर्जलीकरण क्रियाविधि",
+          "titleEn": "Classification (11.1), Nomenclature (11.2), Structures of Functional Groups (11.3) & Preparation/Reactions of Alcohols (11.4: Lucas Test, Dehydration)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10904",
+      "chapterId": 11,
+      "chapterTitle": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+      "chapterTitleEn": "Alcohols, Phenols and Ethers",
+      "topicId": "chemistry-11-t2",
+      "subTopicId": "chemistry-11-t2-s1",
+      "topicCode": "11.2.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "0.125 g शुद्ध Na2CO3 युक्त विलयन के साथ पूर्ण अभिक्रिया के लिए 0.1N H2SO4 विलयन के कितने मिलीलीटर की आवश्यकता होगी",
+      "questionEn": "How many millilitres of 0.1N H2SO4 solution will be required for\ncomplete reaction with a solution containing 0.125 g of pure Na2CO3",
+      "options": [
+        "23.6 mL",
+        "25.6 mL",
+        "26.3 mL",
+        "32.6 mL"
+      ],
+      "optionsEn": [
+        "23.6 mL",
+        "25.6 mL",
+        "26.3 mL",
+        "32.6 mL"
+      ],
+      "correctIndex": 0,
+      "explanation": "$M.\\ eq.\\ ofH_{2}{SO}_{4} = m.\\ eq.\\ of{Na}_{2}{CO}_{3}$\n$0.1 \\times \\frac{V}{1000} = \\frac{0.125}{106} \\times 2\\ $\n$V = 23.6mL$",
+      "explanationEn": "$M.\\ eq.\\ ofH_{2}{SO}_{4} = m.\\ eq.\\ of{Na}_{2}{CO}_{3}$\n$0.1 \\times \\frac{V}{1000} = \\frac{0.125}{106} \\times 2\\ $\n$V = 23.6mL$",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:12",
+        "diff:easy",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:11.2.1",
+        "subtype:concept",
+        "topic:11.2",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10904
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+          "titleEn": "Alcohols, Phenols and Ethers"
+        },
+        "topic": {
+          "code": "11.2",
+          "id": "chemistry-11-t2",
+          "title": "ईथर",
+          "titleEn": "Ethers"
+        },
+        "subTopic": {
+          "code": "11.2.1",
+          "id": "chemistry-11-t2-s1",
+          "title": "विलियमसन संश्लेषण, HI से अभिक्रिया एवं ऐनिसोल प्रतिस्थापन",
+          "titleEn": "Ethers (11.6): Williamson Synthesis, Reaction with HI & Electrophilic Substitution in Anisole"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10917",
+      "chapterId": 11,
+      "chapterTitle": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+      "chapterTitleEn": "Alcohols, Phenols and Ethers",
+      "topicId": "chemistry-11-t1",
+      "subTopicId": "chemistry-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "एथेनॉल का औद्योगिक निर्माण किसके द्वारा किया जाता है",
+      "questionEn": "Ethanol is prepared industrially by",
+      "options": [
+        "एथिलीन का जलयोजन",
+        "शर्कराओं का किण्वन",
+        "उपरोक्त दोनों",
+        "इनमें से कोई नहीं"
+      ],
+      "optionsEn": [
+        "Hydration of ethylene",
+        "Fermentation of sugars",
+        "Both the above",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "explanation": "एथिलीन का जलयोजन\n${CH}_{2} = {CH}_{2} + \\overset{+}{HH}\\overset{-}{{SO}_{4}} \\rightarrow {CH}_{3} - {CH}_{2} - {HSO}_{4}$\n${CH}_{3} - {CH}_{2}{HSO}_{4}\\frac{H_{2}O}{\\ Boil\\ } \\rightarrow {CH}_{3} - {CH}_{2} - OH + H_{2}{SO}_{4}$\nशर्कराओं का किण्वन\n$C_{12}H_{22}O_{11} + H_{2}O\\overset{Intertaes}{\\rightarrow}\\begin{matrix}\nC_{6}H_{12}O_{6} \\\\\n\\ Glucose\\ \n\\end{matrix} + \\begin{matrix}\nC_{6}H_{12}O_{6} \\\\\n\\ Fructose\\ \n\\end{matrix}$\n$\\begin{matrix}\nC_{6}H_{12}O_{6} \\\\\n\\ Glucose\\ or\\ Fructose\\ \n\\end{matrix}\\overset{Zymase}{\\rightarrow}2C_{2}H_{5}OH + 2{CO}_{2}$",
+      "explanationEn": "Hydration of ethylene\n${CH}_{2} = {CH}_{2} + \\overset{+}{HH}\\overset{-}{{SO}_{4}} \\rightarrow {CH}_{3} - {CH}_{2} - {HSO}_{4}$\n${CH}_{3} - {CH}_{2}{HSO}_{4}\\frac{H_{2}O}{\\ Boil\\ } \\rightarrow {CH}_{3} - {CH}_{2} - OH + H_{2}{SO}_{4}$\nFermentation of sugars\n$C_{12}H_{22}O_{11} + H_{2}O\\overset{Intertaes}{\\rightarrow}\\begin{matrix}\nC_{6}H_{12}O_{6} \\\\\n\\ Glucose\\ \n\\end{matrix} + \\begin{matrix}\nC_{6}H_{12}O_{6} \\\\\n\\ Fructose\\ \n\\end{matrix}$\n$\\begin{matrix}\nC_{6}H_{12}O_{6} \\\\\n\\ Glucose\\ or\\ Fructose\\ \n\\end{matrix}\\overset{Zymase}{\\rightarrow}2C_{2}H_{5}OH + 2{CO}_{2}$",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10917
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+          "titleEn": "Alcohols, Phenols and Ethers"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "chemistry-11-t1",
+          "title": "वर्गीकरण, नामकरण एवं ऐल्कोहॉल तथा फीनॉल",
+          "titleEn": "Classification, Nomenclature, Structures & Alcohols/Phenols"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "chemistry-11-t1-s1",
+          "title": "ऐल्कोहॉल विरचन, ल्यूकास परीक्षण एवं निर्जलीकरण क्रियाविधि",
+          "titleEn": "Classification (11.1), Nomenclature (11.2), Structures of Functional Groups (11.3) & Preparation/Reactions of Alcohols (11.4: Lucas Test, Dehydration)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "12-CH-M-CN-L3-10962",
+      "chapterId": 11,
+      "chapterTitle": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+      "chapterTitleEn": "Alcohols, Phenols and Ethers",
+      "topicId": "chemistry-11-t1",
+      "subTopicId": "chemistry-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "जब फॉस्फेट युक्त मिश्रण को सांद्र $HNO3$ और अमोनियम मोलिब्डेट विलयन के साथ गर्म किया जाता है, तो एक कैनरी पीला अवक्षेप बनता है। पीले अवक्षेप का सूत्र है:",
+      "questionEn": "When a mixture containing phosphate is heated with conc. $HNO3$\nand ammonium molybdate solution, a canary yellow precipitate is formed.\nThe formula of the yellow precipitate is:",
+      "options": [
+        "$(NH4)3PO4$",
+        "$(NH4)3PO4.12MoO4$",
+        "$(NH4)3PO4.12MoO3$",
+        "$(NH4)3PO4.(NH4)2MO4$"
+      ],
+      "optionsEn": [
+        "$(NH4)3PO4$",
+        "$(NH4)3PO4.12MoO4$",
+        "$(NH4)3PO4.12MoO3$",
+        "$(NH4)3PO4.(NH4)2MO4$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$NaHPO4\\ + \\ 12(NH4)2MoO4\\ + \\ 23HNO3\\ \\rightarrow$\n$(NH4)3PO4.12MoO3\\ + \\ 2MaNO3\\ + \\ 21NH4NO3\\ + \\ 12H2O$\n(कैनरी पीला)",
+      "explanationEn": "$NaHPO4\\ + \\ 12(NH4)2MoO4\\ + \\ 23HNO3\\ \\rightarrow$\n$(NH4)3PO4.12MoO3\\ + \\ 2MaNO3\\ + \\ 21NH4NO3\\ + \\ 12H2O$\n(Canary yellow)",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:12",
+        "diff:medium",
+        "exam:cuet-aligned",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "12",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10962
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 12,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "ऐल्कोहॉल, फीनॉल एवं ईथर",
+          "titleEn": "Alcohols, Phenols and Ethers"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "chemistry-11-t1",
+          "title": "वर्गीकरण, नामकरण एवं ऐल्कोहॉल तथा फीनॉल",
+          "titleEn": "Classification, Nomenclature, Structures & Alcohols/Phenols"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "chemistry-11-t1-s1",
+          "title": "ऐल्कोहॉल विरचन, ल्यूकास परीक्षण एवं निर्जलीकरण क्रियाविधि",
+          "titleEn": "Classification (11.1), Nomenclature (11.2), Structures of Functional Groups (11.3) & Preparation/Reactions of Alcohols (11.4: Lucas Test, Dehydration)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

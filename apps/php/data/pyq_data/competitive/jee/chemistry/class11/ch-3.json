@@ -3,7 +3,7 @@
   "chapterId": 3,
   "chapterTitle": "अध्याय 3",
   "chapterTitleEn": "Chapter 3",
-  "totalMcqs": 339,
+  "totalMcqs": 341,
   "mcqs": [
     {
       "id": "11-CH-M-EX-L3-1202",
@@ -69,6 +69,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -159,10 +163,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -240,6 +252,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -330,10 +346,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -411,6 +435,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -499,10 +527,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -580,6 +616,10 @@
         "ncert-exemplar",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
         "pyq:jee",
         "pyq:jee:2025",
         "pyq:multi-exam",
@@ -668,10 +708,18 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "JEE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "JEE": [
             2025
           ],
@@ -42191,6 +42239,255 @@
           ],
           "NEET": [
             2025
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-10102",
+      "chapterId": 3,
+      "chapterTitle": "तत्वों का वर्गीकरण एवं आवधिक गुण",
+      "chapterTitleEn": "Classification of Elements and Periodicity in Properties",
+      "topicId": "chemistrycb11-3-t1",
+      "subTopicId": "chemistrycb11-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "level": "hard",
+      "difficulty": "hard",
+      "source": "pyq",
+      "year": 2019,
+      "examLevel": "JEE_ADV",
+      "exams": [
+        "JEE",
+        "JEE_ADV"
+      ],
+      "qtype": "jee-adv",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "कैलामाइन, मैलाकाइट, मैग्नेटाइट और क्रायोलाइट क्रमशः हैं",
+      "questionEn": "Calamine, malachite, magnetite and cryolite, respectively, are",
+      "options": [
+        "$\\mathrm{ZnSO}_{4}, \\mathrm{CuCO}_{3}, \\mathrm{Fe}_{2} \\mathrm{O}_{3}, \\mathrm{AlF}_{3}$",
+        "$\\mathrm{ZnSO}_{4}, \\mathrm{Cu}(\\mathrm{OH})_{2}, \\mathrm{Fe}_{3} \\mathrm{O}_{4}, \\mathrm{Na}_{3} \\mathrm{AlF}_{6}$",
+        "$\\mathrm{ZnCO}_{3}, \\mathrm{CuCO}_{3} \\cdot \\mathrm{Cu}(\\mathrm{OH})_{2}, \\mathrm{Fe}_{3} \\mathrm{O}_{4}, \\mathrm{Na}_{3} \\mathrm{AlF}_{6}$",
+        "$\\mathrm{ZnCO}_{3}, \\mathrm{CuCO}_{3}, \\mathrm{Fe}_{2} \\mathrm{O}_{3}, \\mathrm{Na}_{3} \\mathrm{AlF}_{6}$"
+      ],
+      "optionsEn": [
+        "$\\mathrm{ZnSO}_{4}, \\mathrm{CuCO}_{3}, \\mathrm{Fe}_{2} \\mathrm{O}_{3}, \\mathrm{AlF}_{3}$",
+        "$\\mathrm{ZnSO}_{4}, \\mathrm{Cu}(\\mathrm{OH})_{2}, \\mathrm{Fe}_{3} \\mathrm{O}_{4}, \\mathrm{Na}_{3} \\mathrm{AlF}_{6}$",
+        "$\\mathrm{ZnCO}_{3}, \\mathrm{CuCO}_{3} \\cdot \\mathrm{Cu}(\\mathrm{OH})_{2}, \\mathrm{Fe}_{3} \\mathrm{O}_{4}, \\mathrm{Na}_{3} \\mathrm{AlF}_{6}$",
+        "$\\mathrm{ZnCO}_{3}, \\mathrm{CuCO}_{3}, \\mathrm{Fe}_{2} \\mathrm{O}_{3}, \\mathrm{Na}_{3} \\mathrm{AlF}_{6}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "JEE Adv 2019 पेपर 1 — सही विकल्प: (C) $\\mathrm{ZnCO}_{3}, \\mathrm{CuCO}_{3} \\cdot \\mathrm{Cu}(\\mathrm{OH})_{2}, \\mathrm{Fe}_{3} \\mathrm{O}_{4}, \\mathrm{Na}_{3} \\mathrm{AlF}_{6}$",
+      "explanationEn": "JEE Adv 2019 Paper 1 — Correct Option: (C) $\\mathrm{ZnCO}_{3}, \\mathrm{CuCO}_{3} \\cdot \\mathrm{Cu}(\\mathrm{OH})_{2}, \\mathrm{Fe}_{3} \\mathrm{O}_{4}, \\mathrm{Na}_{3} \\mathrm{AlF}_{6}$",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:11",
+        "diff:hard",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:jee_adv",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:options",
+        "high-yield",
+        "jee-adv",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "multi-exam",
+        "pyq",
+        "pyq:2019",
+        "pyq:jee",
+        "pyq:jee:2019",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 10102
+      },
+      "attribution": {
+        "dataset": "jeebench",
+        "license": "MIT"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "तत्वों का वर्गीकरण एवं आवधिक गुण",
+          "titleEn": "Classification of Elements and Periodicity in Properties"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry-3-t1",
+          "title": "वैद्युतरासायनिक सेल, गैल्वैनी सेल एवं नेर्न्स्ट समीकरण",
+          "titleEn": "Electrochemical Cells, Galvanic Cells & Nernst Equation"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "chemistry-3-t1-s1",
+          "title": "डेनियल सेल, मानक हाइड्रोजन इलेक्ट्रोड एवं सेल विभव",
+          "titleEn": "Electrochemical Cells (3.1) & Galvanic Cells (3.2: Daniell Cell, SHE, Electrode Potential)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2019
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2019
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-CH-M-CN-L3-11140",
+      "chapterId": 3,
+      "chapterTitle": "तत्वों का वर्गीकरण एवं आवधिक गुण",
+      "chapterTitleEn": "Classification of Elements and Periodicity in Properties",
+      "topicId": "chemistrycb11-3-t1",
+      "subTopicId": "chemistrycb11-3-t1-s1",
+      "topicCode": "3.1.1",
+      "layer": 3,
+      "level": "easy",
+      "difficulty": "easy",
+      "source": "pyq",
+      "year": 2023,
+      "examLevel": "JEE",
+      "exams": [
+        "JEE"
+      ],
+      "qtype": "jee-main",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "पॉलिंग पैमाने पर N, P, C और Si की विद्युत ऋणात्मकता का सही क्रम है:",
+      "questionEn": "Correct order of electronegativity of N, P, C and Si on Pauling\nscale is",
+      "options": [
+        "N > P > C > Si",
+        "C > Si > N > P",
+        "N < P < C < Si",
+        "N > C > P > Si"
+      ],
+      "optionsEn": [
+        "N > P > C > Si",
+        "C > Si > N > P",
+        "N < P < C < Si",
+        "N > C > P > Si"
+      ],
+      "correctIndex": 3,
+      "explanation": "तत्वों की विद्युत ऋणात्मकता सामान्यतः आवर्त में बढ़ने पर बढ़ती है (कम वृद्धि) और वर्ग में नीचे जाने पर घटती है (अधिक कमी)।\nSi = 1.8, P = 2.1, C = 2.5, N = 3.",
+      "explanationEn": "Electronegativity of elements generally increases across the\nperiod (less increase) and decreases down the group (more decrease).\nSi = 1.8, P = 2.1, C = 2.5, N = 3.",
+      "tags": [
+        "board:all",
+        "chapter:ch03",
+        "class:11",
+        "diff:easy",
+        "exam:jee",
+        "exam:jee-aligned",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "jee-main",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "pyq",
+        "pyq:2023",
+        "pyq:jee",
+        "pyq:jee:2023",
+        "pyq:recent",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:chemistry",
+        "subtopic:3.1.1",
+        "subtype:concept",
+        "topic:3.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "CH",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11140
+      },
+      "attribution": {
+        "dataset": "nixchayy_jeemain",
+        "license": "CC-BY-4.0"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 3,
+          "code": "CH03",
+          "title": "तत्वों का वर्गीकरण एवं आवधिक गुण",
+          "titleEn": "Classification of Elements and Periodicity in Properties"
+        },
+        "topic": {
+          "code": "3.1",
+          "id": "chemistry-3-t1",
+          "title": "वैद्युतरासायनिक सेल, गैल्वैनी सेल एवं नेर्न्स्ट समीकरण",
+          "titleEn": "Electrochemical Cells, Galvanic Cells & Nernst Equation"
+        },
+        "subTopic": {
+          "code": "3.1.1",
+          "id": "chemistry-3-t1-s1",
+          "title": "डेनियल सेल, मानक हाइड्रोजन इलेक्ट्रोड एवं सेल विभव",
+          "titleEn": "Electrochemical Cells (3.1) & Galvanic Cells (3.2: Daniell Cell, SHE, Electrode Potential)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2023
+        ],
+        "exams": [
+          "JEE"
+        ],
+        "byExam": {
+          "JEE": [
+            2023
           ]
         },
         "frequency": 1,

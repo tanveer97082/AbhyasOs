@@ -15,6 +15,7 @@ use App\Support\BulkActions;
 use App\Support\RequestLogger;
 use App\Support\Media;
 use App\Support\Revisions;
+use App\Support\SessionService;
 
 /**
  * WordPress-style CMS endpoints:

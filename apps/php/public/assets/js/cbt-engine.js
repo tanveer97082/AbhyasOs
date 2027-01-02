@@ -82,6 +82,7 @@
           foundation: isHi ? 'फ़ाउंडेशन (+1 / 0)' : 'Foundation (+1 / 0)',
           neet: 'NEET (+4 / -1)',
           jee: 'JEE (+4 / -1)',
+          jee_adv: 'JEE Advanced (+4 / -1)',
         };
         Array.from(tierSel.options).forEach((opt) => {
           if (tierMap[opt.value]) opt.textContent = tierMap[opt.value];
@@ -1176,6 +1177,11 @@
           if (countEl) countEl.value = '30';
           if (bsebEl) bsebEl.checked = false;
           setStatus('cbtStatus', 'Preset applied: JEE Main pattern (30 questions, +4 / -1).', 'ok');
+        } else if (key === 'jee_adv') {
+          if (tierEl) tierEl.value = 'jee_adv';
+          if (countEl) countEl.value = '30';
+          if (bsebEl) bsebEl.checked = false;
+          setStatus('cbtStatus', 'Preset applied: JEE Advanced pattern (30 questions, +4 / -1).', 'ok');
         }
       });
     });

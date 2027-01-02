@@ -3,7 +3,7 @@
   "chapterId": 11,
   "chapterTitle": "अध्याय 11",
   "chapterTitleEn": "Chapter 11",
-  "totalMcqs": 163,
+  "totalMcqs": 165,
   "mcqs": [
     {
       "id": "11-BI-M-EX-L3-0517",
@@ -67,6 +67,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -153,9 +158,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -228,6 +241,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -312,9 +330,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -387,6 +413,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -471,9 +502,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -546,6 +585,11 @@
         "neet",
         "pyq",
         "pyq:2025",
+        "pyq:bseb",
+        "pyq:bseb:2025",
+        "pyq:cbse",
+        "pyq:cbse:2025",
+        "pyq:multi-exam",
         "pyq:neet",
         "pyq:neet:2025",
         "pyq:recent",
@@ -630,9 +674,17 @@
           2025
         ],
         "exams": [
+          "BSEB",
+          "CBSE",
           "NEET"
         ],
         "byExam": {
+          "BSEB": [
+            2025
+          ],
+          "CBSE": [
+            2025
+          ],
           "NEET": [
             2025
           ]
@@ -20014,6 +20066,251 @@
         "frequency": 1,
         "repeated": false,
         "recent": true
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11599",
+      "chapterId": 11,
+      "chapterTitle": "उच्च पादपों में प्रकाश-संश्लेषण",
+      "chapterTitleEn": "Photosynthesis in Higher Plants",
+      "topicId": "biologycb11-11-t1",
+      "subTopicId": "biologycb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "निम्नलिखित में से कौन, पादपों में द्वितीयक उपापचयज नहीं हैं?",
+      "questionEn": "Which of the following are not secondary metabolites in plants?",
+      "options": [
+        "मार्फीन, कोडीन",
+        "एमीनो अम्ल, ग्लूकोज",
+        "विनब्लास्टीन, करक्यूमिन",
+        "रबर, गोंद"
+      ],
+      "optionsEn": [
+        "Morphine, codeine",
+        "Amino acids, glucose",
+        "Vinblastin, curcumin",
+        "Rubber, gums"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (2) एमीनो अम्ल, ग्लूकोज",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (2) Amino acids, glucose",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11599
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "उच्च पादपों में प्रकाश-संश्लेषण",
+          "titleEn": "Photosynthesis in Higher Plants"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "biology-11-t1",
+          "title": "जैव प्रौद्योगिकी के सिद्धांत",
+          "titleEn": "Principles of Biotechnology"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "biology-11-t1-s1",
+          "title": "आनुवंशिक इंजीनियरिंग एवं जैव प्रक्रम इंजीनियरिंग (प्रथम rDNA)",
+          "titleEn": "Genetic Engineering & Bioprocess Engineering (First rDNA — Cohen & Boyer)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
+      },
+      "medium": "bilingual"
+    },
+    {
+      "id": "11-BI-M-CN-L3-11684",
+      "chapterId": 11,
+      "chapterTitle": "उच्च पादपों में प्रकाश-संश्लेषण",
+      "chapterTitleEn": "Photosynthesis in Higher Plants",
+      "topicId": "biologycb11-11-t1",
+      "subTopicId": "biologycb11-11-t1-s1",
+      "topicCode": "11.1.1",
+      "layer": 3,
+      "level": "normal",
+      "difficulty": "medium",
+      "source": "pyq",
+      "year": 2021,
+      "examLevel": "NEET",
+      "exams": [
+        "NEET"
+      ],
+      "qtype": "neet",
+      "questionType": "mcq",
+      "qualityTier": "high_yield",
+      "marks": 4,
+      "board": "ALL",
+      "question": "प्रकाशकालिता के दौरान पादपों में प्रकाश के अवगम का स्थान कौन सा है?",
+      "questionEn": "The site of perception of light in plants during photoperiodism is:",
+      "options": [
+        "प्ररोह शीर्ष",
+        "तना",
+        "कक्षीय कलिका",
+        "पत्ती"
+      ],
+      "optionsEn": [
+        "Shoot apex",
+        "Stem",
+        "Axillary bud",
+        "Leaf"
+      ],
+      "correctIndex": 3,
+      "explanation": "NEET (UG) 2021 आधिकारिक प्रश्न — सही उत्तर: (4) पत्ती",
+      "explanationEn": "NEET (UG) 2021 Official Question — Correct Answer: (4) Leaf",
+      "tags": [
+        "board:all",
+        "chapter:ch11",
+        "class:11",
+        "diff:medium",
+        "exam:neet",
+        "exam:neet-aligned",
+        "has:explanation",
+        "has:formula",
+        "has:options",
+        "high-yield",
+        "level:l3",
+        "marks:4",
+        "mcq",
+        "medium:bilingual",
+        "neet",
+        "pyq",
+        "pyq:2021",
+        "pyq:neet",
+        "pyq:neet:2021",
+        "section:objective",
+        "skill:concept",
+        "skill:formula",
+        "skill:hots",
+        "source:pyq",
+        "status:live",
+        "subject:biology",
+        "subtopic:11.1.1",
+        "subtype:concept",
+        "topic:11.1",
+        "type:mcq"
+      ],
+      "idMeta": {
+        "class": "11",
+        "subject": "BI",
+        "type": "M",
+        "subtype": "CN",
+        "level": "L3",
+        "seq": 11684
+      },
+      "attribution": {
+        "dataset": "neet_2021_hi",
+        "license": "CC"
+      },
+      "hierarchy": {
+        "class": 11,
+        "chapter": {
+          "id": 11,
+          "code": "CH11",
+          "title": "उच्च पादपों में प्रकाश-संश्लेषण",
+          "titleEn": "Photosynthesis in Higher Plants"
+        },
+        "topic": {
+          "code": "11.1",
+          "id": "biology-11-t1",
+          "title": "जैव प्रौद्योगिकी के सिद्धांत",
+          "titleEn": "Principles of Biotechnology"
+        },
+        "subTopic": {
+          "code": "11.1.1",
+          "id": "biology-11-t1-s1",
+          "title": "आनुवंशिक इंजीनियरिंग एवं जैव प्रक्रम इंजीनियरिंग (प्रथम rDNA)",
+          "titleEn": "Genetic Engineering & Bioprocess Engineering (First rDNA — Cohen & Boyer)"
+        }
+      },
+      "pyq": {
+        "isPyq": true,
+        "years": [
+          2021
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "byExam": {
+          "NEET": [
+            2021
+          ]
+        },
+        "frequency": 1,
+        "repeated": false,
+        "recent": false
       },
       "medium": "bilingual"
     }

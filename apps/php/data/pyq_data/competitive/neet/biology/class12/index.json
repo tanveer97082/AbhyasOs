@@ -1,6 +1,6 @@
 {
   "subjectId": "neet-biology12",
-  "totalMcqs": 3117,
+  "totalMcqs": 3204,
   "totalShort": 14,
   "totalLong": 7,
   "chapters": [
@@ -8,31 +8,31 @@
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "mcqCount": 193,
+      "mcqCount": 195,
       "shortCount": 7,
       "longCount": 3,
       "file": "ch-1.json",
-      "bytes": 515378
+      "bytes": 993324
     },
     {
       "chapterId": 2,
       "chapterTitle": "पुष्पी पादपों में लैंगिक जनन",
       "chapterTitleEn": "Sexual Reproduction in Flowering Plants",
-      "mcqCount": 193,
+      "mcqCount": 200,
       "shortCount": 5,
       "longCount": 3,
       "file": "ch-2.json",
-      "bytes": 435700
+      "bytes": 1004091
     },
     {
       "chapterId": 3,
       "chapterTitle": "मानव जनन",
       "chapterTitleEn": "Human Reproduction",
-      "mcqCount": 193,
+      "mcqCount": 194,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-3.json",
-      "bytes": 477449
+      "bytes": 960844
     },
     {
       "chapterId": 4,
@@ -42,57 +42,57 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-4.json",
-      "bytes": 578742
+      "bytes": 1005832
     },
     {
       "chapterId": 5,
       "chapterTitle": "अध्याय 5",
       "chapterTitleEn": "Chapter 5",
-      "mcqCount": 193,
+      "mcqCount": 205,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-5.json",
-      "bytes": 363818
+      "bytes": 935850
     },
     {
       "chapterId": 6,
       "chapterTitle": "वंशागति का आण्विक आधार",
       "chapterTitleEn": "Molecular Basis of Inheritance",
-      "mcqCount": 222,
+      "mcqCount": 238,
       "shortCount": 1,
       "longCount": 1,
       "file": "ch-6.json",
-      "bytes": 246841
+      "bytes": 998225
     },
     {
       "chapterId": 7,
       "chapterTitle": "अध्याय 7",
       "chapterTitleEn": "Chapter 7",
-      "mcqCount": 193,
+      "mcqCount": 231,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-7.json",
-      "bytes": 497594
+      "bytes": 1039430
     },
     {
       "chapterId": 8,
       "chapterTitle": "अध्याय 8",
       "chapterTitleEn": "Chapter 8",
-      "mcqCount": 193,
+      "mcqCount": 194,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-8.json",
-      "bytes": 578298
+      "bytes": 1023625
     },
     {
       "chapterId": 9,
       "chapterTitle": "अध्याय 9",
       "chapterTitleEn": "Chapter 9",
-      "mcqCount": 193,
+      "mcqCount": 195,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-9.json",
-      "bytes": 643012
+      "bytes": 1089372
     },
     {
       "chapterId": 10,
@@ -102,17 +102,17 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-10.json",
-      "bytes": 623463
+      "bytes": 1062411
     },
     {
       "chapterId": 11,
       "chapterTitle": "जैव प्रौद्योगिकी: सिद्धांत व प्रक्रम",
       "chapterTitleEn": "Biotechnology: Principles and Processes",
-      "mcqCount": 193,
+      "mcqCount": 194,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-11.json",
-      "bytes": 554468
+      "bytes": 1044377
     },
     {
       "chapterId": 12,
@@ -122,7 +122,7 @@
       "shortCount": 1,
       "longCount": 0,
       "file": "ch-12.json",
-      "bytes": 603379
+      "bytes": 1042256
     },
     {
       "chapterId": 13,
@@ -132,27 +132,27 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-13.json",
-      "bytes": 494385
+      "bytes": 987290
     },
     {
       "chapterId": 14,
       "chapterTitle": "अध्याय 14",
       "chapterTitleEn": "Chapter 14",
-      "mcqCount": 193,
+      "mcqCount": 194,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-14.json",
-      "bytes": 463826
+      "bytes": 960870
     },
     {
       "chapterId": 15,
       "chapterTitle": "जैव विविधता एवं संरक्षण",
       "chapterTitleEn": "Biodiversity and Conservation",
-      "mcqCount": 193,
+      "mcqCount": 199,
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-15.json",
-      "bytes": 661947
+      "bytes": 1109391
     },
     {
       "chapterId": 16,
@@ -162,7 +162,7 @@
       "shortCount": 0,
       "longCount": 0,
       "file": "ch-16.json",
-      "bytes": 556127
+      "bytes": 985233
     }
   ]
 }

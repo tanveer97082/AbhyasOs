@@ -1001,7 +1001,7 @@ class MainActivity : AppCompatActivity() {
         fun enterExamLockMode(enableScreenPinning: Boolean, enableDnd: Boolean) =
             this@MainActivity.bridgeEnterExamLockMode(hostWebView, enableScreenPinning, enableDnd)
         @JavascriptInterface
-        fun exitExamLockMode() = this@MainActivity.bridgeExitExamLockMode()
+        fun exitExamLockMode() = this@MainActivity.bridgeExitExamLockMode(hostWebView)
         @JavascriptInterface
         fun getExamEnvironmentStatus(): String = if (!isTrustedBridgeWebViewSync(hostWebView)) "{}" else buildExamEnvironmentStatusJson()
         @JavascriptInterface

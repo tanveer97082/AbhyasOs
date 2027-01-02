@@ -129,6 +129,8 @@ object AppPreferences {
     internal const val KEY_ENABLED_SUBJECTS_JSON = "enabled_subjects_v1"
     internal const val KEY_SUBJECTIVE_EVALUATOR = "subjective_evaluator_mode"
     internal const val KEY_FLOATING_AI_ENABLED = "floating_ai_bubble_enabled"
+    internal const val KEY_FLOATING_AI_LAST_X = "floating_ai_bubble_last_x"
+    internal const val KEY_FLOATING_AI_LAST_Y = "floating_ai_bubble_last_y"
     internal const val KEY_TTS_SPEECH_RATE = "tts_speech_rate"
     internal const val KEY_CUSTOM_FLASHCARDS_JSON = "custom_snap_flashcards_v1"
     internal const val KEY_STUDENT_NAME = "student_profile_name"
@@ -792,6 +794,15 @@ object AppPreferences {
 
     fun setFloatingAiBubbleEnabled(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean(KEY_FLOATING_AI_ENABLED, enabled).apply()
+    }
+
+    fun getFloatingBubbleLastPosition(context: Context): Pair<Int, Int> {
+        val sp = prefs(context)
+        return sp.getInt(KEY_FLOATING_AI_LAST_X, 0) to sp.getInt(KEY_FLOATING_AI_LAST_Y, 0)
+    }
+
+    fun setFloatingBubbleLastPosition(context: Context, x: Int, y: Int) {
+        prefs(context).edit().putInt(KEY_FLOATING_AI_LAST_X, x).putInt(KEY_FLOATING_AI_LAST_Y, y).apply()
     }
 
     fun getTtsSpeechRate(context: Context): Float =

@@ -53,10 +53,10 @@ internal fun MainActivity.setupTopBar() {
     }
     setSafeClickListener(binding.topAppBar.btnAdminTopSignOut, "Admin Sign Out") {
         MaterialAlertDialogBuilder(this)
-            .setTitle("Sign Out?")
-            .setMessage("Sign out of your Admin session on this device?")
-            .setNegativeButton("Cancel", null)
-            .setPositiveButton("Sign Out") { _, _ ->
+            .setTitle(R.string.logout_confirm_title)
+            .setMessage(R.string.logout_confirm_message)
+            .setNegativeButton(R.string.logout_confirm_no, null)
+            .setPositiveButton(R.string.logout_confirm_yes) { _, _ ->
                 bridgeRequestGoogleSignOut()
             }
             .show()

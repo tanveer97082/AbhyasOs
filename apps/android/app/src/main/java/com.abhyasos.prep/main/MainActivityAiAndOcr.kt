@@ -113,6 +113,7 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
 
     val btnOnlineClass = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
         text = if (isEn) "🎓 AI Class" else "🎓 AI क्लास"
+        contentDescription = getString(R.string.settings_online_ai_class_title)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
         setTextColor(pal.accentColor)
         strokeColor = ColorStateList.valueOf(pal.accentColor)
@@ -128,6 +129,7 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
 
     val btnSystemFloat = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
         text = if (isEn) "Float" else "फ़्लोट"
+        contentDescription = getString(R.string.switch_floating_ai_bubble)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
         setTextColor(pal.primaryInk)
         strokeColor = ColorStateList.valueOf(pal.borderColor)
@@ -164,6 +166,7 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
 
     val btnSelectArea = MaterialButton(this).apply {
         text = if (isEn) "✂️ Select Screen Area" else "✂️ स्क्रीन एरिया चुनें (Select Area)"
+        contentDescription = getString(R.string.cd_floating_ai_select_area)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
@@ -184,6 +187,7 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
     }
     val btnScan = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
         text = "📷 Scan / OCR"
+        contentDescription = getString(R.string.cd_floating_ai_scan)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.WRAP_CONTENT,
@@ -208,6 +212,7 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
 
     val btnExplain = MaterialButton(this).apply {
         text = "💡 Aasan Bhasha Mein Samjhao"
+        contentDescription = getString(R.string.cd_floating_ai_explain)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
         layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
         setOnClickListener {
@@ -242,6 +247,7 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
     lateinit var btnListenSheet: MaterialButton
     btnListenSheet = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
         text = if (isEn) "🔊 Listen Offline" else "🔊 Listen / सुनें"
+        contentDescription = getString(R.string.cd_floating_ai_listen)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
         layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1.4f)
             .apply { marginEnd = (6 * dp).roundToInt() }
@@ -269,6 +275,7 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
     }
     val btnSpeedSheet = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
         text = "⚡ ${ttsRates[ttsRateIdx]}x"
+        contentDescription = getString(R.string.cd_floating_ai_speed)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
         layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 0.7f)
         setOnClickListener {
@@ -746,7 +753,7 @@ internal fun MainActivity.captureCroppedScreenAreaAndRunOcr(
         if (!fullBmp.isRecycled) fullBmp.recycle()
 
         val preferUrdu = (activeSubjectSummary?.id == "urdu" || activeLanguageSubject.prefValue == "urdu") &&
-            UrduOcrHelper.isUrduModelReady(this)
+            UrduOcrHelper.isUrduModelReady(hostActivity)
         pendingOcrCallbackId = "screen_crop_tutor"
 
         try {

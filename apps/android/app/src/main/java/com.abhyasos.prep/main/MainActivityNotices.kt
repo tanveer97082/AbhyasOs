@@ -115,7 +115,6 @@ internal fun MainActivity.resolveNoticeDrawerPalette(): IntArray {
 internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     if (isPreLoginGateActive) return
     val hostActivity = this
-    val isEn = true
     val pal = resolveNoticeDrawerPalette()
     val panelBg = pal[0]
     val cardBg = pal[1]
@@ -131,6 +130,7 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     val prefs = getSharedPreferences("bseb_notices_prefs", Context.MODE_PRIVATE)
     val archivedIds = HashSet<String>(prefs.getStringSet("archived_notice_ids", emptySet()) ?: emptySet())
 
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
     val dialog = BottomSheetDialog(this)
     val root = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL

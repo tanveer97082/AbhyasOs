@@ -359,7 +359,14 @@ trait AdminApiBuilderTrait
     {
         $actor = RoleMiddleware::requireCan('settings.save');
         $pdo = Database::pdo();
-        $body = Http::jsonBody();
+        $pdo->beginTransaction();
+        try {
+            // Lock the builder_templates row to prevent concurrent read-modify-write races.
+            $lockStmt = $pdo->prepare("SELECT setting_value FROM site_settings WHERE setting_key = 'builder_templates' FOR UPDATE");
+            $lockStmt->execute();
+            $lockStmt->fetch();
+
+            $body = Http::jsonBody();
         $name = trim((string) ($body['name'] ?? ''));
         $category = trim((string) ($body['category'] ?? 'untitled'));
         $layout = $body['layout'] ?? null;
@@ -426,11 +433,19 @@ trait AdminApiBuilderTrait
             'category' => $category,
         ], null, 'builder template saved');
 
+        $pdo->commit();
+
         Http::json([
             'ok' => true,
             'template' => $template,
         ]);
+    } catch (\Throwable $e) {
+        if ($pdo->inTransaction()) {
+            $pdo->rollBack();
+        }
+        throw $e;
     }
+}
 
     /**
      * POST /api/v1/builder/template/delete — delete a template by ID.
@@ -439,34 +454,51 @@ trait AdminApiBuilderTrait
     public function builderTemplateDelete(): never
     {
         $actor = RoleMiddleware::requireCan('settings.save');
-        $body = Http::jsonBody();
-        $templateId = trim((string) ($body['templateId'] ?? ''));
-        if ($templateId === '') {
-            Http::error('templateId is required.', 422);
-        }
         $pdo = Database::pdo();
-        $rows = $pdo->query('SELECT setting_value FROM site_settings WHERE setting_key = \'builder_templates\' LIMIT 1')->fetchAll();
-        $templates = [];
-        foreach ($rows as $r) {
-            $decoded = json_decode((string) $r['setting_value'], true);
-            if (is_array($decoded)) {
-                $templates = $decoded;
+        $pdo->beginTransaction();
+        try {
+            // Lock the builder_templates row to prevent concurrent read-modify-write races.
+            $lockStmt = $pdo->prepare("SELECT setting_value FROM site_settings WHERE setting_key = 'builder_templates' FOR UPDATE");
+            $lockStmt->execute();
+            $lockStmt->fetch();
+
+            $body = Http::jsonBody();
+            $templateId = trim((string) ($body['templateId'] ?? ''));
+            if ($templateId === '') {
+                $pdo->rollBack();
+                Http::error('templateId is required.', 422);
             }
-        }
-        $filtered = array_filter($templates, function ($t) use ($templateId) {
-            return isset($t['templateId']) && (string) $t['templateId'] !== $templateId;
-        });
-        $templatesJson = json_encode(array_values($filtered), JSON_UNESCAPED_UNICODE);
-        if ($templatesJson === false) {
-            Http::error('Failed to serialize templates.', 500);
-        }
-        $this->upsertSiteSetting($pdo, 'builder_templates', $templatesJson);
+            $rows = $pdo->query('SELECT setting_value FROM site_settings WHERE setting_key = \'builder_templates\' LIMIT 1')->fetchAll();
+            $templates = [];
+            foreach ($rows as $r) {
+                $decoded = json_decode((string) $r['setting_value'], true);
+                if (is_array($decoded)) {
+                    $templates = $decoded;
+                }
+            }
+            $filtered = array_filter($templates, function ($t) use ($templateId) {
+                return isset($t['templateId']) && (string) $t['templateId'] !== $templateId;
+            });
+            $templatesJson = json_encode(array_values($filtered), JSON_UNESCAPED_UNICODE);
+            if ($templatesJson === false) {
+                $pdo->rollBack();
+                Http::error('Failed to serialize templates.', 500);
+            }
+            $this->upsertSiteSetting($pdo, 'builder_templates', $templatesJson);
 
-        AuditLogger::record($actor, 'builder.template_delete', 'settings', 'builder_templates', [
-            'templateId' => $templateId,
-        ], null, 'builder template deleted');
+            AuditLogger::record($actor, 'builder.template_delete', 'settings', 'builder_templates', [
+                'templateId' => $templateId,
+            ], null, 'builder template deleted');
 
-        Http::json(['ok' => true]);
+            $pdo->commit();
+
+            Http::json(['ok' => true]);
+        } catch (\Throwable $e) {
+            if ($pdo->inTransaction()) {
+                $pdo->rollBack();
+            }
+            throw $e;
+        }
     }
 
     /**

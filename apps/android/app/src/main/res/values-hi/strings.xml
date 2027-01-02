@@ -28,10 +28,23 @@
     <string name="widget_exam_countdown_desc">Live AbhyasOS Science &amp; Entrance countdown, next exam date &amp; today\'s 3-step target.</string>
     <string name="focus_shield_tile_label">AbhyasOS Focus Shield</string>
     <string name="focus_shield_service_label">AbhyasOS Focus Shield</string>
-    <string name="focus_shield_accessibility_desc">Blocks distracting Instagram Reels, YouTube Shorts, and non-study YouTube entertainment videos while keeping educational lectures open for AbhyasOS Science &amp; Entrance preparation.</string>
+    <string name="focus_shield_accessibility_desc">ध्यान भटकाने वाले इंस्टाग्राम रील्स, यूट्यूब शॉर्ट्स और गैर-अध्ययन वीडियो ब्लॉक करता है, पढ़ाई के व्याख्यान खुले रखता है।</string>
+    <string name="focus_shield_notification_channel_name">Focus Shield</string>
+    <string name="focus_shield_notification_channel_description">ध्यान भटकाने वाले ऐप्स ब्लॉक होने पर चल रही सूचना</string>
+    <string name="focus_shield_notification_title_active">🛡️ फोकस शील्ड चालू · रील्स और शॉर्ट्स ब्लॉक</string>
+    <string name="focus_shield_notification_text_active">अभ्यास ओएस खोलने के लिए टैप करें</string>
+    <string name="exam_lock_notification_channel_name">परीक्षा लॉक</string>
+    <string name="exam_lock_notification_channel_description">इमर्सिव परीक्षा मोड सक्रिय होने पर स्थिति सूचना</string>
+    <string name="exam_lock_notification_title">📝 परीक्षा मोड सक्रिय</string>
+    <string name="exam_lock_notification_text">फुल स्क्रीन लॉक चालू है · विकर्षण रोके गए · बाहर निकलने के लिए टैप करें</string>
 
     <!-- Extracted UI & Accessibility Strings -->
-    <string name="cd_official_notices">Official Board Notices</string>
+    <string name="cd_official_notices">आधिकारिक बोर्ड सूचनाएं</string>
+    <string name="cd_notice_badge">अपठित आधिकारिक सूचनाओं का बैज</string>
+    <string name="cd_exit_exam_title">परीक्षा मोड से बाहर निकलें?</string>
+    <string name="cd_exit_exam_message">परीक्षा लॉक समाप्त करें और फुल परीक्षा मोड से बाहर निकलें? डू नॉट डिस्टर्ब और स्क्रीन पिन बहाल हो जाएंगे।</string>
+    <string name="cd_exit_exam_yes">बाहर निकलें</string>
+    <string name="cd_exit_exam_no">रद्द करें</string>
     <string name="symbol_bell">🔔</string>
     <string name="symbol_settings_gear">⚙</string>
     <string name="symbol_menu">☰</string>
@@ -212,12 +225,22 @@
     <string name="btn_oem_store_update_default">🏪 Update via Device App Store</string>
     <string name="btn_google_auth">🔐 Google से साइन इन करें</string>
     <string name="btn_github_repository">🐙 GitHub पर देखें</string>
-    <string name="widget_default_title">AbhyasOS · Board Exam</string>
-    <string name="widget_label_days">DAYS</string>
-    <string name="widget_label_hours">HOURS</string>
-    <string name="widget_label_mins">MINS</string>
-    <string name="widget_default_next_exam">Next: Biology · Feb</string>
-    <string name="widget_default_goal_progress" formatted="false">Target 90%+</string>
+    <string name="widget_default_title">AbhyasOS · बोर्ड परीक्षा</string>
+    <string name="widget_label_days">दिन</string>
+    <string name="widget_label_hours">घंटे</string>
+    <string name="widget_label_mins">मिनट</string>
+    <string name="widget_default_next_exam">अगली परीक्षा: जीव विज्ञान · फरवरी</string>
+    <string name="widget_default_goal_progress" formatted="false">लक्ष्य 90%+</string>
+    <string name="widget_content_description">AbhyasOS परीक्षा काउंटडाउन विजेट। ऐप खोलने के लिए टैप करें।</string>
+    <string name="widget_title_description">परीक्षा काउंटडाउन शीर्षक</string>
+    <string name="widget_target_badge_description">3-चरणीय लक्ष्य प्रगति बैज</string>
+    <string name="widget_days_description">शेष दिन</string>
+    <string name="widget_hours_description">शेष घंटे</string>
+    <string name="widget_mins_description">शेष मिनट</string>
+    <string name="widget_next_exam_description">आगामी परीक्षा और तारीख</string>
+    <string name="widget_goal_progress_description">लक्ष्य बोर्ड स्कोर प्रगति</string>
+    <string name="widget_no_upcoming_exams">बोर्ड परीक्षा शुरू नहीं हुई</string>
+    <string name="widget_all_exams_completed">सभी बोर्ड परीक्षाएँ पूरी हुईं 🎉</string>
 
     <!-- Page Builder (sub-phase 5.1) -->
     <string name="builder_title">Page Builder</string>
@@ -374,6 +397,22 @@
     <string name="cd_ai_tier_standard">Standard AI tier</string>
     <string name="cd_download_ai_model">Download AI model</string>
     <string name="cd_remove_ai_model">Remove AI model</string>
+
+    <!-- Floating AI Tutor content descriptions -->
+    <string name="cd_floating_ai_bubble">Floating AI Tutor bubble</string>
+    <string name="cd_floating_ai_expand">Expand tutor panel</string>
+    <string name="cd_floating_ai_minimize">Minimize to bubble</string>
+    <string name="cd_floating_ai_close">Close Floating AI Tutor</string>
+    <string name="cd_floating_ai_opacity">Change window opacity</string>
+    <string name="cd_floating_ai_scan">Scan or capture text with OCR</string>
+    <string name="cd_floating_ai_paste">Paste text from clipboard</string>
+    <string name="cd_floating_ai_explain">Explain in simple language</string>
+    <string name="cd_floating_ai_listen">Listen to explanation</string>
+    <string name="cd_floating_ai_speed">Change speech speed</string>
+    <string name="cd_floating_ai_resize">Resize panel</string>
+    <string name="cd_floating_ai_select_area">Select screen area to scan</string>
+    <string name="cd_listen">Listen</string>
+    <string name="cd_copy">Copy text</string>
 
     <!-- Student Profile content descriptions -->
     <string name="cd_profile_auth_action">Account action</string>
@@ -571,4 +610,33 @@
     <string name="icon_admin_cache">🧹</string>
     <string name="icon_admin_diagnostics">🩺</string>
     <string name="checking_github_repo">github.com/tanveer97082/AbhyasOs की जाँच कर रहा है...</string>
+
+    <!-- Community chat content descriptions & labels -->
+    <string name="cd_community_back">समुदाय समूहों पर वापस जाएं</string>
+    <string name="cd_community_refresh">समूह और संदेश रीफ़्रेश करें</string>
+    <string name="cd_community_send_message">संदेश भेजें</string>
+    <string name="cd_community_attach_image">तस्वीर संलग्न करें</string>
+    <string name="cd_community_emoji">इमोजी पैनल</string>
+    <string name="cd_community_reply">इस संदेश का उत्तर दें</string>
+    <string name="cd_community_thread">उत्तर थ्रेड खोलें</string>
+    <string name="cd_community_edit">अपना संदेश संपादित करें</string>
+    <string name="cd_community_delete">अपना संदेश हटाएं</string>
+    <string name="cd_community_delete_confirm">क्या आप इस संदेश को हटाना चाहते हैं? यह आपके डिवाइस पर छिपा दिया जाएगा।</string>
+    <string name="cd_community_report">मॉडरेटर्स को इस संदेश की रिपोर्ट करें</string>
+    <string name="cd_community_retry">संदेश फिर से भेजें</string>
+    <string name="cd_community_avatar">लेखक अवतार</string>
+    <string name="cd_community_status_sent">संदेश भेजा गया</string>
+    <string name="cd_community_status_read">संदेश पढ़ा गया</string>
+    <string name="cd_community_status_failed">संदेश भेजने में विफल</string>
+    <string name="cd_community_status_sending">संदेश भेजा जा रहा है</string>
+    <string name="cd_community_slow_mode">धीमी गति कूलडाउन</string>
+    <string name="cd_community_photo_counter">दैनिक फोटो सीमा काउंटर</string>
+    <string name="cd_community_safety_pass">तस्वीर सुरक्षा जाँच पास हुई</string>
+    <string name="cd_community_safety_blur">सुरक्षा समीक्षा के लिए तस्वीर धुंधली की गई</string>
+    <string name="cd_community_safety_block">सुरक्षा फ़िल्टर द्वारा तस्वीर ब्लॉक की गई</string>
+    <string name="cd_community_daily_limit_reached">दैनिक फोटो सीमा समाप्त हो गई है</string>
+    <string name="cd_community_start_doubt">संदेह व्यक्त करें</string>
+    <string name="cd_community_no_messages">अभी कोई संदेश नहीं</string>
+    <string name="cd_community_no_replies">अभी कोई उत्तर नहीं</string>
+    <string name="cd_community_offline">ऑफलाइन — संदेश कतारबद्ध हैं</string>
 </resources>

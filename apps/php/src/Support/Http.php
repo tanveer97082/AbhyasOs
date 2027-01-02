@@ -172,6 +172,11 @@ final class Http
             header('X-Request-Id: ' . $rid);
         }
         foreach ($extraHeaders as $k => $v) {
+            $k = trim((string) $k);
+            $v = trim((string) $v);
+            if ($k === '' || preg_match('/[\r\n]/', $k . $v) === 1 || !preg_match('/^[A-Za-z0-9\-]+$/', $k)) {
+                continue;
+            }
             header("{$k}: {$v}");
         }
         // Phase 10.2: structured request log

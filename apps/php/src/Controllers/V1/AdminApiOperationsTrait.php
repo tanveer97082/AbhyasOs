@@ -343,55 +343,78 @@ trait AdminApiOperationsTrait
         $reason = trim((string) ($body['reason'] ?? 'Manual rollback'));
 
         $pdo = Database::pdo();
-        // Read current deploy version and history using prepared statements.
-        $map = $this->readSiteSettingsMap($pdo, ['deploy_version', 'deploy_version_history']);
-        $currentVersion = $map['deploy_version'] ?? '';
-        $historyDecoded = isset($map['deploy_version_history'])
-            ? json_decode($map['deploy_version_history'], true)
-            : [];
-        $history = is_array($historyDecoded) ? array_values($historyDecoded) : [];
-        $previousVersion = '';
+        $pdo->beginTransaction();
+        try {
+            // Lock the deploy_version and deploy_version_history rows to prevent concurrent rollbacks.
+            $stmt = $pdo->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k FOR UPDATE');
+            $map = [];
+            foreach (['deploy_version', 'deploy_version_history'] as $k) {
+                $stmt->execute([':k' => $k]);
+                $row = $stmt->fetch();
+                $map[$k] = is_array($row) ? (string) ($row['setting_value'] ?? '') : '';
+            }
+            $currentVersion = $map['deploy_version'] ?? '';
+            $historyDecoded = isset($map['deploy_version_history']) && $map['deploy_version_history'] !== ''
+                ? json_decode($map['deploy_version_history'], true)
+                : [];
+            $history = is_array($historyDecoded) ? array_values($historyDecoded) : [];
+            $previousVersion = '';
 
-        // If a target version is specified, validate it exists in history.
-        if ($targetVersion !== '') {
-            $found = false;
-            foreach ($history as $entry) {
-                $ver = is_array($entry) ? (string) ($entry['version'] ?? '') : '';
-                if ($ver === $targetVersion) {
-                    $found = true;
-                    break;
+            // If a target version is specified, validate it exists in history.
+            if ($targetVersion !== '') {
+                $found = false;
+                foreach ($history as $entry) {
+                    $ver = is_array($entry) ? (string) ($entry['version'] ?? '') : '';
+                    if ($ver === $targetVersion) {
+                        $found = true;
+                        break;
+                    }
+                }
+                if (!$found) {
+                    $pdo->rollBack();
+                    Http::error('Target version ' . $targetVersion . ' not found in deployment history.', 404);
+                }
+                $previousVersion = $targetVersion;
+            } else {
+                // Find the entry just before the current version.
+                $currentIdx = -1;
+                foreach ($history as $idx => $entry) {
+                    $ver = is_array($entry) ? (string) ($entry['version'] ?? '') : '';
+                    if ($ver === $currentVersion) {
+                        $currentIdx = $idx;
+                        break;
+                    }
+                }
+                if ($currentIdx > 0 && $currentIdx < count($history)) {
+                    $prevEntry = $history[$currentIdx - 1];
+                    $previousVersion = is_array($prevEntry) ? (string) ($prevEntry['version'] ?? '') : '';
+                }
+                if ($previousVersion === '') {
+                    $pdo->rollBack();
+                    Http::error('No previous deployment version available for rollback.', 404);
                 }
             }
-            if (!$found) {
-                Http::error('Target version ' . $targetVersion . ' not found in deployment history.', 404);
+
+            // Update deploy version to the previous version.
+            $this->upsertSiteSetting($pdo, 'deploy_version', $previousVersion);
+
+            // Append current version to deployment history before rollback.
+            $history[] = ['version' => $currentVersion, 'rolledBackAt' => gmdate('Y-m-d\TH:i:s\Z'), 'reason' => $reason];
+            $history = array_slice($history, -50); // keep last 50 entries
+            $historyJson = json_encode($history, JSON_UNESCAPED_UNICODE);
+            if ($historyJson === false) {
+                $pdo->rollBack();
+                Http::error('Failed to serialize deployment history.', 500);
             }
-            $previousVersion = $targetVersion;
-        } else {
-            // Find the entry just before the current version.
-            $currentIdx = -1;
-            foreach ($history as $idx => $entry) {
-                $ver = is_array($entry) ? (string) ($entry['version'] ?? '') : '';
-                if ($ver === $currentVersion) {
-                    $currentIdx = $idx;
-                    break;
-                }
+            $this->upsertSiteSetting($pdo, 'deploy_version_history', $historyJson);
+
+            $pdo->commit();
+        } catch (\Throwable $e) {
+            if ($pdo->inTransaction()) {
+                $pdo->rollBack();
             }
-            if ($currentIdx > 0 && $currentIdx < count($history)) {
-                $prevEntry = $history[$currentIdx - 1];
-                $previousVersion = is_array($prevEntry) ? (string) ($prevEntry['version'] ?? '') : '';
-            }
-            if ($previousVersion === '') {
-                Http::error('No previous deployment version available for rollback.', 404);
-            }
+            throw $e;
         }
-
-        // Update deploy version to the previous version.
-        $this->upsertSiteSetting($pdo, 'deploy_version', $previousVersion);
-
-        // Append current version to deployment history before rollback.
-        $history[] = ['version' => $currentVersion, 'rolledBackAt' => gmdate('Y-m-d\TH:i:s\Z'), 'reason' => $reason];
-        $history = array_slice($history, -50); // keep last 50 entries
-        $this->upsertSiteSetting($pdo, 'deploy_version_history', json_encode($history, JSON_UNESCAPED_UNICODE));
 
         // Record the rollback in audit log.
         AuditLogger::record($actor, 'deploy.rollback', 'deploy', 'deploy_version', [

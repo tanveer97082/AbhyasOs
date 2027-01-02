@@ -22,26 +22,42 @@
     }
   }
 
-  function loadSequential(list, idx) {
-    if (idx >= list.length) {
+  // Load portal_core.js first (it defines window.__AbhyasPortal and the shared deps),
+  // then load the mode scripts in parallel instead of a sequential blocking waterfall.
+  function loadParallel(list, onAllDone) {
+    var remaining = list.length;
+    var done = false;
+    function onDone(err) {
+      if (done) return;
+      if (err) { done = true; showBootError(err); return; }
+      remaining -= 1;
+      if (remaining === 0) { done = true; onAllDone(); }
+    }
+    if (remaining === 0) { onAllDone(); return; }
+    list.forEach(function(src) {
+      var s = document.createElement("script");
+      s.src = src;
+      s.async = true;
+      s.onload = function() { onDone(null); };
+      s.onerror = function() { onDone(new Error("Failed to load " + src)); };
+      document.head.appendChild(s);
+    });
+  }
+
+  var core = document.createElement("script");
+  core.src = files[0];
+  core.async = true;
+  core.onload = function() {
+    loadParallel(files.slice(1), function() {
       if (window.__AbhyasPortal && typeof window.__AbhyasPortal.boot === "function") {
         window.__AbhyasPortal.boot();
       } else {
         showBootError(new Error("Missing portal runtime bootstrap"));
       }
-      return;
-    }
-    var script = document.createElement("script");
-    script.src = list[idx];
-    script.async = false;
-    script.onload = function() {
-      loadSequential(list, idx + 1);
-    };
-    script.onerror = function() {
-      showBootError(new Error("Failed to load " + list[idx]));
-    };
-    document.head.appendChild(script);
-  }
-
-  loadSequential(files, 0);
+    });
+  };
+  core.onerror = function() {
+    showBootError(new Error("Failed to load " + files[0]));
+  };
+  document.head.appendChild(core);
 })();

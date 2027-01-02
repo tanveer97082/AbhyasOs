@@ -16,42 +16,120 @@ function syncAdminBottomBar(tab) {
   });
 }
 
+// ---- Lazy-loaded admin chunks (route splitting of the old monolithic admin.js) ----
+// admin-core.js loads immediately on the admin panel; every other panel is
+// lazy-imported behind its feature button via dynamic import(). Chunk URLs are
+// resolved relative to admin-core.js itself so dev (source files) and prod
+// (dist/ bundles with cache-busting query) both work without inline script tags.
+const ADMIN_CHUNK_FILES = {
+  chapters: 'admin-chapters.js',
+  mcqs: 'admin-mcq.js',
+  media: 'admin-media-users.js',
+  feeds: 'admin-media-users.js',
+  users: 'admin-media-users.js',
+  search: 'admin-media-users.js',
+  reports: 'admin-reports-tools.js',
+  'my-reports': 'admin-reports-tools.js',
+  'report-submission': 'admin-reports-tools.js',
+  appearance: 'admin-reports-tools.js',
+  settings: 'admin-reports-tools.js',
+  security: 'admin-security.js',
+  tools: 'admin-reports-tools.js',
+  'bilingual-report': 'admin-reports-tools.js',
+  'import-provenance': 'admin-import.js',
+  builder: 'admin-builder.js',
+  ai: 'admin-ai.js',
+  'theme-tokens': 'admin-theme-tokens.js',
+  'theme-layout': 'admin-theme-layout.js',
+  'theme-presets': 'admin-theme-presets.js',
+  'theme-css': 'admin-theme-css.js',
+  'access-reviews': 'admin-security.js',
+  'mcq-qa-report': 'admin-reports-tools.js',
+};
+
+function adminChunkBase() {
+  const script = document.currentScript;
+  const src = script && script.src ? String(script.src) : '';
+  if (!src) return { dir: '/assets/js/', query: '' };
+  const [base, query] = src.split('?');
+  return { dir: base.slice(0, base.lastIndexOf('/') + 1), query: query ? '?' + query : '' };
+}
+const { dir: ADMIN_CHUNK_DIR, query: ADMIN_CHUNK_QUERY } = adminChunkBase();
+
+const chunkLoadPromises = {};
+const loadedChunks = new Set();
+
+async function loadAdminChunk(tab) {
+  const file = ADMIN_CHUNK_FILES[tab];
+  if (!file) return false;
+  if (loadedChunks.has(tab)) return true;
+  const url = ADMIN_CHUNK_DIR + file + ADMIN_CHUNK_QUERY;
+  if (chunkLoadPromises[url]) return chunkLoadPromises[url];
+  const p = import(url)
+    .then(() => { loadedChunks.add(tab); return true; })
+    .catch((err) => {
+      console.warn('[Admin] failed to load chunk:', file, err);
+      return false;
+    });
+  chunkLoadPromises[url] = p;
+  return p;
+}
+
+// Open a lazy panel: run `fn` (the panel loader), surfacing a friendly error if
+// its chunk failed to load. `fn` is invoked inside try/catch because its
+// module-level functions only exist after the chunk has been imported.
+function openPanel(label, fn) {
+  if (typeof fn !== 'function') return;
+  try { fn(); } catch (err) {
+    // Chunk load failure (loadAdminChunk above already returned false) or the
+    // panel's module functions are not defined — surface it as one toast.
+    toast(label + ' module failed to load: ' + err.message, 'error');
+  }
+}
+
 // ---- Navigation ----
-function switchTab(tab) {
+async function switchTab(tab) {
   if (!allowedTabs.includes(tab)) return;
   activeTab = tab;
   const titles = SECTION_TITLES;
-  document.getElementById('wpSectionTitle').textContent = titles[tab] || tab;
-  document.getElementById('wpBreadcrumbLeaf').textContent = titles[tab] || tab;
+  const sectionEl = document.getElementById('wpSectionTitle');
+  const breadcrumbEl = document.getElementById('wpBreadcrumbLeaf');
+  if (sectionEl) sectionEl.textContent = titles[tab] || tab;
+  if (breadcrumbEl) breadcrumbEl.textContent = titles[tab] || tab;
   document.querySelectorAll('[data-wp-nav]').forEach((b) => b.classList.toggle('is-active', b.dataset.wpNav === tab));
   document.querySelectorAll('[data-wp-panel]').forEach((p) => { p.hidden = p.dataset.wpPanel !== tab; });
   syncAdminBottomBar(tab);
   setMobileDrawer(false);
   applyAdminLang();
 
+  const chunkOk = await loadAdminChunk(tab);
+
   if (tab === 'dashboard') loadDashboard();
-  else if (tab === 'search') setTimeout(() => document.getElementById('wpSearchInput')?.focus(), 40);
-  else if (tab === 'chapters') syncSubjectAndChapters('cms', loadChapterCms);
-  else if (tab === 'mcqs') syncSubjectAndChapters('mcq', loadMcqs);
-  else if (tab === 'media') loadMedia();
-  else if (tab === 'feeds') loadFeeds();
+  else if (tab === 'search') {
+    setTimeout(() => document.getElementById('wpSearchInput')?.focus(), 40);
+    if (typeof initSearchPanel === 'function') initSearchPanel();
+  }
+  else if (tab === 'chapters') openPanel('Chapters', () => syncSubjectAndChapters('cms', loadChapterCms));
+  else if (tab === 'mcqs') openPanel('MCQs', () => syncSubjectAndChapters('mcq', loadMcqs));
+  else if (tab === 'media') openPanel('Media', loadMedia);
+  else if (tab === 'feeds') openPanel('Feeds', loadFeeds);
   else if (tab === 'teams') loadDashboard();
-  else if (tab === 'users') { loadRoles(); loadUsers(); }
-  else if (tab === 'access-reviews' && typeof loadAccessReviews === 'function') loadAccessReviews();
-  else if (tab === 'reports') loadReports();
-  else if (tab === 'my-reports' && typeof loadMyReports === 'function') loadMyReports('all');
-  else if (tab === 'appearance' || tab === 'settings') loadSettings();
-  else if (tab === 'ai' && typeof loadAiConsole === 'function') loadAiConsole();
-  else if (tab === 'tools') loadTools();
-  else if (tab === 'bilingual-report') loadContentBilingualReport();
-  else if (tab === 'import-provenance') loadImportProvenance();
-  else if (tab === 'security') loadSecurity();
-  else if (tab === 'mcq-qa-report') loadContentMcqQaReport();
-  else if (tab === 'builder') initBuilder();
-  else if (tab === 'theme-tokens' && typeof initThemeTokens === 'function') initThemeTokens();
-  else if (tab === 'theme-layout' && typeof initThemeLayout === 'function') initThemeLayout();
-  else if (tab === 'theme-presets' && typeof window.initPresets === 'function') window.initPresets();
-  else if (tab === 'theme-css' && typeof initThemeCss === 'function') initThemeCss();
+  else if (tab === 'users') { openPanel('Roles', loadRoles); openPanel('Users', loadUsers); }
+  else if (tab === 'access-reviews') openPanel('Access Reviews', loadAccessReviews);
+  else if (tab === 'reports') openPanel('Reports', loadReports);
+  else if (tab === 'my-reports') openPanel('My Reports', () => loadMyReports('all'));
+  else if (tab === 'appearance' || tab === 'settings') openPanel('Settings', loadSettings);
+  else if (tab === 'ai') openPanel('AI Console', loadAiConsole);
+  else if (tab === 'tools') openPanel('Tools', loadTools);
+  else if (tab === 'bilingual-report') openPanel('Bilingual Report', loadContentBilingualReport);
+  else if (tab === 'import-provenance') openPanel('Import', loadImportProvenance);
+  else if (tab === 'security') openPanel('Security', loadSecurity);
+  else if (tab === 'mcq-qa-report') openPanel('MCQ QA Report', loadContentMcqQaReport);
+  else if (tab === 'builder') openPanel('Page Builder', window.initBuilder);
+  else if (tab === 'theme-tokens') openPanel('Design Tokens', initThemeTokens);
+  else if (tab === 'theme-layout') openPanel('Theme Layout', initThemeLayout);
+  else if (tab === 'theme-presets') openPanel('Theme Presets', window.initPresets);
+  else if (tab === 'theme-css') openPanel('Custom CSS', initThemeCss);
 }
 
 function applyAuthUi(overview = null) {

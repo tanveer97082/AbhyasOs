@@ -551,7 +551,9 @@ final class FeedsController
         $ttl = 3600;
         $cacheDir = Env::resolvePath('database/cache');
         if (!is_dir($cacheDir)) {
-            @mkdir($cacheDir, 0750, true);
+            if (!@mkdir($cacheDir, 0750, true) && !is_dir($cacheDir)) {
+                $cacheDir = rtrim(sys_get_temp_dir(), '/\\');
+            }
         }
         $cacheFile = (is_dir($cacheDir) && is_writable($cacheDir))
             ? $cacheDir . '/app_release.json'
@@ -559,12 +561,12 @@ final class FeedsController
 
         $stale = null;
         if (is_file($cacheFile) && is_readable($cacheFile)) {
-            $rawCached = @file_get_contents($cacheFile);
+            $rawCached = file_get_contents($cacheFile);
             if ($rawCached !== false) {
                 $decodedCached = json_decode($rawCached, true);
                 if (is_array($decodedCached) && !empty($decodedCached['tag']) && !empty($decodedCached['url'])) {
                     $stale = $decodedCached;
-                    $mtime = @filemtime($cacheFile);
+                    $mtime = filemtime($cacheFile);
                     $age = $mtime !== false ? (time() - $mtime) : $ttl;
                     $effectiveTtl = !empty($decodedCached['isFallback']) ? 300 : $ttl;
                     if ($age >= 0 && $age < $effectiveTtl) {
@@ -647,7 +649,7 @@ final class FeedsController
                 ];
                 $encoded = json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
                 if ($encoded !== false) {
-                    @file_put_contents($cacheFile, $encoded, LOCK_EX);
+                    @file_put_contents($cacheFile, $encoded, LOCK_EX); // best-effort cache write
                 }
                 Http::cachedJson($payload, 1800);
             }
@@ -655,13 +657,13 @@ final class FeedsController
 
         if (is_array($stale)) {
             $stale['stale'] = true;
-            @touch($cacheFile);
+            @touch($cacheFile); // best-effort cache write
             Http::cachedJson($stale, 300);
         }
 
         $fallbackEncoded = json_encode($fallback, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
         if ($fallbackEncoded !== false) {
-            @file_put_contents($cacheFile, $fallbackEncoded, LOCK_EX);
+            @file_put_contents($cacheFile, $fallbackEncoded, LOCK_EX); // best-effort cache write
         }
         Http::cachedJson($fallback, 300);
     }

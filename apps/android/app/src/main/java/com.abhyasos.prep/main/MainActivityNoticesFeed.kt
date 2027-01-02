@@ -249,7 +249,7 @@ internal fun MainActivity.maybePostNewNoticeNotification(notices: JSONArray) {
         val pendingFlags = PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         val pendingIntent = PendingIntent.getActivity(this, 20271, openIntent, pendingFlags)
 
-        val isEn = true
+        val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
         val title = if (isEn) {
             "AbhyasOS Official Notice (${newestUnnotified.optString("circularNo")})"
         } else {

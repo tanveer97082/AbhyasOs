@@ -15,14 +15,15 @@ final class Env
         if (self::$loaded) {
             return;
         }
-        self::$loaded = true;
 
         if (!is_file($filePath) || !is_readable($filePath)) {
+            self::$loaded = true;
             return;
         }
 
         $lines = file($filePath, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
         if ($lines === false) {
+            self::$loaded = true;
             return;
         }
 
@@ -69,7 +70,7 @@ final class Env
     public static function int(string $key, int $default): int
     {
         $raw = self::get($key, '');
-        return is_numeric($raw) ? (int) $raw : $default;
+        return (preg_match('/^-?\d+$/', $raw) === 1) ? (int) $raw : $default;
     }
 
     public static function baseDir(): string
@@ -82,6 +83,17 @@ final class Env
         if (str_starts_with($path, '/') || preg_match('/^[A-Za-z]:[\\\\\/]/', $path) === 1) {
             return $path;
         }
-        return self::baseDir() . '/' . ltrim($path, '/');
+        $resolved = self::baseDir() . '/' . ltrim($path, '/');
+        // Path traversal protection: reject resolved paths that escape baseDir.
+        $real = realpath($resolved);
+        $baseReal = realpath(self::baseDir());
+        if ($real !== false && $baseReal !== false && str_starts_with($real, $baseReal . DIRECTORY_SEPARATOR)) {
+            return $resolved;
+        }
+        // If realpath can't resolve (file doesn't exist yet), still reject '..' segments.
+        if (str_contains($path, '..') || str_contains($path, "\0")) {
+            return self::baseDir() . '/.blocked';
+        }
+        return $resolved;
     }
 }

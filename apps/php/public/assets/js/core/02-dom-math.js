@@ -127,30 +127,28 @@ function containsMathSyntax(text) {
 }
 
 let katexLoadPromise = null;
-function ensureKatexLoaded() {
-  if (window.katex && window.renderMathInElement) return Promise.resolve(true);
+async function ensureKatexLoaded() {
+  if (window.katex && window.renderMathInElement) return true;
   if (katexLoadPromise) return katexLoadPromise;
-  katexLoadPromise = new Promise((resolve) => {
-    if (!document.querySelector('link[data-abhyas-katex]')) {
-      const link = document.createElement('link');
-      link.rel = 'stylesheet';
-      link.href = '/assets/vendor/katex/katex.min.css';
-      link.setAttribute('data-abhyas-katex', '1');
-      document.head.appendChild(link);
+  katexLoadPromise = (async () => {
+    try {
+      if (!document.querySelector('link[data-abhyas-katex]')) {
+        const link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = '/assets/vendor/katex/katex.min.css';
+        link.setAttribute('data-abhyas-katex', '1');
+        document.head.appendChild(link);
+      }
+      // Dynamic import of the classic UMD scripts populates window.katex and
+      // window.renderMathInElement without blocking the page load.
+      await import('/assets/vendor/katex/katex.min.js');
+      await import('/assets/vendor/katex/auto-render.min.js');
+      return Boolean(window.katex && window.renderMathInElement);
+    } catch (err) {
+      console.warn('KaTeX failed to load:', err);
+      return false;
     }
-    const loadScript = (src) => new Promise((res) => {
-      const s = document.createElement('script');
-      s.src = src;
-      s.async = true;
-      s.onload = () => res(true);
-      s.onerror = () => res(false);
-      document.head.appendChild(s);
-    });
-    loadScript('/assets/vendor/katex/katex.min.js')
-      .then((ok) => (ok ? loadScript('/assets/vendor/katex/auto-render.min.js') : false))
-      .then((ok) => resolve(Boolean(ok)))
-      .catch(() => resolve(false));
-  });
+  })();
   return katexLoadPromise;
 }
 

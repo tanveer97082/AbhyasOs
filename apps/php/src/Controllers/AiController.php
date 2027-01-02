@@ -244,7 +244,7 @@ final class AiController
             'ok' => $exitCode === 0,
             'exit_code' => $exitCode,
             'feed_count' => $count,
-            'log' => implode("\n", $outputLines),
+            'message' => $exitCode === 0 ? 'Cron completed successfully.' : 'Cron exited with non-zero status.',
         ], $exitCode === 0 ? 200 : 500);
     }
 
@@ -295,12 +295,18 @@ final class AiController
         ];
 
         $merged = array_slice(array_merge([$newItem], $items), 0, 30);
-        @mkdir(dirname($feedPath), 0755, true);
-        file_put_contents($feedPath, json_encode([
+        $feedDir = dirname($feedPath);
+        if (!is_dir($feedDir) && !@mkdir($feedDir, 0755, true) && !is_dir($feedDir)) {
+            Http::error('Unable to create notices directory.', 500);
+        }
+        $encoded = json_encode([
             'updated_at' => $nowIso,
             'count' => count($merged),
             'items' => $merged,
-        ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
+        ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+        if ($encoded === false || !file_put_contents($feedPath, $encoded, LOCK_EX)) {
+            Http::error('Failed to write notices feed.', 500);
+        }
 
         AuditLogger::record($actor, 'ai.publish_notice', 'notice', $newItem['id'], $newItem, null, $title);
 

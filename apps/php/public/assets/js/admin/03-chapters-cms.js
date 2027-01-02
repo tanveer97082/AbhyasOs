@@ -332,7 +332,7 @@ function updateCmsPreview(immediate = false) {
     } else {
       if (frame) frame.hidden = true;
       if (katexBox) katexBox.hidden = false;
-      renderKatexPreview(ta.value);
+      ensureKatexLoaded().then(() => renderKatexPreview(ta.value));
     }
   };
   if (immediate) { clearTimeout(previewTimer); run(); return; }

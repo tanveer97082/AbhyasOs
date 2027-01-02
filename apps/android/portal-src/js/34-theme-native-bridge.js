@@ -355,6 +355,7 @@
           }
         }
         if (callbackId === "screen_crop_tutor" || callbackId === "floating_tutor" || !callbackId) {
+          ensureAiTutor();
           state.fai.minimized = false;
           fn.closeAllPortalModals();
           state.fai.open = true;
@@ -399,6 +400,7 @@
       window.onNativeVoiceDictationResult = function(callbackId, transcript, isFinal) {
         const clean = String(transcript || "").trim();
         if (callbackId === "floating_tutor") {
+          ensureAiTutor();
           if (!clean) return;
           if (isFinal) {
             state.fai.voiceListening = false;
@@ -766,6 +768,7 @@
         fn.renderFai();
       };
       window.openPortalFloatingAiTutor = function() {
+        ensureAiTutor();
         fn.closeAllPortalModals();
         state.fai.open = true;
         state.fai.minimized = false;

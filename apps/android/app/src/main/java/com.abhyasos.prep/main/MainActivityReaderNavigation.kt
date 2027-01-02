@@ -204,7 +204,7 @@ internal fun MainActivity.setupNotesNavigationAndUtilities() {
         }
         override fun afterTextChanged(s: Editable?) = Unit
     }.also { watcher ->
-        (this@MainActivityReaderNavigation as MainActivity).chapterSearchTextWatcher = watcher
+        chapterSearchTextWatcher = watcher
     })
 
     setSafeClickListener(binding.notesReaderStage.btnSearchPrev, "Find previous match") {
@@ -261,9 +261,13 @@ internal fun MainActivity.setupNotesNavigationAndUtilities() {
             if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
                 dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
             }
+            val isUrdu = AppPreferences.baseSubjectIdOf(sub.id) == "urdu"
+            val useEnglish = !isUrdu &&
+                (sub.id == "english" || (printState.studyMedium == StudyMedium.ENGLISH && AppPreferences.supportsMediumToggle(sub.id)))
+            val chTitleForToast = if (useEnglish) ch.titleEnglish.ifBlank { ch.titleHindi } else ch.titleHindi
             Toast.makeText(
                 this,
-                if (saved) "Bookmarked: ${ch.titleHindi}" else "Bookmark removed",
+                if (saved) "Bookmarked: $chTitleForToast" else "Bookmark removed",
                 Toast.LENGTH_SHORT
             ).show()
         }

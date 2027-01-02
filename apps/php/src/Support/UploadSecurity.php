@@ -140,7 +140,8 @@ final class UploadSecurity
             throw new \ValueError('Unable to resolve uploads directory.');
         }
         $destParentReal = realpath(dirname($dest));
-        if ($destParentReal === false || !str_starts_with($destParentReal, $dirReal . DIRECTORY_SEPARATOR)) {
+        // Allow equality (destination is directly inside upload dir) via trailing-separator comparison.
+        if ($destParentReal === false || !str_starts_with($destParentReal . DIRECTORY_SEPARATOR, $dirReal . DIRECTORY_SEPARATOR)) {
             throw new \ValueError('Unsafe upload path.');
         }
 

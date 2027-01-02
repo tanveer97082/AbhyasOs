@@ -27,6 +27,7 @@ final class QuizController
     public function generate(): never
     {
         RateLimitMiddleware::check('quiz_generate', 40);
+        SessionService::verifyCsrfForMutation();
         $user = AuthMiddleware::requireUser();
         $body = Http::jsonBody();
 
@@ -185,10 +186,14 @@ final class QuizController
     public function generateFromPaper(): never
     {
         RateLimitMiddleware::check('quiz_generate_from_paper', 30);
+        SessionService::verifyCsrfForMutation();
         $user = AuthMiddleware::requireUser();
         $body = Http::jsonBody();
 
         $paperId = strtolower(trim((string) ($body['paperId'] ?? '')));
+        if ($paperId === '' || preg_match('/^[A-Za-z0-9_\-]{2,120}$/', $paperId) !== 1) {
+            Http::error('Invalid paper ID.', 422);
+        }
         $teamCode = strtoupper(trim((string) ($body['teamCode'] ?? '')));
         $lang = strtolower(trim((string) ($_GET['lang'] ?? $body['lang'] ?? '')));
         if (!in_array($lang, ['hi', 'en'], true)) {
@@ -350,6 +355,7 @@ final class QuizController
     public function submit(): never
     {
         $user = AuthMiddleware::requireUser();
+        SessionService::verifyCsrfForMutation();
         $userId = (int) $user['id'];
         $body = Http::jsonBody();
 
@@ -371,6 +377,31 @@ final class QuizController
         }
         if (($attempt['status'] ?? '') === 'submitted') {
             Http::error('This quiz attempt has already been submitted.', 409);
+        }
+
+        // Validate answers keys correspond to the attempt's question IDs.
+        $validQids = [];
+        if (is_array($answerKey ?? null)) {
+            foreach ($answerKey as $qid => $meta) {
+                if (is_array($meta) && isset($meta['correctIndex'])) {
+                    $validQids[] = $qid;
+                }
+            }
+        }
+        foreach ($answers as $qid => $rawSel) {
+            if (!in_array($qid, $validQids, true)) {
+                Http::error('Invalid question ID in answers.', 422);
+            }
+            if (!is_int($rawSel) && !is_numeric($rawSel)) {
+                Http::error('Invalid answer selection.', 422);
+            }
+            $sel = (int) $rawSel;
+            $correctIdx = (int) (($answerKey[$qid]['correctIndex'] ?? 0));
+            $metaArr = is_array($answerKey[$qid] ?? null) ? $answerKey[$qid] : [];
+            $optionCount = count($metaArr['options'] ?? []);
+            if ($optionCount > 0 && ($sel < 0 || $sel >= $optionCount)) {
+                Http::error('Answer selection out of range.', 422);
+            }
         }
 
         $answerKey = json_decode((string) $attempt['answer_key_json'], true);
@@ -464,12 +495,12 @@ final class QuizController
                    SET correct_count = :cor, wrong_count = :wrg, skipped_count = :skp,
                        score = :score, max_score = :maxScore, accuracy_pct = :acc,
                        duration_sec = :dur, answer_key_json = :keyJson, status = :status, submitted_at = NOW()
-                   WHERE id = :id AND user_id = :uid'
+                   WHERE id = :id AND user_id = :uid AND status != :status'
                 : 'UPDATE quiz_attempts
                    SET correct_count = :cor, wrong_count = :wrg, skipped_count = :skp,
                        score = :score, max_score = :maxScore, accuracy_pct = :acc,
                        duration_sec = :dur, answer_key_json = :keyJson, status = :status, submitted_at = datetime(\'now\')
-                   WHERE id = :id AND user_id = :uid';
+                   WHERE id = :id AND user_id = :uid AND status != :status';
 
             $upd = $pdo->prepare($updSql);
             $upd->execute([
@@ -485,6 +516,10 @@ final class QuizController
                 ':id' => $attemptId,
                 ':uid' => $userId,
             ]);
+            if ($upd->rowCount() === 0) {
+                $pdo->rollBack();
+                Http::error('Quiz already submitted.', 409);
+            }
 
             $insAna = $pdo->prepare(
                 'INSERT INTO quiz_analytics (attempt_id, user_id, subject_id, topic_id, tier, is_correct, is_skipped)
@@ -625,6 +660,7 @@ final class QuizController
     public function localize(): never
     {
         RateLimitMiddleware::check('quiz_localize', 60);
+        SessionService::verifyCsrfForMutation();
         AuthMiddleware::requireUser();
         $body = Http::jsonBody();
 

@@ -224,7 +224,14 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
             $mStmt = Database::pdo()->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
             $mStmt->execute([':k' => 'maintenance_mode']);
             if ((string) $mStmt->fetchColumn() === '1') {
-                Http::error('Site is under maintenance. Please check back shortly.', 503);
+                // Allow authenticated staff to bypass maintenance mode.
+                SessionService::startIfPresent();
+                $maintUser = AuthMiddleware::optionalUser();
+                if ($maintUser !== null && RoleMiddleware::capabilitiesFor((string) ($maintUser['role'] ?? 'student')) !== []) {
+                    // Staff bypass — continue to route handling.
+                } else {
+                    Http::error('Site is under maintenance. Please check back shortly.', 503);
+                }
             }
         } catch (\Throwable) {
             // site_settings table may not exist yet on fresh install
@@ -540,23 +547,34 @@ if (isset($_GET['team']) && $_GET['team'] !== '' && $path === '/') {
     $pages->render('team');
 }
 
+// Auth-required page routes — redirect unauthenticated users to login.
+$requireAuth = function () use ($pages): void {
+    SessionService::startIfPresent();
+    $user = AuthMiddleware::optionalUser();
+    if ($user === null) {
+        Http::securityHeaders(true);
+        header('Location: /login?next=' . rawurlencode($path));
+        exit;
+    }
+};
+
 match ($path) {
     '/', '/dashboard' => $pages->render('dashboard'),
-    '/community' => $pages->render('community'),
-    '/notes' => $pages->render('notes'),
-    '/flashcards' => $pages->render('flashcards'),
-    '/revision' => $pages->render('revision'),
-    '/cbt' => $pages->render('cbt'),
-    '/analytics' => $pages->render('analytics'),
-    '/feeds' => $pages->render('feeds'),
-    '/team' => $pages->render('team'),
-    '/settings' => $pages->render('settings'),
-    '/ai-class' => $pages->render('ai-class'),
-    '/exams' => (new ExamsController())->page(),
-    '/leaderboard' => $pages->render('leaderboard'),
-    '/syllabus' => $pages->render('syllabus'),
-    '/print' => $pages->render('print'),
-    '/download' => $pages->render('download'),
+    '/community' => $requireAuth(),
+    '/notes' => $requireAuth(),
+    '/flashcards' => $requireAuth(),
+    '/revision' => $requireAuth(),
+    '/cbt' => $requireAuth(),
+    '/analytics' => $requireAuth(),
+    '/feeds' => $requireAuth(),
+    '/team' => $requireAuth(),
+    '/settings' => $requireAuth(),
+    '/ai-class' => $requireAuth(),
+    '/exams' => $requireAuth(),
+    '/leaderboard' => $requireAuth(),
+    '/syllabus' => $requireAuth(),
+    '/print' => $requireAuth(),
+    '/download' => $requireAuth(),
     '/logout' => (static function () use ($pages): void {
         SessionService::startIfPresent();
         $user = AuthMiddleware::optionalUser();

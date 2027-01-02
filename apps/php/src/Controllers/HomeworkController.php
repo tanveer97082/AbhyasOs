@@ -95,6 +95,9 @@ final class HomeworkController
         $homeworkId = (int) ($body['homeworkId'] ?? 0);
         $submissionText = trim((string) ($body['submissionText'] ?? ''));
         $fileUrl = trim((string) ($body['fileUrl'] ?? ''));
+        if ($fileUrl !== '' && \App\Support\UrlValidator::http($fileUrl) === '') {
+            Http::error('Invalid file URL.', 422);
+        }
         $studentId = (int) ($user['id'] ?? 0);
 
         if ($homeworkId === 0 || ($submissionText === '' && $fileUrl === '')) {
@@ -120,6 +123,9 @@ final class HomeworkController
             ':file' => $fileUrl,
             ':now' => gmdate('Y-m-d H:i:s'),
         ]);
+        if ($stmt->rowCount() === 0) {
+            Http::error('Homework already submitted.', 409);
+        }
 
         Http::json(['ok' => true, 'message' => 'Homework submitted successfully.']);
     }
@@ -154,16 +160,16 @@ final class HomeworkController
         $body = Http::jsonBody();
 
         $submissionId = (int) ($body['submissionId'] ?? 0);
-        $marks = (int) ($body['marksObtained'] ?? 0);
-        $feedback = trim((string) ($body['feedback'] ?? ''));
+        $marks = max(0, min(10000, (int) ($body['marksObtained'] ?? 0)));
+        $feedback = strip_tags(trim((string) ($body['feedback'] ?? '')));
 
-        if ($submissionId === 0 || $marks < 0) {
-            Http::error('Valid submission ID and marks are required.', 422);
+        if ($submissionId === 0) {
+            Http::error('Valid submission ID is required.', 422);
         }
 
         $pdo = Database::pdo();
         $stmt = $pdo->prepare(
-            'SELECT h.max_marks FROM homework_submissions hs
+            'SELECT h.max_marks, h.created_by FROM homework_submissions hs
              JOIN homework h ON h.id = hs.homework_id
              WHERE hs.id = :sid LIMIT 1'
         );
@@ -173,6 +179,14 @@ final class HomeworkController
             Http::error('Submission not found.', 404);
         }
         $maxMarks = (int) ($row['max_marks'] ?? 0);
+        $createdBy = (int) ($row['created_by'] ?? 0);
+
+        // Only the teacher who created the homework (or super_admin) can grade
+        $userRole = (string) ($user['role'] ?? '');
+        if ($userRole !== 'super_admin' && $createdBy > 0 && $createdBy !== (int) $user['id']) {
+            Http::error('You are not authorized to grade this homework.', 403);
+        }
+
         if ($maxMarks > 0 && $marks > $maxMarks) {
             Http::error("marksObtained cannot exceed max_marks ($maxMarks).", 422);
         }

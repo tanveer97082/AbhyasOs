@@ -461,8 +461,9 @@ class FloatingAiTutorService : Service() {
             PixelFormat.TRANSLUCENT
         ).apply {
             gravity = Gravity.TOP or Gravity.START
-            x = dp(18f)
-            y = dp(110f)
+            val (savedX, savedY) = AppPreferences.getFloatingBubbleLastPosition(this@FloatingAiTutorService)
+            x = savedX.coerceAtLeast(0)
+            y = savedY.coerceAtLeast(0)
         }
         layoutParams = params
 
@@ -477,6 +478,9 @@ class FloatingAiTutorService : Service() {
             layoutParams = FrameLayout.LayoutParams(dp(54f), dp(54f))
             elevation = dp(8f).toFloat()
             visibility = View.GONE
+            contentDescription = getString(R.string.cd_floating_ai_bubble)
+            setFocusable(true)
+            setClickable(true)
         }
         attachDragTouchListener(bubble, onTap = { setMinimizedState(false) })
         bubbleView = bubble
@@ -564,6 +568,7 @@ class FloatingAiTutorService : Service() {
                 LinearLayout.LayoutParams.WRAP_CONTENT
             ).apply { bottomMargin = dp(6f) }
             tag = "btn_crop"
+            contentDescription = getString(R.string.cd_floating_ai_select_area)
             setOnClickListener {
                 launchScreenAreaCropFromOverlay()
             }
@@ -590,6 +595,7 @@ class FloatingAiTutorService : Service() {
                 1.15f
             ).apply { marginEnd = dp(6f) }
             tag = "btn_secondary"
+            contentDescription = getString(R.string.cd_floating_ai_scan)
             setOnClickListener {
                 launchOcrFromOverlay()
             }
@@ -597,6 +603,7 @@ class FloatingAiTutorService : Service() {
 
         val btnPasteClip = TextView(this).apply {
             text = "📋 Paste / Clip"
+            contentDescription = getString(R.string.cd_floating_ai_paste)
             gravity = Gravity.CENTER
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.4f)
             setTypeface(null, Typeface.BOLD)
@@ -628,6 +635,7 @@ class FloatingAiTutorService : Service() {
                 LinearLayout.LayoutParams.WRAP_CONTENT
             ).apply { bottomMargin = dp(6f) }
             tag = "btn_primary"
+            contentDescription = getString(R.string.cd_floating_ai_explain)
             setOnClickListener {
                 triggerExplain(etInput.text?.toString().orEmpty())
             }
@@ -660,12 +668,14 @@ class FloatingAiTutorService : Service() {
                 1.35f
             ).apply { marginEnd = dp(6f) }
             tag = "btn_secondary"
+            contentDescription = getString(R.string.cd_floating_ai_listen)
             setOnClickListener { toggleSpeakOutput() }
         }
         listenBtnView = btnListen
 
         val btnSpeed = TextView(this).apply {
             text = formatSpeedLabel(ttsSpeedSteps[ttsSpeedIndex])
+            contentDescription = getString(R.string.cd_floating_ai_speed)
             gravity = Gravity.CENTER
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.4f)
             setTypeface(null, Typeface.BOLD)
@@ -726,8 +736,11 @@ class FloatingAiTutorService : Service() {
             gravity = Gravity.CENTER
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
             setTypeface(null, Typeface.BOLD)
-            layoutParams = LinearLayout.LayoutParams(dp(30f), dp(26f))
+            layoutParams = LinearLayout.LayoutParams(dp(44f), dp(44f))
             tag = "header_btn"
+            contentDescription = getString(R.string.cd_floating_ai_resize)
+            setFocusable(true)
+            setClickable(true)
         }
         attachResizeTouchListener(resizeHandle)
         footer.addView(footerHint)
@@ -775,12 +788,26 @@ class FloatingAiTutorService : Service() {
             gravity = Gravity.CENTER
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
             setTypeface(null, Typeface.BOLD)
-            layoutParams = LinearLayout.LayoutParams(dp(32f), dp(32f)).apply {
+            layoutParams = LinearLayout.LayoutParams(dp(48f), dp(48f)).apply {
                 marginStart = dp(4f)
             }
             tag = "header_btn"
+            contentDescription = when (label) {
+                "◐" -> getString(R.string.cd_floating_ai_opacity)
+                "—" -> getString(R.string.cd_floating_ai_minimize)
+                "✕" -> getString(R.string.cd_floating_ai_close)
+                else -> getString(R.string.cd_floating_ai_expand)
+            }
+            setFocusable(true)
+            setClickable(true)
+            setOnFocusChangeListener { _, focused -> setFocusRing(this@apply, focused) }
             setOnClickListener { onClick() }
         }
+    }
+
+    private fun setFocusRing(v: View, focused: Boolean) {
+        val drawable = v.background as? GradientDrawable ?: return
+        drawable.setStroke(if (focused) dp(2f) else 0, resolvePalette().accent)
     }
 
     private fun setMinimizedState(minimized: Boolean) {
@@ -814,6 +841,7 @@ class FloatingAiTutorService : Service() {
             params.y = clampedY
         }
         safeUpdateViewLayout(params)
+        AppPreferences.setFloatingBubbleLastPosition(this, params.x, params.y)
     }
 
     private fun applyActiveTheme() {
@@ -954,6 +982,12 @@ class FloatingAiTutorService : Service() {
                         safeUpdateViewLayout(wmLp)
                     }
                     true
+                }
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
+                    layoutParams?.let { lp ->
+                        AppPreferences.setFloatingBubbleLastPosition(this@FloatingAiTutorService, lp.x, lp.y)
+                    }
+                    return@setOnTouchListener true
                 }
                 else -> false
             }
@@ -1101,6 +1135,9 @@ class FloatingAiTutorService : Service() {
                 }
                 MotionEvent.ACTION_UP -> {
                     if (!moved) onTap?.invoke()
+                    layoutParams?.let { lp ->
+                        AppPreferences.setFloatingBubbleLastPosition(this@FloatingAiTutorService, lp.x, lp.y)
+                    }
                     true
                 }
                 else -> false

@@ -22,7 +22,22 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
     val container = binding.notesSubjectsLanding.notesSubjectsGrid
     container.removeAllViews()
     val visible = visibleSubjectSummaries()
-    if (visible.isEmpty()) return
+    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    if (visible.isEmpty()) {
+        val emptyInk = if (AppPreferences.isDarkThemeActive(this)) Color.WHITE else Color.parseColor("#111827")
+        val dp = resources.displayMetrics.density
+        container.addView(TextView(this).apply {
+            text = if (isEn) "No subjects available" else "कोई विषय उपलब्ध नहीं है"
+            setTextColor(emptyInk)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
+            gravity = Gravity.CENTER
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { topMargin = (48 * dp).roundToInt() }
+        })
+        return
+    }
 
     // Class ≤10 Science follows the official NCERT/BSEB pattern: one unified
     // Science book (Physics+Chemistry+Biology chapters together), not three
@@ -45,7 +60,7 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                             nameHindi = "विज्ञान",
                             nameEnglish = "Science",
                             shortCode = "SCI",
-                            totalMarksLabel = "कक्षा 10 · 80 अंक (BSEB/CBSE)",
+                            totalMarksLabel = if (isEn) "Class 10 · 80 Marks (BSEB/CBSE)" else "कक्षा 10 · 80 अंक (BSEB/CBSE)",
                             subtitleHindi = "विज्ञान",
                             units = scienceGroupSubs.flatMap { it.units },
                             chapterSummaries = scienceGroupSubs.flatMap { it.chapterSummaries }
@@ -63,7 +78,6 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
 
     val pal = resolveNativeThemePalette()
     val dark = AppPreferences.isDarkThemeActive(this)
-    val isEn = printState.studyMedium == StudyMedium.ENGLISH
     val cardBg = pal.panelBg
     val cardStroke = pal.borderColor
     val primaryInk = pal.primaryInk
@@ -151,7 +165,7 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                 }
                 setTextColor(primaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
-                setTypeface(null, Typeface.BOLD)
+                setTypeface(if (isUrdu) nastaliqTypeface() else null, Typeface.BOLD)
                 maxLines = 2
                 layoutParams = LinearLayout.LayoutParams(
                     LinearLayout.LayoutParams.MATCH_PARENT,
@@ -159,9 +173,9 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                 ).apply { topMargin = (8 * dp).roundToInt() }
             }
 
+            val unitCount = sub.units.size
+            val chCount = sub.chapterSummaries.size
             val metaView = TextView(this).apply {
-                val unitCount = sub.units.size
-                val chCount = sub.chapterSummaries.size
                 text = if (isEn) {
                     val unitWord = if (unitCount == 1) "Unit" else "Units"
                     val chWord = if (chCount == 1) "Chapter" else "Chapters"
@@ -177,6 +191,12 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                     LinearLayout.LayoutParams.WRAP_CONTENT
                 ).apply { topMargin = (4 * dp).roundToInt() }
             }
+            val a11yTitle = when {
+                isUrdu -> if (isEn) "Urdu" else "उर्दू"
+                isEn -> sub.nameEnglish
+                else -> sub.nameHindi
+            }
+            card.contentDescription = "$a11yTitle · $unitCount units · $chCount chapters"
 
             val completedCount = if (sub.id == "__science__") {
                 scienceGroupSubs.sumOf { ssub ->
@@ -209,7 +229,7 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                     }
                 )
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
-                setTypeface(null, Typeface.BOLD)
+                setTypeface(if (isUrdu) nastaliqTypeface() else null, Typeface.BOLD)
                 layoutParams = LinearLayout.LayoutParams(
                     LinearLayout.LayoutParams.MATCH_PARENT,
                     LinearLayout.LayoutParams.WRAP_CONTENT
@@ -415,7 +435,7 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                 layoutDirection = if (isUrdu) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
                 setTextColor(primaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
-                setTypeface(null, Typeface.BOLD)
+                setTypeface(if (isUrdu) nastaliqTypeface() else null, Typeface.BOLD)
             }
 
             val unitDoneCount = unitChapters.count { AppPreferences.isChapterCompleted(this, summary.id, it.id) }
@@ -434,6 +454,7 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                 }
                 setTextColor(secondaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.6f)
+                setTypeface(if (isUrdu) nastaliqTypeface() else null, Typeface.NORMAL)
                 setPadding(0, (3 * dp).roundToInt(), 0, 0)
             }
 
@@ -516,8 +537,9 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                 setPadding(pH, 0, pH, 0)
                 layoutParams = LinearLayout.LayoutParams(
                     LinearLayout.LayoutParams.WRAP_CONTENT,
-                    (36 * dp).roundToInt()
+                    (48 * dp).roundToInt()
                 )
+                contentDescription = if (useEnglish) "Open full unit notes" else "पूरी इकाई के नोट्स खोलें"
                 setOnClickListener {
                     runUiSafely("Open unit notes") {
                         activeScope = ExportScope.UNIT
@@ -590,7 +612,7 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                     )
                     layoutDirection = if (isUrdu) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
                     setTextColor(if (isChDone) completeInk else primaryInk)
-                    setTypeface(null, Typeface.BOLD)
+                    setTypeface(if (isUrdu) nastaliqTypeface() else null, Typeface.BOLD)
                     setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.8f)
                     setLineSpacing(2 * dp, 1.0f)
                 }
@@ -804,6 +826,23 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
 internal fun MainActivity.openNotesReaderForCurrentSelection() {
     showNotesLevel(NotesLevel.READER)
     loadSelectedSubjectChapters()
+}
+
+
+private var nastaliqTypefaceCache: Typeface? = null
+
+/**
+ * Loads the bundled Noto Nastaliq Urdu font so Urdu study content renders in
+ * Nastaliq nastaleeq style while the app chrome stays in its default language.
+ */
+internal fun MainActivity.nastaliqTypeface(): Typeface {
+    return nastaliqTypefaceCache ?: run {
+        val tf = runCatching {
+            Typeface.createFromAsset(assets, "fonts/NotoNastaliqUrdu.woff2")
+        }.getOrNull()
+        nastaliqTypefaceCache = tf
+        tf
+    } ?: Typeface.DEFAULT
 }
 
 

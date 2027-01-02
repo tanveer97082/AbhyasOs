@@ -76,4 +76,4 @@ use App\Support\Http;
     <div class="card empty-state" data-i18n="notesSelect">Select class, subject, and chapter to read bilingual notes with topic-by-topic navigation and inline tier recall.</div>
   </article>
 </section>
-<script src="/assets/js/topic-recall.js" defer></script>
+<script src="<?= Http::esc(assetUrl('/assets/js/topic-recall.js')) ?>" defer></script>

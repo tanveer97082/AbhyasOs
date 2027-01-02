@@ -130,8 +130,9 @@ trait AdminApiContractTrait
         };
         try {
             $result = $runQuery($pdo, $fragment, $sourceFragment, $params);
-        } catch (\Throwable) {
-            // Pre-migration DB without actor_type/source columns.
+        } catch (\Throwable $e) {
+            // Pre-migration DB without actor_type/source columns — log and retry without source.
+            \App\Support\RequestLogger::log([], true, 'adminAudit source column missing: ' . $e->getMessage());
             $paramsNoSource = $params;
             unset($paramsNoSource[':source']);
             $result = $runQuery($pdo, $fragment, '', $paramsNoSource);

@@ -299,7 +299,14 @@ trait AdminApiThemePresetsTrait
     {
         $actor = RoleMiddleware::requireCan('settings.save');
         $pdo = Database::pdo();
-        $body = Http::jsonBody();
+        $pdo->beginTransaction();
+        try {
+            // Lock the theme_presets row to prevent concurrent read-modify-write races.
+            $lockStmt = $pdo->prepare("SELECT setting_value FROM site_settings WHERE setting_key = 'theme_presets' FOR UPDATE");
+            $lockStmt->execute();
+            $lockStmt->fetch();
+
+            $body = Http::jsonBody();
         $json = $body['json'] ?? null;
         if (!is_string($json)) {
             Http::error('Invalid or missing "json" body.', 422);
@@ -378,11 +385,19 @@ trait AdminApiThemePresetsTrait
         ];
         AuditLogger::record($actor, 'theme.presets_import', 'settings', 'theme_presets', $auditDetails, null, 'preset imported: ' . self::esc($preset['id'] ?? 'unknown'));
 
+        $pdo->commit();
+
         Http::json([
             'ok' => true,
             'preset' => $preset,
         ]);
+    } catch (\Throwable $e) {
+        if ($pdo->inTransaction()) {
+            $pdo->rollBack();
+        }
+        throw $e;
     }
+}
 
     /**
      * POST|PUT /api/v1/theme/presets/export — export a preset JSON for download.
@@ -397,6 +412,12 @@ trait AdminApiThemePresetsTrait
         if (!is_string($presetId) || $presetId === '') {
             Http::error('Preset id is required.', 422, [
                 ['path' => 'presetId', 'message' => 'Preset id is required.'],
+            ]);
+        }
+        // Header-safe preset id: reject CR/LF and dangerous chars to prevent CRLF header injection.
+        if (preg_match('/^[A-Za-z0-9_.\-]+$/', $presetId) !== 1) {
+            Http::error('Invalid preset id.', 422, [
+                ['path' => 'presetId', 'message' => 'Invalid preset id.'],
             ]);
         }
 

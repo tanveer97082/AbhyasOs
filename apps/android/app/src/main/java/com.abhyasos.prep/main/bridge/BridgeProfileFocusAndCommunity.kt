@@ -10,10 +10,15 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
+import java.io.File
+import java.io.FileInputStream
+import java.io.OutputStreamWriter
 import java.net.HttpURLConnection
 import java.net.URL
 import java.net.URLEncoder
+import java.util.Base64
 import java.util.Locale
+import java.util.UUID
 
 internal fun MainActivity.bridgeSyncAppTheme(themeId: String?, statusBarHex: String?, isLightTheme: Boolean): String {
     val host = this
@@ -808,17 +813,161 @@ internal fun MainActivity.bridgeSendCommunityMessage(
     val contentTrim = content.orEmpty().trim().take(2000)
     val pId = (parentMessageId ?: 0).takeIf { it > 0 }
     val img = imagePath.orEmpty().trim().takeIf { it.isNotEmpty() }
-    lifecycleScope.launch(Dispatchers.IO) {
-        val body = JSONObject().apply {
-            put("groupId", gid)
-            put("content", contentTrim)
-            if (pId != null) put("parentMessageId", pId)
-            if (img != null) put("imageUrl", img)
-        }
-        val url = if (pId != null) "/api/v1/community/messages/$pId/reply" else "/api/v1/community/messages"
-        val res = fetchPhpJsonPost(url, body, host).toString()
+    if (contentTrim.isBlank() && img == null) {
+        val res = JSONObject().put("ok", false).put("error", "Message content or an image is required.")
         broadcastJsEvent(
-            "if (window.onNativeCommunityMessageSent) window.onNativeCommunityMessageSent(${JSONObject.quote(safeCb)}, ${JSONObject.quote(res)});"
+            "if (window.onNativeCommunityMessageSent) window.onNativeCommunityMessageSent(${JSONObject.quote(safeCb)}, ${JSONObject.quote(res.toString())});"
+        )
+        return
+    }
+    lifecycleScope.launch(Dispatchers.IO) {
+        val res: JSONObject = if (img != null) uploadCommunityMessage(host, gid, contentTrim, pId, img)
+        else sendCommunityMessageJson(host, gid, contentTrim, pId, img)
+        broadcastJsEvent(
+            "if (window.onNativeCommunityMessageSent) window.onNativeCommunityMessageSent(${JSONObject.quote(safeCb)}, ${JSONObject.quote(res.toString())});"
+        )
+    }
+}
+
+/** POST a JSON community message (text only, or a data:-URL image the WebView could not upload as a file). */
+private suspend fun sendCommunityMessageJson(
+    host: Context,
+    groupId: Int,
+    content: String,
+    parentMessageId: Int?,
+    imageUrl: String?
+): JSONObject {
+    val body = JSONObject().apply {
+        put("groupId", groupId)
+        put("content", content)
+        if (parentMessageId != null) put("parentMessageId", parentMessageId)
+        if (imageUrl != null) put("imageUrl", imageUrl)
+    }
+    val url = if (parentMessageId != null) "/api/v1/community/messages/$parentMessageId/reply" else "/api/v1/community/messages"
+    return fetchPhpJsonPost(url, body, host)
+}
+
+/** multipart upload of an image message (local file path or data:-URL from the WebView file picker). */
+private suspend fun uploadCommunityMessage(
+    host: Context,
+    groupId: Int,
+    content: String,
+    parentMessageId: Int?,
+    imagePath: String
+): JSONObject = withContext(Dispatchers.IO) {
+    var conn: HttpURLConnection? = null
+    var resolvedPath = imagePath
+    var fileName = File(imagePath).name
+    var mime = mimeForFile(imagePath)
+    var imageBytes: ByteArray? = null
+    var tempFile: File? = null
+    try {
+        if (imagePath.startsWith("data:")) {
+            val comma = imagePath.indexOf(',')
+            if (comma < 0) throw RuntimeException("Invalid image data")
+            val mimeMatch = Regex("data:(image/[^;]+)(?:;base64)?").find(imagePath.substring(0, comma))
+            mime = mimeMatch?.groups?.get(1)?.value ?: "image/jpeg"
+            val base64 = imagePath.substring(comma + 1)
+            imageBytes = Base64.getDecoder().decode(base64)
+            if (imageBytes.size > 8 * 1024 * 1024) throw RuntimeException("Image too large (max 8 MB)")
+            val ext = when (mime) { "image/png" -> ".png"; "image/webp" -> ".webp"; else -> ".jpg" }
+            tempFile = File(host.cacheDir, "comm_${System.currentTimeMillis()}$ext")
+            tempFile.outputStream().use { it.write(imageBytes) }
+            resolvedPath = tempFile.absolutePath
+            fileName = tempFile.name
+        }
+        val file = File(resolvedPath)
+        if (!file.exists()) throw RuntimeException("Attached image not found")
+        val boundary = "AbhyasOS-${UUID.randomUUID()}"
+        val url = URL("${AdminPanelManager.PHP_BASE_URL}/api/v1/community/messages")
+        conn = (url.openConnection() as HttpURLConnection).apply {
+            requestMethod = "POST"
+            connectTimeout = 20_000
+            readTimeout = 30_000
+            doOutput = true
+            setRequestProperty("Content-Type", "multipart/form-data; boundary=$boundary")
+            GoogleSignInManager.ensureFreshIdToken(host)?.let { token ->
+                if (token.isNotBlank()) setRequestProperty("Authorization", "Bearer $token")
+            }
+        }
+        val writer = OutputStreamWriter(conn.outputStream, Charsets.UTF_8)
+        writer.write("--$boundary\r\n")
+        writer.write("Content-Disposition: form-data; name=\"groupId\"\r\n\r\n")
+        writer.write("$groupId\r\n")
+        writer.write("--$boundary\r\n")
+        writer.write("Content-Disposition: form-data; name=\"content\"\r\n\r\n")
+        writer.write(content)
+        writer.write("\r\n")
+        if (parentMessageId != null) {
+            writer.write("--$boundary\r\n")
+            writer.write("Content-Disposition: form-data; name=\"parentMessageId\"\r\n\r\n")
+            writer.write("$parentMessageId\r\n")
+        }
+        writer.write("--$boundary\r\n")
+        writer.write("Content-Disposition: form-data; name=\"image\"; filename=\"$fileName\"\r\n")
+        writer.write("Content-Type: $mime\r\n\r\n")
+        writer.flush()
+        conn.outputStream.use { out ->
+            FileInputStream(file).use { input -> input.copyTo(out) }
+            out.write("\r\n".toByteArray(Charsets.UTF_8))
+        }
+        writer.write("--$boundary--\r\n")
+        writer.flush()
+        if (conn.responseCode !in 200..299) throw RuntimeException("HTTP ${conn.responseCode}")
+        val resp = conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+        runCatching { JSONObject(resp) }.getOrDefault(JSONObject().put("ok", false).put("error", resp.take(200)))
+    } catch (e: Exception) {
+        JSONObject().put("ok", false).put("error", (e.message ?: "upload failed").take(200))
+    } finally {
+        conn?.disconnect()
+        tempFile?.delete()
+    }
+}
+
+private fun mimeForFile(path: String): String = when (val ext = path.substringAfterLast('.').lowercase(Locale.US)) {
+    "png" -> "image/png"
+    "webp" -> "image/webp"
+    else -> "image/jpeg"
+}
+
+/** Report a message to moderators (POST /api/v1/community/messages/:id/report). */
+internal fun MainActivity.bridgeReportCommunityMessage(callbackId: String?, messageId: Int?) {
+    val host = this
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "report_main" }
+    val mid = (messageId ?: 0).coerceAtLeast(0)
+    if (mid <= 0) {
+        val res = JSONObject().put("ok", false).put("error", "Message ID required.")
+        broadcastJsEvent(
+            "if (window.onNativeCommunityMessageReported) window.onNativeCommunityMessageReported(${JSONObject.quote(safeCb)}, ${JSONObject.quote(res.toString())});"
+        )
+        return
+    }
+    lifecycleScope.launch(Dispatchers.IO) {
+        var conn: HttpURLConnection? = null
+        val res: JSONObject = try {
+            val url = URL("${AdminPanelManager.PHP_BASE_URL}/api/v1/community/messages/$mid/report")
+            conn = (url.openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                connectTimeout = 8_000
+                readTimeout = 8_000
+                doOutput = true
+                setRequestProperty("Content-Type", "application/json; charset=utf-8")
+                GoogleSignInManager.ensureFreshIdToken(host)?.let { token ->
+                    if (token.isNotBlank()) setRequestProperty("Authorization", "Bearer $token")
+                }
+            }
+            conn.outputStream.bufferedWriter(Charsets.UTF_8).use { it.write("{}") }
+            if (conn.responseCode !in 200..299) throw RuntimeException("HTTP ${conn.responseCode}")
+            conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }.let {
+                runCatching { JSONObject(it) }.getOrDefault(JSONObject().put("ok", false).put("error", it.take(200)))
+            }
+        } catch (e: Exception) {
+            JSONObject().put("ok", false).put("error", (e.message ?: "report failed").take(200))
+        } finally {
+            conn?.disconnect()
+        }
+        broadcastJsEvent(
+            "if (window.onNativeCommunityMessageReported) window.onNativeCommunityMessageReported(${JSONObject.quote(safeCb)}, ${JSONObject.quote(res.toString())});"
         )
     }
 }

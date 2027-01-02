@@ -406,7 +406,7 @@ internal fun SettingsActivity.addOwnerPanelDashboardCountsSection(
             setTypeface(null, android.graphics.Typeface.BOLD)
             gravity = android.view.Gravity.CENTER
             setPadding((6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt())
-            setBackgroundColor(0xFFEEF2F5.toInt())
+            setBackgroundColor(resources.getColor(R.color.surface_light_alt, theme))
             layoutParams = android.widget.LinearLayout.LayoutParams(0, android.widget.LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
         }
     }

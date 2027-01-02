@@ -77,6 +77,7 @@ final class RevisionController
     public function toggleMastered(): never
     {
         $user = AuthMiddleware::requireUser();
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $cardKey = substr(trim((string) ($body['cardKey'] ?? '')), 0, 180);
@@ -202,6 +203,7 @@ final class RevisionController
     public function bookmark(): never
     {
         $user = AuthMiddleware::requireUser();
+        SessionService::verifyCsrfForMutation();
         $userId = (int) $user['id'];
         $body = Http::jsonBody();
 

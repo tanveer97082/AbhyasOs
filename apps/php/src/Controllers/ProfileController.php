@@ -69,6 +69,9 @@ final class ProfileController
         $hasCity = array_key_exists('city', $body);
 
         $avatar = trim((string) ($body['avatar'] ?? ''));
+        if ($avatar !== '' && \App\Support\UrlValidator::http($avatar) === '') {
+            Http::error('Invalid avatar URL.', 422);
+        }
         $biharDistrict = trim((string) ($body['biharDistrict'] ?? ''));
         $targetExam = trim((string) ($body['targetExam'] ?? ''));
         $dailyGoal = isset($body['dailyGoal']) && $body['dailyGoal'] !== '' ? max(0, min(600, (int) $body['dailyGoal'])) : null;
@@ -232,6 +235,9 @@ final class ProfileController
             'UPDATE users SET password_hash = :hash, reset_token = NULL, reset_expires = NULL, updated_at = ' . $nowSql . ' WHERE id = :uid'
         )->execute([':hash' => $hash, ':uid' => (int) $user['id']]);
 
-        Http::json(['ok' => true, 'message' => 'Password reset successfully. You can sign in with your new password.']);
+        // Invalidate existing session so the user must sign in again with the new password.
+        SessionService::clear();
+
+        Http::json(['ok' => true, 'message' => 'Password reset successfully. Please sign in again with your new password.']);
     }
 }

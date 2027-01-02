@@ -1,15 +1,24 @@
 package com.abhyasos.prep
 
+import android.app.NotificationChannel
 import android.app.NotificationManager
+import android.app.PendingIntent
 import android.content.Context
+import android.content.ContextCompat
+import android.content.Intent
+import android.content.pm.PackageManager
 import android.app.ActivityManager
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
+import android.Manifest
+import android.os.Build
 import android.provider.Settings
 import android.view.View
 import android.view.WindowManager
+import androidx.core.app.NotificationCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.json.JSONObject
 
 
@@ -103,6 +112,7 @@ internal fun MainActivity.enterNativeExamLockMode(enableScreenPinning: Boolean, 
         "if (typeof window.onNativeExamEnvStatus === 'function') window.onNativeExamEnvStatus(${JSONObject.quote(envJson)});"
     )
     dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)
+    postExamLockStatusNotification(true)
 }
 
 
@@ -135,6 +145,52 @@ internal fun MainActivity.exitNativeExamLockMode() {
         "if (typeof window.onNativeExamEnvStatus === 'function') window.onNativeExamEnvStatus(${JSONObject.quote(envJson)});"
     )
     dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)
+    postExamLockStatusNotification(false)
+}
+
+private const val CHANNEL_EXAM_LOCK = "abhyasos_exam_lock"
+private const val NOTIFICATION_ID_EXAM_LOCK = 4044
+
+private fun MainActivity.postExamLockStatusNotification(active: Boolean) = runCatching {
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+        ContextCompat.checkSelfPermission(this, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+    ) return@runCatching
+    val nm = getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager ?: return@runCatching
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+        nm.createNotificationChannel(
+            NotificationChannel(
+                CHANNEL_EXAM_LOCK,
+                getString(R.string.exam_lock_notification_channel_name),
+                NotificationManager.IMPORTANCE_LOW
+            ).apply {
+                description = getString(R.string.exam_lock_notification_channel_description)
+            }
+        )
+    }
+    if (active) {
+        val openIntent = Intent(this, MainActivity::class.java).apply {
+            addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+        }
+        val pi = PendingIntent.getActivity(
+            this,
+            NOTIFICATION_ID_EXAM_LOCK,
+            openIntent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        nm.notify(
+            NOTIFICATION_ID_EXAM_LOCK,
+            NotificationCompat.Builder(this, CHANNEL_EXAM_LOCK)
+                .setSmallIcon(R.drawable.ic_focus_shield_tile)
+                .setContentTitle(getString(R.string.exam_lock_notification_title))
+                .setContentText(getString(R.string.exam_lock_notification_text))
+                .setContentIntent(pi)
+                .setOngoing(true)
+                .setSilent(true)
+                .build()
+        )
+    } else {
+        nm.cancel(NOTIFICATION_ID_EXAM_LOCK)
+    }
 }
 
 
@@ -174,5 +230,27 @@ internal fun MainActivity.applyExamModeUi(active: Boolean) {
             }
         }
     }
-}
+    }
+
+
+    /**
+     * Exit confirmation for a bare immersive exam lock (no live web test). An active
+     * CBT / team test confirms exit through the portal itself, so this is only used
+     * when the native lock is active without an in-flight test.
+     */
+    internal fun MainActivity.confirmExitExamLock() {
+        MaterialAlertDialogBuilder(this)
+            .setTitle(R.string.cd_exit_exam_title)
+            .setMessage(R.string.cd_exit_exam_message)
+            .setPositiveButton(R.string.cd_exit_exam_yes) { _, _ ->
+                exitNativeExamLockMode()
+                updateBackCallbackState()
+                runOnUiThread { binding.bottomNav.selectedItemId = R.id.nav_dashboard }
+            }
+            .setNegativeButton(R.string.cd_exit_exam_no) { _, _ ->
+                updateBackCallbackState()
+            }
+            .setCancelable(false)
+            .show()
+    }
 

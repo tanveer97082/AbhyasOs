@@ -325,6 +325,7 @@ final class AuthController
 
     public function logout(): never
     {
+        $user = AuthMiddleware::requireUser();
         // Revoke the presented Bearer token (if any) so it stops working
         // immediately, then destroy the PHP session cookie server-side.
         $authHeader = Http::header('Authorization');
@@ -373,16 +374,16 @@ final class AuthController
         }
 
         $pdo = Database::pdo();
+        // Check outside transaction to avoid Http::error() being caught by catch below.
+        $adminCount = (int) $pdo->query(
+            "SELECT COUNT(*) FROM users WHERE role IN ('super_admin', 'admin')"
+        )->fetchColumn();
+        if ($adminCount > 0) {
+            Http::error('Super Admin account has already been claimed.', 409);
+        }
+
         $pdo->beginTransaction();
         try {
-            $adminCount = (int) $pdo->query(
-                "SELECT COUNT(*) FROM users WHERE role IN ('super_admin', 'admin')"
-            )->fetchColumn();
-            if ($adminCount > 0) {
-                $pdo->rollBack();
-                Http::error('Super Admin account has already been claimed.', 409);
-            }
-
             $hash = password_hash($password, PASSWORD_DEFAULT);
             $existing = $pdo->prepare('SELECT id FROM users WHERE email = :email LIMIT 1');
             $existing->execute([':email' => $email]);

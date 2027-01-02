@@ -217,6 +217,7 @@ class OnlineAiClassActivity : AppCompatActivity() {
         modes.forEach { (modeKey, label) ->
             val btn = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
                 text = label
+                contentDescription = label
                 isAllCaps = false
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
                 cornerRadius = (18 * dp).roundToInt()
@@ -410,9 +411,13 @@ class OnlineAiClassActivity : AppCompatActivity() {
 
         for (msg in chatMessages) {
             val isUser = msg.role == "user"
+            // Urdu assistant responses render right-to-left; chrome (top bar, chips) stays LTR/English.
+            val isUrduMsg = Regex("[\\u0600-\\u06FF]").containsMatchIn(msg.text)
+            val msgDir = if (isUrduMsg) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
             val row = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
                 gravity = if (isUser) Gravity.END else Gravity.START
+                layoutDirection = msgDir
                 layoutParams = LinearLayout.LayoutParams(
                     LinearLayout.LayoutParams.MATCH_PARENT,
                     LinearLayout.LayoutParams.WRAP_CONTENT
@@ -453,6 +458,7 @@ class OnlineAiClassActivity : AppCompatActivity() {
 
             val bodyTv = TextView(this).apply {
                 text = msg.text
+                layoutDirection = msgDir
                 setTextColor(if (isUser) palette.onAccentInk else palette.primaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f)
                 setLineSpacing(2 * dp, 1.18f)
@@ -470,6 +476,7 @@ class OnlineAiClassActivity : AppCompatActivity() {
                 }
                 val btnListen = TextView(this).apply {
                     text = if (isEn) "🔊 Listen" else "🔊 सुनें"
+                    contentDescription = getString(R.string.cd_listen)
                     setTextColor(palette.accentColor)
                     setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
                     setTypeface(null, Typeface.BOLD)
@@ -497,6 +504,7 @@ class OnlineAiClassActivity : AppCompatActivity() {
                 }
                 val btnCopy = TextView(this).apply {
                     text = if (isEn) "📋 Copy" else "📋 कॉपी"
+                    contentDescription = getString(R.string.cd_copy)
                     setTextColor(palette.secondaryInk)
                     setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
                     setTypeface(null, Typeface.BOLD)

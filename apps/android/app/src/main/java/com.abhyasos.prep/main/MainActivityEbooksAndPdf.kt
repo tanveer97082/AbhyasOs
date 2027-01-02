@@ -101,7 +101,6 @@ internal fun MainActivity.renderEbooksSubjectsLanding() {
     container.removeAllViews()
     val catalog = loadOfficialEbooksCatalog() ?: return
     val subjectsObj = catalog.optJSONObject("subjects") ?: return
-    val isEn = true
     val pal = resolveNativeThemePalette()
     val cardBg = pal.panelBg
     val cardStroke = pal.borderColor
@@ -110,6 +109,7 @@ internal fun MainActivity.renderEbooksSubjectsLanding() {
     val accentInk = pal.accentColor
     val dp = resources.displayMetrics.density
     val gap = (10 * dp).roundToInt()
+    val isEn = printState.studyMedium == StudyMedium.ENGLISH
 
     val canonicalOrder = listOf("biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu")
     val filtered = ArrayList<Pair<String, JSONObject>>()
@@ -211,7 +211,7 @@ internal fun MainActivity.renderEbooksChaptersSubpage() {
     val catalog = loadOfficialEbooksCatalog() ?: return
     val subjectsObj = catalog.optJSONObject("subjects") ?: return
     val sub = subjectsObj.optJSONObject(sid) ?: return
-    val isEn = true
+    val isEn = printState.studyMedium == StudyMedium.ENGLISH
     val useEnPdf = (AppPreferences.baseSubjectIdOf(sid) == "english") || (isEn && AppPreferences.baseSubjectIdOf(sid) != "hindi" && AppPreferences.baseSubjectIdOf(sid) != "urdu")
     val pal = resolveNativeThemePalette()
     val cardBg = pal.panelBg
@@ -335,6 +335,7 @@ internal fun MainActivity.renderEbooksChaptersSubpage() {
                 LinearLayout.LayoutParams.WRAP_CONTENT
             ).apply { topMargin = (3 * dp).roundToInt() }
         })
+        card.contentDescription = "Ch $chNum. $chTitle · ${metaParts.joinToString(" · ")}"
 
         val actionBtn = MaterialButton(this).apply {
             layoutParams = LinearLayout.LayoutParams(
@@ -354,16 +355,19 @@ internal fun MainActivity.renderEbooksChaptersSubpage() {
             when {
                 isDownloaded -> {
                     text = "👁️ Open PDF"
+                    contentDescription = if (isEn) "Open PDF" else "पीडीएफ खोलें"
                     backgroundTintList = ColorStateList.valueOf(viewPdfBg)
                     setOnClickListener { openOfficialEbookPdf(ebookId) }
                 }
                 isDownloading -> {
                     text = if (isEn) "Downloading..." else "डाउनलोड..."
+                    contentDescription = if (isEn) "Downloading" else "डाउनलोड हो रहा है"
                     backgroundTintList = ColorStateList.valueOf(secondaryInk)
                     isEnabled = false
                 }
                 else -> {
                     text = if (isEn) "⬇️ Download" else "⬇️ डाउनलोड"
+                    contentDescription = if (isEn) "Download PDF" else "पीडीएफ डाउनलोड करें"
                     backgroundTintList = ColorStateList.valueOf(brandSolid)
                     setOnClickListener {
                         enqueueOfficialEbookDownload(ebookId, pdfUrl, chTitle)

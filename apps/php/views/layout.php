@@ -206,17 +206,21 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 <html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>" data-bs-theme="<?= Http::esc($bsTheme) ?>" dir="<?= Http::esc($defaultLang === 'ur' ? 'rtl' : 'ltr') ?>"<?= $appEmbed ? ' data-app-embed="1"' : '' ?>>
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://www.gstatic.com https://www.google.com https://accounts.google.com; connect-src 'self' https://*.firebaseapp.com https://accounts.google.com https://api.*.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://www.gstatic.com https://www.google.com https://accounts.google.com; connect-src 'self' https://*.firebaseapp.com https://accounts.google.com https://abhyasos.dpdns.org; base-uri 'self'; form-action 'self'; frame-ancestors 'none';">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title><?= Http::esc($pageTitle) ?></title>
   <meta name="description" content="AbhyasOS — Class 6–12 BSEB/CBSE + NEET/JEE bilingual notes, topic-scoped MCQs, CBT mocks, flashcards, and team rooms." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://accounts.google.com" crossorigin />
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/vendor/bootstrap/css/bootstrap.min.css')) ?>" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/tokens.css')) ?>" />
-  <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/app.css')) ?>" />
+  <link rel="preload" as="style" href="<?= Http::esc(assetUrl('/assets/css/app.css')) ?>" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/app.css')) ?>"></noscript>
+  <link rel="preload" as="script" href="<?= Http::esc(assetUrl('/assets/js/core.js')) ?>">
   <?php
   // Phase 6.7 — cross-platform theme application (portal output).
   //
@@ -294,9 +298,9 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
       echo '<style id="abhyasos-theme-custom-css">' . $publishedCustomCss . '</style>' . "\n";
   }
   ?>
-  <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="icon" href="<?= Http::esc($faviconHref) ?>" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="<?= Http::esc(assetUrl('/manifest.webmanifest')) ?>" />
+  <link rel="icon" href="<?= Http::esc(assetUrl('/favicon.svg')) ?>" />
+  <link rel="apple-touch-icon" sizes="180x180" href="<?= Http::esc(assetUrl('/icons/apple-touch-icon.png')) ?>" />
   <meta name="theme-color" content="#10B981" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
 
@@ -337,6 +341,20 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 </head>
 <body data-page="<?= Http::esc($activePage) ?>" data-guest-access="<?= ($guestAccessEnabled ?? true) ? '1' : '0' ?>" data-ssr-class="<?= Http::esc($activeSsrClass) ?>"<?= $ssrUserJson !== '' ? ' data-ssr-user="' . Http::esc($ssrUserJson) . '"' : '' ?>>
   <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+  <!-- PWA Install App banner (hidden by default; shown by JS only when installable) -->
+  <div id="pwaInstallBanner" hidden class="install-banner" aria-label="Install App"
+       style="position:sticky;top:0;z-index:1050;background:var(--surface,#ffffff);border-bottom:1px solid var(--border,#e2e8f0);color:var(--ink,#0f172a);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px;flex-wrap:wrap;">
+    <div>
+      <div style="font-weight:700;" data-i18n="pwaInstallTitle">Install AbhyasOS</div>
+      <div style="font-size:0.85rem;opacity:0.9;" data-i18n="pwaInstallDesc">Install AbhyasOS to use it like a native app — works offline, launches faster, and adds a home-screen icon.</div>
+    </div>
+    <div class="actions" style="display:flex;gap:8px;">
+      <button type="button" id="pwaInstallCloseBtn" class="btn btn-outline-secondary btn-sm" data-i18n="pwaInstallClose">Close</button>
+      <button type="button" id="pwaInstallBtn" class="btn btn-primary btn-sm" data-i18n="pwaInstall">Install App</button>
+    </div>
+  </div>
+
   <nav class="navbar navbar-expand-lg" data-bs-theme="<?= Http::esc($bsTheme) ?>" aria-label="Main navigation">
     <div class="container-fluid">
       <a class="navbar-brand d-flex align-items-center gap-2" href="/dashboard">
@@ -576,12 +594,12 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   <?php
   $firebaseConfig = [
       'apiKey' => $firebaseApiKey,
-      'authDomain' => $firebaseAuthDomain,
-      'projectId' => 'gen-lang-client-03527469-7aaf8',
-      'storageBucket' => 'gen-lang-client-03527469-7aaf8.firebasestorage.app',
-      'messagingSenderId' => '376865469746',
-      'appId' => '1:376865469746:web:f3ca66731a85da9b7c132b',
-      'measurementId' => 'G-E3SP0XCFZZ',
+      'authDomain' => $firebaseAuthDomain ?: \App\Config\Env::get('FIREBASE_AUTH_DOMAIN', ''),
+      'projectId' => \App\Config\Env::get('FIREBASE_PROJECT_ID', ''),
+      'storageBucket' => \App\Config\Env::get('FIREBASE_STORAGE_BUCKET', ''),
+      'messagingSenderId' => \App\Config\Env::get('FIREBASE_MESSAGING_SENDER_ID', ''),
+      'appId' => \App\Config\Env::get('FIREBASE_APP_ID', ''),
+      'measurementId' => \App\Config\Env::get('FIREBASE_MEASUREMENT_ID', ''),
   ];
   ?>
   <div id="authModal" class="modal" hidden data-firebase-config="<?= Http::esc(json_encode($firebaseConfig, JSON_UNESCAPED_SLASHES)) ?>" data-google-client-id="<?= Http::esc($googleClientId) ?>" data-google-one-tap="<?= $googleOneTapEnabled ? '1' : '0' ?>">
@@ -717,5 +735,70 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
     <script src="<?= Http::esc(assetUrl($scriptPath)) ?>" defer></script>
   <?php endforeach; ?>
   <script src="<?= Http::esc(assetUrl('/assets/vendor/bootstrap/js/bootstrap.bundle.min.js')) ?>" defer></script>
+
+  <script defer>
+    (function() {
+      'use strict';
+
+      var banner = document.getElementById('pwaInstallBanner');
+      var installBtn = document.getElementById('pwaInstallBtn');
+      var closeBtn = document.getElementById('pwaInstallCloseBtn');
+      var promptEvent = null;
+
+      var isStandalone = window.matchMedia('(display-mode: standalone)').matches;
+      var isAndroidWebView = window.AbhyasApp !== undefined || document.documentElement.hasAttribute('data-app-embed');
+      var dismissed = localStorage.getItem('abhyasos-pwa-install-dismissed') === '1';
+
+      function showBanner() {
+        if (!banner || isStandalone || isAndroidWebView || dismissed) {
+          return;
+        }
+        banner.hidden = false;
+      }
+
+      function hideBanner() {
+        if (banner) {
+          banner.hidden = true;
+        }
+      }
+
+      if ('beforeinstallprompt' in window) {
+        window.addEventListener('beforeinstallprompt', function(event) {
+          event.preventDefault();
+          promptEvent = event;
+          showBanner();
+        });
+      }
+
+      if (installBtn) {
+        installBtn.addEventListener('click', function() {
+          if (!promptEvent) {
+            return;
+          }
+          promptEvent.prompt().then(function() {
+            var choice = promptEvent.userChoice || { outcome: 'dismissed' };
+            // choice.outcome === 'accepted' when the user installs the app
+            promptEvent = null;
+            hideBanner();
+          });
+        });
+      }
+
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function() {
+          localStorage.setItem('abhyasos-pwa-install-dismissed', '1');
+          hideBanner();
+        });
+      }
+
+      window.addEventListener('appinstalled', function() {
+        promptEvent = null;
+        hideBanner();
+        localStorage.setItem('abhyasos-pwa-install-dismissed', '1');
+      });
+
+      showBanner();
+    })();
+  </script>
 </body>
 </html>

@@ -1,6 +1,12 @@
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 
+/* Minimal reset: headings, lists, fieldset, form control font/margin inheritance */
+h1,h2,h3,h4,h5,h6{margin:0;font:inherit}
+ol,ul{margin:0;padding-left:1.5rem}
+fieldset{border:0;margin:0;padding:0}
+button,input,select,textarea{font:inherit;margin:0}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -68,8 +74,7 @@ a:active { opacity: 0.8; }
 .brand-wordmark { font-size: 16.5px; font-weight: 800; letter-spacing: -0.025em; }
 .brand-wordmark-os { color: var(--brand); }
 
-.nav { display: flex; align-items: center; gap: 2px; flex: 1 1 0; min-width: 0; overflow-x: auto; scrollbar-width: none; }
-.nav::-webkit-scrollbar { display: none; }
+.nav { display: flex; align-items: center; gap: 2px; flex: 1 1 0; min-width: 0; overflow-x: auto; padding-right: 24px; -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 24px), transparent 100%); mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 24px), transparent 100%); }
 .nav-link {
   display: inline-flex; align-items: center; gap: 5px;
   padding: 7px 8px; border-radius: 8px;
@@ -239,7 +244,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .badge.is-ok { background: var(--ok-soft); color: var(--ok); }
 .badge.is-error { background: var(--danger-soft); color: var(--danger); }
-.badge-spark { background: rgba(6, 182, 212, 0.14); color: var(--accent-spark); }
+.badge-spark { background: var(--badge-bg); color: var(--accent-spark); }
 
 .quick-rev-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 @media (min-width: 1040px) {
@@ -877,7 +882,6 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
   }
 }
 @media (max-width: 380px) {
-  :root { --touch-target: 44px; }
   .topbar-inner {
     gap: 4px;
     padding-left: max(8px, env(safe-area-inset-left, 0px));
@@ -1094,15 +1098,37 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
   .tier-seg-btn,
   .topic-pill-btn,
   .pal-btn,
-  .opt-btn {
+  .opt-btn,
+  .cbt-omr-bubble,
+  .class-selector-pill,
+  .rev-mode-btn,
+  .seg-btn,
+  .rev-fc-filter-btn,
+  .rev-fb-input {
     min-height: var(--touch-target, 48px);
+    position: relative;
+  }
+  .cbt-omr-bubble::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+  }
+  input[type="checkbox"],
+  input[type="radio"] {
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
   }
   .btn-sm,
   .pal-btn,
   .topic-pill-btn,
   .tier-seg-btn,
   .tab-btn,
-  .tab {
+  .tab,
+  .class-selector-pill,
+  .rev-mode-btn,
+  .seg-btn,
+  .rev-fc-filter-btn {
     min-width: max(44px, var(--touch-target, 48px));
   }
   .topic-pill-btn,
@@ -1233,9 +1259,6 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
     page-break-inside: avoid;
   }
 
-  /* Keep print-only helpers */
-  .print-only { display: block !important; }
-
   .main-content { padding: 0 !important; }
   .container { width: 100% !important; max-width: 100% !important; margin: 0 !important; padding: 0 !important; }
 
@@ -1291,15 +1314,15 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
   flex-wrap: nowrap;
   overflow-x: auto;
   overflow-y: hidden;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
   gap: 6px;
   padding: 2px 0 6px;
+  padding-right: 24px;
   white-space: nowrap;
   width: 100%;
+  -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 24px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 24px), transparent 100%);
   -webkit-overflow-scrolling: touch;
 }
-.class-selector-pills-mobile::-webkit-scrollbar { display: none; }
 .class-selector-pill {
   display: inline-flex;
   align-items: center;
@@ -1531,7 +1554,7 @@ tr.is-clickable:hover td { background: var(--elev); }
   border: 1px solid var(--border-strong); background: var(--elev); color: var(--ink);
   font: inherit; font-size: 14px;
 }
-.rev-fb-input:focus { outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand); }
+.rev-fb-input:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand); }
 .rev-fb-input:disabled { opacity: 0.65; cursor: not-allowed; }
 
 /* Responsive */

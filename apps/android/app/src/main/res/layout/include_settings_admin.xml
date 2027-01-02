@@ -79,7 +79,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="6dp"
                 android:text="@string/settings_admin_master_badge"
-                android:textColor="@color/brand_topbar"
+                android:textColor="@color/admin_chip_text"
                 android:textSize="10.5sp"
                 android:textStyle="bold" />
 
@@ -311,7 +311,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="6dp"
                 android:text="@string/settings_admin_demo_badge"
-                android:textColor="@color/brand_topbar"
+                android:textColor="@color/admin_chip_text"
                 android:textSize="10.5sp"
                 android:textStyle="bold" />
 
@@ -395,7 +395,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="6dp"
                 android:text="@string/settings_opencode_badge"
-                android:textColor="@color/brand_topbar"
+                android:textColor="@color/admin_chip_text"
                 android:textSize="10.5sp"
                 android:textStyle="bold" />
 

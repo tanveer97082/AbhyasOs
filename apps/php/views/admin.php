@@ -121,7 +121,6 @@ $classOptions = [
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css" />
   <link rel="stylesheet" href="<?= Http::esc(Http::assetUrl('/assets/css/admin.css')) ?>" />
 </head>
 <body data-page="admin" class="wp-body">
@@ -2081,8 +2080,12 @@ $classOptions = [
     </button>
   </nav>
 
-  <script defer src="/assets/vendor/katex/katex.min.js"></script>
-  <script defer src="/assets/vendor/katex/auto-render.min.js"></script>
-  <script src="<?= Http::esc(Http::assetUrl('/assets/js/admin.js')) ?>" defer></script>
+  <script src="<?= Http::esc(Http::assetUrl('/assets/js/admin-core.js')) ?>" defer></script>
+  <script defer>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js', { scope: '/' })
+        .catch(function(err) { console.log('SW registration failed:', err); });
+    }
+  </script>
 </body>
 </html>

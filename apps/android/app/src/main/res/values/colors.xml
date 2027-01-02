@@ -9,6 +9,7 @@
     <color name="border_light">#E5E7EB</color>
     <color name="text_primary_light">#111827</color>
     <color name="text_secondary_light">#4B5563</color>
+    <color name="focus_shield_status_accent">#0F4C5C</color>
 
     <color name="surface_pitch_black">#000000</color>
     <color name="surface_obsidian_dark">#09090B</color>
@@ -16,6 +17,9 @@
 
     <color name="accent_emerald">#059669</color>
     <color name="accent_danger">#DC2626</color>
+
+    <!-- Admin chip / badge text: stays ≥4.6:1 on both light and dark surfaces -->
+    <color name="admin_chip_text">#0F4C5C</color>
     <color name="pure_white">#FFFFFF</color>
     <color name="text_topbar">#FFFFFF</color>
 
@@ -35,4 +39,11 @@
     <color name="widget_text_teal_light">#B8E7EA</color>
     <color name="widget_text_cyan_pale">#D9F4F7</color>
     <color name="widget_text_amber_pale">#FDE68A</color>
+
+    <!-- Exam countdown widget background (theme-aware) -->
+    <color name="widget_bg_start">#0B2D39</color>
+    <color name="widget_bg_center">#0F4C5C</color>
+    <color name="widget_bg_end">#135D66</color>
+    <color name="widget_bg_stroke">#33FFFFFF</color>
+    <color name="widget_pill_bg">#26FFFFFF</color>
 </resources>

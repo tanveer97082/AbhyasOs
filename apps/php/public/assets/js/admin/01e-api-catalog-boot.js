@@ -222,3 +222,30 @@ function updateChaptersForSubject(prefix) {
 // connectivity changes so the admin UI can show slow/offline indicators.
 classifyNetworkState();
 registerNetworkListeners();
+
+// ---- KaTeX (math rendering) — loaded on demand, never on every admin page ----
+// Used by the Chapters & Notes CMS math preview. Imported as classic scripts so
+// window.katex / window.renderMathInElement are populated for the chunk code.
+let katexReady = null;
+async function ensureKatexLoaded() {
+  if (window.katex && window.renderMathInElement) return true;
+  if (katexReady) return katexReady;
+  katexReady = (async () => {
+    try {
+      if (!document.querySelector('link[data-abhyas-katex]')) {
+        const link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = '/assets/vendor/katex/katex.min.css';
+        link.setAttribute('data-abhyas-katex', '1');
+        document.head.appendChild(link);
+      }
+      await import('/assets/vendor/katex/katex.min.js');
+      await import('/assets/vendor/katex/auto-render.min.js');
+      return Boolean(window.katex && window.renderMathInElement);
+    } catch (err) {
+      console.warn('[Admin] KaTeX failed to load:', err);
+      return false;
+    }
+  })();
+  return katexReady;
+}

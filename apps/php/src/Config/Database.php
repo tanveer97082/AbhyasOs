@@ -31,7 +31,10 @@ final class Database
         }
 
         $driver = strtolower(Env::get('DB_DRIVER', 'sqlite'));
-        self::$driver = $driver === 'mysql' ? 'mysql' : 'sqlite';
+        if ($driver !== 'sqlite' && $driver !== 'mysql') {
+            throw new RuntimeException('Invalid DB_DRIVER. Allowed: sqlite, mysql.');
+        }
+        self::$driver = $driver;
 
         $options = [
             PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
@@ -58,7 +61,7 @@ final class Database
             } else {
                 $sqlitePath = Env::resolvePath(Env::get('DB_SQLITE_PATH', 'database/abhyasos.sqlite'));
                 $dir = dirname($sqlitePath);
-                if (!is_dir($dir) && !mkdir($dir, 0750, true) && !is_dir($dir)) {
+                if (!is_dir($dir) && !mkdir($dir, 0700, true) && !is_dir($dir)) {
                     throw new RuntimeException('Unable to create SQLite database directory.');
                 }
 
@@ -69,7 +72,7 @@ final class Database
                 self::$pdo->exec('PRAGMA synchronous = NORMAL;');
             }
         } catch (PDOException $e) {
-            throw new RuntimeException('Database connection failed: ' . $e->getMessage(), 0, $e);
+            throw new RuntimeException('Database connection failed.', 0, $e);
         }
 
         self::ensureSchema(self::$pdo, self::$driver);

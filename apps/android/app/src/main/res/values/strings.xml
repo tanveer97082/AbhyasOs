@@ -36,9 +36,22 @@
     <string name="focus_shield_tile_label">AbhyasOS Focus Shield</string>
     <string name="focus_shield_service_label">AbhyasOS Focus Shield</string>
     <string name="focus_shield_accessibility_desc">Blocks distracting Instagram Reels, YouTube Shorts, and non-study YouTube entertainment videos while keeping educational lectures open for AbhyasOS Science &amp; Entrance preparation.</string>
+    <string name="focus_shield_notification_channel_name">Focus Shield</string>
+    <string name="focus_shield_notification_channel_description">Ongoing notice while Focus Shield blocks distracting apps</string>
+    <string name="focus_shield_notification_title_active">🛡️ Focus Shield ON · Reels &amp; Shorts blocked</string>
+    <string name="focus_shield_notification_text_active">Tap to open AbhyasOS</string>
+    <string name="exam_lock_notification_channel_name">Exam Lock</string>
+    <string name="exam_lock_notification_channel_description">Status notice while immersive exam mode is active</string>
+    <string name="exam_lock_notification_title">📝 Exam mode active</string>
+    <string name="exam_lock_notification_text">Full-screen lock on · Distractions paused · Tap to exit</string>
 
     <!-- Extracted UI & Accessibility Strings -->
     <string name="cd_official_notices">Official Board Notices</string>
+    <string name="cd_notice_badge">Unread official notices badge</string>
+    <string name="cd_exit_exam_title">Exit Exam Mode?</string>
+    <string name="cd_exit_exam_message">End exam lock and leave Full Exam Mode? Do Not Disturb and screen pin will be restored.</string>
+    <string name="cd_exit_exam_yes">Exit</string>
+    <string name="cd_exit_exam_no">Cancel</string>
     <string name="symbol_bell">🔔</string>
     <string name="symbol_settings_gear">⚙</string>
     <string name="symbol_menu">☰</string>
@@ -224,6 +237,16 @@
     <string name="widget_label_mins">MINS</string>
     <string name="widget_default_next_exam">Next: Biology · Feb</string>
     <string name="widget_default_goal_progress" formatted="false">Target 90%+</string>
+    <string name="widget_content_description">AbhyasOS exam countdown widget. Tap to open the app.</string>
+    <string name="widget_title_description">Exam countdown title</string>
+    <string name="widget_target_badge_description">3-step target progress badge</string>
+    <string name="widget_days_description">Countdown days remaining</string>
+    <string name="widget_hours_description">Countdown hours remaining</string>
+    <string name="widget_mins_description">Countdown minutes remaining</string>
+    <string name="widget_next_exam_description">Next upcoming exam and date</string>
+    <string name="widget_goal_progress_description">Target board score progress</string>
+    <string name="widget_no_upcoming_exams">No upcoming exams</string>
+    <string name="widget_all_exams_completed">All board exams completed 🎉</string>
 
     <!-- Page Builder (sub-phase 5.1) -->
     <string name="builder_title">Page Builder</string>
@@ -337,6 +360,9 @@
     <string name="cd_download_a4_pdf">Download A4 PDF</string>
     <string name="cd_share_notes_pdf">Share notes PDF</string>
     <string name="cd_print_pdf">Print PDF</string>
+    <string name="cd_quick_download_pdf">Download A4 PDF</string>
+    <string name="cd_quick_share_pdf">Share notes PDF</string>
+    <string name="cd_open_print_studio">Open print studio</string>
     <string name="cd_preset_pocket">Pocket preset</string>
     <string name="cd_preset_exam">Exam print preset</string>
     <string name="cd_preset_large">Large print preset</string>
@@ -380,6 +406,22 @@
     <string name="cd_ai_tier_standard">Standard AI tier</string>
     <string name="cd_download_ai_model">Download AI model</string>
     <string name="cd_remove_ai_model">Remove AI model</string>
+
+    <!-- Floating AI Tutor content descriptions -->
+    <string name="cd_floating_ai_bubble">Floating AI Tutor bubble</string>
+    <string name="cd_floating_ai_expand">Expand tutor panel</string>
+    <string name="cd_floating_ai_minimize">Minimize to bubble</string>
+    <string name="cd_floating_ai_close">Close Floating AI Tutor</string>
+    <string name="cd_floating_ai_opacity">Change window opacity</string>
+    <string name="cd_floating_ai_scan">Scan or capture text with OCR</string>
+    <string name="cd_floating_ai_paste">Paste text from clipboard</string>
+    <string name="cd_floating_ai_explain">Explain in simple language</string>
+    <string name="cd_floating_ai_listen">Listen to explanation</string>
+    <string name="cd_floating_ai_speed">Change speech speed</string>
+    <string name="cd_floating_ai_resize">Resize panel</string>
+    <string name="cd_floating_ai_select_area">Select screen area to scan</string>
+    <string name="cd_listen">Listen</string>
+    <string name="cd_copy">Copy text</string>
 
     <!-- Student Profile content descriptions -->
     <string name="cd_profile_auth_action">Account action</string>
@@ -672,4 +714,33 @@
     <string name="icon_admin_backup">💾</string>
     <string name="icon_admin_cache">🧹</string>
     <string name="icon_admin_diagnostics">🩺</string>
+
+    <!-- Community chat content descriptions & labels -->
+    <string name="cd_community_back">Back to community groups</string>
+    <string name="cd_community_refresh">Refresh groups and messages</string>
+    <string name="cd_community_send_message">Send message</string>
+    <string name="cd_community_attach_image">Attach image</string>
+    <string name="cd_community_emoji">Emoji panel</string>
+    <string name="cd_community_reply">Reply to this message</string>
+    <string name="cd_community_thread">Open reply thread</string>
+    <string name="cd_community_edit">Edit your message</string>
+    <string name="cd_community_delete">Delete your message</string>
+    <string name="cd_community_delete_confirm">Delete this message? It will be hidden on your device.</string>
+    <string name="cd_community_report">Report this message to moderators</string>
+    <string name="cd_community_retry">Retry sending message</string>
+    <string name="cd_community_avatar">Author avatar</string>
+    <string name="cd_community_status_sent">Message sent</string>
+    <string name="cd_community_status_read">Message read</string>
+    <string name="cd_community_status_failed">Message failed to send</string>
+    <string name="cd_community_status_sending">Message sending</string>
+    <string name="cd_community_slow_mode">Slow mode cooldown</string>
+    <string name="cd_community_photo_counter">Daily photo limit counter</string>
+    <string name="cd_community_safety_pass">Image passed safety check</string>
+    <string name="cd_community_safety_blur">Image blurred for safety review</string>
+    <string name="cd_community_safety_block">Image blocked by safety filter</string>
+    <string name="cd_community_daily_limit_reached">Daily photo limit reached</string>
+    <string name="cd_community_start_doubt">Start a doubt</string>
+    <string name="cd_community_no_messages">No messages yet</string>
+    <string name="cd_community_no_replies">No replies yet</string>
+    <string name="cd_community_offline">Offline — messages queued</string>
 </resources>

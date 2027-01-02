@@ -66,6 +66,7 @@ final class CmsController
     public function saveChapterNotes(): never
     {
         $actor = RoleMiddleware::requireCan('chapters.save_notes');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $class = trim((string) ($body['class'] ?? 'class12'));
@@ -130,9 +131,8 @@ final class CmsController
             $chapter['publishStatus'] = $toStatus;
         }
 
-        // Build chapterBefore and chapterAfter for revision recording
-        $chapterBefore = $chapter; // current on-disk state before our changes
-        $chapterAfter = $chapter;    // new state we're about to persist
+        // $chapterBefore captured before mutations (line 81); $chapterAfter is current mutated state
+        $chapterAfter = $chapter;
 
         $existingVersion = isset($chapter['version']) && is_numeric($chapter['version'])
             ? (int) $chapter['version']
@@ -201,6 +201,7 @@ final class CmsController
     public function chapterAutosave(): never
     {
         $actor = RoleMiddleware::requireCan('chapters.save_notes');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $class = trim((string) ($body['class'] ?? 'class12'));
@@ -309,6 +310,7 @@ final class CmsController
     public function chapterRestore(): never
     {
         $actor = RoleMiddleware::requireCan('chapters.save_notes');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $chapterId = max(1, (int) ($body['chapterId'] ?? 1));
@@ -366,6 +368,7 @@ final class CmsController
      */
     public function chapterReview(): never
     {
+        $actor = RoleMiddleware::requireUser();
         $body = Http::jsonBody();
 
         $class = trim((string) ($body['class'] ?? 'class12'));
@@ -520,7 +523,7 @@ final class CmsController
         $chapter['revisionId'] = Http::uuidV4();
 
         try {
-            $record = Revisions::recordRevision($rel, $chapter, $chapter, (string) ($actor['id'] ?? '0'), $changeSummary);
+            $record = Revisions::recordRevision($rel, $chapterBefore, $chapter, (string) ($actor['id'] ?? '0'), $changeSummary);
             if (isset($record['chapter']) && is_array($record['chapter'])) {
                 $chapter = array_merge($chapter, $record['chapter']);
             }
@@ -577,6 +580,7 @@ final class CmsController
     public function bulkTagMcqs(): never
     {
         $actor = RoleMiddleware::requireCan('mcqs.bulk_tag');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $class = trim((string) ($body['class'] ?? 'class12'));
@@ -605,6 +609,7 @@ final class CmsController
     public function bulkTagNotices(): never
     {
         $actor = RoleMiddleware::requireCan('notice.bulk_tag');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $rawNoticeIds = $body['noticeIds'] ?? [];
@@ -638,6 +643,7 @@ final class CmsController
     public function bulkMoveMedia(): never
     {
         $actor = RoleMiddleware::requireCan('media.bulk_move');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $filenameList = trim((string) ($body['filenameCommaSeparated'] ?? ''));
@@ -663,6 +669,7 @@ final class CmsController
     public function bulkUpdateChapters(): never
     {
         $actor = RoleMiddleware::requireCan('chapters.bulk_update');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $class = trim((string) ($body['class'] ?? 'class12'));
@@ -691,6 +698,7 @@ final class CmsController
     public function bulkDeleteChapters(): never
     {
         $actor = RoleMiddleware::requireCan('chapters.bulk_delete');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $chapterIds = is_array($body['chapterIds'] ?? null) ? array_map('intval', $body['chapterIds']) : [];
@@ -742,6 +750,7 @@ final class CmsController
     public function saveTaxonomy(): never
     {
         $actor = RoleMiddleware::requireCan('chapters.save_taxonomy');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
         $subject = strtolower(preg_replace('/[^a-z0-9]/', '', (string) ($body['subject'] ?? '')) ?? '');
         if ($subject === '' || !is_array($body['topics'] ?? null)) {
@@ -818,6 +827,7 @@ final class CmsController
     public function uploadMedia(): never
     {
         $actor = RoleMiddleware::requireCan('media.upload');
+        SessionService::verifyCsrfForMutation();
         // Upload-specific abuse limit: per-IP sliding-window rate limit.
         RateLimitMiddleware::check('media_upload', 20, 3600);
 
@@ -856,6 +866,7 @@ final class CmsController
     public function saveEbook(): never
     {
         $actor = RoleMiddleware::requireCan('media.save_ebook');
+        SessionService::verifyCsrfForMutation();
         $body = Http::jsonBody();
 
         $subjectId = strtolower(preg_replace('/[^a-z0-9]/', '', (string) ($body['subjectId'] ?? '')) ?? '');

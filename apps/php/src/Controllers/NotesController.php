@@ -461,16 +461,18 @@ final class NotesController
                             if (!isset($wantedSet[$qid]) || isset($seenQ[$qid])) {
                                 continue;
                             }
-                            $lv = strtoupper((string) ($qObj['idMeta']['level'] ?? 'L2'));
+                            $idMeta = is_array($qObj['idMeta'] ?? null) ? $qObj['idMeta'] : [];
+                            $lv = strtoupper((string) ($idMeta['level'] ?? 'L2'));
                             if ($levelFilter !== '' && $levelFilter !== 'ALL' && $lv !== $levelFilter) {
                                 continue;
                             }
-                            $isPyq = !empty($qObj['pyq']['isPyq']);
+                            $pyq = is_array($qObj['pyq'] ?? null) ? $qObj['pyq'] : [];
+                            $isPyq = !empty($pyq['isPyq']);
                             if ($pyqOnly && !$isPyq) {
                                 continue;
                             }
                             $seenQ[$qid] = true;
-                            $qObj['boardPyqYears'] = $qObj['pyq']['byExam'][$boardParam] ?? [];
+                            $qObj['boardPyqYears'] = is_array($pyq['byExam'] ?? null) ? ($pyq['byExam'][$boardParam] ?? []) : [];
                             $qObj['primarySource'] = $srcKey;
                             $questions[] = $qObj;
                         }

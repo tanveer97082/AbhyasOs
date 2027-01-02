@@ -915,22 +915,14 @@ internal fun MainActivity.handleWebViewRendererGone(view: WebView?, section: Str
         // Do not recreate() the whole Activity — that abandons the user's tab context
         // (notes being read, test in progress). Show a fallback and let the user reopen
         // the section, preserving all other WebViews.
-        val fallback = TextView(this).apply {
-            text = "$section content stopped unexpectedly. Reopen this section to try again."
-            setPadding(24, 24, 24, 24)
-            setTextColor(android.graphics.Color.RED)
-            textSize = 14f
-        }
+        val fallback = sectionStoppedFallback(section)
         parent?.addView(
             fallback,
             ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
         )
         showActionError("$section content stopped. The app is still running.")
     } else if (parent != null) {
-        val fallback = TextView(this).apply {
-            text = "$section content stopped unexpectedly. Reopen this section to try again."
-            setPadding(24, 24, 24, 24)
-        }
+        val fallback = sectionStoppedFallback(section)
         parent.addView(
             fallback,
             ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
@@ -941,12 +933,32 @@ internal fun MainActivity.handleWebViewRendererGone(view: WebView?, section: Str
 }
 
 
+/**
+ * Theme-aware fallback shown when a WebView renderer dies. Ink color follows the
+ * palette so the message stays readable in light and dark themes, and padding is
+ * expressed in dp (24px collapses to a hairline on low-density screens).
+ */
+private fun MainActivity.sectionStoppedFallback(section: String): TextView {
+    val pal = resolveNativeThemePalette()
+    val errorInk = if (isLightColorInt(pal.surfaceBg)) Color.parseColor("#B91C1C") else Color.parseColor("#EF4444")
+    val pad = (24f * resources.displayMetrics.density).roundToInt()
+    return TextView(this).apply {
+        text = "$section content stopped unexpectedly. Reopen this section to try again."
+        setPadding(pad, pad, pad, pad)
+        setTextColor(errorInk)
+        textSize = 14f
+    }
+}
+
+
 internal fun MainActivity.showWebViewError(view: WebView?, section: String) {
     Log.e("MainActivity", "$section page failed to load")
     val safeView = view ?: return
     trustedWebViewUrls.remove(safeView)
+    val pal = resolveNativeThemePalette()
+    val bodyInk = if (isLightColorInt(pal.surfaceBg)) "#1F2937" else "#F8FAFC"
     val html = buildString {
-        append("<!doctype html><meta charset=\"utf-8\"><body style=\"font:16px sans-serif;padding:24px;color:#334155;text-align:center\">")
+        append("<!doctype html><meta charset=\"utf-8\"><body style=\"font:16px sans-serif;padding:24px;color:$bodyInk;text-align:center\">")
         append("$section could not be loaded.")
         append("<br><br>")
         append("<button style=\"padding:10px 18px;font-size:15px;cursor:pointer\" onclick=\"location.reload()\">Retry</button>")

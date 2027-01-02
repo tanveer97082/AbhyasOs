@@ -70,7 +70,7 @@ internal fun SettingsActivity.setupAiAndOpenCodeSection() {
     binding.cardOfflineAiModel.switchFloatingAiBubble.setOnCheckedChangeListener { _, isChecked ->
         if (isUpdatingToggleUi) return@setOnCheckedChangeListener
         runUiSafely("Toggle Floating AI Tutor Bubble") {
-            val isEn = true
+            val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
             if (isChecked) {
                 if (!Settings.canDrawOverlays(this)) {
                     Toast.makeText(
@@ -114,7 +114,8 @@ internal fun SettingsActivity.setupAiAndOpenCodeSection() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshOpenCodeUi() {
-    val isEn = true
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val pal = NativeThemePaletteResolver.resolve(this)
     val cfg = OpenCodeAiClient.getConfig(this)
     if (cfg.isReady) {
         val preset = OpenCodeProviderPreset.fromId(cfg.providerId)
@@ -132,6 +133,8 @@ internal fun SettingsActivity.refreshOpenCodeUi() {
         }
         binding.cardOfflineAiModel.tvOpenCodeBadge.text = if (isEn) "SETUP" else "सेट करें"
     }
+    // Badge text must stay ≥4.5:1 against the card surface in both themes.
+    binding.cardOfflineAiModel.tvOpenCodeBadge.setTextColor(pal.primaryInk)
 }
 
 internal fun SettingsActivity.syncFloatingAiSwitchUi() {
@@ -172,7 +175,7 @@ internal fun SettingsActivity.setupExperienceAndFocusSection() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshRemindersSummaryUi() {
-    val isEn = true
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
     val enabled = AppPreferences.isNotificationsEnabled(this)
     val start = AppPreferences.getNotificationQuietStart(this).ifBlank { "22:00" }
     val end = AppPreferences.getNotificationQuietEnd(this).ifBlank { "06:00" }
@@ -185,7 +188,7 @@ internal fun SettingsActivity.refreshRemindersSummaryUi() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showStudyRemindersSheet() {
-    val isEn = true
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
     val pal = NativeThemePaletteResolver.resolve(this)
     val dp = resources.displayMetrics.density
 
@@ -304,7 +307,7 @@ internal fun SettingsActivity.showStudyRemindersSheet() {
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showOfflineAiModelSheet() {
     val host = this
-    val isEn = true
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
     val pal = NativeThemePaletteResolver.resolve(this)
     val sheet = SheetSettingsOfflineAiBinding.inflate(layoutInflater)
     activeOfflineAiBinding = sheet
@@ -412,7 +415,7 @@ internal fun SettingsActivity.showOfflineAiModelSheet() {
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showFocusShieldSheet() {
     val host = this
-    val isEn = true
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
     val pal = NativeThemePaletteResolver.resolve(this)
     val sheet = IncludeSettingsFocusShieldBinding.inflate(layoutInflater)
     activeFocusShieldBinding = sheet
@@ -521,7 +524,7 @@ internal fun SettingsActivity.showFocusShieldSheet() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshFocusShieldUi() {
-    val isEn = true
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
     val focusObj = runCatching {
         JSONObject(DigitalWellbeingAnalyzer.buildPhoneFocusStateJson(this))
     }.getOrNull()
@@ -584,7 +587,7 @@ internal fun SettingsActivity.refreshFocusShieldUi() {
 }
 
 private fun SettingsActivity.showFocusShieldPinDialog() {
-    val isEn = true
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
     val hasPin = AppPreferences.hasFocusShieldPin(this)
     val pad = (16 * resources.displayMetrics.density).toInt()
     val container = LinearLayout(this).apply {
@@ -700,7 +703,7 @@ internal fun SettingsActivity.refreshOfflineAiModelUi() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.applyOfflineAiModelSnapshot(snap: AiModelStatusSnapshot) {
-    val isEn = true
+    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
     val mb = snap.approxMb
     binding.cardOfflineAiModel.tvAiModelStatusBadge.text = snap.statusLabel
     binding.cardOfflineAiModel.tvOfflineAiSub.text = when (snap.state) {

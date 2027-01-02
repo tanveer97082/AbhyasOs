@@ -61,10 +61,11 @@ internal fun SettingsActivity.addOwnerPanelStaffAccountProtectionSection(
     }
     val secIdleInput = android.widget.EditText(this).apply {
         inputType = android.text.InputType.TYPE_CLASS_NUMBER
+        hint = "Idle minutes (e.g. 30)"
         setText("30")
         setWidth((80 * dp).toInt())
         setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 15f)
-        setMinHeight((40 * dp).toInt())
+        setMinHeight((48 * dp).toInt())
     }
     val secIdleSave = MaterialButton(this).apply {
         text = "Save Timeout"
@@ -129,9 +130,9 @@ internal fun SettingsActivity.addOwnerPanelStaffAccountProtectionSection(
             secIdleInput.setText(mins.toString())
             // Cache for local idle-timeout enforcement
             val prefs = AppPreferences.prefs(hostActivity)
-            val existing = runCatching { org.json.JSONObject(prefs.getString("app_config_auth_settings_v1", "{}").orEmpty()) }.getOrDefault(org.json.JSONObject())
+            val existing = runCatching { org.json.JSONObject(prefs.getString(AdminPanelManager.PREF_AUTH_SETTINGS, "{}").orEmpty()) }.getOrDefault(org.json.JSONObject())
             existing.put("admin_idle_timeout_minutes", mins)
-            prefs.edit().putString("app_config_auth_settings_v1", existing.toString()).apply()
+            prefs.edit().putString(AdminPanelManager.PREF_AUTH_SETTINGS, existing.toString()).apply()
         }
 
         // Sessions

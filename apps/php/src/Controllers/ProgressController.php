@@ -87,6 +87,7 @@ final class ProgressController
     public function sync(): never
     {
         $user = AuthMiddleware::requireUser();
+        SessionService::verifyCsrfForMutation();
         $userId = (int) $user['id'];
         $body = Http::jsonBody();
 

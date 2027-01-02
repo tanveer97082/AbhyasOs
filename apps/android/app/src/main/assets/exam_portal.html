@@ -19,7 +19,11 @@
       .portal-boot-msg { display: flex; align-items: center; justify-content: center; min-height: 40vh; font-size: 14px; font-weight: 700; opacity: 0.85; padding: 24px; text-align: center; }
     }
   </style>
-  <link rel="stylesheet" href="./portal/exam_portal.css" />
+  <!-- Critical/base styles are inlined above; the monolithic 412 KB exam_portal.css
+       loads non-blocking (media=print, flips to media=all on load) so it does not
+       block first paint. A <noscript> fallback keeps it applied without JS. -->
+  <link rel="stylesheet" href="./portal/exam_portal.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="./portal/exam_portal.css" /></noscript>
 </head>
 <body>
   <div id="app" class="page-wrap"><div class="portal-boot-msg">Loading AbhyasOS Study Portal...</div></div>

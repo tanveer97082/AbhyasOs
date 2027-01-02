@@ -44,7 +44,7 @@ import java.util.concurrent.ConcurrentHashMap
  * Primary native Android controller for Bihar Board Notes Pro.
  * Coordinates:
  * - Slim 46dp top app bar displaying "Bihar Board Notes Pro" / "बिहार बोर्ड नोट्स प्रो" and Settings
- * - 4-Tab Bottom Navigation: Dashboard, A4 Notes, Quick Revision, Tests & Sets
+ * - 5-Tab Bottom Navigation: Dashboard, Notes & E-Books, Revision, Tests & Sets, Community
  * - Progressive 3-Level A4 Notes (Subject Cards -> Expandable Unit Accordions -> Full-Screen Reader)
  * - Theme-aware Hierarchical Bottom-Sheet Picker (Subject -> Unit -> Multi-Chapter)
  * - Streamlined Print Studio with top-bar Print & Save A4 PDF buttons (strictly Pure White A4 output)
@@ -883,6 +883,22 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun getStudentIdentityJson(): String =
             if (!isTrustedBridgeWebViewSync(hostWebView)) "{}" else FirebaseCommunityStore.getStudentIdentityJson(this@MainActivity)
+        @JavascriptInterface
+        fun fetchCommunityGroups(callbackId: String?) {
+            if (isTrustedBridgeWebViewSync(hostWebView)) bridgeFetchCommunityGroups(callbackId)
+        }
+        @JavascriptInterface
+        fun fetchCommunityMessages(callbackId: String?, groupId: Int, parentId: Int, scope: String?, district: String?) {
+            if (isTrustedBridgeWebViewSync(hostWebView)) bridgeFetchCommunityMessages(callbackId, groupId, parentId, scope, district)
+        }
+        @JavascriptInterface
+        fun sendCommunityMessage(callbackId: String?, groupId: Int, content: String?, parentMessageId: Int, imagePath: String?) {
+            if (isTrustedBridgeWebViewSync(hostWebView)) bridgeSendCommunityMessage(callbackId, groupId, content, parentMessageId, imagePath)
+        }
+        @JavascriptInterface
+        fun reportCommunityMessage(callbackId: String?, messageId: Int) {
+            if (isTrustedBridgeWebViewSync(hostWebView)) bridgeReportCommunityMessage(callbackId, messageId)
+        }
         @JavascriptInterface
         fun fetchLeaderboard(callbackId: String?, scope: String?, district: String?, eventId: String?) {
             if (isTrustedBridgeWebViewSync(hostWebView)) bridgeFetchLeaderboard(callbackId, scope, district, eventId)

@@ -75,8 +75,8 @@ final class AnalyticsController
             $sid = (string) ($a['subject_id'] ?? '');
             $cid = (string) ($a['class_id'] ?? $userClass);
             $meta = $this->notes->resolveTopicMeta($sid, '', $cid);
-            $a['subjectNameEn'] = $meta['subjectNameEn'];
-            $a['subjectNameHi'] = $meta['subjectNameHi'];
+            $a['subjectNameEn'] = $meta['subjectNameEn'] ?? '';
+            $a['subjectNameHi'] = $meta['subjectNameHi'] ?? '';
 
             // Aggregate tag & 4-level hierarchy intelligence from answer_key_json without returning raw answer key
             $akRaw = (string) ($a['answer_key_json'] ?? '');
@@ -241,7 +241,7 @@ final class AnalyticsController
             $tid = (string) $row['topic_id'];
             $sid = (string) $row['subject_id'];
             $meta = $this->notes->resolveTopicMeta($sid, $tid, $userClass);
-            $chId = $meta['chapterId'];
+            $chId = (int) ($meta['chapterId'] ?? 0);
 
             $chKey = $chId > 0 ? "{$sid}:ch{$chId}" : "{$sid}:general";
 
@@ -250,11 +250,11 @@ final class AnalyticsController
                 $chapterMap[$chKey] = [
                     'key' => $chKey,
                     'subjectId' => $sid,
-                    'subjectNameEn' => $meta['subjectNameEn'],
-                    'subjectNameHi' => $meta['subjectNameHi'],
+                    'subjectNameEn' => $meta['subjectNameEn'] ?? '',
+                    'subjectNameHi' => $meta['subjectNameHi'] ?? '',
                     'chapterId' => $chId,
-                    'chapter' => $meta['chapterTitleEn'] !== '' ? "{$chLabel} · {$meta['chapterTitleEn']}" : $chLabel,
-                    'chapterHi' => $meta['chapterTitleHi'] !== '' ? "अध्याय {$chId} · {$meta['chapterTitleHi']}" : ($chId > 0 ? "अध्याय {$chId}" : 'सामान्य'),
+                    'chapter' => (($meta['chapterTitleEn'] ?? '') !== '') ? "{$chLabel} · {$meta['chapterTitleEn']}" : $chLabel,
+                    'chapterHi' => (($meta['chapterTitleHi'] ?? '') !== '') ? "अध्याय {$chId} · {$meta['chapterTitleHi']}" : ($chId > 0 ? "अध्याय {$chId}" : 'सामान्य'),
                     'total' => 0,
                     'correct' => 0,
                     'wrong' => 0,
@@ -267,16 +267,16 @@ final class AnalyticsController
 
             if ($attempted >= 1 && $acc < 60.0) {
                 $weakAreas[] = [
-                    'classId' => $meta['classId'] !== '' ? $meta['classId'] : $userClass,
+                    'classId' => (($meta['classId'] ?? '') !== '') ? $meta['classId'] : $userClass,
                     'subjectId' => $sid,
-                    'subjectNameEn' => $meta['subjectNameEn'],
-                    'subjectNameHi' => $meta['subjectNameHi'],
+                    'subjectNameEn' => $meta['subjectNameEn'] ?? '',
+                    'subjectNameHi' => $meta['subjectNameHi'] ?? '',
                     'chapterId' => $chId,
-                    'chapterTitleEn' => $meta['chapterTitleEn'],
-                    'chapterTitleHi' => $meta['chapterTitleHi'],
+                    'chapterTitleEn' => $meta['chapterTitleEn'] ?? '',
+                    'chapterTitleHi' => $meta['chapterTitleHi'] ?? '',
                     'topicId' => $tid,
-                    'topicTitleEn' => $meta['topicTitleEn'],
-                    'topicTitleHi' => $meta['topicTitleHi'],
+                    'topicTitleEn' => $meta['topicTitleEn'] ?? '',
+                    'topicTitleHi' => $meta['topicTitleHi'] ?? '',
                     'attempted' => $attempted,
                     'correct' => $correct,
                     'wrong' => $wrong,
@@ -404,10 +404,10 @@ final class AnalyticsController
 
             $reviewData[] = [
                 'id' => $qidStr,
-                'chapterId' => (int) ($meta['chapterId'] ?? $tMeta['chapterId']),
+                'chapterId' => (int) ($meta['chapterId'] ?? ($tMeta['chapterId'] ?? 0)),
                 'topicId' => $topicId,
-                'topicTitleEn' => $tMeta['topicTitleEn'],
-                'topicTitleHi' => $tMeta['topicTitleHi'],
+                'topicTitleEn' => $tMeta['topicTitleEn'] ?? '',
+                'topicTitleHi' => $tMeta['topicTitleHi'] ?? '',
                 'question' => (string) ($meta['question'] ?? ($fallbackMcq['question'] ?? '')),
                 'questionEn' => (string) ($meta['questionEn'] ?? ($fallbackMcq['questionEn'] ?? '')),
                 'options' => $optsHi,
@@ -421,8 +421,8 @@ final class AnalyticsController
         }
 
         unset($attempt['answer_key_json']);
-        $attempt['subjectNameEn'] = $subjMeta['subjectNameEn'];
-        $attempt['subjectNameHi'] = $subjMeta['subjectNameHi'];
+        $attempt['subjectNameEn'] = $subjMeta['subjectNameEn'] ?? '';
+        $attempt['subjectNameHi'] = $subjMeta['subjectNameHi'] ?? '';
 
         Http::json([
             'ok' => true,

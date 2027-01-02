@@ -154,7 +154,8 @@ final class OnlineClassController
         curl_close($ch);
 
         if (!is_string($raw) || $curlErr !== '') {
-            Http::error('Upstream AI provider connection failed: ' . $curlErr, 502);
+            \App\Support\RequestLogger::log([], true, 'OnlineClass curl error: ' . $curlErr);
+            Http::error('Upstream provider connection failed.', 502);
         }
 
         $decoded = json_decode($raw, true);

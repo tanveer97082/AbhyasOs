@@ -123,8 +123,14 @@ trait AdminApiThemeTokensTrait
     {
         $actor = RoleMiddleware::requireCan('settings.save');
         $pdo = Database::pdo();
+        $pdo->beginTransaction();
+        try {
+            // Lock the theme_tokens row to prevent concurrent read-modify-write races.
+            $lockStmt = $pdo->prepare("SELECT setting_value FROM site_settings WHERE setting_key = 'theme_tokens' FOR UPDATE");
+            $lockStmt->execute();
+            $lockStmt->fetch();
 
-        // Step 1: Create a revision before overwriting theme_tokens
+            // Step 1: Create a revision before overwriting theme_tokens
         $map = $this->readSiteSettingsMap($pdo, ['theme_tokens']);
         $currentTokens = [];
         if (isset($map['theme_tokens'])) {
@@ -167,8 +173,15 @@ trait AdminApiThemeTokensTrait
             $auditDetails['customCssPublished'] = true;
         }
         AuditLogger::record($actor, 'theme.presets_publish', 'settings', 'theme_tokens', $auditDetails, null, 'published with revision');
+        $pdo->commit();
         Http::json(['ok' => true, 'published' => true, 'customCssPublished' => $cssPromoted]);
+    } catch (\Throwable $e) {
+        if ($pdo->inTransaction()) {
+            $pdo->rollBack();
+        }
+        throw $e;
     }
+}
 
     /**
      * Promote the custom CSS draft (theme_custom_css_draft) to the published

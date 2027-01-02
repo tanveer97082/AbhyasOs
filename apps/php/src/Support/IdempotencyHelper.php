@@ -44,9 +44,14 @@ final class IdempotencyHelper
             return ['processed' => false, 'key' => $key, 'response' => null];
         }
 
-        $expiresAt = (string) ($row['expires_at'] ?? '');
-        $now = self::nowExpr();
-        if ($expiresAt !== '' && $expiresAt < $now) {
+        $stored = self::decodeStoredValue((string) ($row['setting_value'] ?? ''));
+        if ($stored === null) {
+            // Corrupt record — treat as not processed so the mutation can run.
+            return ['processed' => false, 'key' => $key, 'response' => null];
+        }
+
+        $expiresAt = $stored['expires_at'] ?? '';
+        if ($expiresAt !== '' && $expiresAt < self::nowIso()) {
             // Expired — remove stale record and allow reprocessing.
             self::deleteRow($pdo, $settingKey);
             return ['processed' => false, 'key' => $key, 'response' => null];
@@ -55,7 +60,7 @@ final class IdempotencyHelper
         return [
             'processed' => true,
             'key' => $key,
-            'response' => (string) ($row['response_json'] ?? ''),
+            'response' => $stored['response_json'] ?? '',
         ];
     }
 
@@ -71,36 +76,34 @@ final class IdempotencyHelper
     {
         $pdo = Database::pdo();
         $settingKey = self::PREFIX . $key;
-        $responseJson = json_encode($responseBody, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE) ?? '{}';
-        $expiresAt = self::futureTimestamp($ttlSeconds);
+        $responseJson = json_encode($responseBody, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($responseJson === false) {
+            $responseJson = '{}';
+        }
+        $expiresAt = self::futureTimestampIso($ttlSeconds);
+        $payload = json_encode([
+            'response_json' => $responseJson,
+            'status_code' => $statusCode,
+            'expires_at' => $expiresAt,
+        ], JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($payload === false) {
+            $payload = '{}';
+        }
 
         $driver = Database::driver();
-        $nowExpr = $driver === 'mysql' ? 'NOW()' : "datetime('now')";
-
-        $stmt = $pdo->prepare("UPDATE site_settings SET setting_value = :v, updated_at = {$nowExpr} WHERE setting_key = :k");
+        if ($driver === 'mysql') {
+            $sql = 'INSERT INTO site_settings (setting_key, setting_value, updated_at)
+                    VALUES (:k, :v, NOW())
+                    ON DUPLICATE KEY UPDATE setting_value = :v, updated_at = NOW()';
+        } else {
+            $sql = 'INSERT INTO site_settings (setting_key, setting_value) VALUES (:k, :v)
+                    ON CONFLICT(setting_key) DO UPDATE SET setting_value = :v';
+        }
+        $stmt = $pdo->prepare($sql);
         $stmt->execute([
             ':k' => $settingKey,
-            ':v' => json_encode([
-                'response_json' => $responseJson,
-                'status_code' => $statusCode,
-                'expires_at' => $expiresAt,
-            ], JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE),
+            ':v' => $payload,
         ]);
-
-        if ($stmt->rowCount() === 0) {
-            $sql = $driver === 'mysql'
-                ? 'INSERT INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'
-                : 'INSERT OR IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)';
-            $ins = $pdo->prepare($sql);
-            $ins->execute([
-                ':k' => $settingKey,
-                ':v' => json_encode([
-                    'response_json' => $responseJson,
-                    'status_code' => $statusCode,
-                    'expires_at' => $expiresAt,
-                ], JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE),
-            ]);
-        }
     }
 
     /**
@@ -113,6 +116,9 @@ final class IdempotencyHelper
         if (is_array($decoded) && isset($decoded['status_code']) && is_int($decoded['status_code'])) {
             $statusCode = (int) $decoded['status_code'];
             unset($decoded['status_code']);
+        }
+        if ($decoded === null) {
+            $decoded = [];
         }
         http_response_code($statusCode);
         header('Content-Type: application/json; charset=utf-8');
@@ -133,6 +139,16 @@ final class IdempotencyHelper
     /* ------------------------------------------------------------------ */
     /* Private helpers                                                    */
     /* ------------------------------------------------------------------ */
+
+    /** @return array{response_json: string, status_code: int, expires_at: string}|null */
+    private static function decodeStoredValue(string $settingValue): ?array
+    {
+        $decoded = json_decode($settingValue, true);
+        if (!is_array($decoded)) {
+            return null;
+        }
+        return $decoded;
+    }
 
     /** @return array<string, mixed>|null */
     private static function fetchRow(\PDO $pdo, string $settingKey): ?array
@@ -158,18 +174,13 @@ final class IdempotencyHelper
         }
     }
 
-    private static function nowExpr(): string
+    private static function nowIso(): string
     {
-        return Database::driver() === 'mysql' ? "NOW()" : "datetime('now')";
+        return (new \DateTimeImmutable('now', new \DateTimeZone('UTC')))->format(\DateTimeInterface::ATOM);
     }
 
-    private static function futureTimestamp(int $ttlSeconds): string
+    private static function futureTimestampIso(int $ttlSeconds): string
     {
-        $driver = Database::driver();
-        if ($driver === 'mysql') {
-            return "DATE_ADD(NOW(), INTERVAL {$ttlSeconds} SECOND)";
-        }
-        // SQLite: store as ISO8601 text computed in PHP for deterministic comparison.
         return (new \DateTimeImmutable("+{$ttlSeconds} seconds", new \DateTimeZone('UTC')))->format(\DateTimeInterface::ATOM);
     }
 }

@@ -264,7 +264,6 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
             appWidgetManager: AppWidgetManager,
             appWidgetId: Int
         ) {
-            val isEn = true
             val enabledSubs = AppPreferences.getEnabledSubjects(context)
             val nowMs = System.currentTimeMillis()
             val activeYear = resolveActiveExamYear(nowMs)
@@ -272,6 +271,9 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
 
             val savedSubId = AppPreferences.getWidgetSubjectId(context).lowercase(Locale.US)
             val savedExamDate = AppPreferences.getWidgetExamDate(context)
+            val locales = context.resources.configuration.locales
+            val userLang = if (locales.size > 0) locales.get(0).language else "en"
+            val isEn = userLang != "hi"
             val activeSlots = yearSchedule.filter { it.subjectId in enabledSubs }
                 .ifEmpty { yearSchedule }
             val overriddenSlot = if (savedSubId.isNotBlank()) {

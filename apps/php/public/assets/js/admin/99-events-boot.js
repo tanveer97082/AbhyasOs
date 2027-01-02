@@ -330,25 +330,28 @@ document.getElementById('wpQuickNoticeForm')?.addEventListener('submit', async (
   } catch (err) { toast(err.message, 'error'); }
 });
 
-// Restore the active panel's list state when the admin page is shown again
-// (browser back/forward or returning from another tab).
-window.addEventListener('pageshow', () => {
-  if (!currentUser || !allowedTabs.includes(activeTab)) return;
-  // Re-apply persisted state for the currently visible panel so back
-  // navigation restores the last search/filters/page.
-  if (activeTab === 'mcqs') { listRestorePending['mcqs'] = ListState.load('mcqs') || null; loadMcqs(); }
-  else if (activeTab === 'media') { listRestorePending['media'] = ListState.load('media') || null; loadMedia(); }
-  else if (activeTab === 'users') { listRestorePending['users'] = ListState.load('users') || null; loadUsers(); loadRoles(); }
-  else if (activeTab === 'reports') { listRestorePending['reports'] = ListState.load('reports') || null; loadReports(); }
-}, { passive: true });
-
-bindCmsEvents();
-bindMcqEvents();
-bindMediaAndUsersEvents();
-bindTeamsEvents();
-bindReportsSettingsToolsEvents();
-bindImportProvenanceEvents();
 bindDashboardReorder();
+
+// Pageshow (back/forward): restore persisted list state for the visible panel.
+// The panel's chunk may not be loaded yet (fresh tab restore), so load it first.
+window.addEventListener('pageshow', async () => {
+  if (!currentUser || !allowedTabs.includes(activeTab)) return;
+  await loadAdminChunk(activeTab);
+  if (activeTab === 'mcqs' && typeof loadMcqs === 'function') {
+    listRestorePending['mcqs'] = ListState.load('mcqs') || null;
+    loadMcqs();
+  } else if (activeTab === 'media' && typeof loadMedia === 'function') {
+    listRestorePending['media'] = ListState.load('media') || null;
+    loadMedia();
+  } else if (activeTab === 'users' && typeof loadUsers === 'function') {
+    listRestorePending['users'] = ListState.load('users') || null;
+    loadUsers();
+    loadRoles();
+  } else if (activeTab === 'reports' && typeof loadReports === 'function') {
+    listRestorePending['reports'] = ListState.load('reports') || null;
+    loadReports();
+  }
+}, { passive: true });
 
 applyAdminLang();
 boot();

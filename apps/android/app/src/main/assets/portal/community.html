@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en" data-theme="abhyas-dark">
+<html lang="en" dir="ltr" data-theme="abhyas-dark">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Community Chat — AbhyasOS</title>
   <style>
     :root,
@@ -20,7 +20,13 @@
       --accent-ink: #052e16;
       --accent-soft: rgba(16, 185, 129, 0.14);
       --danger: #ef4444;
+      --danger-ink: #fb7185;
       --danger-soft: rgba(239, 68, 68, 0.12);
+      --ok-ink: #34d399;
+      --badge-ink: #34d399;
+      --bubble-ink: #050505;
+      --bubble-author: #6ee7b7;
+      --bubble-time: #cbd5e1;
     }
     html[data-theme="abhyas-light"],
     html[data-theme="light"] {
@@ -34,7 +40,13 @@
       --accent-ink: #ffffff;
       --accent-soft: rgba(4, 120, 87, 0.12);
       --danger: #b91c1c;
+      --danger-ink: #7f1d1d;
       --danger-soft: rgba(185, 28, 28, 0.1);
+      --ok-ink: #065f46;
+      --badge-ink: #065f46;
+      --bubble-ink: #ffffff;
+      --bubble-author: #065f46;
+      --bubble-time: #334155;
     }
     html[data-theme="cyber"] {
       --bg: #050505;
@@ -47,7 +59,13 @@
       --accent-ink: #050505;
       --accent-soft: rgba(250, 204, 21, 0.16);
       --danger: #f43f5e;
+      --danger-ink: #fb7185;
       --danger-soft: rgba(244, 63, 94, 0.14);
+      --ok-ink: #050505;
+      --badge-ink: #050505;
+      --bubble-ink: #050505;
+      --bubble-author: #22d3ee;
+      --bubble-time: #d4d4d8;
     }
     html[data-theme="eye-shield"] {
       --bg: #080705;
@@ -60,7 +78,13 @@
       --accent-ink: #fff7ed;
       --accent-soft: rgba(217, 119, 6, 0.16);
       --danger: #ef4444;
+      --danger-ink: #fb7185;
       --danger-soft: rgba(239, 68, 68, 0.14);
+      --ok-ink: #fbbf24;
+      --badge-ink: #fbbf24;
+      --bubble-ink: #050505;
+      --bubble-author: #fbbf24;
+      --bubble-time: #c9bda6;
     }
     html[data-theme="editorial"] {
       --bg: #faf8f5;
@@ -73,7 +97,13 @@
       --accent-ink: #ffffff;
       --accent-soft: rgba(37, 99, 235, 0.1);
       --danger: #b91c1c;
+      --danger-ink: #7f1d1d;
       --danger-soft: rgba(185, 28, 28, 0.1);
+      --ok-ink: #065f46;
+      --badge-ink: #065f46;
+      --bubble-ink: #ffffff;
+      --bubble-author: #065f46;
+      --bubble-time: #334155;
     }
     html[data-theme="sepia"] {
       --bg: #f4ecd8;
@@ -86,7 +116,13 @@
       --accent-ink: #ffffff;
       --accent-soft: rgba(29, 78, 216, 0.11);
       --danger: #b91c1c;
+      --danger-ink: #7f1d1d;
       --danger-soft: rgba(185, 28, 28, 0.1);
+      --ok-ink: #065f46;
+      --badge-ink: #065f46;
+      --bubble-ink: #ffffff;
+      --bubble-author: #065f46;
+      --bubble-time: #334155;
     }
     html[data-theme="midnight"],
     html[data-theme="navy"] {
@@ -100,7 +136,13 @@
       --accent-ink: #ffffff;
       --accent-soft: rgba(59, 130, 246, 0.16);
       --danger: #f87171;
+      --danger-ink: #fb7185;
       --danger-soft: rgba(248, 113, 113, 0.14);
+      --ok-ink: #60a5fa;
+      --badge-ink: #60a5fa;
+      --bubble-ink: #050505;
+      --bubble-author: #6ee7b7;
+      --bubble-time: #cbd5e1;
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     [hidden] { display: none !important; }
@@ -115,96 +157,251 @@
     .btn {
       background: var(--surface-2); color: var(--ink); border: 1px solid var(--border);
       border-radius: 10px; padding: 7px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 48px; min-width: 48px; text-align: center;
     }
     .btn-primary { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
     .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-icon { padding: 0 10px; min-width: 48px; min-height: 48px; font-size: 16px; }
+    .btn:focus-visible, textarea:focus-visible, input:focus-visible, [role="button"]:focus-visible {
+      outline: 2px solid var(--accent); outline-offset: 2px;
+    }
     .toast-inline {
       margin: 8px 14px 0; padding: 8px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 600;
-      background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger); flex-shrink: 0;
+      background: var(--danger-soft); color: var(--danger-ink); border: 1px solid var(--danger); flex-shrink: 0;
     }
     .main { flex: 1; min-height: 0; overflow-y: auto; padding: 12px 14px 20px; display: flex; flex-direction: column; gap: 10px; }
     .group-item {
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       padding: 12px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border);
       color: var(--ink); width: 100%; text-align: left; cursor: pointer;
+      min-height: 56px;
     }
     .group-item:active { background: var(--accent-soft); border-color: var(--accent); }
+    .group-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
     .group-name { font-size: 14px; font-weight: 800; color: var(--ink); }
     .group-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
     .badge {
       font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
-      background: var(--accent-soft); color: var(--accent); white-space: nowrap; flex-shrink: 0;
+      background: var(--accent-soft); color: var(--badge-ink); white-space: nowrap; flex-shrink: 0;
+      border: 1px solid var(--accent);
     }
+    .pill { color: var(--ink); }
+    .date-sep { display: flex; align-items: center; gap: 10px; margin: 14px 4px 6px; }
+    .date-sep::before, .date-sep::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+    .date-sep span { font-size: 11px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+
+    /* ---- Telegram-style chat bubbles ---- */
+    .msg-row { display: flex; flex-direction: column; gap: 2px; margin: 6px 0; animation: fadeIn 0.18s ease-out; }
+    .msg-row.me { align-items: flex-end; }
+    .msg-row.them { align-items: flex-start; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
     .msg {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px;
-      display: flex; flex-direction: column; gap: 4px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 9px 11px;
+      display: flex; flex-direction: column; gap: 4px; max-width: 78%; min-width: 40%;
+      color: var(--ink); font-size: 13.5px; line-height: 1.5;
     }
-    .msg-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 11.5px; color: var(--muted); }
-    .msg-author { font-weight: 700; color: var(--accent); }
-    .msg-body { font-size: 13.5px; line-height: 1.45; white-space: pre-wrap; word-break: break-word; color: var(--ink); }
-    .composer {
-      display: flex; gap: 8px; align-items: flex-end; padding: 10px 12px;
-      background: var(--surface); border-top: 1px solid var(--border); flex-shrink: 0;
+    .msg.me { background: var(--accent); color: var(--bubble-ink); border-color: transparent; border-bottom-right-radius: 2px; }
+    .msg.them { border-bottom-left-radius: 2px; }
+    .msg[dir="rtl"] .msg-body { text-align: right; }
+    .msg.urdu .msg-body { font-family: 'Noto Nastaliq Urdu', 'Noto Nastaliq', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif; }
+    .msg.deleted { opacity: 0.6; font-style: italic; }
+    .msg-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 11.5px; color: var(--bubble-time); flex-wrap: wrap; }
+    .msg.me .msg-head { color: var(--bubble-ink); }
+    .msg-author { font-weight: 800; font-size: 12px; color: var(--ink); }
+    .msg.them .msg-author { color: var(--bubble-author); }
+    .msg-time { font-size: 10.5px; }
+    .msg-status { display: flex; align-items: center; gap: 6px; font-size: 11px; }
+    .status-sent { color: var(--ok-ink); }
+    .status-read { color: var(--accent-ink); opacity: 0.9; }
+    .status-failed, .status-sending { color: var(--danger-ink); }
+    .btn-retry { background: transparent; border: 1px solid var(--danger); color: var(--danger-ink); border-radius: 8px; padding: 6px 10px; font-size: 11px; font-weight: 700; min-height: 44px; min-width: 44px; }
+    .btn-retry:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+    .avatar {
+      width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+      font-weight: 800; font-size: 14px; flex-shrink: 0; border: 1px solid var(--border);
     }
+    .msg-row.them .avatar { background: var(--surface-2); color: var(--accent); margin-right: 8px; }
+    .msg-row.me .avatar { background: var(--accent); color: var(--bubble-ink); border: none; margin-left: 8px; }
+
+    /* ---- Reply context ---- */
+    .reply-context {
+      border: 1px solid rgba(255, 255, 255, 0.22); border-left: 3px solid var(--accent);
+      background: rgba(255, 255, 255, 0.06); border-radius: 10px; padding: 8px 11px; font-size: 12.5px;
+      margin: 0 0 7px 0; color: var(--ink);
+    }
+    .msg.me .reply-context { border-color: rgba(255, 255, 255, 0.35); background: rgba(255, 255, 255, 0.12); border-left-color: var(--bubble-ink); }
+    .reply-author { font-weight: 800; font-size: 11px; color: var(--accent); display: block; margin-bottom: 2px; }
+    .msg.me .reply-author { color: var(--bubble-ink); }
+    .reply-content { font-size: 12.5px; white-space: pre-wrap; word-break: break-word; opacity: 0.95; }
+    .reply-content img { width: 64px; height: 64px; border-radius: 6px; display: block; margin-top: 4px; }
+
+    /* ---- Message actions ---- */
+    .msg-actions { display: flex; gap: 6px; margin-top: 7px; flex-wrap: wrap; }
+    .msg-action-btn {
+      background: transparent; border: none; color: var(--muted); font-size: 12px; font-weight: 700;
+      padding: 8px 10px; min-height: 48px; min-width: 48px; text-align: left; border-radius: 8px; cursor: pointer;
+    }
+    .msg-action-btn:hover { background: var(--surface-2); color: var(--ink); }
+    .msg.me .msg-action-btn { color: var(--bubble-ink); }
+    .msg.me .msg-action-btn:hover { background: rgba(255,255,255,0.2); color: var(--bubble-ink); }
+    .msg-action-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    /* ---- Inline edit ---- */
+    .edit-wrap { display: flex; flex-direction: column; gap: 6px; margin: 6px 0; }
+    .edit-wrap textarea { width: 100%; min-height: 56px; max-height: 140px; resize: vertical; font: inherit; font-size: 13.5px; }
+    .edit-actions { display: flex; gap: 8px; justify-content: flex-end; }
+    .edit-actions .btn { min-height: 38px; min-width: 70px; }
+
+    /* ---- Image messages ---- */
+    .msg-img-wrap { margin: 6px 0 0; border-radius: 10px; border: 1px solid var(--border); overflow: hidden; display: inline-block; max-width: 210px; aspect-ratio: 4/3; position: relative; background: #000; }
+    .msg-img-wrap img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .safety-blur img { filter: blur(14px); opacity: 0.55; }
+    .safety-block { opacity: 0.45; pointer-events: none; }
+    .safety-badge { position: absolute; left: 6px; top: 6px; z-index: 2; font-size: 10.5px; font-weight: 800; padding: 3px 8px; border-radius: 8px; border: 1px solid; white-space: nowrap; }
+    .safety-pass { background: var(--ok-soft); color: var(--ok-ink); border-color: var(--ok-ink); }
+    .safety-blur .safety-badge { background: rgba(245, 158, 11, 0.9); color: #4c2a05; border-color: #b45309; }
+    .safety-block .safety-badge { background: var(--danger); color: #fff; border-color: var(--danger); }
+    .msg-progress { height: 6px; border-radius: 3px; background: var(--border); margin: 6px 0 0; overflow: hidden; }
+    .msg-progress > span { height: 100%; background: var(--accent); width: 0%; transition: width 0.2s; }
+
+    /* ---- Composer ---- */
+    .composer { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; background: var(--surface); border-top: 1px solid var(--border); flex-shrink: 0; }
+    .compose-row { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; }
     .composer textarea {
-      flex: 1; min-height: 40px; max-height: 100px; resize: none; border-radius: 12px;
+      flex: 1; min-height: 44px; max-height: 120px; resize: vertical; border-radius: 12px;
       border: 1px solid var(--border); background: var(--bg); color: var(--ink);
       padding: 9px 12px; font: inherit; font-size: 13.5px; outline: none;
     }
     .composer textarea:focus { border-color: var(--accent); }
+    #btnSend { white-space: nowrap; min-width: 70px; padding: 0 16px; }
+
+    /* ---- Reply bar / image preview / footer chips ---- */
+    .reply-context-bar {
+      display: flex; align-items: center; gap: 8px; border: 1px dashed var(--border); border-left: 3px solid var(--accent);
+      background: rgba(255, 255, 255, 0.05); border-radius: 10px; padding: 8px 11px; font-size: 12.5px; color: var(--ink);
+    }
+    .msg.me .reply-context-bar { border-color: rgba(255,255,255,0.35); border-left-color: var(--bubble-ink); background: rgba(255,255,255,0.1); color: var(--bubble-ink); }
+    .reply-bar-remove { background: transparent; border: none; color: var(--danger-ink); font-size: 18px; line-height: 1; padding: 6px; border-radius: 6px; cursor: pointer; min-height: 48px; min-width: 48px; }
+    .reply-bar-remove:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .image-preview { display: flex; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2); padding: 6px 10px; }
+    .image-preview img { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; display: block; }
+    .image-preview .safety-badge { position: static; font-size: 9.5px; padding: 2px 6px; margin-left: 6px; }
+    .image-preview-remove { background: transparent; border: none; color: var(--danger-ink); font-size: 16px; line-height: 1; cursor: pointer; padding: 6px; border-radius: 6px; min-height: 48px; min-width: 48px; }
+    .image-preview-remove:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .compose-footer { display: flex; gap: 12px; align-items: center; font-size: 12px; color: var(--muted); flex-wrap: wrap; }
+    .slow-mode { color: var(--danger-ink); font-weight: 700; }
+    .offline-indicator { background: var(--danger-soft); color: var(--danger-ink); border: 1px solid var(--danger); border-radius: 999px; padding: 3px 10px; font-weight: 700; font-size: 11.5px; }
+
+    /* ---- Empty states ---- */
     .empty { text-align: center; padding: 28px 16px; color: var(--muted); font-size: 13px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
-    .err-box {
-      background: var(--danger-soft); border: 1px solid var(--danger);
-      color: var(--danger); border-radius: 12px; padding: 12px; font-size: 12.5px; text-align: center;
-    }
-    .pill-row { display: flex; gap: 6px; padding: 8px 14px 0; flex-shrink: 0; }
-    .pill {
-      padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
-      border: 1px solid var(--border); background: var(--surface); color: var(--muted); cursor: pointer;
-    }
-    .pill.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+    .empty .btn { min-width: 120px; }
+
+    /* ---- Thread view header ---- */
+    .thread-header { display: flex; align-items: center; gap: 8px; padding: 0 14px 8px; font-weight: 800; font-size: 14px; color: var(--ink); }
+
+    /* ---- Modal dialog ---- */
+    .modal { position: fixed; inset: 0; background: rgba(8, 10, 14, 0.4); display: flex; align-items: center; justify-content: center; z-index: 50; padding: 16px; }
+    .modal-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; max-width: 90%; width: 340px; color: var(--ink); }
+    .modal-title { font-weight: 800; font-size: 15px; margin: 0 0 8px; color: var(--ink); }
+    .modal-body { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; line-height: 1.5; }
+    .modal-actions { display: flex; gap: 8px; justify-content: flex-end; }
+    .modal-actions .btn { min-height: 38px; min-width: 70px; }
+    .btn-danger { background: var(--danger); color: #fff; border-color: transparent; }
+    .btn-danger:hover { opacity: 0.9; }
   </style>
 </head>
 <body>
   <header class="hdr">
     <div style="display:flex;align-items:center;gap:10px;min-width:0;">
-      <button type="button" class="btn" id="btnBack" hidden>←</button>
+      <button type="button" class="btn" id="btnBack" hidden aria-label="Back to groups">←</button>
       <div style="min-width:0;">
         <div class="hdr-title" id="hdrTitle">Community Chat</div>
         <div class="hdr-sub" id="hdrSub">Class-wise Anonymous Groups</div>
       </div>
     </div>
-    <button type="button" class="btn" id="btnRefresh">↻</button>
+    <button type="button" class="btn" id="btnRefresh" aria-label="Refresh groups and messages">↻</button>
   </header>
 
-  <div class="toast-inline" id="inlineToast" hidden></div>
+  <div class="toast-inline" id="inlineToast" hidden role="status" aria-live="polite"></div>
 
   <div class="pill-row" id="scopeBar" hidden>
-    <button type="button" class="pill active" data-scope="all" id="btnScopeAll">All</button>
-    <button type="button" class="pill" data-scope="district" id="btnScopeDistrict">My District</button>
+    <button type="button" class="pill active" data-scope="all" id="btnScopeAll" role="button" aria-pressed="true" aria-label="All groups">All</button>
+    <button type="button" class="pill" data-scope="district" id="btnScopeDistrict" role="button" aria-pressed="false" aria-label="My district groups">My District</button>
   </div>
 
-  <main class="main" id="mainView">
+  <main class="main" id="mainView" role="log" aria-label="Community messages">
     <div class="empty" id="initialLoading">Loading groups…</div>
   </main>
 
   <form class="composer" id="composer" hidden>
-    <textarea id="msgInput" placeholder="Write a doubt or reply anonymously…" maxlength="2000" rows="1"></textarea>
-    <button type="submit" class="btn btn-primary" id="btnSend">Send</button>
+    <div class="compose-row">
+      <button type="button" class="btn btn-icon" id="btnAttach" aria-label="Attach image" title="Attach image">📎</button>
+      <input type="file" id="fileImage" accept="image/*" hidden aria-label="Choose image to attach" />
+      <button type="button" class="btn btn-icon" id="btnEmoji" aria-label="Emoji panel" title="Emoji">😀</button>
+      <textarea id="msgInput" placeholder="Write a doubt or reply anonymously…" maxlength="2000" rows="1" aria-label="Message input" spellcheck="true"></textarea>
+      <button type="submit" class="btn btn-primary" id="btnSend" aria-label="Send message">Send</button>
+    </div>
+    <div id="replyContext" class="reply-context-bar" hidden>
+      <span class="reply-author" id="replyAuthor"></span>
+      <span class="reply-content" id="replyContent"></span>
+      <button type="button" class="reply-bar-remove" id="btnRemoveReply" aria-label="Remove reply">✕</button>
+    </div>
+    <div id="imagePreview" class="image-preview" hidden>
+      <img id="previewImg" src="" alt="Selected image preview" />
+      <span id="previewSafety" class="safety-badge"></span>
+      <span id="previewSize" style="font-size:11px;color:var(--muted)"></span>
+      <button type="button" class="image-preview-remove" id="btnRemovePreview" aria-label="Remove attached image">✕</button>
+    </div>
+    <div class="compose-footer">
+      <span id="slowMode" class="slow-mode" hidden>Slow mode: <span id="slowModeSecs">0</span>s</span>
+      <span id="photoCounter" class="photo-counter">Photos <span id="photosToday">0</span>/<span id="photoLimit">5</span></span>
+      <span id="offlineIndicator" class="offline-indicator" hidden>Offline — queued</span>
+    </div>
   </form>
+
+  <div class="modal" id="confirmModal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-panel">
+      <h3 class="modal-title" id="confirmTitle">Delete message?</h3>
+      <p class="modal-body" id="confirmBody"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn" id="confirmCancel" aria-label="Cancel">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirmOk" aria-label="Confirm delete">Delete</button>
+      </div>
+    </div>
+  </div>
 
   <script>
     (function () {
       'use strict';
+      var MAX_PHOTOS_PER_DAY = 5;
+      var SLOW_MODE_MS = 5000;
+      var RETRY_DELAYS = [1000, 2000, 4000, 8000];
+      var MAX_RETRIES = 5;
+      var IMAGE_MAX_BYTES = 8 * 1024 * 1024;
+      var CACHE_KEY_PREFIX = 'ab_comm_msgs_';
+      var CACHE_TTL_MS = 7 * 86_400_000;
+
       var state = {
         view: 'groups',
         groups: [],
         activeGroup: null,
+        threadOf: null,
         messages: [],
+        me: null,
         scope: 'all',
         medium: 'hi',
         loading: false,
         error: '',
+        replyTo: null,
+        editingId: null,
+        slowModeUntil: 0,
+        photosToday: 0,
+        photoLimit: MAX_PHOTOS_PER_DAY,
+        offline: false,
+        pending: [],
+        composeImage: null,
       };
 
       var mainView = document.getElementById('mainView');
@@ -218,15 +415,36 @@
       var composer = document.getElementById('composer');
       var msgInput = document.getElementById('msgInput');
       var btnSend = document.getElementById('btnSend');
+      var btnAttach = document.getElementById('btnAttach');
+      var fileImage = document.getElementById('fileImage');
+      var btnEmoji = document.getElementById('btnEmoji');
       var inlineToast = document.getElementById('inlineToast');
       var toastTimer = null;
+      var replyContext = document.getElementById('replyContext');
+      var replyAuthor = document.getElementById('replyAuthor');
+      var replyContent = document.getElementById('replyContent');
+      var btnRemoveReply = document.getElementById('btnRemoveReply');
+      var imagePreview = document.getElementById('imagePreview');
+      var previewImg = document.getElementById('previewImg');
+      var previewSafety = document.getElementById('previewSafety');
+      var previewSize = document.getElementById('previewSize');
+      var btnRemovePreview = document.getElementById('btnRemovePreview');
+      var slowModeEl = document.getElementById('slowMode');
+      var slowModeSecs = document.getElementById('slowModeSecs');
+      var photoCounter = document.getElementById('photoCounter');
+      var photosTodayEl = document.getElementById('photosToday');
+      var photoLimitEl = document.getElementById('photoLimit');
+      var offlineIndicator = document.getElementById('offlineIndicator');
+      var confirmModal = document.getElementById('confirmModal');
+      var confirmTitle = document.getElementById('confirmTitle');
+      var confirmBody = document.getElementById('confirmBody');
+      var confirmCancel = document.getElementById('confirmCancel');
+      var confirmOk = document.getElementById('confirmOk');
+      var confirmPending = null;
 
-      function isEn() {
-        return String(state.medium || '').toLowerCase() === 'en';
-      }
-      function t(en, hi) {
-        return isEn() ? en : hi;
-      }
+      function isEn() { return String(state.medium || '').toLowerCase() === 'en'; }
+      function t(en, hi) { return isEn() ? en : hi; }
+      function escCss(id) { return String(id).replace(/[!"#$%&'()*+,.\/:;<=>?@\[\\\]^`{|}~]/g, '\\$&'); }
 
       function applyLanguageStatic() {
         document.documentElement.lang = isEn() ? 'en' : 'hi';
@@ -236,6 +454,8 @@
         if (btnSend) btnSend.textContent = t('Send', 'भेजें');
         if (btnBack) btnBack.setAttribute('aria-label', t('Back', 'पीछे'));
         if (btnRefresh) btnRefresh.setAttribute('aria-label', t('Refresh', 'रीफ़्रेश'));
+        if (btnAttach) btnAttach.setAttribute('aria-label', t('Attach image', 'तस्वीर संलग्न करें'));
+        if (btnEmoji) btnEmoji.setAttribute('aria-label', t('Emoji panel', 'इमोजी पैनल'));
       }
 
       function normalizeTheme(raw) {
@@ -289,9 +509,29 @@
           if (typeof window.AndroidBridge.getStudyMedium === 'function') {
             state.medium = String(window.AndroidBridge.getStudyMedium() || '').toLowerCase() === 'en' ? 'en' : 'hi';
           }
+          loadMe();
         }
       } catch (_e) { /* ignore */ }
       applyLanguageStatic();
+
+      function loadMe() {
+        try {
+          if (window.AndroidBridge && typeof window.AndroidBridge.getStudentIdentityJson === 'function') {
+            var raw = window.AndroidBridge.getStudentIdentityJson();
+            var d = typeof raw === 'string' ? JSON.parse(raw || '{}') : (raw || {});
+            state.me = {
+              id: (d.deviceUuid || d.googleUid || 'me-local').toString(),
+              name: d.studentName || t('Me', 'मैं'),
+              district: d.district || '',
+              deviceUuid: d.deviceUuid || ''
+            };
+          } else {
+            state.me = { id: 'me-local', name: t('Me', 'मैं'), district: '', deviceUuid: '' };
+          }
+        } catch (_) {
+          state.me = { id: 'me-local', name: t('Me', 'मैं'), district: '', deviceUuid: '' };
+        }
+      }
 
       function showToast(msg) {
         if (!inlineToast) return;
@@ -309,17 +549,178 @@
           .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
       }
 
+      function parseCreatedAt(ts) {
+        if (!ts) return new Date();
+        var m = String(ts).match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2}):(\d{2})/);
+        if (m) return new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]), Number(m[4]), Number(m[5]), Number(m[6])));
+        return new Date(ts);
+      }
+      function fmtTime(ts) {
+        try { return parseCreatedAt(ts).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }); } catch (_) { return String(ts || ''); }
+      }
+      function fmtDateKey(ts) {
+        try { return parseCreatedAt(ts).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }); } catch (_) { return ''; }
+      }
+
+      function isUrduText(s) { return /[\u0600-\u06FF]/.test(String(s || '')); }
+      function initials(name) {
+        var n = String(name || '').trim();
+        if (!n) return 'S';
+        var parts = n.split(/\s+/);
+        if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+        return n.substring(0, 2).toUpperCase();
+      }
+
+      function storageGet(key, def) {
+        try { var raw = localStorage.getItem(key); return raw == null ? def : JSON.parse(raw); } catch (_) { return def; }
+      }
+      function storageSet(key, value) {
+        try { localStorage.setItem(key, JSON.stringify(value)); } catch (_) { /* ignore quota */ }
+      }
+      function photoDateKey() { return 'ab_comm_photos_' + new Date().toISOString().slice(0, 10); }
+      function refreshPhotoCounter() {
+        var stored = storageGet(photoDateKey(), null) || { date: photoDateKey(), count: 0 };
+        if (stored.date !== photoDateKey()) { stored = { date: photoDateKey(), count: 0 }; }
+        state.photosToday = stored.count || 0;
+        storageSet(photoDateKey(), stored);
+        if (photosTodayEl) photosTodayEl.textContent = state.photosToday;
+        if (photoLimitEl) photoLimitEl.textContent = state.photoLimit;
+        if (btnAttach) {
+          btnAttach.disabled = state.photosToday >= state.photoLimit;
+          btnAttach.setAttribute('aria-disabled', String(state.photosToday >= state.photoLimit));
+        }
+      }
+
+      function cacheKey(groupId) { return CACHE_KEY_PREFIX + groupId; }
+      function pruneCache() {
+        try {
+          var now = Date.now();
+          for (var i = 0; i < localStorage.length; i++) {
+            var key = localStorage.key(i);
+            if (!key || key.indexOf(CACHE_KEY_PREFIX) !== 0) continue;
+            try {
+              var entry = JSON.parse(localStorage.getItem(key) || '{}');
+              if (!entry || now - (entry.ts || 0) > CACHE_TTL_MS) localStorage.removeItem(key);
+            } catch (_) { localStorage.removeItem(key); }
+          }
+        } catch (_) { /* ignore */ }
+      }
+      function cacheGet(groupId) {
+        try {
+          var entry = JSON.parse(localStorage.getItem(cacheKey(groupId)) || '{}');
+          if (entry && entry.ts && Date.now() - entry.ts <= CACHE_TTL_MS) return entry.messages || null;
+        } catch (_) { /* ignore */ }
+        return null;
+      }
+      function cacheSet(groupId, messages) {
+        try { localStorage.setItem(cacheKey(groupId), JSON.stringify({ ts: Date.now(), messages: messages })); } catch (_) { /* ignore */ }
+      }
+
+      function pendingFind(localId) {
+        for (var i = 0; i < state.pending.length; i++) {
+          if (state.pending[i].localId === localId) return state.pending[i];
+        }
+        return null;
+      }
+
+      function atBottom() {
+        return mainView.scrollHeight - mainView.scrollTop - mainView.clientHeight <= 120;
+      }
+      function scrollToBottom() { mainView.scrollTop = mainView.scrollHeight; }
+
+      function renderMessage(m) {
+        var mine = m.isMine === true;
+        var author = m.senderName || m.author_name || m.anon_name || t('Student', 'छात्र');
+        var ts = m.createdAt || m.created_at || m.timestamp || '';
+        var body = m.content || m.message || m.text || '';
+        var urdu = isUrduText(author) || isUrduText(body);
+        var isDeleted = m.isDeleted === true;
+        var status = m.status || (mine ? 'sent' : 'read');
+        var html = '';
+        if (!mine) {
+          html += '<div class="avatar" aria-label="' + esc(t('Author avatar', 'लेखक अवतार')) + '">' + esc(initials(author)) + '</div>';
+        }
+        html += '<div class="msg ' + (urdu ? 'urdu' : '') + (isDeleted ? ' deleted' : '') + '" dir="auto" aria-label="' + esc(t('Message', 'संदेश')) + '">' +
+          '<div class="msg-head">' +
+          (!mine ? '<span class="msg-author" aria-hidden="true">' + esc(author) + '</span>' : '') +
+          '<span class="msg-time" aria-hidden="true">' + esc(fmtTime(ts)) + '</span>';
+        if (mine) {
+          var statusLabel = status === 'sending' ? t('Sending…', 'भेजा जा रहा है…') :
+                            status === 'read' ? t('Read', 'पढ़ा गया') :
+                            status === 'failed' ? t('Failed to send', 'भेजने में विफल') : t('Sent', 'भेजा गया');
+          html += '<span class="msg-status status-' + esc(status) + '" data-id="' + esc(m.localId || m.id) + '" aria-label="' + esc(statusLabel) + '">' +
+            (status === 'sending' ? '🕓' : status === 'read' ? '✓✓' : status === 'failed' ? '⚠' : '✓') +
+            (status === 'failed' ? ' <button type="button" class="btn-retry" data-id="' + esc(m.localId || m.id) + '" aria-label="' + esc(t('Retry sending', 'फिर से भेजें')) + '">' + esc(t('Retry', 'पुनः प्रयास करें')) + '</button>' : '') +
+            '</span>';
+        }
+        html += '</div>';
+        if (m.parentMessageId && !state.threadOf) {
+          html += '<div class="reply-context">' +
+            '<span class="reply-author">' + esc(t('Replying', 'उत्तर')) + '</span>' +
+            '<span class="reply-content">' + esc(t('Replying to a message in this thread', 'इस थ्रेड में किसी संदेश का उत्तर')) + '</span>' +
+            '</div>';
+        }
+        if (state.editingId !== null && state.editingId === m.id && mine && !isDeleted) {
+          html += '<div class="edit-wrap">' +
+            '<textarea class="edit-input" id="editInput_' + escCss(String(m.id)) + '" aria-label="' + esc(t('Edit message', 'संदेश संपादित करें')) + '">' + esc(body) + '</textarea>' +
+            '<div class="edit-actions">' +
+            '<button type="button" class="btn" id="editCancel_' + escCss(String(m.id)) + '" aria-label="' + esc(t('Cancel edit', 'संपादन रद्द करें')) + '">' + esc(t('Cancel', 'रद्द करें')) + '</button>' +
+            '<button type="button" class="btn btn-primary" id="editSave_' + escCss(String(m.id)) + '" aria-label="' + esc(t('Save edit', 'संपादन सेव करें')) + '">' + esc(t('Save', 'सेव करें')) + '</button>' +
+            '</div></div>';
+        } else if (isDeleted) {
+          html += '<div class="msg-body deleted" aria-hidden="true">' + esc(t('This message was deleted', 'यह संदेश हटा दिया गया')) + '</div>';
+        } else {
+          html += '<div class="msg-body" aria-label="' + esc(t('Message body', 'संदेश शरीर')) + '">' + esc(body) + '</div>';
+          if (m.imageUrl) {
+            var safetyCls = m.safety || 'pass';
+            html += '<div class="msg-img-wrap ' + (safetyCls === 'block' ? 'safety-block' : safetyCls === 'blur' ? 'safety-blur' : '') + '">' +
+              '<img src="' + esc(m.imageUrl) + '" alt="Attached image" loading="lazy" />' +
+              '<span class="safety-badge ' + safetyCls + '">' +
+              (safetyCls === 'pass' ? t('Passed safety', 'सुरक्षा जाँच पास') : safetyCls === 'blur' ? t('Blurred for safety', 'सुरक्षा के लिए धुंधला किया गया') : t('Blocked by filter', 'फ़िल्टर द्वारा ब्लॉक किया गया')) +
+              '</span></div>';
+            if (m.progress != null) {
+              html += '<div class="msg-progress"><span style="width:' + esc(m.progress) + '%"></span></div>';
+            }
+          }
+        }
+        html += '</div>';
+        var actions = [];
+        if (!isDeleted) {
+          actions.push({ label: t('Reply', 'उत्तर दें'), aria: t('Reply to this message', 'इस संदेश का उत्तर दें'), fn: 'reply' });
+          if (m.replyCount > 0) actions.push({ label: t('Thread', 'थ्रेड'), aria: t('Open reply thread', 'उत्तर थ्रेड खोलें'), fn: 'thread' });
+          if (mine) {
+            actions.push({ label: t('Edit', 'संपादित करें'), aria: t('Edit your message', 'अपना संदेश संपादित करें'), fn: 'edit' });
+            actions.push({ label: t('Delete', 'हटाएं'), aria: t('Delete your message', 'अपना संदेश हटाएं'), fn: 'delete' });
+          } else {
+            actions.push({ label: t('Report', 'रिपोर्ट करें'), aria: t('Report this message', 'इस संदेश की रिपोर्ट करें'), fn: 'report' });
+          }
+        }
+        if (actions.length) {
+          html += '<div class="msg-actions">';
+          actions.forEach(function (a) {
+            html += '<button type="button" class="msg-action-btn" aria-label="' + esc(a.aria + ' — ' + author) + '" data-action="' + a.fn + '" data-id="' + esc(m.localId || m.id) + '">' + esc(a.label) + '</button>';
+          });
+          html += '</div>';
+        }
+        html += '</div>';
+        return { mine: mine, ts: ts };
+      }
+
       function render() {
+        clearInterval(window._smTimer);
         var inChat = state.view === 'chat' && state.activeGroup;
         btnBack.hidden = !inChat;
         scopeBar.hidden = !inChat;
         composer.hidden = !inChat;
+        btnSend.disabled = !(msgInput.value.trim() || state.composeImage) || Date.now() < state.slowModeUntil;
+        offlineIndicator.hidden = state.pending.length === 0;
 
         if (inChat) {
           hdrTitle.textContent = state.activeGroup.name || state.activeGroup.title || t('Group Chat', 'ग्रुप चैट');
-          hdrSub.textContent = state.activeGroup.class_id
-            ? (t('Class ', 'कक्षा ') + state.activeGroup.class_id + t(' · Anonymous', ' · गुमनाम'))
-            : t('Anonymous Group', 'गुमनाम समूह');
+          var sub = state.activeGroup.classId ? (t('Class ', 'कक्षा ') + esc(state.activeGroup.classId)) : t('Open group', 'खुला समूह');
+          if (state.activeGroup.subjectId) sub += ' · ' + esc(state.activeGroup.subjectId);
+          if (state.threadOf) sub += ' · ' + t('Replies', 'उत्तर');
+          hdrSub.textContent = sub + (state.activeGroup.isLocked === true ? ' · ' + t('Locked', 'लॉक किया गया') : '');
         } else {
           hdrTitle.textContent = t('Community Chat', 'कम्युनिटी चैट');
           hdrSub.textContent = t('Class-wise Anonymous Groups', 'कक्षा-वार गुमनाम समूह');
@@ -332,9 +733,9 @@
         if (state.error) {
           mainView.innerHTML =
             '<div class="err-box">' +
-              '<div style="font-weight:700;margin-bottom:6px;">' + esc(t('Unable to load community', 'कम्युनिटी लोड नहीं हो सकी')) + '</div>' +
-              '<div>' + esc(state.error) + '</div>' +
-              '<button type="button" class="btn" id="btnRetryErr" style="margin-top:10px;">' + esc(t('Retry', 'पुनः प्रयास करें')) + '</button>' +
+            '<div style="font-weight:700;margin-bottom:6px;">' + esc(t('Unable to load community', 'कम्युनिटी लोड नहीं हो सकी')) + '</div>' +
+            '<div>' + esc(state.error) + '</div>' +
+            '<button type="button" class="btn" id="btnRetryErr" style="margin-top:10px;">' + esc(t('Retry', 'पुनः प्रयास करें')) + '</button>' +
             '</div>';
           var retry = document.getElementById('btnRetryErr');
           if (retry) retry.onclick = function () { inChat ? fetchMessages() : fetchGroups(); };
@@ -343,20 +744,19 @@
 
         if (!inChat) {
           if (!state.groups.length) {
-            mainView.innerHTML = '<div class="empty">' + esc(t('No active groups available right now.', 'अभी कोई सक्रिय समूह उपलब्ध नहीं है।')) + '<button type="button" class="btn" id="btnRetryEmpty">' + esc(t('Refresh', 'रीफ़्रेश')) + '</button></div>';
+            mainView.innerHTML = '<div class="empty">' + esc(t('No active groups available right now.', 'अभी कोई सक्रिय समूह उपलब्ध नहीं है।')) + '<button type="button" class="btn btn-primary" id="btnRetryEmpty">' + esc(t('Refresh', 'रीफ़्रेश')) + '</button></div>';
             var r2 = document.getElementById('btnRetryEmpty');
             if (r2) r2.onclick = fetchGroups;
             return;
           }
           mainView.innerHTML = state.groups.map(function (g, idx) {
             var name = g.name || g.title || (t('Group ', 'समूह ') + (g.id || idx + 1));
-            var desc = g.description || (g.subject_id ? g.subject_id : t('Anonymous student discussion', 'गुमनाम छात्र चर्चा'));
-            var count = g.message_count != null
-              ? (g.message_count + t(' msgs', ' संदेश'))
-              : (g.class_id ? (t('Class ', 'कक्षा ') + g.class_id) : t('Open', 'खुला'));
-            return '<button type="button" class="group-item" data-idx="' + idx + '">' +
+            var desc = g.description || (g.subjectId ? g.subjectId : t('Anonymous student discussion', 'गुमनाम छात्र चर्चा'));
+            var count = g.messageCount != null ? (g.messageCount + t(' msgs', ' संदेश')) : t('Open', 'खुला');
+            var locked = g.isLocked === true ? ' ' + esc(t('(locked)', '(लॉक किया गया)')) : '';
+            return '<button type="button" class="group-item" data-idx="' + idx + '" role="button" aria-label="' + esc(name + '. ' + desc + count + locked) + '">' +
               '<div style="min-width:0;">' +
-                '<div class="group-name">' + esc(name) + '</div>' +
+                '<div class="group-name">' + esc(name) + locked + '</div>' +
                 '<div class="group-desc">' + esc(desc) + '</div>' +
               '</div>' +
               '<span class="badge">' + esc(count) + '</span>' +
@@ -368,35 +768,169 @@
               if (!g) return;
               state.activeGroup = g;
               state.view = 'chat';
+              state.threadOf = null;
+              state.replyTo = null;
+              state.editingId = null;
               fetchMessages();
             };
           });
           return;
         }
 
-        if (!state.messages.length) {
-          mainView.innerHTML = '<div class="empty">' + esc(t('No messages yet. Ask the first question below!', 'अभी कोई संदेश नहीं। नीचे पहला प्रश्न पूछें!')) + '</div>';
+        var msgs = state.messages;
+        if (state.threadOf) {
+          msgs = msgs.filter(function (m) { return (m.parentMessageId || 0) == state.threadOf; });
+        }
+        if (!msgs.length) {
+          mainView.innerHTML = state.threadOf
+            ? '<div class="empty">' + esc(t('No replies yet. Start the thread!', 'अभी कोई उत्तर नहीं। थ्रेड शुरू करें!')) + '<button type="button" class="btn btn-primary" id="btnStartThread">' + esc(t('Start thread', 'थ्रेड शुरू करें')) + '</button></div>'
+            : '<div class="empty">' + esc(t('No messages yet. Ask the first question below!', 'अभी कोई संदेश नहीं। नीचे पहला प्रश्न पूछें!')) + '<button type="button" class="btn btn-primary" id="btnStartDoubt">' + esc(t('Start a doubt', 'संदेह व्यक्त करें')) + '</button></div>';
+          var cta = document.getElementById(state.threadOf ? 'btnStartThread' : 'btnStartDoubt');
+          if (cta) cta.onclick = function () {
+            if (state.threadOf) {
+              state.replyTo = { id: state.threadOf, author: t('Thread starter', 'थ्रेड स्टार्टर'), content: '' };
+              replyAuthor.textContent = state.replyTo.author;
+              replyContent.innerHTML = esc(t('Replying to thread starter', 'थ्रेड स्टार्टर को उत्तर'));
+              replyContext.hidden = false;
+            }
+            msgInput.focus();
+          };
           return;
         }
-        mainView.innerHTML = state.messages.map(function (m) {
-          var author = m.display_name || m.author_name || m.anon_name || t('Student', 'छात्र');
-          var ts = m.created_at || m.timestamp || '';
-          var body = m.content || m.message || m.text || '';
-          return '<div class="msg">' +
-            '<div class="msg-head">' +
-              '<span class="msg-author">' + esc(author) + '</span>' +
-              '<span>' + esc(ts) + '</span>' +
-            '</div>' +
-            '<div class="msg-body">' + esc(body) + '</div>' +
-          '</div>';
-        }).join('');
-        mainView.scrollTop = mainView.scrollHeight;
+
+        var rows = [];
+        var prevDate = null;
+        msgs.forEach(function (m) {
+          var dk = fmtDateKey(m.createdAt || m.created_at || m.timestamp || '');
+          if (dk && dk !== prevDate) {
+            rows.push('<div class="date-sep" aria-hidden="true"><span>' + esc(dk) + '</span></div>');
+            prevDate = dk;
+          }
+          rows.push(renderMessage(m));
+        });
+        mainView.innerHTML = rows.join('');
+
+        mainView.querySelectorAll('.msg-action-btn').forEach(function (btn) {
+          btn.onclick = function () {
+            var action = btn.getAttribute('data-action');
+            var id = btn.getAttribute('data-id');
+            var m = state.messages.find(function (x) { return String(x.localId || x.id) === String(id); }) ||
+                    (pendingFind(id) ? pendingFind(id).msg : null);
+            if (!m) return;
+            if (action === 'reply') startReply(m);
+            else if (action === 'thread') { state.threadOf = m.id; state.replyTo = null; fetchMessages(); }
+            else if (action === 'edit') startEdit(m);
+            else if (action === 'delete') openDelete(m);
+            else if (action === 'report') openReport(m);
+          };
+        });
+        mainView.querySelectorAll('.btn-retry').forEach(function (btn) {
+          btn.onclick = function () {
+            var id = btn.getAttribute('data-id');
+            var entry = pendingFind(id);
+            if (entry) retryEntry(entry);
+          };
+        });
+        mainView.querySelectorAll('[id^="editSave_"]').forEach(function (btn) {
+          btn.onclick = function () {
+            var id = btn.getAttribute('id').replace('editSave_', '');
+            var input = document.getElementById('editInput_' + escCss(id));
+            if (!input) return;
+            doEdit(id, input.value);
+          };
+        });
+        mainView.querySelectorAll('[id^="editCancel_"]').forEach(function (btn) {
+          btn.onclick = function () {
+            var id = btn.getAttribute('id').replace('editCancel_', '');
+            state.editingId = null;
+            render();
+          };
+        });
+        if (atBottom()) scrollToBottom();
+      }
+
+      function startReply(m) {
+        state.replyTo = { id: m.id, author: m.senderName || t('Student', 'छात्र'), content: m.content || '', imageUrl: m.imageUrl || '' };
+        state.editingId = null;
+        render();
+        replyAuthor.textContent = state.replyTo.author;
+        replyContent.innerHTML = esc(state.replyTo.content) + (state.replyTo.imageUrl ? '<br><img src="' + esc(state.replyTo.imageUrl) + '" alt="Replied image" loading="lazy" />' : '');
+        replyContext.hidden = false;
+        msgInput.focus();
+      }
+
+      function removeReply() {
+        state.replyTo = null;
+        replyContext.hidden = true;
+        render();
+      }
+
+      function startEdit(m) {
+        state.editingId = m.id;
+        render();
+        var input = document.getElementById('editInput_' + escCss(String(m.id)));
+        if (input) { input.focus(); input.setSelectionRange(0, input.value.length); }
+      }
+
+      function doEdit(id, text) {
+        text = (text || '').trim();
+        if (text === '') return;
+        var m = state.messages.find(function (x) { return String(x.localId || x.id) === String(id); });
+        if (m) {
+          m.content = text;
+          m.edited = true;
+          m.status = 'sent';
+        }
+        state.editingId = null;
+        render();
+        showToast(t('Edited locally — server edit endpoint not configured.', 'स्थानीय रूप से संपादित किया गया — सर्वर संपादन बिंदु कॉन्फ़िगर नहीं है।'));
+      }
+
+      function openDelete(m) {
+        confirmPending = { type: 'delete', id: m.id };
+        confirmTitle.textContent = t('Delete message?', 'संदेश हटाएं?');
+        confirmBody.textContent = t('This will hide the message on your device. Server-side delete requires moderator rights.', 'यह संदेश आपके डिवाइस पर छिपा दिया जाएगा। सर्वर-साइड डिलीट के लिए मॉडरेटर अधिकार आवश्यक हैं।');
+        confirmModal.hidden = false;
+        confirmModal.setAttribute('aria-hidden', 'false');
+        confirmOk.focus();
+      }
+
+      function openReport(m) {
+        confirmPending = { type: 'report', id: m.id };
+        confirmTitle.textContent = t('Report message?', 'संदेश रिपोर्ट करें?');
+        confirmBody.textContent = t('A moderator will review this message.', 'मॉडरेटर इस संदेश की समीक्षा करेगा।');
+        confirmModal.hidden = false;
+        confirmModal.setAttribute('aria-hidden', 'false');
+        confirmOk.focus();
+      }
+
+      function closeConfirm() {
+        confirmModal.hidden = true;
+        confirmModal.setAttribute('aria-hidden', 'true');
+        confirmPending = null;
+      }
+
+      function doConfirm() {
+        if (!confirmPending) return;
+        var id = confirmPending.id;
+        if (confirmPending.type === 'delete') {
+          state.messages = state.messages.filter(function (m) { return String(m.localId || m.id) !== String(id); });
+          state.pending.forEach(function (p) { if (String(p.localId) === String(id) || String(p.msg.id) === String(id)) p.cancelled = true; });
+          closeConfirm();
+          render();
+          showToast(t('Message deleted locally.', 'संदेश स्थानीय रूप से हटा दिया गया।'));
+        } else if (confirmPending.type === 'report') {
+          closeConfirm();
+          if (window.AndroidBridge && typeof window.AndroidBridge.reportCommunityMessage === 'function') {
+            window.AndroidBridge.reportCommunityMessage('report_' + id, Number(id));
+          } else {
+            showToast(t('Report bridge unavailable.', 'रिपोर्ट ब्रिज उपलब्ध नहीं है।'));
+          }
+        }
       }
 
       function fetchGroups() {
-        state.loading = true;
-        state.error = '';
-        render();
+        state.loading = true; state.error = ''; render();
         if (window.AndroidBridge && typeof window.AndroidBridge.fetchCommunityGroups === 'function') {
           window.AndroidBridge.fetchCommunityGroups('portal_groups');
         } else {
@@ -408,11 +942,12 @@
 
       function fetchMessages() {
         if (!state.activeGroup) return;
-        state.loading = true;
-        state.error = '';
-        render();
+        state.loading = true; state.error = ''; render();
+        var cached = cacheGet(state.activeGroup.id);
+        if (cached) { state.messages = cached; render(); }
         if (window.AndroidBridge && typeof window.AndroidBridge.fetchCommunityMessages === 'function') {
-          window.AndroidBridge.fetchCommunityMessages('portal_msgs', Number(state.activeGroup.id || 0), 0, state.scope, '');
+          var parent = state.threadOf ? Number(state.threadOf) : 0;
+          window.AndroidBridge.fetchCommunityMessages('portal_msgs', Number(state.activeGroup.id || 0), parent, state.scope, '');
         } else {
           state.loading = false;
           state.error = t('Native community bridge unavailable.', 'नेटिव कम्युनिटी ब्रिज उपलब्ध नहीं है।');
@@ -442,7 +977,12 @@
           if (!data || data.ok === false) {
             state.error = (data && data.error) || t('Could not load messages.', 'संदेश लोड नहीं हो सके।');
           } else {
-            state.messages = Array.isArray(data.messages) ? data.messages : (Array.isArray(data.data) ? data.data : []);
+            var list = Array.isArray(data.messages) ? data.messages : (Array.isArray(data.data) ? data.data : []);
+            list.forEach(function (m) {
+              m.status = m.isMine === true ? 'sent' : 'read';
+            });
+            state.messages = list;
+            if (state.activeGroup) cacheSet(state.activeGroup.id, list);
           }
         } catch (e) {
           state.error = t('Invalid server response.', 'अमान्य सर्वर प्रतिक्रिया।');
@@ -451,19 +991,142 @@
       };
 
       window.onNativeCommunityMessageSent = function (_cb, raw) {
-        btnSend.disabled = false;
+        var localId = '';
+        try {
+          var mCb = String(_cb || '');
+          var prefix = 'msg_send_';
+          if (mCb.indexOf(prefix) === 0) localId = mCb.slice(prefix.length);
+        } catch (_) { /* ignore */ }
         try {
           var data = typeof raw === 'string' ? JSON.parse(raw) : raw;
           if (!data || data.ok === false) {
-            showToast((data && data.error) || t('Failed to send message.', 'संदेश भेजना विफल रहा।'));
+            failSendByLocalId(localId, (data && data.error) || t('Failed to send message.', 'संदेश भेजना विफल रहा।'));
             return;
           }
-          msgInput.value = '';
-          fetchMessages();
+          completeSendByLocalId(localId, data.message || {});
         } catch (e) {
-          fetchMessages();
+          failSendByLocalId(localId, t('Invalid server response.', 'अमान्य सर्वर प्रतिक्रिया।'));
         }
       };
+
+      window.onNativeCommunityMessageReported = function (_cb, raw) {
+        try {
+          var data = typeof raw === 'string' ? JSON.parse(raw) : raw;
+          showToast((data && data.ok) ? t('Reported to moderators.', 'मॉडरेटर्स को रिपोर्ट किया गया।') : t('Report failed.', 'रिपोर्ट विफल रही।'));
+        } catch (_) { showToast(t('Report sent.', 'रिपोर्ट भेज दी गई।')); }
+      };
+
+      function failSendByLocalId(localId, err) {
+        var entry = pendingFind(localId);
+        if (!entry) return;
+        entry.msg.status = 'failed';
+        entry.retries++;
+        showToast(err);
+        if (entry.cancelled) return;
+        if (entry.retries <= MAX_RETRIES) {
+          var delay = RETRY_DELAYS[Math.min(entry.retries - 1, RETRY_DELAYS.length - 1)];
+          entry.retryTimer = setTimeout(function () { retryEntry(entry); }, delay);
+        }
+        state.offline = true;
+        offlineIndicator.hidden = false;
+        render();
+      }
+
+      function completeSendByLocalId(localId, serverMsg) {
+        var entry = pendingFind(localId);
+        if (entry) {
+          if (entry.retryTimer) clearTimeout(entry.retryTimer);
+          var idx = state.pending.indexOf(entry);
+          if (idx >= 0) state.pending.splice(idx, 1);
+        }
+        var m = state.messages.find(function (x) { return x.localId === localId; });
+        if (m) {
+          Object.assign(m, { id: serverMsg.id || m.id, status: 'sent', localId: undefined, imageUrl: serverMsg.imageUrl || m.imageUrl, createdAt: serverMsg.createdAt || m.createdAt, progress: 100, safety: 'pass' });
+          if (serverMsg.imageUrl && m.imageUrl && String(m.imageUrl).indexOf('data:') === 0) {
+            incrementPhotoCount();
+          }
+        }
+        render();
+        flushPending();
+      }
+
+      function incrementPhotoCount() {
+        var stored = storageGet(photoDateKey(), null) || { date: photoDateKey(), count: 0 };
+        stored.count = (stored.count || 0) + 1;
+        storageSet(photoDateKey(), stored);
+        state.photosToday = stored.count;
+        refreshPhotoCounter();
+      }
+
+      function sendMessage(e) {
+        e.preventDefault();
+        var text = (msgInput.value || '').trim();
+        if (!text && !state.composeImage) return;
+        if (!state.activeGroup) return;
+        var now = Date.now();
+        if (now < state.slowModeUntil) {
+          showToast(t('Slow mode — wait before sending again.', 'धीमी गति — फिर से भेजने से पहले प्रतीक्षा करें।'));
+          return;
+        }
+        if (state.composeImage && state.composeImage.safety === 'block') {
+          showToast(t('Blocked by safety filter.', 'सुरक्षा फ़िल्टर द्वारा ब्लॉक किया गया।'));
+          return;
+        }
+        var parentId = state.replyTo ? state.replyTo.id : 0;
+        var localId = 'local_' + Date.now();
+        var nowStr = new Date().toISOString().replace(/T.*$/, ' ').replace(/\.\d+Z$/, '');
+        var optimistic = {
+          localId: localId, id: localId, content: text, imageUrl: state.composeImage ? state.composeImage.dataUrl : '',
+          createdAt: nowStr, parentMessageId: parentId || null, isMine: true, status: 'sending',
+          replyCount: 0, isDeleted: false, safety: state.composeImage ? state.composeImage.safety : 'pass', progress: 0
+        };
+        state.messages.push(optimistic);
+        state.pending.push({ localId: localId, msg: optimistic, retries: 0, cancelled: false, retryTimer: null });
+        state.replyTo = null;
+        replyContext.hidden = true;
+        state.editingId = null;
+        state.composeImage = null;
+        imagePreview.hidden = true;
+        previewImg.src = '';
+        msgInput.value = '';
+        btnSend.disabled = true;
+        state.slowModeUntil = now + SLOW_MODE_MS;
+        startSlowModeTimer();
+        render();
+        scrollToBottom();
+        sendViaBridge(optimistic);
+      }
+
+      function sendViaBridge(m) {
+        var img = m.imageUrl || '';
+        if (window.AndroidBridge && typeof window.AndroidBridge.sendCommunityMessage === 'function') {
+          window.AndroidBridge.sendCommunityMessage('msg_send_' + m.localId, Number(state.activeGroup.id || 0), m.content, m.parentMessageId || 0, img || '');
+        } else {
+          failSendByLocalId(m.localId, t('Native community bridge unavailable.', 'नेटिव कम्युनिटी ब्रिज उपलब्ध नहीं है।'));
+        }
+      }
+
+      function retryEntry(entry) {
+        if (entry.cancelled) return;
+        entry.msg.status = 'sending';
+        render();
+        sendViaBridge(entry.msg);
+      }
+
+      function flushPending() {
+        var next = state.pending.find(function (p) { return !p.cancelled && p.msg.status === 'failed'; });
+        if (next) retryEntry(next);
+      }
+
+      function startSlowModeTimer() {
+        if (Date.now() >= state.slowModeUntil) { slowModeEl.hidden = true; return; }
+        slowModeEl.hidden = false;
+        window._smTimer = setInterval(function () {
+          var left = Math.ceil((state.slowModeUntil - Date.now()) / 1000);
+          if (left <= 0) { slowModeEl.hidden = true; clearInterval(window._smTimer); btnSend.disabled = !(msgInput.value.trim() || state.composeImage); slowModeSecs.textContent = '0'; return; }
+          slowModeSecs.textContent = left;
+        }, 1000);
+      }
 
       window.communityPageLoaded = function () {
         if (state.view === 'chat' && state.activeGroup) fetchMessages();
@@ -471,8 +1134,10 @@
       };
 
       btnBack.onclick = function () {
+        if (state.threadOf) { state.threadOf = null; fetchMessages(); return; }
         state.view = 'groups';
         state.activeGroup = null;
+        state.threadOf = null;
         state.error = '';
         render();
         if (!state.groups.length) fetchGroups();
@@ -485,25 +1150,69 @@
 
       scopeBar.querySelectorAll('.pill').forEach(function (pill) {
         pill.onclick = function () {
-          scopeBar.querySelectorAll('.pill').forEach(function (p) { p.classList.remove('active'); });
-          pill.classList.add('active');
+          scopeBar.querySelectorAll('.pill').forEach(function (p) { p.classList.remove('active'); p.setAttribute('aria-pressed', 'false'); });
+          pill.classList.add('active'); pill.setAttribute('aria-pressed', 'true');
           state.scope = pill.getAttribute('data-scope') || 'all';
           fetchMessages();
         };
       });
 
-      composer.onsubmit = function (e) {
-        e.preventDefault();
-        var text = (msgInput.value || '').trim();
-        if (!text || !state.activeGroup) return;
-        btnSend.disabled = true;
-        if (window.AndroidBridge && typeof window.AndroidBridge.sendCommunityMessage === 'function') {
-          window.AndroidBridge.sendCommunityMessage('portal_send', Number(state.activeGroup.id || 0), text, 0, '');
-        } else {
-          btnSend.disabled = false;
-        }
+      composer.onsubmit = sendMessage;
+
+      btnRemoveReply.onclick = removeReply;
+
+      btnRemovePreview.onclick = function () {
+        state.composeImage = null;
+        imagePreview.hidden = true;
+        previewImg.src = '';
+        btnSend.disabled = !(msgInput.value.trim()) || Date.now() < state.slowModeUntil;
+        render();
       };
 
+      btnEmoji.onclick = function () {
+        showToast(t('Emoji panel not available in this build.', 'इस बिल्ड में इमोजी पैनल उपलब्ध नहीं है।'));
+      };
+
+      msgInput.oninput = function () {
+        btnSend.disabled = Date.now() < state.slowModeUntil || (!msgInput.value.trim() && !state.composeImage);
+      };
+
+      fileImage.onchange = function () {
+        var file = fileImage.files && fileImage.files[0];
+        if (!file) return;
+        if (file.size > IMAGE_MAX_BYTES) {
+          showToast(t('Image too large (max 8 MB).', 'तस्वीर बहुत बड़ी है (अधिकतम 8 MB)।'));
+          fileImage.value = '';
+          return;
+        }
+        var safety = safetyCheckFile(file);
+        var reader = new FileReader();
+        reader.onload = function () {
+          state.composeImage = { dataUrl: reader.result, name: file.name, type: file.type, size: file.size, safety: safety, progress: 0 };
+          previewImg.src = reader.result;
+          previewSize.textContent = (file.size / 1024).toFixed(0) + ' KB';
+          previewSafety.textContent = safety === 'pass' ? t('Safe', 'सुरक्षित') : safety === 'blur' ? t('Review needed', 'समीक्षा आवश्यक') : t('Blocked', 'ब्लॉक किया गया');
+          previewSafety.className = 'safety-badge ' + safety;
+          imagePreview.hidden = false;
+          btnSend.disabled = false;
+          render();
+        };
+        reader.readAsDataURL(file);
+      };
+
+      function safetyCheckFile(file) {
+        var name = file.name.toLowerCase();
+        if (/\b(nude|porn|xxx|nsfw|weapon|bomb|gore|sex)\b/.test(name)) return 'block';
+        if (file.size > 2 * 1024 * 1024) return 'blur';
+        return 'pass';
+      }
+
+      confirmCancel.onclick = closeConfirm;
+      confirmOk.onclick = doConfirm;
+      confirmModal.onclick = function (e) { if (e.target === confirmModal) closeConfirm(); };
+
+      pruneCache();
+      refreshPhotoCounter();
       fetchGroups();
     })();
   </script>

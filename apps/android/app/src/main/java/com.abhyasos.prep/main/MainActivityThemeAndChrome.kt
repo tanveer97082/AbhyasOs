@@ -378,7 +378,12 @@ internal fun MainActivity.updateTopBarVisibility() {
     binding.topAppBar.btnAdminTopDemo.visibility = adminActionsVis
     binding.topAppBar.btnAdminTopRefresh.visibility = adminActionsVis
     binding.topAppBar.btnAdminTopSignOut.visibility = adminActionsVis
-    binding.topAppBar.btnQuickThemeToggle.visibility = View.GONE
+    // Chrome toggles: reachable from the top bar whenever it is shown. The theme
+    // toggle is gated behind the theme_picker flag (same gate as its click
+    // handler in MainActivityTopBarAndVoice.setupTopBar).
+    binding.topAppBar.btnToggleFloatingAi.visibility = if (showTopBar) View.VISIBLE else View.GONE
+    binding.topAppBar.btnQuickThemeToggle.visibility =
+        if (showTopBar && AppPreferences.isFeatureEnabledCached(this, "theme_picker")) View.VISIBLE else View.GONE
     binding.topAppBar.btnOpenSettings.visibility = View.GONE
     // Role-gated essential top bar actions (Google auth, Download APK, Settings).
     refreshTopBarActionVisibility()
@@ -558,10 +563,17 @@ internal fun MainActivity.setupBackHandler() {
                     updateBackCallbackState()
                 }
                 isExamModeActive && !isFinishing && !isDestroyed -> {
-                    testsWebView?.evaluateJavascript(
-                        "if (window.onNativeExamBackPressed) window.onNativeExamBackPressed();",
-                        null
-                    )
+                    // A bare immersive exam lock (no live web test) needs a native
+                    // exit confirmation so the guard is not dropped by an accidental
+                    // back tap; an active CBT/team test confirms exit via the portal itself.
+                    if (isExamLockActive && testsWebView == null) {
+                        this@setupBackHandler.confirmExitExamLock()
+                    } else {
+                        testsWebView?.evaluateJavascript(
+                            "if (window.onNativeExamBackPressed) window.onNativeExamBackPressed();",
+                            null
+                        )
+                    }
                 }
                 isFullScreenReading -> toggleFullScreenReadingMode(false)
                 binding.notesReaderStage.chapterSearchBar.visibility == View.VISIBLE -> closeChapterSearchBar()

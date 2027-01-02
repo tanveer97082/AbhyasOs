@@ -16,7 +16,7 @@
         android:id="@+id/updateReadyBanner"
         layout="@layout/include_main_update_banner" />
 
-    <!-- Primary 4-Tab Viewport Container -->
+    <!-- Primary 5-Tab Viewport Container -->
     <FrameLayout
         android:id="@+id/tabContentContainer"
         android:layout_width="match_parent"
@@ -66,6 +66,7 @@
                     android:layout_height="48dp"
                     android:layout_marginEnd="6dp"
                     android:layout_weight="1"
+                    android:contentDescription="@string/tab_mode_a4_notes"
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     android:minWidth="0dp"
@@ -84,6 +85,7 @@
                     android:layout_width="0dp"
                     android:layout_height="48dp"
                     android:layout_weight="1"
+                    android:contentDescription="@string/tab_mode_ebooks"
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     android:minWidth="0dp"

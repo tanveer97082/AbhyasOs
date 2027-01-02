@@ -328,7 +328,7 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     var nightInvert = AppPreferences.isDarkThemeActive(this)
     var chromeVisible = true
 
-    val isEn = true
+    val isEn = printState.studyMedium == StudyMedium.ENGLISH
     val themeKey = AppPreferences.getResolvedThemeKey(this)
     val pal = resolveNativeThemePalette()
     val displayTitle = resolveEbookDisplayTitle(ebookId)
@@ -462,7 +462,9 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
             marginEnd = dp(8)
         }
     }
-    val btnPrev = makeCircleBtn("◀", wDp = 32, hDp = 34, textSp = 12f)
+    val btnPrev = makeCircleBtn("◀", wDp = 32, hDp = 34, textSp = 12f).apply {
+        contentDescription = if (isEn) "Previous page" else "पिछला पेज"
+    }
     val pageIndicatorTv = TextView(this).apply {
         text = "1 / $totalPages"
         setTextColor(pal.primaryInk)
@@ -473,7 +475,9 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
         isFocusable = true
         setPadding(dp(6), dp(4), dp(6), dp(4))
     }
-    val btnNext = makeCircleBtn("▶", wDp = 32, hDp = 34, textSp = 12f)
+    val btnNext = makeCircleBtn("▶", wDp = 32, hDp = 34, textSp = 12f).apply {
+        contentDescription = if (isEn) "Next page" else "अगला पेज"
+    }
     val divider1 = View(this).apply {
         setBackgroundColor(pal.borderColor)
         layoutParams = LinearLayout.LayoutParams(dp(1).coerceAtLeast(1), dp(20)).apply {
@@ -491,7 +495,9 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
             marginEnd = dp(5)
         }
     }
-    val btnZoomOut = makeCircleBtn("−", wDp = 30, hDp = 34, textSp = 15f)
+    val btnZoomOut = makeCircleBtn("−", wDp = 30, hDp = 34, textSp = 15f).apply {
+        contentDescription = if (isEn) "Zoom out" else "ज़ूम घटाएं"
+    }
     val zoomPctTv = TextView(this).apply {
         text = "100%"
         setTextColor(pal.primaryInk)
@@ -503,7 +509,9 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
         minWidth = dp(42)
         setPadding(dp(2), dp(4), dp(2), dp(4))
     }
-    val btnZoomIn = makeCircleBtn("+", wDp = 30, hDp = 34, textSp = 15f)
+    val btnZoomIn = makeCircleBtn("+", wDp = 30, hDp = 34, textSp = 15f).apply {
+        contentDescription = if (isEn) "Zoom in" else "ज़ूम बढ़ाएं"
+    }
 
     bottomPill.addView(btnPrev)
     bottomPill.addView(pageIndicatorTv)
@@ -520,7 +528,9 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
 
     fun updateChromeControlsUi() {
         pageIndicatorTv.text = "${currentPage + 1} / $totalPages"
+        pageIndicatorTv.contentDescription = "Page ${currentPage + 1} of $totalPages"
         zoomPctTv.text = "${(zoomFactor * 100).roundToInt()}%"
+        zoomPctTv.contentDescription = "${(zoomFactor * 100).roundToInt()}% zoom"
         btnPrev.isEnabled = currentPage > 0
         btnPrev.alpha = if (btnPrev.isEnabled) 1f else 0.4f
         btnNext.isEnabled = currentPage < totalPages - 1
@@ -586,6 +596,7 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
                 currentBmp = displayBmp
                 pageImage.setImageBitmap(displayBmp)
                 pageImage.colorFilter = null
+                pageImage.contentDescription = "Page ${safePage + 1} of $totalPages"
                 pageImage.layoutParams = FrameLayout.LayoutParams(
                     if (fitWidth) FrameLayout.LayoutParams.MATCH_PARENT else displayW,
                     FrameLayout.LayoutParams.WRAP_CONTENT

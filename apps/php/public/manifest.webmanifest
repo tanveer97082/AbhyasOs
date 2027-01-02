@@ -92,5 +92,20 @@
     }
   ],
   "categories": ["education", "reference", "student"],
-  "screenshots": []
+  "screenshots": [
+    {
+      "src": "/docs/store-screenshots/AbhyasOS_Web_Dashboard.png",
+      "sizes": "1280x820",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "AbhyasOS dashboard on desktop"
+    },
+    {
+      "src": "/docs/store-screenshots/AbhyasOS_Web_Mobile.png",
+      "sizes": "412x915",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "AbhyasOS on mobile"
+    }
+  ]
 }

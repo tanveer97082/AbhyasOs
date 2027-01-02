@@ -5,7 +5,9 @@ use App\Support\Http;
 use App\Support\SessionService;
 
 $next = trim((string) ($_GET['next'] ?? ''));
-if ($next !== '' && !str_starts_with($next, '/')) {
+// Restrict `next` to same-origin relative paths only: reject protocol-relative (//evil.com),
+// absolute URLs (http://...), and any scheme. Allow only safe path characters.
+if ($next !== '' && (!str_starts_with($next, '/') || str_starts_with($next, '//') || preg_match('#^[a-zA-Z0-9_?=&/\.\-]*$#', $next) !== 1)) {
     $next = '';
 }
 ?>
@@ -127,9 +129,11 @@ if ($next !== '' && !str_starts_with($next, '/')) {
     }
     show('', 'secondary');
     var fd = new FormData(form);
+    var csrfInput = form.querySelector('input[name="csrf_token"]');
     var payload = {
       email: fd.get('email'),
-      password: fd.get('password')
+      password: fd.get('password'),
+      csrf_token: csrfInput ? csrfInput.value : ''
     };
     if (submitBtn) submitBtn.disabled = true;
     fetch('/api/auth/login', {

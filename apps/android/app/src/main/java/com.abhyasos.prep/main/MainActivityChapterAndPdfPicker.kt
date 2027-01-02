@@ -49,8 +49,8 @@ internal fun MainActivity.getTopicsForChapter(subjectId: String, chapterId: Int)
 internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = "book") {
     val hostActivity = this
     val summary = activeSubjectSummary ?: return
-    val isEn = true
-    val isUrdu = summary.id == "urdu"
+    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val isUrdu = AppPreferences.baseSubjectIdOf(summary.id) == "urdu"
     val useEnSub = !isUrdu && (summary.id == "english" || (isEn && AppPreferences.supportsMediumToggle(summary.id)))
     val subName = when {
         isUrdu -> summary.nameHindi
@@ -168,6 +168,7 @@ internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = 
         minWidth = 0
         setPadding(d(10), 0, d(10), 0)
         maxLines = 1
+        contentDescription = if (isEn) "Generate and download A4 PDF" else "A4 PDF बनाएं और डाउनलोड करें"
         layoutParams = LinearLayout.LayoutParams(0, d(42), 1.45f).apply { marginEnd = d(8) }
     }
     val btnSharePdf = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
@@ -182,6 +183,7 @@ internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = 
         minWidth = 0
         setPadding(d(10), 0, d(10), 0)
         maxLines = 1
+        contentDescription = if (isEn) "Share notes PDF" else "नोट्स PDF शेयर करें"
         layoutParams = LinearLayout.LayoutParams(0, d(42), 0.9f)
     }
     footer.addView(btnGenerateDownload)
@@ -294,6 +296,7 @@ internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = 
                 }
                 val cb = CheckBox(this).apply {
                     isChecked = isCheckedU
+                    contentDescription = uTitle
                     buttonTintList = ColorStateList.valueOf(brandInk)
                     setOnCheckedChangeListener { _, checked ->
                         if (checked) selectedUnitIds.add(u.id) else selectedUnitIds.remove(u.id)

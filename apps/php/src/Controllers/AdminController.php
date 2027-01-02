@@ -342,41 +342,73 @@ final class AdminController
     public function adminExamCreate(): never
     {
         $actor = RoleMiddleware::requireCan('exams.manage');
+        SessionService::verifyCsrfForMutation();
         $data = Http::jsonDecode();
 
+        $id = trim((string) ($data['id'] ?? ''));
+        if ($id === '' || !preg_match('/^[A-Za-z0-9_\-]{3,64}$/', $id)) {
+            Http::error('Invalid exam ID. Use 3-64 alphanumeric characters, underscores, or hyphens.', 400);
+        }
+        $title = trim((string) ($data['title'] ?? ''));
+        if ($title === '') {
+            Http::error('Exam title is required.', 400);
+        }
+        $date = trim((string) ($data['date'] ?? ''));
+        if ($date !== '' && !preg_match('/^\d{4}-\d{2}-\d{2}$/', $date)) {
+            Http::error('Invalid date format. Use YYYY-MM-DD.', 400);
+        }
+
         $allowedTypes = ['board', 'competitive', 'school'];
-        $type = $data['type'] ?? '';
+        $type = trim((string) ($data['type'] ?? ''));
         if (!in_array($type, $allowedTypes)) {
             Http::error('Invalid exam type.', 400);
         }
 
+        // Uniqueness check
         $pdo = Database::pdo();
+        $existing = $pdo->prepare('SELECT id FROM exams WHERE id = ? LIMIT 1');
+        $existing->execute([$id]);
+        if ($existing->fetchColumn() !== false) {
+            Http::error('Exam ID already exists.', 409);
+        }
+
         $nowExpr = Database::driver() === 'mysql' ? 'NOW()' : "datetime('now')";
         $stmt = $pdo->prepare(
             "INSERT INTO exams (id, title, title_hi, date, subject, type, classes, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, {$nowExpr}, {$nowExpr})"
         );
         $classesJson = json_encode($data['classes'] ?? []);
         $stmt->execute([
-            $data['id'],
-            $data['title'] ?? '',
-            $data['titleHi'] ?? '',
-            $data['date'] ?? '',
-            $data['subject'] ?? '',
+            $id,
+            $title,
+            trim((string) ($data['titleHi'] ?? '')),
+            $date,
+            trim((string) ($data['subject'] ?? '')),
             $type,
             $classesJson,
         ]);
 
-        Http::json(['success' => true, 'id' => $data['id']]);
+        Http::json(['success' => true, 'id' => $id]);
     }
 
     public function adminExamUpdate(): never
     {
         $actor = RoleMiddleware::requireCan('exams.manage');
+        SessionService::verifyCsrfForMutation();
         $data = Http::jsonDecode();
-        $id = $data['id'] ?? '';
+        $id = trim((string) ($data['id'] ?? ''));
 
-        if (!$id) {
-            Http::error('Exam ID required', 400);
+        if (!$id || !preg_match('/^[A-Za-z0-9_\-]{3,64}$/', $id)) {
+            Http::error('Invalid exam ID.', 400);
+        }
+
+        $allowedTypes = ['board', 'competitive', 'school'];
+        $type = trim((string) ($data['type'] ?? ''));
+        if (!in_array($type, $allowedTypes)) {
+            Http::error('Invalid exam type.', 400);
+        }
+        $date = trim((string) ($data['date'] ?? ''));
+        if ($date !== '' && !preg_match('/^\d{4}-\d{2}-\d{2}$/', $date)) {
+            Http::error('Invalid date format. Use YYYY-MM-DD.', 400);
         }
 
         $pdo = Database::pdo();
@@ -387,11 +419,11 @@ final class AdminController
 
         $classesJson = json_encode($data['classes'] ?? []);
         $stmt->execute([
-            $data['title'] ?? '',
-            $data['titleHi'] ?? '',
-            $data['date'] ?? '',
-            $data['subject'] ?? '',
-            $data['type'] ?? '',
+            trim((string) ($data['title'] ?? '')),
+            trim((string) ($data['titleHi'] ?? '')),
+            $date,
+            trim((string) ($data['subject'] ?? '')),
+            $type,
             $classesJson,
             $id,
         ]);
@@ -402,16 +434,21 @@ final class AdminController
     public function adminExamDelete(): never
     {
         $actor = RoleMiddleware::requireCan('exams.manage');
+        SessionService::verifyCsrfForMutation();
         $data = Http::jsonDecode();
-        $id = $data['id'] ?? '';
+        $id = trim((string) ($data['id'] ?? ''));
 
-        if (!$id) {
-            Http::error('Exam ID required', 400);
+        if (!$id || !preg_match('/^[A-Za-z0-9_\-]{3,64}$/', $id)) {
+            Http::error('Invalid exam ID.', 400);
         }
 
         $pdo = Database::pdo();
         $stmt = $pdo->prepare('DELETE FROM exams WHERE id = ?');
         $stmt->execute([$id]);
+
+        if ($stmt->rowCount() === 0) {
+            Http::error('Exam not found.', 404);
+        }
 
         Http::json(['success' => true]);
     }

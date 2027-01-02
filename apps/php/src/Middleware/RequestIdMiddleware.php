@@ -31,7 +31,13 @@ final class RequestIdMiddleware
     public static function resolve(): string
     {
         $incoming = Http::header(self::HEADER);
-        $requestId = $incoming !== '' ? $incoming : Http::uuidV4();
+        // Validate incoming request ID to prevent CRLF/header injection.
+        // Only allow UUID v4 or alphanumeric+hyphen strings.
+        if ($incoming !== '' && preg_match('/^[A-Za-z0-9\-]{1,128}$/', $incoming) === 1) {
+            $requestId = $incoming;
+        } else {
+            $requestId = Http::uuidV4();
+        }
         RequestLogger::setRequestId($requestId);
         return $requestId;
     }

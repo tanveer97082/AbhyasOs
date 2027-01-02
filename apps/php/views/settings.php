@@ -370,7 +370,7 @@ foreach (Catalog::all() as $cItem) {
                       </linearGradient>
                     </defs>
                     <circle cx="20" cy="20" r="19" fill="url(#av-g-<?= Http::esc($av['id']) ?>)" />
-                    <g color="<?= Http::esc($av['fg']) ?>"><?= $av['glyph'] ?></g>
+                    <g color="<?= Http::esc($av['fg']) ?>"><?= Http::esc($av['glyph']) ?></g>
                   </svg>
                   <span><?= Http::esc($av['labelEn']) ?></span>
                 </button>

@@ -19,7 +19,7 @@ The PHP portal has solid foundations (defer on scripts, `display=swap` on Google
 1. **The service worker is never registered** — `sw.js` exists but no `navigator.serviceWorker.register()` call exists in any view, so offline caching and precaching never activate.
 2. **Render-blocking CSS with no critical CSS** — `tokens.css` + `app.css` block first paint; nothing is inlined or preloaded.
 3. **Multiple bundles over 200KB** — `admin.js` (482KB) and `katex.min.js` (275KB) exceed the 200KB single-bundle threshold.
-4. **Unoptimised images** — `abhyasos-logo-1024.png` is 553KB; no WebP/AVIF, no `loading="lazy"`, no `srcset`.
+4. **Unoptimised images** — root logos were reduced to `abhyasos-logo-512.svg` (1.9 KB) and WebP fallbacks; no `loading="lazy"`/`srcset` on remaining PNGs.
 5. **No `<link rel=preload>`** for critical CSS, fonts, or JS anywhere.
 6. **Android WebView portal** ships 41 JS source modules + 13 CSS files (built into multi-hundred-KB bundles), loaded sequentially with `async = false` in `portal_loader.js`.
 
@@ -64,8 +64,8 @@ The PHP portal has solid foundations (defer on scripts, `display=swap` on Google
 
 | # | File | Line | Severity | Type | Description | Recommended Fix |
 |---|------|------|----------|------|-------------|-----------------|
-| 3.1 | `/abhyasos-logo-1024.png` | N/A | Critical | Image | 553 KB PNG logo at repo root (not in `public/`, but present as an asset source). No WebP/AVIF alternative. | Convert to WebP/AVIF; serve an SVG (a 512 SVG already exists at 1.8 KB) or a properly sized WebP (< 50 KB). |
-| 3.2 | `/abhyasos-logo-2048.png` | N/A | High | Image | 1.8 MB PNG logo — vastly oversized for any web use. | Replace with SVG or ≤ 512 px WebP. |
+| 3.1 | `/abhyasos-logo-512.svg` | N/A | Low | Image | 1.9 KB SVG logo at repo root; root 1024/2048 PNGs deleted, WebP (22 KB) fallback exists. | Already resolved — SVG (1.9 KB) and WebP (22 KB) fallbacks exist; root 1024/2048 PNGs deleted. |
+| 3.2 | `/abhyasos-logo-2048.png` | N/A | Low | Image | Deleted — 1.8 MB root PNG logo no longer exists; SVG (1.9 KB) and WebP (22 KB) fallbacks exist. | Resolved — file deleted; use `abhyasos-logo-512.svg` or WebP fallback instead. |
 | 3.3 | `/abhyasos-logo-512.png` | N/A | High | Image | 173 KB PNG logo. | Convert to WebP or use the existing SVG. |
 | 3.4 | `apps/php/public/icons/icon-512.png` | N/A | Medium | Image | 173 KB PWA icon (PNG). | Add WebP/AVIF variants. |
 | 3.5 | `apps/php/public/icons/icon-maskable-512.png` | N/A | Medium | Image | 148 KB maskable icon (PNG). | Add WebP variant. |
@@ -185,7 +185,7 @@ The PHP portal has solid foundations (defer on scripts, `display=swap` on Google
 2. **Align SW precache URLs with dist paths** in `sw.js` (High — precaching misses actual assets).
 3. **Inline critical CSS** and defer `app.css` (Critical — first paint blocked by 82 KB external CSS).
 4. **Split `admin.js` (482 KB) and `katex.min.js` (275 KB)** — load KaTeX only on math pages (High — over 200KB bundles).
-5. **Optimise `abhyasos-logo-1024.png` (553 KB)** → SVG/WebP (Critical — largest single image).
+5. **Resolved** — `abhyasos-logo-1024.png` (553 KB) deleted; replaced by `abhyasos-logo-512.svg` (1.9 KB) and WebP fallback (no longer a current problem).
 6. **Add `<link rel=preload>`** for critical CSS, `core.js`, and the Urdu font (High).
 7. **Add `preconnect` for `accounts.google.com` and `www.gstatic.com`** (Medium).
 8. **Android portal:** parallelise/lazy-load the 41 JS modules and split the 412 KB monolithic CSS (Critical for WebView startup).

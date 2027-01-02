@@ -211,16 +211,16 @@ internal fun SettingsActivity.addOwnerPanelReviewWorkflowSection(
     }
     root.addView(tvRwHint)
 
-    val etRwClass = EditText(this).apply { hint = "Class (e.g. class12)"; setText("class12"); setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()) }
-    val etRwSubject = EditText(this).apply { hint = "Subject (e.g. physics)"; setText("physics"); setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()) }
-    val etRwChapter = EditText(this).apply { hint = "Chapter ID"; setText("1"); setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()); inputType = android.text.InputType.TYPE_CLASS_NUMBER }
+    val etRwClass = EditText(this).apply { hint = "Class (e.g. class12)"; setText("class12"); setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()) }
+    val etRwSubject = EditText(this).apply { hint = "Subject (e.g. physics)"; setText("physics"); setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()) }
+    val etRwChapter = EditText(this).apply { hint = "Chapter ID"; setText("1"); setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()); inputType = android.text.InputType.TYPE_CLASS_NUMBER }
     root.addView(etRwClass)
     root.addView(etRwSubject)
     root.addView(etRwChapter)
 
     // Reviewer assignment
-    val etRwReviewerId = EditText(this).apply { hint = "Reviewer ID (e.g. mentor_01)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()) }
-    val etRwReviewerName = EditText(this).apply { hint = "Reviewer Name (e.g. Mr. Sharma)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()) }
+    val etRwReviewerId = EditText(this).apply { hint = "Reviewer ID (e.g. mentor_01)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()) }
+    val etRwReviewerName = EditText(this).apply { hint = "Reviewer Name (e.g. Mr. Sharma)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()) }
     val btnRwAssign = MaterialButton(this).apply { text = "👤 Assign Reviewer"; isAllCaps = false }
     btnRwAssign.setOnClickListener { view ->
         val btn = view as MaterialButton
@@ -242,8 +242,8 @@ internal fun SettingsActivity.addOwnerPanelReviewWorkflowSection(
     root.addView(btnRwAssign)
 
     // Review comment
-    val etRwComment = EditText(this).apply { hint = "Review Comment"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()) }
-    val etRwCommentReviewerId = EditText(this).apply { hint = "Reviewer ID"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()) }
+    val etRwComment = EditText(this).apply { hint = "Review Comment"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()) }
+    val etRwCommentReviewerId = EditText(this).apply { hint = "Reviewer ID"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()) }
     val btnRwComment = MaterialButton(this).apply { text = "💬 Add Review Comment"; isAllCaps = false }
     btnRwComment.setOnClickListener { view ->
         val btn = view as MaterialButton
@@ -270,7 +270,7 @@ internal fun SettingsActivity.addOwnerPanelReviewWorkflowSection(
             listOf("draft", "in-review", "approved", "published", "scheduled", "archived", "trash"))
         contentDescription = "Select chapter status"
     }
-    val etRwChangeSummary = EditText(this).apply { hint = "Change Summary (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()) }
+    val etRwChangeSummary = EditText(this).apply { hint = "Change Summary (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()) }
     val btnRwTransition = MaterialButton(this).apply { text = "🔄 Transition Status"; isAllCaps = false }
     btnRwTransition.setOnClickListener { view ->
         val btn = view as MaterialButton
@@ -293,7 +293,7 @@ internal fun SettingsActivity.addOwnerPanelReviewWorkflowSection(
     root.addView(btnRwTransition)
 
     // Schedule publish
-    val etRwPublishAt = EditText(this).apply { hint = "Publish At (ISO-8601, e.g. 2027-01-15T10:00:00Z)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((40 * dp).toInt()) }
+    val etRwPublishAt = EditText(this).apply { hint = "Publish At (ISO-8601, e.g. 2027-01-15T10:00:00Z)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f); setMinHeight((48 * dp).toInt()) }
     val btnRwSchedule = MaterialButton(this).apply { text = "📅 Schedule Publish"; isAllCaps = false }
     btnRwSchedule.setOnClickListener { view ->
         val btn = view as MaterialButton
@@ -321,18 +321,25 @@ internal fun SettingsActivity.addOwnerPanelReviewWorkflowSection(
     val btnRwUnpublish = MaterialButton(this).apply { text = "⏹ Unpublish"; isAllCaps = false }
     btnRwUnpublish.setOnClickListener { view ->
         val btn = view as MaterialButton
-        btn.isEnabled = false
-        Toast.makeText(hostActivity, "Unpublishing…", Toast.LENGTH_SHORT).show()
-        lifecycleScope.launch {
-            try {
-                val res = AdminPanelManager.unpublishReview(
-                    hostActivity, etRwClass.text.toString(), etRwSubject.text.toString(),
-                    etRwChapter.text.toString().toIntOrNull() ?: 1,
-                    spRwUnpublish.selectedItem.toString()
-                )
-                Toast.makeText(hostActivity, if (res.isSuccess) "Unpublished." else "Failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_LONG).show()
-            } finally { hostActivity.runOnUiThread { btn.isEnabled = true } }
-        }
+        MaterialAlertDialogBuilder(hostActivity)
+            .setTitle("⏹ Unpublish Chapter?")
+            .setMessage("This will set the chapter to ${spRwUnpublish.selectedItem} and hide it from students.")
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Unpublish") { _, _ ->
+                btn.isEnabled = false
+                Toast.makeText(hostActivity, "Unpublishing…", Toast.LENGTH_SHORT).show()
+                lifecycleScope.launch {
+                    try {
+                        val res = AdminPanelManager.unpublishReview(
+                            hostActivity, etRwClass.text.toString(), etRwSubject.text.toString(),
+                            etRwChapter.text.toString().toIntOrNull() ?: 1,
+                            spRwUnpublish.selectedItem.toString()
+                        )
+                        Toast.makeText(hostActivity, if (res.isSuccess) "Unpublished." else "Failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_LONG).show()
+                    } finally { hostActivity.runOnUiThread { btn.isEnabled = true } }
+                }
+            }
+            .show()
     }
     root.addView(spRwUnpublish)
     root.addView(btnRwUnpublish)

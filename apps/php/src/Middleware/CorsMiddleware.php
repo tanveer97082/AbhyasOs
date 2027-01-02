@@ -48,11 +48,17 @@ final class CorsMiddleware
             }
         }
 
-        // Allow same-origin requests dynamically (including reverse-proxy HTTPS via Nginx)
+        // Allow same-origin requests dynamically (including reverse-proxy HTTPS via Nginx).
+        // Only allow when the Host header matches a known safe pattern and the
+        // scheme matches the actual request scheme to prevent Host header spoofing.
         $host = trim((string) ($_SERVER['HTTP_HOST'] ?? ''));
+        $requestScheme = \App\Support\SessionService::isHttps() ? 'https' : 'http';
         if ($host !== '' && preg_match('/^[a-zA-Z0-9.\-:]+$/', $host) === 1) {
-            $scheme = \App\Support\SessionService::isHttps() ? 'https' : 'http';
-            $list[] = "{$scheme}://{$host}";
+            // Only add same-origin if the request Origin matches our computed scheme+host.
+            $sameOrigin = "{$requestScheme}://{$host}";
+            if ($origin === $sameOrigin) {
+                $list[] = $sameOrigin;
+            }
         }
 
         return array_values(array_unique($list));

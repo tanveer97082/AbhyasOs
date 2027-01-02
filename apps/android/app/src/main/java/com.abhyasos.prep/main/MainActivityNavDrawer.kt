@@ -58,7 +58,9 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
         else -> hasStaffConsoleAccess && effectiveRole !in setOf("student", "topper")
     }
 
-    if (!isAdminDrawerActive && dashboardWebViewReady && !isFinishing && !isDestroyed) {
+    // Always close portal modals when the drawer opens so no modal leaks out
+    // from behind the drawer, for both student and admin drawers.
+    if (dashboardWebViewReady && !isFinishing && !isDestroyed) {
         dashboardWebView?.evaluateJavascript(
             "if (window.closeAllPortalModals) { window.closeAllPortalModals(); if (window.refreshDashboard) window.refreshDashboard(); }",
             null
@@ -569,7 +571,7 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
                 setTextColor(accentInk)
                 strokeColor = ColorStateList.valueOf(accentInk)
-                minHeight = (44 * dp).roundToInt()
+                minHeight = (48 * dp).roundToInt()
                 layoutParams = LinearLayout.LayoutParams(
                     LinearLayout.LayoutParams.MATCH_PARENT,
                     LinearLayout.LayoutParams.WRAP_CONTENT
@@ -720,8 +722,7 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
                     subtitle = resources.getString(R.string.drawer_item_sign_out_sub)
                 ) {
                     dialog.dismiss()
-                    hostActivity.lifecycleScope.launch { GoogleSignInManager.signOut(hostActivity) }
-                    Toast.makeText(hostActivity, "Signed out / साइन आउट हो गया", Toast.LENGTH_SHORT).show()
+                    hostActivity.performSignOut()
                 }
             )
         }
@@ -763,6 +764,7 @@ internal fun MainActivity.showNavigationDrawerDialog(forceMode: String? = null) 
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.2f)
         })
         val swAi = SwitchMaterial(this).apply {
+            contentDescription = if (isEn) "AI Tutor Bubble" else "AI ट्यूटर बबल"
             isChecked = AppPreferences.isFloatingAiBubbleEnabled(hostActivity) || FloatingAiTutorService.isRunning
             thumbTintList = ColorStateList.valueOf(accentInk)
             trackTintList = ColorStateList.valueOf(Color.argb(72, Color.red(accentInk), Color.green(accentInk), Color.blue(accentInk)))

@@ -157,9 +157,31 @@ final class TimetableController
     public function delete(string $id): never
     {
         RoleMiddleware::requireStaff();
+        RateLimitMiddleware::check('timetable_delete', 20);
+        $user = AuthMiddleware::requireUser();
+        $userId = (int) ($user['id'] ?? 0);
+        $userRole = (string) ($user['role'] ?? '');
         $pdo = Database::pdo();
+
+        // Check ownership: only the teacher who created the entry (or super_admin) can delete
+        $stmt = $pdo->prepare('SELECT teacher_id FROM timetable WHERE id = :id LIMIT 1');
+        $stmt->execute([':id' => (int) $id]);
+        $row = $stmt->fetch();
+        if (!is_array($row)) {
+            Http::error('Timetable entry not found.', 404);
+        }
+        $teacherId = (int) ($row['teacher_id'] ?? 0);
+
+        if ($userRole !== 'super_admin' && $teacherId > 0 && $teacherId !== $userId) {
+            Http::error('You are not authorized to delete this timetable entry.', 403);
+        }
+
         $stmt = $pdo->prepare('DELETE FROM timetable WHERE id = :id');
         $stmt->execute([':id' => (int) $id]);
+
+        if ($stmt->rowCount() === 0) {
+            Http::error('Timetable entry not found.', 404);
+        }
 
         Http::json(['ok' => true, 'message' => 'Timetable entry deleted.']);
     }

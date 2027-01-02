@@ -6,7 +6,9 @@ use App\Support\SessionService;
 use App\Support\Catalog;
 
 $next = trim((string) ($_GET['next'] ?? ''));
-if ($next !== '' && !str_starts_with($next, '/')) {
+// Restrict `next` to same-origin relative paths only: reject protocol-relative (//evil.com),
+// absolute URLs (http://...), and any scheme. Allow only safe path characters.
+if ($next !== '' && (!str_starts_with($next, '/') || str_starts_with($next, '//') || preg_match('#^[a-zA-Z0-9_?=&/\.\-]*$#', $next) !== 1)) {
     $next = '';
 }
 ?>
@@ -143,6 +145,7 @@ if ($next !== '' && !str_starts_with($next, '/')) {
     }
     show('', 'secondary');
     var fd = new FormData(form);
+    var csrfInput = form.querySelector('input[name="csrf_token"]');
     var payload = {
       name: fd.get('name'),
       email: fd.get('email'),
@@ -150,6 +153,7 @@ if ($next !== '' && !str_starts_with($next, '/')) {
       class: fd.get('class'),
       board: fd.get('board'),
       medium: fd.get('medium'),
+      csrf_token: csrfInput ? csrfInput.value : ''
     };
     if (submitBtn) submitBtn.disabled = true;
     fetch('/api/auth/register', {

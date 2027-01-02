@@ -39,12 +39,14 @@ final class ReferralController
         }
 
         // Generate and persist a unique code once for this user.
+        // Retry loop: UPDATE with rowCount check handles concurrent generation races
+        // (only one request wins per candidate code because referral_code goes from '' to non-empty).
         $referralCode = '';
         for ($attempt = 0; $attempt < 8; $attempt++) {
             $candidate = $this->generateReferralCode();
-            $chk = $pdo->prepare('SELECT 1 FROM users WHERE referral_code = :code LIMIT 1');
-            $chk->execute([':code' => $candidate]);
-            if ($chk->fetchColumn() === false) {
+            $upd = $pdo->prepare('UPDATE users SET referral_code = :code WHERE id = :uid AND referral_code = \'\'');
+            $upd->execute([':code' => $candidate, ':uid' => $uid]);
+            if ($upd->rowCount() === 1) {
                 $referralCode = $candidate;
                 break;
             }
@@ -52,9 +54,6 @@ final class ReferralController
         if ($referralCode === '') {
             Http::error('Unable to generate a unique referral code. Please retry.', 500);
         }
-
-        $upd = $pdo->prepare('UPDATE users SET referral_code = :code WHERE id = :uid');
-        $upd->execute([':code' => $referralCode, ':uid' => $uid]);
 
         Http::json(['ok' => true, 'referralCode' => $referralCode]);
     }
@@ -138,7 +137,7 @@ final class ReferralController
 
         $pdo = Database::pdo();
         $stmt = $pdo->query(
-            'SELECT u.id, u.name, u.email, u.referral_code, u.referred_by, u.created_at,
+            'SELECT u.id, u.name, u.referral_code, u.referred_by, u.created_at,
                     (SELECT COUNT(*) FROM users r WHERE r.referred_by = u.id) AS referred_count
              FROM users u
              ORDER BY u.created_at DESC'
@@ -153,7 +152,6 @@ final class ReferralController
             $referralData[] = [
                 'userId' => (int) $user['id'],
                 'name' => (string) $user['name'],
-                'email' => (string) $user['email'],
                 'referralCode' => $user['referral_code'] ?? 'Not set',
                 'referredBy' => $user['referred_by'] ?? null,
                 'referredCount' => $referredCount,

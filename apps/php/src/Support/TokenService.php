@@ -89,33 +89,17 @@ final class TokenService
         if (!is_dir($dir) && !mkdir($dir, 0750, true) && !is_dir($dir)) {
             return;
         }
-        $fh = @fopen($file, 'c+');
-        if ($fh === false) {
-            return;
-        }
-        try {
-            flock($fh, LOCK_EX);
-            rewind($fh);
-            $raw = stream_get_contents($fh);
-            $list = is_string($raw) && $raw !== '' ? json_decode($raw, true) : [];
-            if (!is_array($list)) {
-                $list = [];
+
+        // Atomic read-modify-write: load, modify, write to temp file, rename.
+        $list = self::loadRevokedList($file);
+        $now = time();
+        foreach ($list as $hash => $entryExp) {
+            if (!is_int($entryExp) || $entryExp <= $now) {
+                unset($list[$hash]);
             }
-            $now = time();
-            foreach ($list as $hash => $entryExp) {
-                if (!is_int($entryExp) || $entryExp <= $now) {
-                    unset($list[$hash]);
-                }
-            }
-            $list[hash('sha256', trim($token))] = $exp;
-            rewind($fh);
-            ftruncate($fh, 0);
-            fwrite($fh, (string) json_encode($list));
-            fflush($fh);
-            flock($fh, LOCK_UN);
-        } finally {
-            fclose($fh);
         }
+        $list[hash('sha256', trim($token))] = $exp;
+        self::saveRevokedList($file, $list);
     }
 
     private static function isRevoked(string $token): bool
@@ -129,16 +113,75 @@ final class TokenService
         if (!is_file($file)) {
             return false;
         }
-        $raw = @file_get_contents($file);
-        if ($raw === false || $raw === '') {
-            return false;
-        }
-        $list = json_decode($raw, true);
-        if (!is_array($list)) {
-            return false;
+        $list = self::loadRevokedList($file);
+        if ($list === null) {
+            // Corrupt/unreadable store — fail closed: treat token as revoked
+            // so the caller must re-authenticate rather than using a stale token.
+            return true;
         }
         $exp = $list[hash('sha256', trim($token))] ?? null;
         return is_int($exp) && $exp > time();
+    }
+
+    /**
+     * Load the revoked-tokens list from disk atomically (shared lock).
+     *
+     * @return array<string, int>|null null if the file is corrupt/unreadable.
+     */
+    private static function loadRevokedList(string $file): ?array
+    {
+        $fh = @fopen($file, 'r');
+        if ($fh === false) {
+            return null;
+        }
+        try {
+            flock($fh, LOCK_SH);
+            $raw = stream_get_contents($fh);
+            flock($fh, LOCK_UN);
+        } finally {
+            fclose($fh);
+        }
+        if ($raw === false || $raw === '') {
+            return [];
+        }
+        $decoded = json_decode($raw, true);
+        if (!is_array($decoded)) {
+            // Corrupt JSON — do not clobber the file; signal corruption.
+            \App\Support\RequestLogger::log([], true, 'TokenService: corrupt revocation store at ' . $file);
+            return null;
+        }
+        $out = [];
+        foreach ($decoded as $hash => $exp) {
+            if (is_string($hash) && is_int($exp)) {
+                $out[$hash] = $exp;
+            }
+        }
+        return $out;
+    }
+
+    /**
+     * Atomically save the revoked-tokens list to disk (temp file + rename).
+     *
+     * @param array<string, int> $list
+     */
+    private static function saveRevokedList(string $file, array $list): void
+    {
+        $encoded = json_encode($list, JSON_UNESCAPED_UNICODE);
+        if ($encoded === false) {
+            \App\Support\RequestLogger::log([], true, 'TokenService: json_encode failed for revocation store.');
+            return;
+        }
+        $dir = dirname($file);
+        $tmp = $dir . DIRECTORY_SEPARATOR . '.revoked-tmp-' . bin2hex(random_bytes(4));
+        if (@file_put_contents($tmp, $encoded, LOCK_EX) === false) {
+            @unlink($tmp);
+            return;
+        }
+        if (!@rename($tmp, $file)) {
+            @unlink($tmp);
+            return;
+        }
+        @chmod($file, 0600);
     }
 
     /**

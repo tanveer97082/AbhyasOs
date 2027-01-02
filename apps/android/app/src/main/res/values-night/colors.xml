@@ -8,6 +8,7 @@
     <!-- Dark theme text colors (light text on dark background) -->
     <color name="text_primary_light">#F9FAFB</color>
     <color name="text_secondary_light">#D1D5DB</color>
+    <color name="focus_shield_status_accent">#7FE3EA</color>
     <color name="text_topbar">#F9FAFB</color>
 
     <!-- Dark theme pure white (used as surface only, NOT as text) -->
@@ -24,4 +25,14 @@
 
     <color name="accent_emerald">#10B981</color>
     <color name="accent_danger">#DC2626</color>
+
+    <!-- Admin chip / badge text: light cyan stays ≥4.6:1 on dark surfaces -->
+    <color name="admin_chip_text">#38BDF8</color>
+
+    <!-- Exam countdown widget background (dark theme) -->
+    <color name="widget_bg_start">#0B1B24</color>
+    <color name="widget_bg_center">#0F2A36</color>
+    <color name="widget_bg_end">#133A46</color>
+    <color name="widget_bg_stroke">#33FFFFFF</color>
+    <color name="widget_pill_bg">#26FFFFFF</color>
 </resources>

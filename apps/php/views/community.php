@@ -28,15 +28,15 @@ $classes = Catalog::all();
         <input type="text" name="name" id="newGroupName" required minlength="2" maxlength="120"
                data-i18n-placeholder="commGroupNamePh" placeholder="e.g. Patna Physics Batch" />
         <div class="community-form-row">
-          <select id="newGroupClass" aria-label="Class">
+          <select id="newGroupClass" name="class" aria-label="Class">
             <?php foreach ($classes as $c): ?>
               <option value="<?= htmlspecialchars($c['id'], ENT_QUOTES, 'UTF-8') ?>">
                 <?= htmlspecialchars($c['label'], ENT_QUOTES, 'UTF-8') ?>
               </option>
             <?php endforeach; ?>
           </select>
-          <input type="text" id="newGroupSubject" value="physics" maxlength="64" data-i18n-placeholder="commGroupSubPh" placeholder="Subject (e.g. physics)" />
-          <select id="newGroupTier" aria-label="Tier">
+          <input type="text" name="subject" id="newGroupSubject" value="physics" maxlength="64" data-i18n-placeholder="commGroupSubPh" placeholder="Subject (e.g. physics)" />
+          <select id="newGroupTier" name="tier" aria-label="Tier">
             <option value="board" data-i18n="commTierBoard">Board</option>
             <option value="foundation" data-i18n="commTierFoundation">Foundation</option>
             <option value="neet" data-i18n="commTierNeet">NEET</option>
@@ -53,7 +53,7 @@ $classes = Catalog::all();
 
     <!-- RIGHT: Chat View -->
     <div id="chatView" class="card community-panel community-chat-view">
-      <input type="hidden" id="selectedGroupId" value="<?= $selectedGroupId > 0 ? $selectedGroupId : 0 ?>">
+      <input type="hidden" id="selectedGroupId" value="<?= Http::esc($selectedGroupId > 0 ? $selectedGroupId : 0) ?>">
 
       <div id="chatEmpty" class="muted empty-state" data-i18n="commEmpty">
         Select a group on the left to start chatting anonymously.

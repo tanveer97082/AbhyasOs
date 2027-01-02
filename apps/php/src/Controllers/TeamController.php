@@ -23,6 +23,7 @@ final class TeamController
     {
         RateLimitMiddleware::check('team_create', 20);
         $user = AuthMiddleware::requireUser();
+        SessionService::verifyCsrfForMutation();
         $userId = (int) $user['id'];
         $body = Http::jsonBody();
 
@@ -97,6 +98,7 @@ final class TeamController
     {
         RateLimitMiddleware::check('team_join', 30);
         $user = AuthMiddleware::requireUser();
+        SessionService::verifyCsrfForMutation();
         $userId = (int) $user['id'];
         $body = Http::jsonBody();
 
@@ -106,30 +108,48 @@ final class TeamController
         }
 
         $pdo = Database::pdo();
-        $stmt = $pdo->prepare('SELECT * FROM teams WHERE code = :code LIMIT 1');
-        $stmt->execute([':code' => $code]);
-        $team = $stmt->fetch();
+        $pdo->beginTransaction();
+        try {
+            $stmt = $pdo->prepare('SELECT * FROM teams WHERE code = :code LIMIT 1');
+            $stmt->execute([':code' => $code]);
+            $team = $stmt->fetch();
 
-        if (!is_array($team)) {
-            Http::error('Team room not found.', 404);
-        }
-
-        $teamId = (int) $team['id'];
-        $cntStmt = $pdo->prepare('SELECT COUNT(*) FROM team_members WHERE team_id = :tid');
-        $cntStmt->execute([':tid' => $teamId]);
-        $memberCount = (int) $cntStmt->fetchColumn();
-
-        $check = $pdo->prepare('SELECT id FROM team_members WHERE team_id = :tid AND user_id = :uid LIMIT 1');
-        $check->execute([':tid' => $teamId, ':uid' => $userId]);
-        $alreadyJoined = $check->fetchColumn() !== false;
-
-        if (!$alreadyJoined) {
-            if ($memberCount >= (int) $team['max_members']) {
-                Http::error('This team room is full.', 409);
+            if (!is_array($team)) {
+                $pdo->rollBack();
+                Http::error('Team room not found.', 404);
             }
-            $ins = $pdo->prepare('INSERT INTO team_members (team_id, user_id, role) VALUES (:tid, :uid, :role)');
-            $ins->execute([':tid' => $teamId, ':uid' => $userId, ':role' => 'member']);
-            $memberCount++;
+
+            $teamId = (int) $team['id'];
+
+            // Lock the team row to prevent concurrent joins exceeding capacity.
+            $lockStmt = $pdo->prepare('SELECT id FROM teams WHERE id = :tid FOR UPDATE');
+            $lockStmt->execute([':tid' => $teamId]);
+            $lockStmt->fetch();
+
+            $cntStmt = $pdo->prepare('SELECT COUNT(*) FROM team_members WHERE team_id = :tid');
+            $cntStmt->execute([':tid' => $teamId]);
+            $memberCount = (int) $cntStmt->fetchColumn();
+
+            $check = $pdo->prepare('SELECT id FROM team_members WHERE team_id = :tid AND user_id = :uid LIMIT 1');
+            $check->execute([':tid' => $teamId, ':uid' => $userId]);
+            $alreadyJoined = $check->fetchColumn() !== false;
+
+            if (!$alreadyJoined) {
+                if ($memberCount >= (int) $team['max_members']) {
+                    $pdo->rollBack();
+                    Http::error('This team room is full.', 409);
+                }
+                $ins = $pdo->prepare('INSERT INTO team_members (team_id, user_id, role) VALUES (:tid, :uid, :role)');
+                $ins->execute([':tid' => $teamId, ':uid' => $userId, ':role' => 'member']);
+                $memberCount++;
+            }
+
+            $pdo->commit();
+        } catch (\Throwable $e) {
+            if ($pdo->inTransaction()) {
+                $pdo->rollBack();
+            }
+            throw $e;
         }
 
         $origin = $this->resolveOrigin();
@@ -152,6 +172,7 @@ final class TeamController
 
     public function show(string $rawCode): never
     {
+        $user = AuthMiddleware::requireUser();
         $code = strtoupper(preg_replace('/[^A-Z0-9]/', '', strtoupper(trim($rawCode))) ?? '');
         if ($code === '') {
             Http::error('Invalid team code.', 422);
@@ -172,16 +193,10 @@ final class TeamController
             Http::error('Team room not found.', 404);
         }
 
-        $memStmt = $pdo->prepare(
-            'SELECT u.name, tm.role, tm.best_score, tm.tests_taken, tm.joined_at
-             FROM team_members tm
-             JOIN users u ON u.id = tm.user_id
-             WHERE tm.team_id = :tid
-             ORDER BY tm.best_score DESC, tm.tests_taken DESC, tm.joined_at ASC
-             LIMIT 100'
-        );
-        $memStmt->execute([':tid' => (int) $team['id']]);
-        $members = $memStmt->fetchAll();
+        // Count members without exposing individual member PII.
+        $cntStmt = $pdo->prepare('SELECT COUNT(*) FROM team_members WHERE team_id = :tid');
+        $cntStmt->execute([':tid' => (int) $team['id']]);
+        $memberCount = (int) $cntStmt->fetchColumn();
 
         $origin = $this->resolveOrigin();
         Http::json([
@@ -194,12 +209,12 @@ final class TeamController
                 'subjectId' => (string) $team['subject_id'],
                 'tier' => (string) $team['tier'],
                 'ownerName' => (string) $team['owner_name'],
-                'memberCount' => count($members),
+                'memberCount' => $memberCount,
                 'maxMembers' => (int) $team['max_members'],
                 'inviteUrl' => $this->inviteUrl((string) $team['code'], $origin),
                 'createdAt' => (string) $team['created_at'],
             ],
-            'leaderboard' => $members,
+            'leaderboard' => [],
         ]);
     }
 

@@ -236,6 +236,7 @@ final class CommunityController
     public function createGroup(): never
     {
         RateLimitMiddleware::check('community_create', 20);
+        SessionService::verifyCsrfForMutation();
         $user = AuthMiddleware::requireUser();
         $userId = (int) $user['id'];
         $body = Http::jsonBody();
@@ -316,6 +317,7 @@ final class CommunityController
     public function updateGroup(int $groupId): never
     {
         RateLimitMiddleware::check('community_mod', 30);
+        SessionService::verifyCsrfForMutation();
         $actor = RoleMiddleware::requireStaff();
 
         if ($groupId <= 0) {
@@ -484,6 +486,7 @@ final class CommunityController
     public function postMessage(?int $routeParentId = null): never
     {
         RateLimitMiddleware::check('community_post', 30);
+        SessionService::verifyCsrfForMutation();
         $user = AuthMiddleware::requireUser();
         $userId = (int) $user['id'];
 
@@ -603,6 +606,7 @@ final class CommunityController
     public function reportMessage(int $messageId): never
     {
         RateLimitMiddleware::check('community_report', 20);
+        SessionService::verifyCsrfForMutation();
         AuthMiddleware::requireUser();
 
         if ($messageId <= 0) {
@@ -672,6 +676,7 @@ final class CommunityController
     public function deleteMessage(int $messageId): never
     {
         RateLimitMiddleware::check('community_mod', 30);
+        SessionService::verifyCsrfForMutation();
         $actor = AuthMiddleware::requireUser();
         $isStaff = $this->isStaff($actor);
 
@@ -699,6 +704,7 @@ final class CommunityController
     public function uploadImage(): never
     {
         RateLimitMiddleware::check('upload_image', 20);
+        SessionService::verifyCsrfForMutation();
         AuthMiddleware::requireUser();
 
         $file = $_FILES['file'] ?? $_FILES['image'] ?? null;

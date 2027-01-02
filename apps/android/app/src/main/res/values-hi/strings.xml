@@ -391,6 +391,8 @@
     <string name="cd_clear_temp_cache">Clear cache</string>
     <string name="cd_delete_offline_class">Delete offline files</string>
     <string name="cd_delete_offline_ebooks">Delete saved e-book PDFs</string>
+    <string name="cd_offline_include_all_subjects">Include all subjects of this class</string>
+    <string name="cd_offline_include_ebooks">Also download official NCERT e-book PDFs</string>
 
     <!-- Offline AI content descriptions -->
     <string name="cd_ai_tier_lite">Lite AI tier</string>
@@ -490,6 +492,15 @@
 
     <!-- Settings appearance -->
     <string name="settings_appearance_accent_default">Default</string>
+    <string name="settings_language_label">भाषा</string>
+    <string name="icon_language">🌐</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिन्दी</string>
+    <string name="lang_urdu"> اردو</string>
+    <string name="cd_language_row">ऐप भाषा बदलें</string>
+    <string name="cd_close_offline_storage_sheet">ऑफलाइन स्टोरेज शीट बंद करें</string>
+    <string name="cd_switch_keep_screen_awake">स्क्रीन जागृत रखें स्विच</string>
+    <string name="cd_switch_haptic_feedback">हैप्टिक फीडबैक स्विच</string>
 
     <!-- Settings study -->
     <string name="settings_study_class_sub">Class 12 · BSEB</string>
@@ -551,8 +562,21 @@
     <string name="offline_storage_btn_delete_ebooks">📕 Delete Saved E-Book PDFs</string>
 
     <!-- Student profile -->
-    <string name="profile_lbl_state">State *</string>
-    <string name="profile_hint_city">Enter your district or city</string>
+    <string name="profile_lbl_state">राज्य *</string>
+    <string name="profile_hint_city">अपना जिला या शहर दर्ज करें</string>
+    <string name="profile_heading_basic_info">बुनियादी जानकारी (अनिवार्य *)</string>
+    <string name="profile_lbl_full_name">पूरा नाम *</string>
+    <string name="profile_lbl_district_city">जिला / शहर *</string>
+    <string name="profile_lbl_medium">अध्ययन माध्यम *</string>
+    <string name="profile_heading_class_goal">कक्षा और लक्ष्य *</string>
+    <string name="profile_lbl_goal">लक्ष्य *</string>
+    <string name="profile_lbl_class">कक्षा *</string>
+    <string name="profile_lbl_board">बोर्ड *</string>
+    <string name="profile_lbl_track">परीक्षा ट्रैक</string>
+    <string name="profile_heading_subjects">विषय *</string>
+    <string name="profile_subjects_required">कम से कम एक विषय चुनें।</string>
+    <string name="cd_profile_avatar">%1$s का प्रोफ़ाइल अवतार</string>
+    <string name="cd_profile_subjects">विषय चयन</string>
 
     <!-- Admin profile -->
     <string name="admin_stat_placeholder">—</string>

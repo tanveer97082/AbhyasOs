@@ -4,6 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:clipToPadding="false"
+    android:contentDescription="@string/crash_report_title"
     android:fitsSystemWindows="false"
     android:orientation="vertical"
     android:padding="16dp">
@@ -36,13 +37,23 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
+        android:contentDescription="@string/cd_btn_copy_crash_log"
         android:text="@string/btn_copy_crash_log" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSendCrashLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:contentDescription="@string/cd_btn_send_crash_log"
+        android:text="@string/btn_send_crash_log" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnSafeResetRestart"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="6dp"
+        android:contentDescription="@string/cd_btn_safe_reset_restart"
         android:text="@string/btn_safe_reset_restart" />
 
     <com.google.android.material.button.MaterialButton
@@ -50,5 +61,8 @@
         style="@style/Widget.Material3.Button.TextButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:contentDescription="@string/cd_btn_close_crash_report"
         android:text="@string/btn_close" />
+
 </LinearLayout>

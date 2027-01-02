@@ -68,8 +68,14 @@
     <string name="default_target_badge">🎯 0/3</string>
     <string name="crash_report_title">Recent Crash Report</string>
     <string name="btn_copy_crash_log">Copy Crash Log</string>
+    <string name="btn_send_crash_log">Send Crash Log</string>
     <string name="btn_safe_reset_restart">Safe Reset &amp; Restart App</string>
     <string name="btn_close">Close</string>
+    <string name="cd_btn_copy_crash_log">Copy crash log to clipboard</string>
+    <string name="cd_btn_send_crash_log">Send crash log to support</string>
+    <string name="cd_btn_safe_reset_restart">Clear cache and restart app</string>
+    <string name="cd_btn_close_crash_report">Close crash report screen</string>
+    <string name="crash_log_send_failed">Failed to open share options for crash log.</string>
     <string name="tab_mode_a4_notes">📝 A4 Chapter Notes</string>
     <string name="tab_mode_ebooks">📚 NCERT / BSEB E-Books</string>
     <string name="studio_quick_presets">Quick Presets</string>
@@ -212,6 +218,11 @@
     <string name="btn_quiet_hours_start">Quiet From</string>
     <string name="btn_quiet_hours_end">Quiet To</string>
     <string name="settings_quiet_hours_desc">No reminders during your do-not-disturb window.</string>
+    <string name="cd_notifications_enabled_switch">Turn study reminders on or off</string>
+    <string name="cd_quiet_hours_start">Quiet hours start time</string>
+    <string name="cd_quiet_hours_end">Quiet hours end time</string>
+    <string name="cd_day_selected">selected</string>
+    <string name="cd_day_not_selected">not selected</string>
     <string name="settings_study_heading">Study Medium &amp; Active Subjects</string>
     <string name="settings_student_name_label">Student Profile Name (Top Header)</string>
     <string name="btn_edit_student_name_default">Student ✎</string>
@@ -400,6 +411,8 @@
     <string name="cd_clear_temp_cache">Clear cache</string>
     <string name="cd_delete_offline_class">Delete offline files</string>
     <string name="cd_delete_offline_ebooks">Delete saved e-book PDFs</string>
+    <string name="cd_offline_include_all_subjects">Include all subjects of this class</string>
+    <string name="cd_offline_include_ebooks">Also download official NCERT e-book PDFs</string>
 
     <!-- Offline AI content descriptions -->
     <string name="cd_ai_tier_lite">Lite AI tier</string>
@@ -519,6 +532,15 @@
 
     <!-- Settings appearance -->
     <string name="settings_appearance_accent_default">Default</string>
+    <string name="settings_language_label">Language</string>
+    <string name="icon_language">🌐</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिन्दी</string>
+    <string name="lang_urdu">اردو</string>
+    <string name="cd_language_row">Change app language</string>
+    <string name="cd_close_offline_storage_sheet">Close offline storage sheet</string>
+    <string name="cd_switch_keep_screen_awake">Keep screen awake switch</string>
+    <string name="cd_switch_haptic_feedback">Haptic feedback switch</string>
 
     <!-- Settings study -->
     <string name="settings_study_class_sub">Class 12 · BSEB</string>
@@ -599,6 +621,7 @@
     <string name="apk_sha256_none">Not provided</string>
     <string name="apk_btn_download">Download APK</string>
     <string name="apk_btn_install">Install APK</string>
+    <string name="apk_installer_launched">APK installer launched.</string>
     <string name="apk_btn_view_github">View on GitHub</string>
     <string name="apk_btn_report_issue">Report Issue</string>
     <string name="apk_btn_all_releases">All releases</string>
@@ -611,7 +634,15 @@
     <string name="apk_download_failed">Download failed</string>
     <string name="apk_unknown_sources">Allow install from unknown sources</string>
     <string name="apk_no_apk_in_release">No APK asset in the latest release</string>
+    <string name="apk_btn_cancel">Cancel download</string>
+    <string name="apk_download_cancelled">Download cancelled</string>
+    <string name="apk_download_progress">Download progress %1$d%%</string>
+    <string name="apk_no_internet">No internet connection. Please connect and try again.</string>
     <string name="cd_apk_download_page">Download APK page</string>
+    <string name="cd_btn_download_apk">Download the latest AbhyasOS APK</string>
+    <string name="cd_btn_install_apk">Install the downloaded AbhyasOS APK update</string>
+    <string name="cd_btn_cancel_download">Cancel the in-progress APK download</string>
+    <string name="cd_progress_apk_download">APK download progress</string>
 
     <!-- Settings admin -->
     <string name="settings_admin_master_title">Owner &amp; Moderation Panel</string>
@@ -651,6 +682,24 @@
     <!-- Student profile -->
     <string name="profile_lbl_state">State *</string>
     <string name="profile_hint_city">Enter your district or city</string>
+    <string name="profile_heading_basic_info">Basic Info (Required *)</string>
+    <string name="profile_lbl_full_name">Full Name *</string>
+    <string name="profile_lbl_district_city">District / City *</string>
+    <string name="profile_lbl_medium">Study Medium *</string>
+    <string name="profile_heading_class_goal">Class &amp; Goal *</string>
+    <string name="profile_lbl_goal">Goal *</string>
+    <string name="profile_lbl_class">Class *</string>
+    <string name="profile_lbl_board">Board *</string>
+    <string name="profile_lbl_track">Exam Track</string>
+    <string name="profile_heading_subjects">Subjects *</string>
+    <string name="profile_heading_daily_target">Daily Target</string>
+    <string name="profile_lbl_target_score">Target Score</string>
+    <string name="profile_lbl_questions_day">Questions / Day</string>
+    <string name="profile_subjects_required">Select at least one subject.</string>
+    <string name="cd_profile_avatar">Profile avatar of %1$s</string>
+    <string name="cd_profile_subjects">Subject selection</string>
+    <string name="builder_change_undone">Change undone.</string>
+    <string name="builder_change_redone">Change redone.</string>
 
     <!-- Admin profile -->
     <string name="admin_stat_placeholder">—</string>

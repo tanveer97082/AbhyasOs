@@ -24,7 +24,7 @@
             android:contentDescription="@string/cd_open_code_ai_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="?attr/selectableItemBackground"
+            android:background="@drawable/bg_settings_row_focus"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"
@@ -108,7 +108,7 @@
             android:contentDescription="@string/cd_online_ai_class_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="?attr/selectableItemBackground"
+            android:background="@drawable/bg_settings_row_focus"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"
@@ -231,7 +231,8 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:minWidth="48dp"
-                android:minHeight="48dp" />
+                android:minHeight="48dp"
+                android:contentDescription="@string/cd_floating_ai_bubble" />
         </LinearLayout>
 
         <View
@@ -250,7 +251,7 @@
             android:contentDescription="@string/cd_offline_ai_model_row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="?attr/selectableItemBackground"
+            android:background="@drawable/bg_settings_row_focus"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"

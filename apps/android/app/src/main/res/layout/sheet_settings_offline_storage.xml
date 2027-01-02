@@ -54,7 +54,8 @@
                 android:gravity="center"
                 android:text="@string/symbol_close"
                 android:textColor="@color/text_secondary_light"
-                android:textSize="18sp" />
+                android:textSize="18sp"
+                android:contentDescription="@string/cd_close_offline_storage_sheet" />
         </LinearLayout>
 
         <TextView
@@ -71,17 +72,19 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:minHeight="44dp"
+            android:minHeight="48dp"
             android:text="@string/offline_storage_include_all_subjects"
-            android:textSize="12.8sp" />
+            android:textSize="12.8sp"
+            android:contentDescription="@string/cd_offline_include_all_subjects" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchOfflineIncludeEbooks"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="44dp"
+            android:minHeight="48dp"
             android:text="@string/offline_storage_include_ebooks"
-            android:textSize="12.8sp" />
+            android:textSize="12.8sp"
+            android:contentDescription="@string/cd_offline_include_ebooks" />
 
         <TextView
             android:id="@+id/tvOfflinePlanSummary"

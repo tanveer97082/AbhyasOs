@@ -275,6 +275,7 @@
                 android:layout_height="50dp"
                 android:layout_marginTop="4dp"
                 android:layout_marginBottom="8dp"
+                android:contentDescription="@string/cd_btn_download_apk"
                 android:enabled="false"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
@@ -282,6 +283,24 @@
                 android:textAllCaps="false"
                 android:textSize="15sp"
                 android:textStyle="bold"
+                app:cornerRadius="12dp" />
+
+            <!-- 3b. Cancel an in-progress download -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnApkDownloadCancel"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="8dp"
+                android:contentDescription="@string/cd_btn_cancel_download"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/apk_btn_cancel"
+                android:textAllCaps="false"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:visibility="gone"
                 app:cornerRadius="12dp" />
 
             <!-- 4. GitHub links (outlined text buttons) -->
@@ -336,6 +355,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="14dp"
+                android:accessibilityLiveRegion="polite"
                 android:ellipsize="end"
                 android:maxLines="4"
                 android:text="@string/apk_checking"
@@ -349,6 +369,7 @@
                 android:layout_height="6dp"
                 android:layout_marginTop="8dp"
                 android:layout_marginBottom="4dp"
+                android:contentDescription="@string/cd_progress_apk_download"
                 android:max="100"
                 android:progress="0"
                 android:visibility="gone" />
@@ -359,6 +380,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
                 android:layout_marginTop="10dp"
+                android:contentDescription="@string/cd_btn_install_apk"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="@string/apk_btn_install"

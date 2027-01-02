@@ -236,13 +236,15 @@ internal fun SettingsActivity.runGoogleAuthToggle() {
     binding.cardUpdates.rowGoogleAuth.isEnabled = false
     lifecycleScope.launch {
         try {
-            val isEn = true
+            val lang = appLanguage()
+            val isEn = lang == "en"
+            val isUr = lang == "ur"
             if (GoogleSignInManager.currentUser(hostActivity) != null) {
                 GoogleSignInManager.signOut(hostActivity)
                 refreshGoogleAuthUi()
                 Toast.makeText(
                     hostActivity,
-                    if (isEn) "Signed out of Google" else "Google से साइन आउट हो गया",
+                    if (isUr) "گوگل سے باہر نکلا گیا" else if (isEn) "Signed out of Google" else "Google से साइन आउट हो गया",
                     Toast.LENGTH_SHORT
                 ).show()
             } else {
@@ -252,17 +254,21 @@ internal fun SettingsActivity.runGoogleAuthToggle() {
                 val result = GoogleSignInManager.signIn(hostActivity)
                 refreshGoogleAuthUi()
                 result.onSuccess { user ->
-                    val name = user.displayName.ifBlank { user.email.ifBlank { if (isEn) "Student" else "छात्र" } }
+                    val name = user.displayName.ifBlank { user.email.ifBlank { when {
+                        isUr -> "طالب علم"
+                        isEn -> "Student"
+                        else -> "छात्र"
+                    } } }
                     Toast.makeText(
                         hostActivity,
-                        if (isEn) "Welcome, $name!" else "स्वागत है, $name!",
+                        if (isUr) "خوش آمدید، $name!" else if (isEn) "Welcome, $name!" else "स्वागत है, $name!",
                         Toast.LENGTH_SHORT
                     ).show()
                 }
                 result.onFailure { err ->
                     Toast.makeText(
                         hostActivity,
-                        if (isEn) "Google sign-in failed: ${err.message ?: "Please try again"}" else "Google साइन इन विफल: ${err.message ?: "पुनः प्रयास करें"}",
+                        if (isUr) "گوگل سائن इन نाकام: ${err.message ?: "دوبارہ کوشش کریں"}" else if (isEn) "Google sign-in failed: ${err.message ?: "Please try again"}" else "Google साइन इन विफल: ${err.message ?: "पुनः प्रयास करें"}",
                         Toast.LENGTH_LONG
                     ).show()
                 }
@@ -310,6 +316,9 @@ internal fun SettingsActivity.shareInstalledApk() {
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.runManualUpdateCheck() {
     val hostActivity = this
+    val lang = appLanguage()
+    val isEn = lang == "en"
+    val isUr = lang == "ur"
     binding.cardUpdates.rowCheckUpdates.isEnabled = false
     binding.cardUpdates.tvUpdateStatus.text = getString(R.string.checking_github_repo)
     binding.cardUpdates.layoutReleaseDetails.visibility = View.GONE
@@ -321,9 +330,13 @@ internal fun SettingsActivity.runManualUpdateCheck() {
                     val rel = result.release
                     latestRelease = rel
                     AppPreferences.setLastKnownRemoteTag(hostActivity, rel.tagName)
-                    binding.cardUpdates.tvUpdateStatusBadge.text = "NEW APK"
+                    binding.cardUpdates.tvUpdateStatusBadge.text = if (isUr) "نیا APK" else "NEW APK"
 
-                    binding.cardUpdates.tvUpdateStatus.text = "New version available on GitHub Releases!"
+                    binding.cardUpdates.tvUpdateStatus.text = if (isUr) {
+                        "گٹ Hub ریلیز پر نیا ورژن دستیاب ہے!"
+                    } else {
+                        "New version available on GitHub Releases!"
+                    }
                     binding.cardUpdates.tvReleaseTitle.text =
                         "${rel.releaseName} (${rel.tagName})${if (rel.publishedAt.isNotEmpty()) " · ${rel.publishedAt}" else ""}"
                     binding.cardUpdates.tvReleaseSize.text =
@@ -339,20 +352,26 @@ internal fun SettingsActivity.runManualUpdateCheck() {
                 is UpdateCheckResult.UpToDate -> {
                     latestRelease = null
                     AppPreferences.setLastKnownRemoteTag(hostActivity, result.latestTag)
-                    binding.cardUpdates.tvUpdateStatusBadge.text = "LATEST"
+                    binding.cardUpdates.tvUpdateStatusBadge.text = if (isUr) "تازہ ترین" else "LATEST"
                     binding.cardUpdates.tvUpdateStatus.text =
-                        "Up to date! v${result.currentVersion} (${result.latestTag})"
+                        if (isUr) "اپ ٹو ڈیٹ! v${result.currentVersion} (${result.latestTag})"
+                        else "Up to date! v${result.currentVersion} (${result.latestTag})"
                 }
 
                 is UpdateCheckResult.NoApkInRelease -> {
                     latestRelease = null
                     binding.cardUpdates.tvUpdateStatus.text =
-                        "Latest release (${result.latestTag}) does not contain an .apk asset yet."
+                        if (isUr) "تازہ ترین ریلیز (.apk اثاثہ شامل نہیں) ${result.latestTag}۔"
+                        else "Latest release (${result.latestTag}) does not contain an .apk asset yet."
                 }
 
                 is UpdateCheckResult.Error -> {
                     latestRelease = null
-                    binding.cardUpdates.tvUpdateStatus.text = "Update check failed: ${result.message}"
+                    binding.cardUpdates.tvUpdateStatus.text = if (isUr) {
+                        "اپڈیٹ چیک ناکام: ${result.message}"
+                    } else {
+                        "Update check failed: ${result.message}"
+                    }
                 }
             }
         } catch (ex: kotlinx.coroutines.CancellationException) {

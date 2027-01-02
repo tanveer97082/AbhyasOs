@@ -182,7 +182,9 @@ class StudentProfileActivity : AppCompatActivity() {
         }
     }
 
-    private fun isEnglishUi(): Boolean = true
+    private fun isEnglishUi(): Boolean = AppPreferences.getAppLanguage(this) == "en"
+
+    private fun uiLang(): String = AppPreferences.getAppLanguage(this)
 
     internal fun accentTextColor(): Int =
         if (NativeThemePaletteResolver.isLightColorInt(palette.accentColor)) {
@@ -327,6 +329,7 @@ class StudentProfileActivity : AppCompatActivity() {
                     marginEnd = if (idx < options.lastIndex) (5 * dp).roundToInt() else 0
                 }
                 setOnClickListener { onSelect(value) }
+                contentDescription = label
             }
             targetList.add(value to btn)
             container.addView(btn)
@@ -340,6 +343,7 @@ class StudentProfileActivity : AppCompatActivity() {
             btn.backgroundTintList = ColorStateList.valueOf(if (active) palette.accentColor else palette.inputBg)
             btn.setTextColor(if (active) accentBtnInk else palette.primaryInk)
             btn.strokeColor = ColorStateList.valueOf(if (active) palette.accentColor else palette.borderColor)
+            btn.contentDescription = if (active) "${btn.text}, selected" else btn.text
         }
     }
 
@@ -456,6 +460,7 @@ class StudentProfileActivity : AppCompatActivity() {
                     setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
                     layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
                     setOnCheckedChangeListener { _, checked ->
+                        binding.tvSubjectsError.visibility = View.GONE
                         if (checked) {
                             selectedBaseSubs.add(sid)
                         } else if (selectedBaseSubs.size > 1) {
@@ -492,6 +497,7 @@ class StudentProfileActivity : AppCompatActivity() {
             }
         }
         subjectCheckBoxes.forEach { (sid, cb) -> cb.isChecked = sid in selectedBaseSubs }
+        binding.tvSubjectsError.visibility = View.GONE
     }
 
     private fun setupActions() {
@@ -575,7 +581,9 @@ class StudentProfileActivity : AppCompatActivity() {
             cityText
         }
         if (selectedBaseSubs.isEmpty()) {
-            Toast.makeText(this, "Select at least one subject.", Toast.LENGTH_SHORT).show()
+            binding.tvSubjectsError.visibility = View.VISIBLE
+            binding.subjectGrid.requestFocus()
+            Toast.makeText(this, getString(R.string.profile_subjects_required), Toast.LENGTH_SHORT).show()
             return
         }
         val suffix = resolveClassBoardSuffix(selectedClass, selectedBoard)
@@ -724,18 +732,60 @@ class StudentProfileActivity : AppCompatActivity() {
         setupStateAndDistrictControls()
         refreshTrackSpinner()
 
-        // Required field labels for Student Profile
-        binding.tvBasicInfoHeading.text = "Basic Info (Required *)"
-        binding.tvNameLbl.text = "Full Name *"
-        binding.tvStateLbl.text = "State *"
-        binding.tvDistrictLbl.text = "District / City *"
-        binding.tvMediumLbl.text = "Study Medium *"
+        // Required field labels for Student Profile.
+        // Chrome stays English; profile labels follow the app language (en / hi / ur).
+        val lang = uiLang()
+        binding.tvBasicInfoHeading.text = when (lang) {
+            "hi" -> "बुनियादी जानकारी (अनिवार्य *)"
+            "ur" -> "بنیادی معلومات (لازمی *)"
+            else -> getString(R.string.profile_heading_basic_info)
+        }
+        binding.tvNameLbl.text = when (lang) {
+            "hi" -> "पूरा नाम *"
+            "ur" -> "مکمل نام *"
+            else -> getString(R.string.profile_lbl_full_name)
+        }
+        binding.tvStateLbl.text = when (lang) {
+            "hi" -> getString(R.string.profile_lbl_state)
+            "ur" -> "صوبہ *"
+            else -> getString(R.string.profile_lbl_state)
+        }
+        binding.tvDistrictLbl.text = when (lang) {
+            "hi" -> "जिला / शहर *"
+            "ur" -> "ضلع / شہر *"
+            else -> getString(R.string.profile_lbl_district_city)
+        }
+        binding.tvMediumLbl.text = when (lang) {
+            "hi" -> "अध्ययन माध्यम *"
+            "ur" -> "تعلیمی میڈیم *"
+            else -> getString(R.string.profile_lbl_medium)
+        }
 
-        binding.tvClassGoalHeading.text = "Class & Goal *"
-        binding.tvGoalLbl.text = "Goal *"
-        binding.tvClassLbl.text = "Class *"
-        binding.tvBoardLbl.text = "Board *"
-        binding.tvTrackLbl.text = "Exam Track"
+        binding.tvClassGoalHeading.text = when (lang) {
+            "hi" -> "कक्षा और लक्ष्य *"
+            "ur" -> "کلاس اور مقصد *"
+            else -> getString(R.string.profile_heading_class_goal)
+        }
+        binding.tvGoalLbl.text = when (lang) {
+            "hi" -> "लक्ष्य *"
+            "ur" -> "مقصد *"
+            else -> getString(R.string.profile_lbl_goal)
+        }
+        binding.tvClassLbl.text = when (lang) {
+            "hi" -> "कक्षा *"
+            "ur" -> "جماعت *"
+            else -> getString(R.string.profile_lbl_class)
+        }
+        binding.tvBoardLbl.text = when (lang) {
+            "hi" -> "बोर्ड *"
+            "ur" -> "بورڈ *"
+            else -> getString(R.string.profile_lbl_board)
+        }
+        binding.tvTrackLbl.text = when (lang) {
+            "hi" -> "परीक्षा ट्रैक"
+            "ur" -> "امتحانی ٹریک"
+            else -> getString(R.string.profile_lbl_track)
+        }
 
         goalButtons.forEach { (id, btn) ->
             btn.text = when (id) {
@@ -745,7 +795,26 @@ class StudentProfileActivity : AppCompatActivity() {
             }
         }
 
-        binding.tvSubjectsHeading.text = "Subjects *"
+        binding.tvSubjectsHeading.text = when (lang) {
+            "hi" -> "विषय *"
+            "ur" -> "مضامین *"
+            else -> getString(R.string.profile_heading_subjects)
+        }
+        binding.tvTargetHeading.text = when (lang) {
+            "hi" -> "दैनिक लक्ष्य"
+            "ur" -> "روانہ ہدف"
+            else -> getString(R.string.profile_heading_daily_target)
+        }
+        binding.tvTargetScoreLbl.text = when (lang) {
+            "hi" -> "लक्ष्य स्कोर"
+            "ur" -> "هدف سکور"
+            else -> getString(R.string.profile_lbl_target_score)
+        }
+        binding.tvDailyGoalLbl.text = when (lang) {
+            "hi" -> "प्रश्न / दिन"
+            "ur" -> "سوال فی دن"
+            else -> getString(R.string.profile_lbl_questions_day)
+        }
         refreshSubjectHeading()
 
         val subjectLabels = mapOf(
@@ -798,6 +867,8 @@ class StudentProfileActivity : AppCompatActivity() {
     @SuppressLint("SetTextI18n")
     internal fun refreshIdentityHeader() {
         val isEn = isEnglishUi()
+        val lang = uiLang()
+        val isUr = lang == "ur"
         val adminMode = isAdminProfileMode()
         val dp = resources.displayMetrics.density
         val googleUser = GoogleSignInManager.currentUser(this)
@@ -828,6 +899,7 @@ class StudentProfileActivity : AppCompatActivity() {
                 setStroke((1 * dp).roundToInt().coerceAtLeast(1), palette.borderColor)
             }
         }
+        binding.tvProfileAvatar.contentDescription = getString(R.string.cd_profile_avatar, displayName)
 
         binding.tvProfileDisplayName.maxWidth =
             (resources.displayMetrics.widthPixels - (210 * dp).roundToInt()).coerceAtLeast((120 * dp).roundToInt())
@@ -838,10 +910,26 @@ class StudentProfileActivity : AppCompatActivity() {
         val staffRoles = setOf("super_admin", "admin", "tutor", "mentor", "tester", "topper", "owner")
         val isStaff = googleUser != null && (isAdminUser || resolvedRole in staffRoles)
         val roleLabel = when {
-            googleUser == null -> if (isEn) "Guest" else "अतिथि"
-            resolvedRole == "super_admin" -> if (isEn) "Super Admin" else "सुपर एडमिन"
-            isAdminUser || resolvedRole == "admin" -> if (isEn) "Admin" else "एडमिन"
-            resolvedRole == "student" || resolvedRole.isBlank() -> if (isEn) "Student" else "छात्र"
+            googleUser == null -> when (lang) {
+                "hi" -> "अतिथि"
+                "ur" -> "مہمان"
+                else -> "Guest"
+            }
+            resolvedRole == "super_admin" -> when (lang) {
+                "hi" -> "सुपर एडमिन"
+                "ur" -> "سپر ایڈمن"
+                else -> "Super Admin"
+            }
+            isAdminUser || resolvedRole == "admin" -> when (lang) {
+                "hi" -> "एडमिन"
+                "ur" -> "ایڈمن"
+                else -> "Admin"
+            }
+            resolvedRole == "student" || resolvedRole.isBlank() -> when (lang) {
+                "hi" -> "छात्र"
+                "ur" -> "طالب علم"
+                else -> "Student"
+            }
             else -> resolvedRole.replaceFirstChar { if (it.isLowerCase()) it.titlecase(Locale.ENGLISH) else it.toString() }
         }
         binding.tvProfileRoleBadge.text = roleLabel
@@ -878,16 +966,36 @@ class StudentProfileActivity : AppCompatActivity() {
                 googleUser.phoneNumber.ifBlank { null }
             ).filterNotNull().joinToString(" · ").ifBlank { googleUser.displayName.ifBlank { displayName } }
             binding.tvAccountTitle.text = identityLabel
-            binding.tvAccountSub.text = if (isEn) "Cloud sync active" else "क्लाउड सिंक सक्रिय"
-            binding.btnProfileAuthAction.text = if (isEn) "Sign Out" else "साइन आउट"
+            binding.tvAccountSub.text = when (lang) {
+                "hi" -> "क्लाउड सिंक सक्रिय"
+                "ur" -> "کلائڈ سنک فعال"
+                else -> "Cloud sync active"
+            }
+            binding.btnProfileAuthAction.text = when (lang) {
+                "hi" -> "साइन आउट"
+                "ur" -> "سائن آؤٹ"
+                else -> "Sign Out"
+            }
             binding.btnProfileAuthAction.backgroundTintList = ColorStateList.valueOf(palette.inputBg)
             binding.btnProfileAuthAction.setTextColor(palette.primaryInk)
             binding.btnProfileAuthAction.strokeColor = ColorStateList.valueOf(palette.borderColor)
             binding.btnProfileAuthAction.strokeWidth = (1 * dp).roundToInt().coerceAtLeast(1)
         } else {
-            binding.tvAccountTitle.text = if (isEn) "Account not signed in" else "खाता लॉगिन नहीं है"
-            binding.tvAccountSub.text = if (isEn) "Sign in for cloud sync" else "क्लाउड सिंक के लिए साइन इन करें"
-            binding.btnProfileAuthAction.text = if (isEn) "Login / Sign Up" else "लॉग इन / साइन अप"
+            binding.tvAccountTitle.text = when (lang) {
+                "hi" -> "खाता लॉगिन नहीं है"
+                "ur" -> "کھاتہ سائن ان نہیں کیا گیا"
+                else -> "Account not signed in"
+            }
+            binding.tvAccountSub.text = when (lang) {
+                "hi" -> "क्लाउड सिंक के लिए साइन इन करें"
+                "ur" -> "کلائڈ سنک کے لیے سائن ان کریں"
+                else -> "Sign in for cloud sync"
+            }
+            binding.btnProfileAuthAction.text = when (lang) {
+                "hi" -> "लॉग इन / साइन अप"
+                "ur" -> "لاگ ان / سائن اپ"
+                else -> "Login / Sign Up"
+            }
             binding.btnProfileAuthAction.backgroundTintList = ColorStateList.valueOf(palette.accentColor)
             binding.btnProfileAuthAction.setTextColor(accentBtnInk)
             binding.btnProfileAuthAction.strokeColor = ColorStateList.valueOf(palette.accentColor)

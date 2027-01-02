@@ -1,6 +1,10 @@
 package com.abhyasos.prep
 
+import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
 import android.content.res.ColorStateList
 import android.net.Uri
 import android.os.Bundle
@@ -17,6 +21,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import android.os.Environment
 import java.io.File
 import kotlin.Result
 
@@ -38,14 +43,15 @@ class DownloadApkActivity : AppCompatActivity() {
     internal lateinit var binding: ActivityApkDownloadBinding
     internal lateinit var palette: NativeThemePalette
 
-    private const val GITHUB_REPO = "https://github.com/tanveer97082/AbhyasOs"
-    private const val GITHUB_ISSUES = "https://github.com/tanveer97082/AbhyasOs/issues"
-    private const val GITHUB_RELEASES = "https://github.com/tanveer97082/AbhyasOs/releases"
+    private val GITHUB_REPO = "https://github.com/tanveer97082/AbhyasOs"
+    private val GITHUB_ISSUES = "https://github.com/tanveer97082/AbhyasOs/issues"
+    private val GITHUB_RELEASES = "https://github.com/tanveer97082/AbhyasOs/releases"
 
-    private val dangerColor = android.graphics.Color.parseColor("#DC2626")
-    private val successColor = android.graphics.Color.parseColor("#059669")
+    private var dangerColor = android.graphics.Color.parseColor("#DC2626")
+    private var successColor = android.graphics.Color.parseColor("#047857")
 
     private var latestRelease: GitHubReleaseInfo? = null
+    private var downloadCancelled = false
     private var downloadedApk: File? = null
     private var checkJob: Job? = null
     private var downloadJob: Job? = null
@@ -75,6 +81,8 @@ class DownloadApkActivity : AppCompatActivity() {
             val rel = latestRelease ?: return@setOnClickListener
             startDownload(rel)
         }
+
+        binding.btnApkDownloadCancel.setOnClickListener { cancelDownload() }
 
         binding.btnApkDownloadInstall.setOnClickListener {
             installDownloadedApk()
@@ -108,6 +116,10 @@ class DownloadApkActivity : AppCompatActivity() {
         val topBarInk = if (isLightTopBar) android.graphics.Color.parseColor("#0F172A") else android.graphics.Color.WHITE
         val onAccent = NativeThemePaletteResolver.contrastInkFor(palette.accentColor)
 
+        // Status colors must pass 4.6:1 contrast on both light and dark surfaces.
+        dangerColor = if (palette.isDark) android.graphics.Color.parseColor("#F17A7A") else android.graphics.Color.parseColor("#DC2626")
+        successColor = if (palette.isDark) android.graphics.Color.parseColor("#6EE7B7") else android.graphics.Color.parseColor("#047857")
+
         binding.apkDownloadRoot.setBackgroundColor(palette.surfaceBg)
         binding.apkDownloadTopBar.setBackgroundColor(palette.topBarBg)
         binding.tvApkDownloadTopTitle.setTextColor(topBarInk)
@@ -118,7 +130,7 @@ class DownloadApkActivity : AppCompatActivity() {
             card.strokeColor = palette.borderColor
         }
 
-        binding.tvApkDownloadSub.setTextColor(palette.secondaryInk)
+        binding.tvApkDownloadSub.setTextColor(palette.primaryInk)
         binding.tvApkVersionHeading.setTextColor(palette.primaryInk)
 
         listOf(
@@ -127,30 +139,31 @@ class DownloadApkActivity : AppCompatActivity() {
             binding.lblApkSize to binding.tvApkSize,
             binding.lblApkSha256 to binding.tvApkSha256
         ).forEach { (label, value) ->
-            label.setTextColor(palette.secondaryInk)
+            label.setTextColor(palette.primaryInk)
             value.setTextColor(palette.primaryInk)
         }
 
         binding.tvApkReleaseNotes.setTextColor(palette.primaryInk)
-        binding.tvApkDownloadStatus.setTextColor(palette.secondaryInk)
+        binding.tvApkDownloadStatus.setTextColor(palette.primaryInk)
 
         binding.btnApkDownloadDownload.apply {
             backgroundTintList = ColorStateList.valueOf(palette.accentColor)
             setTextColor(onAccent)
-            strokeWidth = 0f
+            strokeWidth = 0
         }
         binding.btnApkDownloadInstall.apply {
             backgroundTintList = ColorStateList.valueOf(palette.accentColor)
             setTextColor(onAccent)
-            strokeWidth = 0f
+            strokeWidth = 0
         }
         listOf(
             binding.btnApkDownloadViewGithub,
             binding.btnApkDownloadReportIssue,
-            binding.btnApkDownloadAllReleases
+            binding.btnApkDownloadAllReleases,
+            binding.btnApkDownloadCancel
         ).forEach { btn ->
             btn.strokeColor = ColorStateList.valueOf(palette.borderColor)
-            btn.setTextColor(palette.primaryInk)
+            btn.setTextColor(dangerColor)
             btn.backgroundTintList = ColorStateList.valueOf(palette.panelBg)
         }
 
@@ -164,11 +177,18 @@ class DownloadApkActivity : AppCompatActivity() {
     }
 
     private fun checkForUpdates() {
+        if (!isNetworkAvailable()) {
+            setStatus(getString(R.string.apk_no_internet), dangerColor)
+            Toast.makeText(this, R.string.apk_no_internet, Toast.LENGTH_LONG).show()
+            binding.progApkDownload.visibility = View.GONE
+            binding.progApkDownload.isIndeterminate = false
+            binding.btnApkDownloadDownload.isEnabled = true
+            return
+        }
         checkJob?.cancel()
         binding.progApkDownload.visibility = View.VISIBLE
         binding.progApkDownload.isIndeterminate = true
-        binding.tvApkDownloadStatus.text = getString(R.string.apk_checking)
-        binding.tvApkDownloadStatus.setTextColor(palette.secondaryInk)
+        setStatus(getString(R.string.apk_checking), palette.primaryInk)
         binding.btnApkDownloadDownload.isEnabled = false
 
         checkJob = lifecycleScope.launch {
@@ -178,10 +198,11 @@ class DownloadApkActivity : AppCompatActivity() {
                 binding.progApkDownload.isIndeterminate = false
                 binding.btnApkDownloadDownload.isEnabled = true
                 when (result) {
-                    is GitHubUpdater.UpdateCheckResult.UpdateAvailable -> bindRelease(result.release)
-                    is GitHubUpdater.UpdateCheckResult.UpToDate -> onUpToDate(result.latestTag)
-                    is GitHubUpdater.UpdateCheckResult.NoApkInRelease -> onNoApkInRelease(result.latestTag)
-                    is GitHubUpdater.UpdateCheckResult.Error -> onCheckError(result.message)
+                    is UpdateCheckResult.UpdateAvailable -> bindRelease(result.release)
+                    is UpdateCheckResult.UpToDate -> onUpToDate(result.latestTag)
+                    is UpdateCheckResult.NoApkInRelease -> onNoApkInRelease(result.latestTag)
+                    is UpdateCheckResult.Error -> onCheckError(result.message)
+                    else -> onCheckError("Unknown update check result.")
                 }
             }
         }
@@ -204,7 +225,7 @@ class DownloadApkActivity : AppCompatActivity() {
         }
 
         binding.tvApkDownloadStatus.text = getString(R.string.apk_update_available)
-        binding.tvApkDownloadStatus.setTextColor(palette.accentColor)
+        binding.tvApkDownloadStatus.setTextColor(palette.primaryInk)
         binding.btnApkDownloadDownload.isEnabled = true
     }
 
@@ -216,7 +237,7 @@ class DownloadApkActivity : AppCompatActivity() {
         binding.tvApkReleaseNotes.text = "\u2014"
         binding.cardApkReleaseNotes.visibility = View.GONE
         binding.tvApkDownloadStatus.text = getString(R.string.apk_up_to_date)
-        binding.tvApkDownloadStatus.setTextColor(palette.accentColor)
+        binding.tvApkDownloadStatus.setTextColor(palette.primaryInk)
         binding.btnApkDownloadDownload.isEnabled = false
     }
 
@@ -239,26 +260,29 @@ class DownloadApkActivity : AppCompatActivity() {
         binding.tvApkSha256.text = "\u2014"
         binding.tvApkReleaseNotes.text = "\u2014"
         binding.cardApkReleaseNotes.visibility = View.GONE
-        binding.tvApkDownloadStatus.text = message
-        binding.tvApkDownloadStatus.setTextColor(dangerColor)
+        setStatus(message, dangerColor)
         binding.btnApkDownloadDownload.isEnabled = true
-        Toast.makeText(
-            this,
-            "${getString(R.string.apk_download_failed)}: $message",
-            Toast.LENGTH_LONG
-        ).show()
+        Toast.makeText(this, message, Toast.LENGTH_LONG).show()
     }
 
     private fun startDownload(release: GitHubReleaseInfo) {
+        if (!isNetworkAvailable()) {
+            setStatus(getString(R.string.apk_no_internet), dangerColor)
+            Toast.makeText(this, R.string.apk_no_internet, Toast.LENGTH_LONG).show()
+            return
+        }
+        downloadCancelled = false
         downloadJob?.cancel()
         downloadedApk = null
         binding.btnApkDownloadInstall.visibility = View.GONE
+        binding.btnApkDownloadDownload.visibility = View.GONE
+        binding.btnApkDownloadCancel.visibility = View.VISIBLE
         binding.btnApkDownloadDownload.isEnabled = false
         binding.progApkDownload.visibility = View.VISIBLE
         binding.progApkDownload.progress = 0
         binding.progApkDownload.isIndeterminate = false
-        binding.tvApkDownloadStatus.text = getString(R.string.apk_downloading, 0)
-        binding.tvApkDownloadStatus.setTextColor(palette.secondaryInk)
+        binding.progApkDownload.contentDescription = getString(R.string.apk_download_progress, 0)
+        setStatus(getString(R.string.apk_downloading, 0), palette.primaryInk)
 
         downloadJob = lifecycleScope.launch {
             val result = GitHubUpdater.downloadApk(
@@ -266,29 +290,39 @@ class DownloadApkActivity : AppCompatActivity() {
                 release
             ) { pct, _, _ ->
                 // GitHubUpdater already posts onProgress to the main thread
-                binding.progApkDownload.progress = pct
-                binding.tvApkDownloadStatus.text = getString(R.string.apk_downloading, pct)
+                if (!downloadCancelled) {
+                    binding.progApkDownload.progress = pct
+                    binding.progApkDownload.contentDescription = getString(R.string.apk_download_progress, pct)
+                    binding.tvApkDownloadStatus.text = getString(R.string.apk_downloading, pct)
+                }
             }
             withContext(Dispatchers.Main) {
                 binding.progApkDownload.visibility = View.GONE
+                binding.btnApkDownloadCancel.visibility = View.GONE
                 binding.btnApkDownloadDownload.isEnabled = true
-                when (result) {
-                    is Result.Success<*> -> {
-                        downloadedApk = (result as Result.Success<File>).data
-                        binding.tvApkDownloadStatus.text = getString(R.string.apk_download_done)
-                        binding.tvApkDownloadStatus.setTextColor(successColor)
+                when {
+                    result.isSuccess -> {
+                        if (downloadCancelled) {
+                            resetDownloadUI()
+                            return@withContext
+                        }
+                        downloadedApk = result.getOrDefault(null)
                         binding.btnApkDownloadInstall.visibility = View.VISIBLE
                         binding.btnApkDownloadDownload.visibility = View.GONE
+                        setStatus(getString(R.string.apk_download_done), successColor)
                         Toast.makeText(
                             this@DownloadApkActivity,
                             R.string.apk_download_done,
                             Toast.LENGTH_SHORT
                         ).show()
                     }
-                    is Result.Failure<*> -> {
-                        binding.tvApkDownloadStatus.text = getString(R.string.apk_download_failed)
-                        binding.tvApkDownloadStatus.setTextColor(dangerColor)
-                        val msg = result.exception?.message ?: ""
+                    else -> {
+                        if (downloadCancelled) {
+                            resetDownloadUI()
+                            return@withContext
+                        }
+                        setStatus(getString(R.string.apk_download_failed), dangerColor)
+                        val msg = result.exceptionOrNull()?.message ?: ""
                         Toast.makeText(
                             this@DownloadApkActivity,
                             "${getString(R.string.apk_download_failed)}: $msg",
@@ -300,14 +334,64 @@ class DownloadApkActivity : AppCompatActivity() {
         }
     }
 
+    private fun cancelDownload() {
+        downloadCancelled = true
+        downloadJob?.cancel()
+        val release = latestRelease
+        if (release != null) {
+            pendingDownloadFile(release).delete()
+        }
+        resetDownloadUI()
+        setStatus(getString(R.string.apk_download_cancelled), palette.primaryInk)
+        Toast.makeText(this, R.string.apk_download_cancelled, Toast.LENGTH_SHORT).show()
+    }
+
+    private fun resetDownloadUI() {
+        binding.btnApkDownloadDownload.visibility = View.VISIBLE
+        binding.btnApkDownloadDownload.isEnabled = latestRelease != null
+        binding.btnApkDownloadCancel.visibility = View.GONE
+        binding.btnApkDownloadInstall.visibility = View.GONE
+        binding.progApkDownload.visibility = View.GONE
+        binding.progApkDownload.progress = 0
+    }
+
+    private fun pendingDownloadFile(release: GitHubReleaseInfo): File {
+        val base = getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS) ?: cacheDir
+        val updatesDir = File(base, "updates")
+        val safeFileName = release.apkName
+            .replace(Regex("[^A-Za-z0-9._-]"), "_")
+            .ifBlank { "abhyasos-update.apk" }
+        return File(updatesDir, safeFileName)
+    }
+
+    private fun isNetworkAvailable(): Boolean {
+        return runCatching {
+            val cm = getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+            val net = cm.activeNetwork
+            net != null && (cm.getNetworkCapabilities(net)?.let { caps ->
+                caps.hasTransport(NetworkCapabilities.TRANSPORT_WIFI)
+                    || caps.hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR)
+                    || caps.hasTransport(NetworkCapabilities.TRANSPORT_ETHERNET)
+                    || caps.hasTransport(NetworkCapabilities.TRANSPORT_VPN)
+            } == true)
+        }.getOrDefault(false)
+    }
+
+    /** Sets the status text with a contrast-safe color and announces it to TalkBack. */
+    private fun setStatus(text: String, color: Int) {
+        binding.tvApkDownloadStatus.text = text
+        binding.tvApkDownloadStatus.setTextColor(color)
+        binding.tvApkDownloadStatus.announceForAccessibility(text)
+    }
+
     private fun installDownloadedApk() {
         val file = downloadedApk ?: return
         val result = GitHubUpdater.installApk(this, file)
         when (result) {
-            is GitHubUpdater.ApkInstallResult.InstallerLaunched -> {
-                Toast.makeText(this, "APK installer launched.", Toast.LENGTH_SHORT).show()
+            is ApkInstallResult.InstallerLaunched -> {
+                Toast.makeText(this, R.string.apk_installer_launched, Toast.LENGTH_SHORT).show()
             }
-            is GitHubUpdater.ApkInstallResult.NeedsUnknownSourcesPermission -> {
+            is ApkInstallResult.NeedsUnknownSourcesPermission -> {
                 Toast.makeText(
                     this,
                     getString(R.string.apk_unknown_sources),
@@ -315,7 +399,7 @@ class DownloadApkActivity : AppCompatActivity() {
                 ).show()
                 startActivity(result.settingsIntent)
             }
-            is GitHubUpdater.ApkInstallResult.Error -> {
+            is ApkInstallResult.Error -> {
                 Toast.makeText(
                     this,
                     "Install failed: ${result.message}",

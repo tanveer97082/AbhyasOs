@@ -5,6 +5,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
+import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -379,6 +380,9 @@ private fun MainActivity.syncAuthResultToChromeAndWebView(payload: String) {
 
 internal fun MainActivity.bridgeRequestGoogleSignIn() {
     val host = this
+    if (!host.isFinishing && !host.isDestroyed) {
+        Toast.makeText(host, "Signing in…", Toast.LENGTH_SHORT).show()
+    }
     lifecycleScope.launch {
         val result = GoogleSignInManager.signIn(host)
         val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
@@ -394,6 +398,7 @@ internal fun MainActivity.bridgeRequestGoogleSignIn() {
             }
         }
         result.onFailure { err ->
+            if (err is GoogleSignInManager.UserCancelledException) return@onFailure
             if (!host.isFinishing && !host.isDestroyed) {
                 host.showActionError(
                     if (isEn) "Google sign-in failed: ${err.message ?: "Please try again"}"
@@ -522,6 +527,9 @@ private fun MainActivity.bridgeEmailPasswordAuth(email: String?, password: Strin
     val host = this
     val cleanEmail = email.orEmpty().trim()
     val cleanPassword = password.orEmpty()
+    if (!host.isFinishing && !host.isDestroyed) {
+        Toast.makeText(host, if (signUp) "Creating account…" else "Signing in…", Toast.LENGTH_SHORT).show()
+    }
     lifecycleScope.launch {
         val result = if (signUp) {
             GoogleSignInManager.signUpWithEmailPassword(host, cleanEmail, cleanPassword)
@@ -545,6 +553,9 @@ private fun MainActivity.bridgeEmailPasswordAuth(email: String?, password: Strin
 
 internal fun MainActivity.bridgeRequestPhoneSendCode(phone: String?) {
     val host = this
+    if (!host.isFinishing && !host.isDestroyed) {
+        Toast.makeText(host, "Sending OTP…", Toast.LENGTH_SHORT).show()
+    }
     lifecycleScope.launch {
         val result = GoogleSignInManager.sendPhoneVerificationCode(host, phone.orEmpty())
         val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
@@ -576,6 +587,9 @@ internal fun MainActivity.bridgeRequestPhoneSendCode(phone: String?) {
 
 internal fun MainActivity.bridgeRequestPhoneVerifyCode(code: String?) {
     val host = this
+    if (!host.isFinishing && !host.isDestroyed) {
+        Toast.makeText(host, "Verifying OTP…", Toast.LENGTH_SHORT).show()
+    }
     lifecycleScope.launch {
         val result = GoogleSignInManager.verifyPhoneCode(host, code.orEmpty())
         val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }

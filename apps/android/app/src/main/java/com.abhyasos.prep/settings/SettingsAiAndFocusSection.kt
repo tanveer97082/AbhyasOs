@@ -1,12 +1,15 @@
 package com.abhyasos.prep
 
+import android.Manifest
 import android.annotation.SuppressLint
 import android.app.TimePickerDialog
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.graphics.Typeface
 import android.net.Uri
+import android.os.Build
 import android.provider.Settings
 import android.text.InputType
 import android.util.TypedValue
@@ -15,6 +18,7 @@ import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
+import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
 import com.abhyasos.prep.databinding.IncludeSettingsFocusShieldBinding
 import com.abhyasos.prep.databinding.SheetSettingsOfflineAiBinding
@@ -70,7 +74,7 @@ internal fun SettingsActivity.setupAiAndOpenCodeSection() {
     binding.cardOfflineAiModel.switchFloatingAiBubble.setOnCheckedChangeListener { _, isChecked ->
         if (isUpdatingToggleUi) return@setOnCheckedChangeListener
         runUiSafely("Toggle Floating AI Tutor Bubble") {
-            val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+            val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
             if (isChecked) {
                 if (!Settings.canDrawOverlays(this)) {
                     Toast.makeText(
@@ -114,7 +118,7 @@ internal fun SettingsActivity.setupAiAndOpenCodeSection() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshOpenCodeUi() {
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
     val pal = NativeThemePaletteResolver.resolve(this)
     val cfg = OpenCodeAiClient.getConfig(this)
     if (cfg.isReady) {
@@ -171,24 +175,48 @@ internal fun SettingsActivity.setupExperienceAndFocusSection() {
     binding.cardReadingPrefs.rowFocusShield.setOnClickListener {
         runUiSafely("Configure Focus Shield") { showFocusShieldSheet() }
     }
+
+    refreshRemindersSummaryUi()
 }
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshRemindersSummaryUi() {
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
     val enabled = AppPreferences.isNotificationsEnabled(this)
     val start = AppPreferences.getNotificationQuietStart(this).ifBlank { "22:00" }
     val end = AppPreferences.getNotificationQuietEnd(this).ifBlank { "06:00" }
+    val daysLabel = quietDaysLabel(AppPreferences.getNotificationQuietDays(this), isEn)
+    val nowActive = AppPreferences.isNowInNotificationQuietHours(this)
     binding.cardReadingPrefs.tvRemindersSub.text = if (enabled) {
-        if (isEn) "ON · Quiet hours: $start – $end" else "चालू · शांत समय: $start – $end"
+        if (isEn) "ON · Quiet hours: $start – $end ($daysLabel)${if (nowActive) " · Quiet now" else ""}" else "चालू · शांत समय: $start – $end ($daysLabel)${if (nowActive) " · शांत समय चालू है" else ""}"
     } else {
         if (isEn) "OFF · Tap to enable study reminders" else "बंद · रिमाइंडर चालू करने के लिए टैप करें"
     }
 }
 
+/** Human-readable short label for the selected quiet-hours days. */
+private fun SettingsActivity.quietDaysLabel(days: Set<Int>, isEn: Boolean): String {
+    return if (days.size == 7) {
+        if (isEn) "Every day" else "हर दिन"
+    } else {
+        days.map {
+            when (it) {
+                Calendar.MONDAY -> if (isEn) "Mon" else "सोम"
+                Calendar.TUESDAY -> if (isEn) "Tue" else "मंगल"
+                Calendar.WEDNESDAY -> if (isEn) "Wed" else "बुध"
+                Calendar.THURSDAY -> if (isEn) "Thu" else "गुरु"
+                Calendar.FRIDAY -> if (isEn) "Fri" else "शुक्र"
+                Calendar.SATURDAY -> if (isEn) "Sat" else "शनि"
+                Calendar.SUNDAY -> if (isEn) "Sun" else "रवि"
+                else -> ""
+            }
+        }.joinToString(", ")
+    }
+}
+
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showStudyRemindersSheet() {
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
     val pal = NativeThemePaletteResolver.resolve(this)
     val dp = resources.displayMetrics.density
 
@@ -208,18 +236,30 @@ internal fun SettingsActivity.showStudyRemindersSheet() {
     })
 
     val trackCol = Color.argb(70, Color.red(pal.accentColor), Color.green(pal.accentColor), Color.blue(pal.accentColor))
+    val ctx = this@showStudyRemindersSheet
     val swEnabled = SwitchMaterial(this).apply {
         text = if (isEn) "Enable Study Reminders" else "अध्ययन रिमाइंडर चालू करें"
-        isChecked = AppPreferences.isNotificationsEnabled(this@showStudyRemindersSheet)
+        isChecked = AppPreferences.isNotificationsEnabled(ctx)
         setTextColor(pal.primaryInk)
         thumbTintList = ColorStateList.valueOf(pal.accentColor)
         trackTintList = ColorStateList.valueOf(trackCol)
+        contentDescription = getString(R.string.cd_notifications_enabled_switch)
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
         ).apply { topMargin = (10 * dp).roundToInt() }
         setOnCheckedChangeListener { _, checked ->
-            AppPreferences.setNotificationsEnabled(this@showStudyRemindersSheet, checked)
+            if (isUpdatingToggleUi) return@setOnCheckedChangeListener
+            val ctx = this@showStudyRemindersSheet
+            if (checked && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+            ) {
+                // Android 13+: the preference only commits once the user grants POST_NOTIFICATIONS.
+                // The launcher below commits the preference and refreshes the summary.
+                ctx.notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                return@setOnCheckedChangeListener
+            }
+            AppPreferences.setNotificationsEnabled(ctx, checked)
             refreshRemindersSummaryUi()
         }
     }
@@ -248,6 +288,7 @@ internal fun SettingsActivity.showStudyRemindersSheet() {
         TimePickerDialog(this, { _, sh, sm ->
             val t = String.format("%02d:%02d", sh, sm)
             btn.text = "$prefix: $t"
+            btn.contentDescription = "$prefix $t"
             onSave(t)
             refreshRemindersSummaryUi()
         }, h, m, true).show()
@@ -260,35 +301,122 @@ internal fun SettingsActivity.showStudyRemindersSheet() {
 
     val btnStart = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
         text = "$startLbl: $startVal"
+        contentDescription = "$startLbl $startVal"
         isAllCaps = false
         setTextColor(pal.primaryInk)
         backgroundTintList = ColorStateList.valueOf(pal.inputBg)
         strokeColor = ColorStateList.valueOf(pal.borderColor)
         cornerRadius = (10 * dp).roundToInt()
-        layoutParams = LinearLayout.LayoutParams(0, (46 * dp).roundToInt(), 1f).apply { marginEnd = (6 * dp).roundToInt() }
+        layoutParams = LinearLayout.LayoutParams(0, (48 * dp).roundToInt(), 1f).apply { marginEnd = (6 * dp).roundToInt() }
         setOnClickListener {
-            showTimePicker(this, AppPreferences.getNotificationQuietStart(this@showStudyRemindersSheet).ifBlank { "22:00" }, startLbl) {
-                AppPreferences.setNotificationQuietStart(this@showStudyRemindersSheet, it)
+            showTimePicker(this, AppPreferences.getNotificationQuietStart(ctx).ifBlank { "22:00" }, startLbl) save@{ t ->
+                val other = AppPreferences.getNotificationQuietEnd(ctx).ifBlank { "06:00" }
+                if (t == other) {
+                    Toast.makeText(
+                        ctx,
+                        if (isEn) "Quiet From and Quiet To must be different times." else "शांत समय की शुरुआत और अंत अलग-अलग होनी चाहिए।",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                    return@save
+                }
+                AppPreferences.setNotificationQuietStart(ctx, t)
             }
         }
     }
     val btnEnd = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
         text = "$endLbl: $endVal"
+        contentDescription = "$endLbl $endVal"
         isAllCaps = false
         setTextColor(pal.primaryInk)
         backgroundTintList = ColorStateList.valueOf(pal.inputBg)
         strokeColor = ColorStateList.valueOf(pal.borderColor)
         cornerRadius = (10 * dp).roundToInt()
-        layoutParams = LinearLayout.LayoutParams(0, (46 * dp).roundToInt(), 1f).apply { marginStart = (6 * dp).roundToInt() }
+        layoutParams = LinearLayout.LayoutParams(0, (48 * dp).roundToInt(), 1f).apply { marginStart = (6 * dp).roundToInt() }
         setOnClickListener {
-            showTimePicker(this, AppPreferences.getNotificationQuietEnd(this@showStudyRemindersSheet).ifBlank { "06:00" }, endLbl) {
-                AppPreferences.setNotificationQuietEnd(this@showStudyRemindersSheet, it)
+            showTimePicker(this, AppPreferences.getNotificationQuietEnd(ctx).ifBlank { "06:00" }, endLbl) save@{ t ->
+                val other = AppPreferences.getNotificationQuietStart(ctx).ifBlank { "22:00" }
+                if (t == other) {
+                    Toast.makeText(
+                        ctx,
+                        if (isEn) "Quiet From and Quiet To must be different times." else "शांत समय की शुरुआत और अंत अलग-अलग होनी चाहिए।",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                    return@save
+                }
+                AppPreferences.setNotificationQuietEnd(ctx, t)
             }
         }
     }
     timeRow.addView(btnStart)
     timeRow.addView(btnEnd)
     root.addView(timeRow)
+
+    // ---- Days-of-week selection for the quiet window ----
+    root.addView(TextView(this).apply {
+        text = if (isEn) "Quiet days" else "शांत दिन"
+        setTextColor(pal.secondaryInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+        setTypeface(null, Typeface.BOLD)
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { topMargin = (10 * dp).roundToInt(); bottomMargin = (6 * dp).roundToInt() }
+    })
+
+    val savedDays = AppPreferences.getNotificationQuietDays(ctx)
+    val selectedDays = mutableSetOf<Int>()
+    selectedDays.addAll(savedDays)
+    val daySpecs = listOf(
+        Calendar.MONDAY to if (isEn) "M" else "सोम",
+        Calendar.TUESDAY to if (isEn) "T" else "मंगल",
+        Calendar.WEDNESDAY to if (isEn) "W" else "बुध",
+        Calendar.THURSDAY to if (isEn) "T" else "गुरु",
+        Calendar.FRIDAY to if (isEn) "F" else "शुक्र",
+        Calendar.SATURDAY to if (isEn) "S" else "शनि",
+        Calendar.SUNDAY to if (isEn) "S" else "रवि"
+    )
+    fun styleDayButton(btn: MaterialButton, selected: Boolean) {
+        if (selected) {
+            btn.backgroundTintList = ColorStateList.valueOf(pal.accentColor)
+            btn.strokeColor = ColorStateList.valueOf(pal.accentColor)
+            btn.setTextColor(Color.WHITE)
+            btn.contentDescription = "${btn.text} ${getString(R.string.cd_day_selected)}"
+        } else {
+            btn.backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+            btn.strokeColor = ColorStateList.valueOf(pal.borderColor)
+            btn.setTextColor(pal.primaryInk)
+            btn.contentDescription = "${btn.text} ${getString(R.string.cd_day_not_selected)}"
+        }
+    }
+    val daysRow = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+    }
+    daySpecs.forEach { (calDay, label) ->
+        val btn = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+            text = label
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+            cornerRadius = (8 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply {
+                width = (48 * dp).roundToInt()
+                height = (48 * dp).roundToInt()
+                marginEnd = (6 * dp).roundToInt()
+                bottomMargin = (6 * dp).roundToInt()
+            }
+        }
+        styleDayButton(btn, selectedDays.contains(calDay))
+        btn.setOnClickListener {
+            if (selectedDays.contains(calDay)) selectedDays.remove(calDay) else selectedDays.add(calDay)
+            AppPreferences.setNotificationQuietDays(ctx, selectedDays)
+            styleDayButton(btn, selectedDays.contains(calDay))
+            refreshRemindersSummaryUi()
+        }
+        daysRow.addView(btn)
+    }
+    root.addView(daysRow)
 
     root.addView(TextView(this).apply {
         text = if (isEn) "No study notifications will ring during your quiet window." else "इस शांत समय के दौरान कोई अध्ययन सूचना नहीं बजेगी।"
@@ -307,7 +435,7 @@ internal fun SettingsActivity.showStudyRemindersSheet() {
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showOfflineAiModelSheet() {
     val host = this
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
     val pal = NativeThemePaletteResolver.resolve(this)
     val sheet = SheetSettingsOfflineAiBinding.inflate(layoutInflater)
     activeOfflineAiBinding = sheet
@@ -325,6 +453,9 @@ internal fun SettingsActivity.showOfflineAiModelSheet() {
     sheet.btnDownloadAiModel.backgroundTintList = ColorStateList.valueOf(pal.brandSolid)
     sheet.btnDownloadAiModel.setTextColor(pal.onAccentInk)
     sheet.btnRemoveAiModel.backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+    val aiDangerText = if (pal.isDark) Color.parseColor("#F87171") else Color.parseColor("#B91C1C")
+    sheet.btnRemoveAiModel.setTextColor(aiDangerText)
+    sheet.btnRemoveAiModel.strokeColor = ColorStateList.valueOf(aiDangerText)
 
     sheet.tvAiModelHeading.text = if (isEn) "🧠 Offline On-Device AI Model" else "🧠 ऑफ़लाइन ऑन-डिवाइस AI मॉडल"
 
@@ -415,7 +546,7 @@ internal fun SettingsActivity.showOfflineAiModelSheet() {
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.showFocusShieldSheet() {
     val host = this
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
     val pal = NativeThemePaletteResolver.resolve(this)
     val sheet = IncludeSettingsFocusShieldBinding.inflate(layoutInflater)
     activeFocusShieldBinding = sheet
@@ -524,7 +655,8 @@ internal fun SettingsActivity.showFocusShieldSheet() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshFocusShieldUi() {
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
+    val pal = NativeThemePaletteResolver.resolve(this)
     val focusObj = runCatching {
         JSONObject(DigitalWellbeingAnalyzer.buildPhoneFocusStateJson(this))
     }.getOrNull()
@@ -544,6 +676,7 @@ internal fun SettingsActivity.refreshFocusShieldUi() {
         else -> if (isEn) "OFF" else "बंद"
     }
     binding.cardReadingPrefs.tvFocusShieldStatus.text = statusText
+    binding.cardReadingPrefs.tvFocusShieldStatus.setTextColor(pal.accentColor)
 
     val sheet = activeFocusShieldBinding ?: return
     isUpdatingToggleUi = true
@@ -587,7 +720,7 @@ internal fun SettingsActivity.refreshFocusShieldUi() {
 }
 
 private fun SettingsActivity.showFocusShieldPinDialog() {
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
     val hasPin = AppPreferences.hasFocusShieldPin(this)
     val pad = (16 * resources.displayMetrics.density).toInt()
     val container = LinearLayout(this).apply {
@@ -703,7 +836,7 @@ internal fun SettingsActivity.refreshOfflineAiModelUi() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.applyOfflineAiModelSnapshot(snap: AiModelStatusSnapshot) {
-    val isEn = resources.configuration.locales.firstOrNull()?.language == "en"
+    val isEn = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language == "en" else false
     val mb = snap.approxMb
     binding.cardOfflineAiModel.tvAiModelStatusBadge.text = snap.statusLabel
     binding.cardOfflineAiModel.tvOfflineAiSub.text = when (snap.state) {

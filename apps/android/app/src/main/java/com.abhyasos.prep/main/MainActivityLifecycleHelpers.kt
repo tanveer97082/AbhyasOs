@@ -20,6 +20,7 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.json.JSONObject
 
 internal fun MainActivity.handleEbookDownloadComplete(intent: Intent?) {
@@ -156,7 +157,6 @@ internal fun MainActivity.cleanupMainActivityResources() {
     activeStudioBinding = null
     activeStudioDialog = null
     // Dismiss sign-out confirmation dialog if showing
-    runCatching { this@cleanupMainActivityResources.signOutDialog?.dismiss() }
     this@cleanupMainActivityResources.signOutDialog = null
     // Remove chapter search TextWatcher to avoid duplicate listeners on reader re-open
     this@cleanupMainActivityResources.chapterSearchTextWatcher?.let { watcher ->
@@ -314,8 +314,24 @@ internal fun MainActivity.requestNotificationPermissionIfNeeded() {
     if (ContextCompat.checkSelfPermission(this, perm) == PackageManager.PERMISSION_GRANTED) return
     val prefs = getPreferences(AppCompatActivity.MODE_PRIVATE)
     if (prefs.getBoolean("notif_perm_requested", false)) return
-    prefs.edit().putBoolean("notif_perm_requested", true).apply()
-    ActivityCompat.requestPermissions(this, arrayOf(perm), 7402)
+    // Rationale before the system dialog: tell the user what the permission is for.
+    val localeLang = if (resources.configuration.locales.size() > 0) resources.configuration.locales.get(0).language else "en"
+    MaterialAlertDialogBuilder(this)
+        .setTitle(if (localeLang == "en") "Enable AbhyasOS notifications?" else "अभ्यास ओएस सूचनाएं चालू करें?")
+        .setMessage(
+            if (localeLang == "en")
+                "Allow AbhyasOS to send board exam notices and study reminders. You can change this anytime in Settings → Notifications."
+            else
+                "बोर्ड परीक्षा सूचनाएं और अध्ययन रिमाइंडर प्राप्त करने की अनुमति दें। इसे कभी भी सेटिंग्स → सूचनाओं से बदल सकते हैं।"
+        )
+        .setPositiveButton(if (localeLang == "en") "Allow" else "अनुमति दें") { _, _ ->
+            prefs.edit().putBoolean("notif_perm_requested", true).apply()
+            ActivityCompat.requestPermissions(this, arrayOf(perm), 7402)
+        }
+        .setNegativeButton(if (localeLang == "en") "Not now" else "फिर कभी नहीं") { _, _ ->
+            prefs.edit().putBoolean("notif_perm_requested", true).apply()
+        }
+        .show()
 }
 
 internal fun MainActivity.handleImagePickerResult(uri: Uri?) {

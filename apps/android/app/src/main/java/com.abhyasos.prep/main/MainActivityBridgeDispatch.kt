@@ -2,8 +2,11 @@ package com.abhyasos.prep
 
 import android.webkit.WebView
 import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.CoroutineName
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeoutOrNull
 import org.json.JSONArray
 import org.json.JSONObject
 import java.text.SimpleDateFormat
@@ -392,7 +395,7 @@ internal fun MainActivity.bridgeGetFirebaseIdToken(hostWebView: WebView): String
             withTimeoutOrNull(5_000L) {
                 GoogleSignInManager.ensureFreshIdToken(this@bridgeGetFirebaseIdToken)
             }
-        }.getOrDefault(cached).ifBlank { cached }
+        }.getOrDefault(cached).orEmpty().ifBlank { cached }
     }
 }
 

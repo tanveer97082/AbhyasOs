@@ -13,6 +13,7 @@ import android.net.Uri
 import android.os.Bundle
 import android.os.ParcelFileDescriptor
 import android.speech.SpeechRecognizer
+import android.text.TextWatcher
 import android.util.Log
 import android.view.View
 import android.webkit.JavascriptInterface
@@ -532,7 +533,7 @@ class MainActivity : AppCompatActivity() {
                 confirmAndSignOut()
             }
             .setCancelable(false)
-            .show()
+        signOutDialog?.show()
     }
 
     private fun confirmAndSignOut() {

@@ -4,6 +4,7 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.os.Bundle
 import android.util.Log
 import android.webkit.WebStorage
@@ -26,6 +27,7 @@ class CrashReportActivity : AppCompatActivity() {
         crashReport = CrashLog.read(this).orEmpty().take(15 * 1024)
         binding.tvCrashReport.text = crashReport.ifBlank { "No crash report is available." }
         binding.btnCopyCrashLog.setOnClickListener { runSafely("Copy crash report") { copyCrashReport() } }
+        binding.btnSendCrashLog.setOnClickListener { runSafely("Send crash log") { sendCrashReport() } }
         binding.btnSafeResetRestart.setOnClickListener { runSafely("Reset and restart") { safeResetAndRestart() } }
         binding.btnCloseCrashReport.setOnClickListener { runSafely("Close crash report") { finish() } }
     }
@@ -51,6 +53,24 @@ class CrashReportActivity : AppCompatActivity() {
         }
         clipboard.setPrimaryClip(ClipData.newPlainText("Crash report", crashReport))
         Toast.makeText(this, "Crash report copied.", Toast.LENGTH_SHORT).show()
+    }
+
+    private fun sendCrashReport() {
+        if (crashReport.isBlank()) {
+            Toast.makeText(this, "No crash report is available to send.", Toast.LENGTH_SHORT).show()
+            return
+        }
+        val sendIntent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_SUBJECT, "AbhyasOS Crash Report")
+            putExtra(Intent.EXTRA_TEXT, crashReport)
+        }
+        val chooser = Intent.createChooser(sendIntent, "Send crash log via")
+        if (packageManager.resolveActivity(chooser, PackageManager.MATCH_DEFAULT_ONLY) != null) {
+            startActivity(chooser)
+        } else {
+            Toast.makeText(this, R.string.crash_log_send_failed, Toast.LENGTH_LONG).show()
+        }
     }
 
     private fun safeResetAndRestart() {

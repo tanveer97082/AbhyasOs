@@ -1,13 +1,16 @@
 package com.abhyasos.prep
 
 import android.app.Activity
+import android.content.Context
 import android.content.res.Configuration
 import android.os.Bundle
+import android.os.LocaleList
 import android.provider.Settings
 import android.util.Log
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
+import java.util.Locale
 import androidx.lifecycle.lifecycleScope
 import com.abhyasos.prep.databinding.ActivitySettingsBinding
 import com.abhyasos.prep.databinding.IncludeSettingsFocusShieldBinding
@@ -41,9 +44,23 @@ class SettingsActivity : AppCompatActivity() {
     internal var isUpdatingToggleUi: Boolean = false
     internal var adminPanelScrollY: Int = 0
 
+    /** Applies the saved app UI language to the given context before views inflate. */
+    internal fun applyAppLocale(context: Context): Context {
+        val locale = Locale(AppPreferences.getAppLanguage(context))
+        Locale.setDefault(locale)
+        val config = context.resources.configuration
+        config.setLocales(LocaleList(locale))
+        return context.createConfigurationContext(config)
+    }
+
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(applyAppLocale(newBase))
+    }
+
     internal var activeOfflineStorageBinding: SheetSettingsOfflineStorageBinding? = null
     internal var activeOfflineAiBinding: SheetSettingsOfflineAiBinding? = null
     internal var activeFocusShieldBinding: IncludeSettingsFocusShieldBinding? = null
+    internal var urduTypeface: android.graphics.Typeface? = null
 
     internal val subjectCatalog = listOf(
         Triple("biology", "जीव विज्ञान (Biology)", "Biology (जीव विज्ञान)"),
@@ -124,6 +141,25 @@ class SettingsActivity : AppCompatActivity() {
             }
             isUpdatingToggleUi = false
             refreshOfflineAiModelUi()
+        }
+    }
+
+    internal val notificationPermissionLauncher = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        runUiSafely("Complete notification permission setup") {
+            if (granted) {
+                AppPreferences.setNotificationsEnabled(this, true)
+                Toast.makeText(this, "🔔 Study reminders enabled", Toast.LENGTH_SHORT).show()
+            } else {
+                AppPreferences.setNotificationsEnabled(this, false)
+                Toast.makeText(
+                    this,
+                    "Notifications permission denied — reminders will not arrive until you allow them in App info → Notifications.",
+                    Toast.LENGTH_LONG
+                ).show()
+            }
+            refreshRemindersSummaryUi()
         }
     }
 

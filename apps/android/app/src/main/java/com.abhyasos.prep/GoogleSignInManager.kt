@@ -57,6 +57,13 @@ object GoogleSignInManager {
 
     internal val callbackScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
 
+    /**
+     * Thrown when the user dismisses the Google account picker / Credential Manager
+     * flow instead of choosing an account. Callers must treat this as a silent
+     * cancellation (no error toast), never as a sign-in failure.
+     */
+    internal class UserCancelledException : Exception("User cancelled Google sign-in")
+
     internal fun markRoleSynced(uid: String) {
         lastRoleSyncUid = uid
         lastRoleSyncMs = System.currentTimeMillis()
@@ -436,6 +443,7 @@ object GoogleSignInManager {
                 } else {
                     "मैं गोपनीयता नीति और उपयोग की शर्तों से सहमत हूँ"
                 }
+                contentDescription = text
             }
             val box = LinearLayout(activity).apply {
                 orientation = LinearLayout.VERTICAL
@@ -490,6 +498,9 @@ object GoogleSignInManager {
             requestGoogleIdToken(activity, filterByAuthorizedAccounts = false, autoSelect = false)
         } catch (ex: CancellationException) {
             throw ex
+        } catch (ex: GetCredentialCancellationException) {
+            // User dismissed the account picker — silent cancellation, not an error.
+            return Result.failure(UserCancelledException())
         } catch (ex: GetCredentialException) {
             Log.e(TAG, "Google credential request failed", ex)
             return Result.failure(ex)
@@ -521,7 +532,8 @@ object GoogleSignInManager {
                 return Result.failure(ex2)
             }
         } catch (ex: GetCredentialCancellationException) {
-            return Result.failure(ex)
+            // User dismissed the account picker — silent cancellation.
+            return Result.failure(UserCancelledException())
         } catch (ex: Exception) {
             return Result.failure(ex)
         }
@@ -939,6 +951,7 @@ object GoogleSignInManager {
         lastRoleSyncUid = ""
         lastRoleSyncMs = 0L
         EncryptedAuthPrefs.clearAuthKeys(context)
+        AppPreferences.clearRecentLoginIdentity(context)
         AppPreferences.setPortalGuestModeActive(context, false)
         AppPreferences.prefs(context).edit()
             .remove(PREF_GOOGLE_PHONE)

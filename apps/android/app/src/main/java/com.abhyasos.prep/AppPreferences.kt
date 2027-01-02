@@ -126,6 +126,7 @@ object AppPreferences {
     internal const val KEY_HAPTIC_FEEDBACK = "haptic_feedback"
     internal const val KEY_CUSTOM_ACCENT_HEX = "custom_accent_hex"
     internal const val KEY_UI_SCALE = "ui_scale_factor"
+    internal const val KEY_APP_LANGUAGE = "app_language_code"
     internal const val KEY_ENABLED_SUBJECTS_JSON = "enabled_subjects_v1"
     internal const val KEY_SUBJECTIVE_EVALUATOR = "subjective_evaluator_mode"
     internal const val KEY_FLOATING_AI_ENABLED = "floating_ai_bubble_enabled"
@@ -155,6 +156,7 @@ object AppPreferences {
     internal const val KEY_NOTIFICATIONS_ENABLED = "notifications_enabled"
     internal const val KEY_NOTIFICATION_QUIET_START = "notifications_quiet_start"
     internal const val KEY_NOTIFICATION_QUIET_END = "notifications_quiet_end"
+    internal const val KEY_NOTIFICATION_QUIET_DAYS = "notifications_quiet_days"
     internal const val KEY_DEVICE_UUID = "zero_login_device_uuid"
     internal const val KEY_STUDENT_STATE = "student_profile_state_v1"
     internal const val KEY_STUDENT_DISTRICT = "student_bihar_district"
@@ -387,6 +389,23 @@ object AppPreferences {
         val trimmed = hex.trim()
         val clean = if (Regex("^#[0-9A-Fa-f]{6}$").matches(trimmed)) trimmed else ""
         prefs(context).edit().putString(KEY_CUSTOM_ACCENT_HEX, clean).apply()
+    }
+
+    /** App UI language: "en" | "hi" | "ur". Defaults to "en". */
+    fun getAppLanguage(context: Context): String {
+        val lang = prefs(context).getString(KEY_APP_LANGUAGE, "en").orEmpty().trim()
+        return when (lang) {
+            "hi", "ur" -> lang
+            else -> "en"
+        }
+    }
+
+    fun setAppLanguage(context: Context, language: String) {
+        val clean = when (language) {
+            "hi", "ur" -> language
+            else -> "en"
+        }
+        prefs(context).edit().putString(KEY_APP_LANGUAGE, clean).apply()
     }
 
     fun getUiScale(context: Context): Float {
